@@ -1,0 +1,143 @@
+{
+ "id": "20261220-78e51d",
+ "created": "2026-12-20T16:18:25Z",
+ "status": "ready",
+ "source": "url",
+ "product": {
+  "id": "2139832966",
+  "name": "LENOVO TAB TB305FU 8IN WIFI4+128GB GRAY",
+  "url": "https://bluem.co/ar/ZqNrdEn",
+  "price": 540.0,
+  "regular_price": null,
+  "currency": "SAR",
+  "images": [
+   "https://cdn.salla.sa/dPNRyP/a90b5a15-66a5-4be6-86da-989511d85377-366.66666666667x500-Zies0sPsAXWgJogQN09qseutxlmixZFlovQePoif.jpg",
+   "https://cdn.salla.sa/dPNRyP/abc8fd92-8554-4afa-8f9a-757fcbb98de2-733.33333333333x1000-Zies0sPsAXWgJogQN09qseutxlmixZFlovQePoif.jpg",
+   "https://cdn.salla.sa/dPNRyP/6fe59089-5d74-4b4f-bb59-3c0f1ef791e2-1000x1000-N5q3rKmtlnB37lJkbsvkvWQwXKpRKboMbDb6qMEo.webp",
+   "https://cdn.salla.sa/dPNRyP/4198413c-109d-492f-80f0-e73396d1a9bd-1000x1000-M26K3lJ4i9k6vPV6ZfHLotjFprIhsoOke4qTcjdf.webp",
+   "https://cdn.files.salla.network/products/1303026490/c848485f-de2b-4954-99ac-6d3c50c9afde-original.webp",
+   "https://cdn.salla.sa/dPNRyP/GUK9dSyzrPXB54HA1tpPTHKQV4CkVH8AcsO90t05.png"
+  ],
+  "description": "متجر المصباح الأزرق",
+  "quantity": null,
+  "unlimited": false,
+  "status": "sale",
+  "categories": [],
+  "brand": null
+ },
+ "note": "",
+ "updated": "2026-12-20T16:19:39Z",
+ "script": {
+  "hook": [
+   "*فخامة*",
+   "بسعر معقول"
+  ],
+  "words": [
+   "توصيل",
+   "جودة",
+   "عروض",
+   "هدية",
+   "جديد",
+   "ضمان المتجر",
+   "عملي",
+   "يومي"
+  ],
+  "title": "LENOVO TAB TB305FU 8IN",
+  "subtitle": "الحين عندنا",
+  "specs": [
+   {
+    "value": "128GB",
+    "label": "تخزين"
+   },
+   {
+    "value": "4GB",
+    "label": "رام"
+   },
+   {
+    "value": "Wi-Fi",
+    "label": "اتصال"
+   }
+  ],
+  "labels": {
+   "specs_title": "أرقامه تتكلم",
+   "price_title": "السعر",
+   "price_note": "السعر شامل الضريبة",
+   "installment": "قسّطها مع تمارا",
+   "limited": "",
+   "cta": "خذه الحين"
+  },
+  "end": [
+   "*لا تأجل*",
+   "اطلبه اليوم"
+  ],
+  "vo": {
+   "hook": "وش رايكم بهذا؟",
+   "hero": "هذا LENOVO TAB TB305FU 8IN.",
+   "specs": "",
+   "price": "سعره 540 ريال، ويستاهل.",
+   "cta": "لا تفوّته، موجود في متجر المصباح الأزرق."
+  },
+  "caption": "LENOVO TAB TB305FU 8IN WIFI4+128GB GRAY بـ 540 ريال #المصباح_الأزرق #عروض",
+  "music": "",
+  "template": null,
+  "angle": "بنك العبارات",
+  "tone": "",
+  "recipe": {
+   "hook": "choice",
+   "body": "cascade",
+   "cta": "direct",
+   "tone": "كأنه صديق يوصيك",
+   "voice_of": "صديق يوصي صديقه",
+   "twist": "استخدم سؤال في النص الصوتي وجوابه على الشاشة",
+   "segment": "يحب التوفير"
+  }
+ },
+ "caption": "LENOVO TAB TB305FU 8IN WIFI4+128GB GRAY بـ 540 ريال #المصباح_الأزرق #عروض",
+ "total": 19.78,
+ "voice": "edge",
+ "music_used": "beat: trap 136bpm",
+ "sfx": 26,
+ "sfx_pack": "cinematic",
+ "recipe": {
+  "hook": "choice",
+  "body": "cascade",
+  "cta": "direct",
+  "tone": "كأنه صديق يوصيك",
+  "voice_of": "صديق يوصي صديقه",
+  "twist": "استخدم سؤال في النص الصوتي وجوابه على الشاشة",
+  "segment": "يحب التوفير"
+ },
+ "scenes": {
+  "hook": [
+   0.0,
+   2.608
+  ],
+  "hero": [
+   2.608,
+   4.684
+  ],
+  "specs": [
+   7.292,
+   2.547
+  ],
+  "price": [
+   9.839,
+   4.417
+  ],
+  "cta": [
+   14.257,
+   4.92
+  ]
+ },
+ "template": "gallery",
+ "seed": 736067,
+ "version": 1,
+ "approved": false,
+ "cost": 0.0,
+ "log": [
+  {
+   "t": "2026-12-20T16:19:39Z",
+   "msg": "الإعلان جاهز"
+  }
+ ]
+}
