@@ -7,7 +7,7 @@
   "id": "1533814088",
   "name": "سماعة بلاي ستيشن اسود HOOTOO PLUS EP84",
   "url": "https://bluem.co/ar/EXWoYEq",
-  "price": 52.0,
+  "price": 52,
   "regular_price": null,
   "currency": "SAR",
   "images": [
@@ -105,7 +105,7 @@
  },
  "scenes": {
   "hook": [
-   0.0,
+   0,
    2.918
   ],
   "hero": [
@@ -129,11 +129,12 @@
  "seed": 716647,
  "version": 1,
  "approved": false,
- "cost": 0.0,
+ "cost": 0,
  "log": [
   {
    "t": "2026-12-20T15:25:41Z",
    "msg": "الإعلان جاهز"
   }
- ]
+ ],
+ "deleted": true
 }
