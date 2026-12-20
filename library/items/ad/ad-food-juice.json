@@ -1,0 +1,67 @@
+{
+ "id": "ad-food-juice",
+ "type": "ad",
+ "name": "عصير بارد",
+ "industry": [
+  "food"
+ ],
+ "tags": [
+  "منعش",
+  "صيفي"
+ ],
+ "desc": "",
+ "palette": {
+  "acc": "#00ffd5",
+  "acc2": "#000000"
+ },
+ "fonts": {
+  "head": "font-baloo-bhaijaan-2",
+  "body": "font-almarai"
+ },
+ "bg": "bg-waves",
+ "frame": null,
+ "overlays": [
+  "ov-bubbles"
+ ],
+ "transitions": [
+  "tr-rings",
+  "tr-ink",
+  "tr-burn",
+  "tr-curtain"
+ ],
+ "sounds": [
+  "snd-bubble",
+  "snd-pack-soft"
+ ],
+ "music": "house",
+ "scenes": {
+  "hook": {
+   "scene": "sc-hook-big",
+   "text_fx": "tx-elastic",
+   "product_fx": "pr-jelly"
+  },
+  "hero": {
+   "scene": "sc-hero-podium",
+   "text_fx": "tx-pop",
+   "product_fx": "pr-float"
+  },
+  "specs": {
+   "scene": "sc-specs-stack",
+   "text_fx": "tx-bounce-in",
+   "product_fx": "pr-orbit"
+  },
+  "price": {
+   "scene": "sc-price-neon",
+   "text_fx": "tx-pop",
+   "product_fx": "pr-pulse"
+  },
+  "cta": {
+   "scene": "sc-cta-swipe",
+   "text_fx": "tx-wave",
+   "product_fx": "pr-float"
+  }
+ },
+ "author": "المصباح",
+ "name_en": "Cold Juice",
+ "updated": "2026-12-20"
+}
