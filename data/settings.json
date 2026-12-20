@@ -27,7 +27,7 @@
  "claude_model": "claude-sonnet-5-5",
  "voice_provider": "elevenlabs",
  "eleven_voice_id": "qIEmD8sfi4dghtzs0qfd",
- "eleven_model": "eleven_multilingual_v2",
+ "eleven_model": "eleven_v3",
  "lahajati_voice_id": "",
  "lahajati_dialect_id": "",
  "lahajati_performance_id": "",
