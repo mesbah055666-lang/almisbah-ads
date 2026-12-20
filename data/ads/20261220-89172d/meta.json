@@ -1,0 +1,82 @@
+{
+ "id": "20261220-89172d",
+ "created": "2026-12-20T13:49:44Z",
+ "status": "ready",
+ "source": "url",
+ "product": {
+  "id": "1791702356",
+  "name": "INFINIX SMART20 4+128GB 4G TITANIUM",
+  "url": "https://bluem.co/ar/dbNRDDr",
+  "price": 680.0,
+  "regular_price": null,
+  "currency": "SAR",
+  "images": [
+   "https://cdn.salla.sa/dPNRyP/5d35e643-ea88-4ec7-ac1c-2584161eee09-500x500-jyj3M2MfxxI7P4jmgd0b3NEjAtu1rRNtNkNoir2f.webp",
+   "https://cdn.salla.sa/dPNRyP/5f9bc0ef-9c2b-4d01-ab2e-401e9149361d-1000x1000-jyj3M2MfxxI7P4jmgd0b3NEjAtu1rRNtNkNoir2f.webp",
+   "https://cdn.salla.sa/dPNRyP/dc5ddff9-e68e-42d2-888a-fe6d717d6715-799.33481152993x1000-1Zmd1yRWGJDJXdUeG3CJmphye7caCODQlBvslqJh.png",
+   "https://cdn.files.salla.network/products/1303026490/6bd00dde-5eb3-4bbb-a085-98079a810c56-original.webp",
+   "https://cdn.salla.sa/dPNRyP/GUK9dSyzrPXB54HA1tpPTHKQV4CkVH8AcsO90t05.png",
+   "https://cdn.salla.sa/dPNRyP/GUK9dSyzrPXB54HA1tpPTHKQV4CkVH8AcsO90t05.png"
+  ],
+  "description": "متجر المصباح الأزرق",
+  "quantity": null,
+  "unlimited": false,
+  "status": "sale",
+  "categories": [],
+  "brand": null
+ },
+ "note": "",
+ "updated": "2026-12-20T13:50:57Z",
+ "script": {
+  "hook": [
+   "عرض *مميز*",
+   "بسعر *يستاهل!*"
+  ],
+  "words": [
+   "جديد",
+   "أصلي",
+   "متوفر",
+   "توصيل",
+   "تمارا",
+   "عروض",
+   "جودة",
+   "ضمان المتجر"
+  ],
+  "title": "INFINIX SMART20",
+  "subtitle": "متوفر الحين في المتجر",
+  "specs": [
+   {
+    "value": "128GB",
+    "label": "تخزين"
+   },
+   {
+    "value": "4GB",
+    "label": "رام"
+   }
+  ],
+  "end": [
+   "اطلبه *الحين*",
+   "قبل لا يخلص"
+  ],
+  "vo": {
+   "hook": "تدوّر على عرض يستاهل؟",
+   "hero": "شوف هذا.",
+   "specs": "مواصفات تكفيك وتزيد.",
+   "price": "وسعره 680 ريال بس.",
+   "cta": "اطلبه الحين من متجر المصباح الأزرق."
+  },
+  "caption": "INFINIX SMART20 4+128GB 4G TITANIUM بـ 680 ريال 🔥 #المصباح_الأزرق #عروض"
+ },
+ "caption": "INFINIX SMART20 4+128GB 4G TITANIUM بـ 680 ريال 🔥 #المصباح_الأزرق #عروض",
+ "total": 18.11,
+ "voice": "edge",
+ "version": 1,
+ "approved": false,
+ "cost": 0.0,
+ "log": [
+  {
+   "t": "2026-12-20T13:50:57Z",
+   "msg": "الإعلان جاهز"
+  }
+ ]
+}
