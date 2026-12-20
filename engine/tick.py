@@ -33,6 +33,7 @@ def decide(now=None):
     tz = ZoneInfo(s.get('timezone', 'Asia/Riyadh'))
     now = now or datetime.datetime.now(tz)
     prep = datetime.timedelta(hours=min(12, max(0.5, float(s.get('prep_hours', 3)))))
+    if os.path.exists(os.path.join(store.DATA, 'diag_request.json')): return 'diag', '', ''
     if s.get('paused'): return '', '', ''
     for key, slot in slots(s, now):
         aid = st['slots'].get(key)

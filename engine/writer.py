@@ -68,6 +68,9 @@ def _parse(t):
     return json.loads(t[i:j + 1])
 
 
+WARN = []                     # why the paid writer was skipped (shown on the ad in the app)
+
+
 def write(product, settings, note='', recent=None, rng=None, recent_recipes=()):
     rng = rng or random.Random()
     recipe = pick_recipe(rng, list(recent_recipes))
@@ -76,6 +79,7 @@ def write(product, settings, note='', recent=None, rng=None, recent_recipes=()):
             return _claude(product, settings, note, recent or [], rng, recipe)
         except Exception as e:
             print('writer: Claude failed, using the phrase banks:', e)
+            WARN.append(f'Claude: {str(e)[:300]}')
     out = simple(product, settings, rng, recent or []); out['recipe'] = {k: v for k, v in recipe.items() if not k.startswith('_')}
     return out
 
@@ -108,10 +112,11 @@ def _claude(product, settings, note, recent, rng, recipe):
     for attempt in range(4):
         r = requests.post('https://api.anthropic.com/v1/messages', timeout=120, headers={
             'x-api-key': os.environ['ANTHROPIC_API_KEY'], 'anthropic-version': '2023-06-01', 'content-type': 'application/json'},
-            json={'model': model, 'max_tokens': 1800, 'temperature': 1.0, 'system': SYSTEM, 'messages': [{'role': 'user', 'content': user}]})
+            json={'model': model, 'max_tokens': 4096, 'temperature': 1.0, 'system': SYSTEM, 'messages': [{'role': 'user', 'content': user}]})
         if r.status_code in (429, 500, 503, 529): time.sleep(10 * (attempt + 1)); continue
         r.raise_for_status(); break
     j = r.json(); u = j.get('usage') or {}
+    if j.get('stop_reason') == 'max_tokens': print('writer: Claude reply was cut at max_tokens')
     p = PRICES.get(model, (0, 0))
     USAGE['in'] += u.get('input_tokens', 0); USAGE['out'] += u.get('output_tokens', 0)
     USAGE['cost'] += u.get('input_tokens', 0) / 1e6 * p[0] + u.get('output_tokens', 0) / 1e6 * p[1]

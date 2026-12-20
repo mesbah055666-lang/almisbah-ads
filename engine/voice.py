@@ -62,6 +62,18 @@ def _edge(text, out, s, v):
     asyncio.run(edge_tts.Communicate(text, v.get('edge') or s.get('edge_voice') or 'ar-SA-HamedNeural', rate=v.get('rate', '+12%')).save(out))
 
 
+WARN = []
+
+
+def _why(e):
+    r = getattr(e, 'response', None)
+    if r is not None:
+        try: body = r.json(); body = body.get('detail', body)
+        except Exception: body = r.text[:300]
+        return f'HTTP {r.status_code}: {str(body)[:300]}'
+    return str(e)[:300]
+
+
 def speak(text, out, s, v=None):
     """Write an mp3 for one line. Falls back to the free voice if the paid one fails, so the ad is never silent by accident."""
     prov = s.get('voice_provider', 'elevenlabs')
@@ -73,6 +85,8 @@ def speak(text, out, s, v=None):
             if duration(out) > 0.2: return fn.__name__.strip('_')
         except Exception as e:
             err = e; print('voice', fn.__name__, 'failed:', e)
+            msg = f"{fn.__name__.strip('_')}: {_why(e)}"
+            if msg not in WARN: WARN.append(msg)
     if order: raise RuntimeError(f'ما قدرت أسجّل الصوت: {err}')
     return None
 

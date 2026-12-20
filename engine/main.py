@@ -106,7 +106,7 @@ def make(aid, note=''):
              music_used=info.get('music'), sfx=info.get('sfx', 0), sfx_pack=info.get('sfx_pack'), recipe=script.get('recipe'), scenes=info.get('scenes'), template=tpl or 'compose', seed=seed,
              composition=compose.summary(rec, tpl) if (rec or tpl) else None, compose_why=why,
              version=m.get('version', 0) + 1, status='approved' if s.get('mode') == 'auto' else 'ready',
-             approved=s.get('mode') == 'auto', cost=round(writer.USAGE['cost'], 5))
+             approved=s.get('mode') == 'auto', cost=round(writer.USAGE['cost'], 5), warnings=warnings_of(s))
     store.save_meta(aid, m); store.log(aid, 'الإعلان جاهز')
     st = store.state()                                   # remember what was said, so the next ads say something else
     st['recent_lines'] = (st.get('recent_lines', []) + writer.lines_of(script))[-40:]
@@ -121,6 +121,59 @@ def make(aid, note=''):
         notify('إعلان جاهز للمراجعة', f"{m['product']['name'][:60]}\nراجعه ووافق عليه قبل موعد النشر.", click=link(aid), tags='eyes',
                actions=[('افتح الإعلان', link(aid))] if APP else None)
     return aid
+
+
+def warnings_of(s):
+    """Plain-Arabic notes when a paid service was skipped, so the owner sees why (e.g. the free voice was used)."""
+    from engine import writer, voice
+    out = []
+    for w in writer.WARN: out.append('لم يُستخدم Claude لكتابة النص، واستُخدمت العبارات الجاهزة. السبب: ' + w)
+    for w in voice.WARN:
+        if w.startswith('ElevenLabs music'): out.append('لم تُولَّد الموسيقى بالذكاء الاصطناعي، واستُخدم الإيقاع المجاني. السبب: ' + w)
+        elif not w.startswith('edge'): out.append('لم يُستخدم الصوت المختار، واستُخدم الصوت المجاني. السبب: ' + w)
+    return out[:6]
+
+
+def diag(*_):
+    """Checks every paid service with a tiny request and writes data/diagnostics.json (never the keys themselves)."""
+    import requests, time
+    s = store.settings(); res = {'time': store.now_iso(), 'checks': []}
+    def add(name, ok, msg): res['checks'].append({'name': name, 'ok': ok, 'msg': msg}); print(name, ok, msg)
+    k = os.environ.get('ANTHROPIC_API_KEY', '').strip()
+    if not k: add('Claude', False, 'السر ANTHROPIC_API_KEY غير موجود في GitHub Secrets')
+    else:
+        try:
+            r = requests.post('https://api.anthropic.com/v1/messages', timeout=60, headers={'x-api-key': k, 'anthropic-version': '2023-06-01', 'content-type': 'application/json'},
+                              json={'model': s.get('claude_model') or 'claude-haiku-5-5', 'max_tokens': 16, 'messages': [{'role': 'user', 'content': 'قل: تم'}]})
+            add('Claude', r.ok, 'يعمل ✓ (' + (s.get('claude_model') or '') + ')' if r.ok else f'HTTP {r.status_code}: {r.text[:300]}')
+        except Exception as e: add('Claude', False, str(e)[:300])
+    k = os.environ.get('ELEVEN_API_KEY', '').strip()
+    if not k: add('ElevenLabs', False, 'السر ELEVEN_API_KEY غير موجود في GitHub Secrets')
+    else:
+        h = {'xi-api-key': k}
+        try:
+            r = requests.get('https://api.elevenlabs.io/v1/user/subscription', headers=h, timeout=30)
+            if r.ok: j = r.json(); add('ElevenLabs: الاشتراك', True, f"الخطة: {j.get('tier')} · المستخدم {j.get('character_count')} من {j.get('character_limit')} رصيد")
+            else: add('ElevenLabs: الاشتراك', False, f'HTTP {r.status_code}: {r.text[:300]}')
+        except Exception as e: add('ElevenLabs: الاشتراك', False, str(e)[:300])
+        for vid in (s.get('eleven_voice_ids') or [s.get('eleven_voice_id')])[:5]:
+            if not vid: continue
+            try:
+                r = requests.post(f'https://api.elevenlabs.io/v1/text-to-speech/{vid}', headers={**h, 'Content-Type': 'application/json'}, timeout=60,
+                                  json={'text': 'هلا', 'model_id': s.get('eleven_model') or 'eleven_multilingual_v2'})
+                add(f'ElevenLabs: الصوت {vid}', r.ok, 'يعمل ✓' if r.ok else f'HTTP {r.status_code}: {r.text[:300]}')
+            except Exception as e: add(f'ElevenLabs: الصوت {vid}', False, str(e)[:300])
+        if s.get('music_mode') in ('ai', 'auto', 'random'):
+            try:
+                r = requests.post('https://api.elevenlabs.io/v1/music', headers={**h, 'Content-Type': 'application/json'}, timeout=180,
+                                  json={'prompt': 'short upbeat instrumental', 'music_length_ms': 3000, 'force_instrumental': True})
+                add('ElevenLabs: الموسيقى', r.ok, 'تعمل ✓' if r.ok else f'HTTP {r.status_code}: {r.text[:300]}')
+            except Exception as e: add('ElevenLabs: الموسيقى', False, str(e)[:300])
+    store.save(os.path.join(store.DATA, 'diagnostics.json'), res)
+    try: os.remove(os.path.join(store.DATA, 'diag_request.json'))
+    except FileNotFoundError: pass
+    bad = [c for c in res['checks'] if not c['ok']]
+    notify('فحص الخدمات: ' + ('كل شيء يعمل ✓' if not bad else f'{len(bad)} مشكلة'), '\n'.join(f"{c['name']}: {c['msg'][:90]}" for c in (bad or res['checks']))[:400], tags='mag')
 
 
 def compose_ad(s, m, script, st):
@@ -277,7 +330,7 @@ def push_test(*_):
     notify('تجربة الإشعارات ✓', 'الإشعارات شغّالة على جوالك. بيوصلك هنا كل إعلان جاهز وكل نشر.')
 
 
-ACTIONS = {'lib_index': lib_index, 'remix': remix, 'oauth': oauth, 'push_setup': push_setup, 'push_test': push_test, 'sync': lambda i, a: sync(), 'make_product': make_product, 'add_url': add_url, 'make': lambda i, a: make(i, a), 'redo': lambda i, a: redo(i, a),
+ACTIONS = {'diag': diag, 'lib_index': lib_index, 'remix': remix, 'oauth': oauth, 'push_setup': push_setup, 'push_test': push_test, 'sync': lambda i, a: sync(), 'make_product': make_product, 'add_url': add_url, 'make': lambda i, a: make(i, a), 'redo': lambda i, a: redo(i, a),
            'prepare': prepare, 'publish': publish, 'remind': remind, 'expire': expire}
 
 

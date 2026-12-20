@@ -132,6 +132,8 @@ def make_music(choice, scenes, total, work, s, prompt='', seed=1, style=None):
             if voice.duration(out) > 3: return out, 'ai'
         except Exception as e:
             print('AI music failed, using the free beat:', e)
+            msg = 'ElevenLabs music: ' + voice._why(e)
+            if msg not in voice.WARN: voice.WARN.append(msg)
         choice = 'beat'
     if choice == 'beat':
         path, desc = sfx.beat(scenes, total, os.path.join(work, 'music_beat.wav'), seed=seed, style=style if (style and __import__('random').random() < .7) else None)
