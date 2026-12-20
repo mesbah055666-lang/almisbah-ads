@@ -1,0 +1,8 @@
+numpy
+opencv-python-headless
+pillow
+requests
+cryptography
+playwright
+edge-tts
+pywebpush
