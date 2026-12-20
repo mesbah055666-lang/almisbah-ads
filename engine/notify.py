@@ -6,6 +6,16 @@ import requests
 from engine import store
 
 PUSH = os.path.join(store.DATA, 'push.json')
+NOTICES = os.path.join(store.DATA, 'notices.json')   # the Android app reads this every 15 minutes
+
+
+def _remember(title, message, url):
+    """Keep the last 30 notices in the repo; the installed Android app shows the new ones as phone notifications."""
+    import datetime
+    items = store.load(NOTICES, []) or []
+    nid = datetime.datetime.utcnow().strftime('%Y%m%d%H%M%S%f')
+    items.append({'id': nid, 't': store.now_iso(), 'title': title, 'body': message, 'hash': ('#' + url.split('#', 1)[1]) if url and '#' in url else ''})
+    store.save(NOTICES, items[-30:])
 
 
 def push_setup(*_):
@@ -51,6 +61,10 @@ def _push(payload):
 def notify(title, message, click=None, tags='bulb', priority='default', actions=None):
     app = os.environ.get('APP_URL', '').strip().rstrip('/')
     url = click or (app + '/' if app else '')
+    try:
+        _remember(title, message, url)
+    except Exception as e:
+        print('notice not saved', e)
     try:
         _push({'title': title, 'body': message, 'url': url, 'urgent': priority == 'high'})
     except Exception as e:

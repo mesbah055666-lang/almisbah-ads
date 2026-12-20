@@ -9,7 +9,7 @@ APP = os.environ.get('APP_URL', '').rstrip('/')
 OK_STOCK = ('sale',)
 
 
-def link(aid): return f'{APP}/#ad/{aid}' if APP else None
+def link(aid): return f'{APP}/#ad/{aid}'
 
 
 # ---------------------------------------------------------------- products
