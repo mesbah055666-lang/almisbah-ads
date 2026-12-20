@@ -1,0 +1,89 @@
+name: misbah
+run-name: "${{ github.event_name == 'workflow_dispatch' && format('{0} {1}', inputs.action, inputs.id) || 'tick' }}"
+
+on:
+  schedule:
+    - cron: '3-59/10 * * * *'   # GitHub may run a scheduled check a few minutes late
+  workflow_dispatch:
+    inputs:
+      action: { description: 'sync | add_url | make | redo | prepare | publish | check', required: true }
+      id:     { description: 'ad id or slot', required: false, default: '' }
+      arg:    { description: 'extra (link or note)', required: false, default: '' }
+
+permissions:
+  contents: write
+
+jobs:
+  decide:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    outputs:
+      action: ${{ steps.pick.outputs.action }}
+      id: ${{ steps.pick.outputs.id }}
+      arg: ${{ steps.pick.outputs.arg }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, sparse-checkout: "data\nengine" }
+      - id: pick
+        env:
+          IN_ACTION: ${{ inputs.action }}
+          IN_ID: ${{ inputs.id }}
+          IN_ARG: ${{ inputs.arg }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "$IN_ACTION" != "check" ]; then
+            { echo "action=$IN_ACTION"; echo "id=$IN_ID"; echo "arg<<MISBAH_EOF"; echo "$IN_ARG"; echo "MISBAH_EOF"; } >> "$GITHUB_OUTPUT"
+          else
+            python3 engine/tick.py
+          fi
+
+  work:
+    needs: decide
+    if: needs.decide.outputs.action != ''
+    concurrency: { group: misbah, cancel-in-progress: false }   # one job at a time
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1, ref: main }
+      - name: System packages
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13', cache: pip }
+      - run: pip install -q -r requirements.txt && python -m playwright install --with-deps chromium > /dev/null
+      - name: Run
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ELEVEN_API_KEY: ${{ secrets.ELEVEN_API_KEY }}
+          LAHAJATI_API_KEY: ${{ secrets.LAHAJATI_API_KEY }}
+          SALLA_CLIENT_ID: ${{ secrets.SALLA_CLIENT_ID }}
+          SALLA_CLIENT_SECRET: ${{ secrets.SALLA_CLIENT_SECRET }}
+          SALLA_REFRESH_TOKEN: ${{ secrets.SALLA_REFRESH_TOKEN }}
+          SALLA_ACCESS_TOKEN: ${{ secrets.SALLA_ACCESS_TOKEN }}
+          SNAP_CLIENT_ID: ${{ secrets.SNAP_CLIENT_ID }}
+          SNAP_CLIENT_SECRET: ${{ secrets.SNAP_CLIENT_SECRET }}
+          SNAP_REFRESH_TOKEN: ${{ secrets.SNAP_REFRESH_TOKEN }}
+          SNAP_PROFILE_ID: ${{ secrets.SNAP_PROFILE_ID }}
+          VAULT_KEY: ${{ secrets.VAULT_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          APP_URL: ${{ vars.APP_URL }}
+          ACTION: ${{ needs.decide.outputs.action }}
+          AD_ID: ${{ needs.decide.outputs.id }}
+          ARG: ${{ needs.decide.outputs.arg }}
+        run: |
+          git config user.name "misbah-bot"
+          git config user.email "bot@users.noreply.github.com"
+          python -m engine.main "$ACTION" "$AD_ID" "$ARG"
+      - name: Save data
+        if: always()
+        env:
+          ACTION: ${{ needs.decide.outputs.action }}
+          AD_ID: ${{ needs.decide.outputs.id }}
+        run: |
+          git add -A data
+          git diff --cached --quiet && exit 0
+          git commit -q -m "misbah: $ACTION $AD_ID"
+          for i in 1 2 3; do
+            if git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main; then exit 0; fi
+            sleep 5
+          done
+          echo "::error::Could not save data"; exit 1
