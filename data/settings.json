@@ -26,7 +26,7 @@
  "llm_provider": "claude",
  "claude_model": "claude-sonnet-5-5",
  "voice_provider": "elevenlabs",
- "eleven_voice_id": "A1VLsOu7q0yD5h6JNUAt",
+ "eleven_voice_id": "qIEmD8sfi4dghtzs0qfd",
  "eleven_model": "eleven_multilingual_v2",
  "lahajati_voice_id": "",
  "lahajati_dialect_id": "",
@@ -49,7 +49,7 @@
  "sfx_level": "normal",
  "music_mode": "auto",
  "eleven_voice_ids": [
-  "A1VLsOu7q0yD5h6JNUAt"
+  "qIEmD8sfi4dghtzs0qfd"
  ],
  "lahajati_voice_ids": [],
  "sfx_pack": "random",
@@ -64,5 +64,11 @@
   "sale",
   "magazine",
   "gallery"
- ]
+ ],
+ "compose_mode": "mix",
+ "palette_mode": "mix",
+ "mix_rate": 0.45,
+ "legacy_share": 0.1,
+ "industry": "auto",
+ "ai_compose": true
 }
