@@ -1,0 +1,49 @@
+{
+ "brand": "متجر المصباح الأزرق",
+ "store_url": "bluem.co",
+ "timezone": "Asia/Riyadh",
+ "publish_times": [
+  "18:00"
+ ],
+ "days": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "prep_hours": 3,
+ "mode": "approve",
+ "if_no_review": "skip",
+ "snap_post": "spotlight",
+ "spotlight_locale": "ar_SA",
+ "categories": [],
+ "order": "rotate",
+ "repeat_after_days": 30,
+ "skip_out_of_stock": true,
+ "llm_provider": "claude",
+ "claude_model": "claude-haiku-5-5",
+ "voice_provider": "elevenlabs",
+ "eleven_voice_id": "",
+ "eleven_model": "eleven_multilingual_v2",
+ "lahajati_voice_id": "",
+ "lahajati_dialect_id": "",
+ "lahajati_performance_id": "",
+ "edge_voice": "ar-SA-HamedNeural",
+ "tamara": true,
+ "delivery_note": "",
+ "cta": "اطلبه الآن",
+ "accent": "#3120ff",
+ "accent2": "#4fe3ff",
+ "music": false,
+ "show_logo": true,
+ "hashtags": [
+  "#المصباح_الأزرق",
+  "#عروض"
+ ],
+ "salla_client_id": "",
+ "snap_client_id": "",
+ "snap_profile_id": ""
+}
