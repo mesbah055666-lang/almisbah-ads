@@ -1,0 +1,25 @@
+{
+ "time": "2026-12-20T20:42:39Z",
+ "checks": [
+  {
+   "name": "Claude",
+   "ok": true,
+   "msg": "يعمل ✓ (claude-sonnet-5-5)"
+  },
+  {
+   "name": "ElevenLabs: الاشتراك",
+   "ok": false,
+   "msg": "HTTP 400: {\"detail\":{\"type\":\"authentication_error\",\"code\":\"invalid_api_key\",\"message\":\"API key ID used as API key - only valid API keys can be used. API keys start with 'sk_' and are shown when the key is created or rotated.\",\"status\":\"api_key_id_used_as_api_key\",\"request_id\":\"f50c9e864837d965228902f78d13f08e"
+  },
+  {
+   "name": "ElevenLabs: الصوت qIEmD8sfi4dghtzs0qfd",
+   "ok": false,
+   "msg": "HTTP 400: {\"detail\":{\"type\":\"authentication_error\",\"code\":\"invalid_api_key\",\"message\":\"API key ID used as API key - only valid API keys can be used. API keys start with 'sk_' and are shown when the key is created or rotated.\",\"status\":\"api_key_id_used_as_api_key\",\"request_id\":\"b837c03e714fb968c019cf69c6078be6"
+  },
+  {
+   "name": "ElevenLabs: الموسيقى",
+   "ok": false,
+   "msg": "HTTP 400: {\"detail\":{\"type\":\"authentication_error\",\"code\":\"invalid_api_key\",\"message\":\"API key ID used as API key - only valid API keys can be used. API keys start with 'sk_' and are shown when the key is created or rotated.\",\"status\":\"api_key_id_used_as_api_key\",\"request_id\":\"a5b75d4c4fcd25b873866321fc4385bc"
+  }
+ ]
+}

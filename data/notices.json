@@ -75,5 +75,12 @@
   "title": "إعلان جاهز للمراجعة",
   "body": "BRAVE TAB T4 LITE 10.1INCH WIFI 4+128GB GRAY\nراجعه ووافق عليه قبل موعد النشر.",
   "hash": "#ad/20261220-8e5518"
+ },
+ {
+  "id": "20261220204239761119",
+  "t": "2026-12-20T20:42:39Z",
+  "title": "فحص الخدمات: 3 مشكلة",
+  "body": "ElevenLabs: الاشتراك: HTTP 400: {\"detail\":{\"type\":\"authentication_error\",\"code\":\"invalid_api_key\",\"message\":\"API\nElevenLabs: الصوت qIEmD8sfi4dghtzs0qfd: HTTP 400: {\"detail\":{\"type\":\"authentication_error\",\"code\":\"invalid_api_key\",\"message\":\"API\nElevenLabs: الموسيقى: HTTP 400: {\"detail\":{\"type\":\"authentication_error\",\"code\":\"invalid_api_key\",\"message\":\"API",
+  "hash": ""
  }
 ]
