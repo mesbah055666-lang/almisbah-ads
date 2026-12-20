@@ -10,15 +10,6 @@
   "gallery"
  ],
  "recent_lines": [
-  "بكم؟",
-  "اطلب الحين",
-  "عرض مميز بسعر يستاهل",
-  "يستاهل جرّبه بنفسك",
-  "هذا اللي كنت تدوّره.",
-  "من أول نظرة يعجبك.",
-  "مواصفات تكفيك وتزيد.",
-  "بـ 540 ريال، شامل الضريبة.",
-  "لا تفوّته، موجود في متجر المصباح الأزرق.",
   "من الداخل",
   "كله بـ",
   "احجز قطعتك",
@@ -49,7 +40,16 @@
   "اطلبه الحين من متجر المصباح الأزرق.",
   "المواصفات",
   "وأحلى شي",
-  "تسوّق الآن"
+  "تسوّق الآن",
+  "تبي شي يستاهل؟",
+  "المتجر بانتظارك",
+  "وصلنا شي حلو.",
+  "تعرّف على BRAVE TAB T4 LITE.",
+  "سعره 530 ريال، ويستاهل.",
+  "لا تفوّته، موجود في متجر المصباح الأزرق.",
+  "وش فيه؟",
+  "والسعر؟",
+  "اطلبه الآن"
  ],
  "recent_recipes": [
   {
@@ -114,6 +114,15 @@
    "voice_of": "صديق يوصي صديقه",
    "twist": "خلّ الهوك على الشاشة مختلف عن اللي يقوله المعلّق، وكل واحد يكمّل الثاني",
    "segment": ""
+  },
+  {
+   "hook": "proof",
+   "body": "asmr",
+   "cta": "urgency",
+   "tone": "كأنه صديق يوصيك",
+   "voice_of": "صديق يوصي صديقه",
+   "twist": "",
+   "segment": ""
   }
  ],
  "recent_parts": [
@@ -137,9 +146,31 @@
   "pr-rise",
   "sc-cta-button",
   "tx-skew",
-  "pr-pulse"
+  "pr-pulse",
+  "bg-dots",
+  "ov-bubbles",
+  "tr-rings",
+  "tr-flash",
+  "tr-halftone",
+  "tr-tiles",
+  "sc-hook-question",
+  "tx-elastic",
+  "pr-jelly",
+  "sc-hero-circle",
+  "tx-elastic",
+  "pr-drop",
+  "sc-specs-chips",
+  "tx-underline",
+  "pr-jelly",
+  "sc-price-burst",
+  "tx-elastic",
+  "pr-jelly",
+  "sc-cta-mini",
+  "tx-wave",
+  "pr-spin3d"
  ],
  "recent_ads": [
-  "ad-sale-flash"
+  "ad-sale-flash",
+  "ad-modern-kids"
  ]
 }

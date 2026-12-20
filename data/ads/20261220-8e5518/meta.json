@@ -1,0 +1,206 @@
+{
+ "id": "20261220-8e5518",
+ "created": "2026-12-20T19:55:33Z",
+ "status": "ready",
+ "source": "url",
+ "product": {
+  "id": "1405158532",
+  "name": "BRAVE TAB T4 LITE 10.1INCH WIFI 4+128GB GRAY",
+  "url": "https://bluem.co/ar/qGlwXyK",
+  "price": 530.0,
+  "regular_price": null,
+  "currency": "SAR",
+  "images": [
+   "https://cdn.salla.sa/dPNRyP/d828e5d5-e9ab-485f-9a54-0813c1da155f-480x500-0nxKSadCNm3ws01Jhe9wM8SmRSLekO6bLQlBPeH5.png",
+   "https://cdn.salla.sa/dPNRyP/2b7135d8-38f6-4419-ab5e-4fd4a8d70d01-960x1000-0nxKSadCNm3ws01Jhe9wM8SmRSLekO6bLQlBPeH5.png",
+   "https://cdn.salla.sa/dPNRyP/4c391358-99d3-46ed-a207-f4e8e92e4ada-1000x560.71428571429-dajcZUVBmCY6fBLEHxwx91pj0cmDcm8LJoB8b1AC.jpg",
+   "https://cdn.salla.sa/dPNRyP/f9e8acd6-c23f-48ee-a9c0-6c7c64303fb4-975x1000-WMuvTNHqrhqt8Jxeo6fsbzAVwZjz7jvSRz5S8klX.jpg",
+   "https://cdn.files.salla.network/products/1303026490/2a89949e-aaff-4be8-b079-f4b7874292f7-original.webp",
+   "https://cdn.salla.sa/dPNRyP/GUK9dSyzrPXB54HA1tpPTHKQV4CkVH8AcsO90t05.png"
+  ],
+  "description": "متجر المصباح الأزرق",
+  "quantity": null,
+  "unlimited": false,
+  "status": "sale",
+  "categories": [],
+  "brand": null
+ },
+ "note": "",
+ "updated": "2026-12-20T19:57:12Z",
+ "script": {
+  "hook": [
+   "تبي *شي*",
+   "*يستاهل؟*"
+  ],
+  "words": [
+   "هدية",
+   "عروض",
+   "يومي",
+   "جودة",
+   "أصلي",
+   "متوفر",
+   "جديد",
+   "عملي"
+  ],
+  "title": "BRAVE TAB T4 LITE",
+  "subtitle": "الحين عندنا",
+  "specs": [
+   {
+    "value": "10.1\"",
+    "label": "شاشة"
+   },
+   {
+    "value": "128GB",
+    "label": "تخزين"
+   },
+   {
+    "value": "4GB",
+    "label": "رام"
+   },
+   {
+    "value": "Wi-Fi",
+    "label": "اتصال"
+   }
+  ],
+  "labels": {
+   "specs_title": "وش فيه؟",
+   "price_title": "والسعر؟",
+   "price_note": "بدون رسوم مخفية",
+   "installment": "وتقدر تقسّط مع تمارا",
+   "limited": "",
+   "cta": "اطلبه الآن"
+  },
+  "end": [
+   "المتجر",
+   "*بانتظارك*"
+  ],
+  "vo": {
+   "hook": "وصلنا شي حلو.",
+   "hero": "تعرّف على BRAVE TAB T4 LITE.",
+   "specs": "",
+   "price": "سعره 530 ريال، ويستاهل.",
+   "cta": "لا تفوّته، موجود في متجر المصباح الأزرق."
+  },
+  "caption": "BRAVE TAB T4 LITE 10.1INCH WIFI 4+128GB GRAY بـ 530 ريال #المصباح_الأزرق #عروض",
+  "music": "",
+  "template": null,
+  "angle": "بنك العبارات",
+  "tone": "",
+  "recipe": {
+   "hook": "proof",
+   "body": "asmr",
+   "cta": "urgency",
+   "tone": "كأنه صديق يوصيك",
+   "voice_of": "صديق يوصي صديقه",
+   "twist": "",
+   "segment": ""
+  }
+ },
+ "caption": "BRAVE TAB T4 LITE 10.1INCH WIFI 4+128GB GRAY بـ 530 ريال #المصباح_الأزرق #عروض",
+ "total": 17.52,
+ "voice": "edge",
+ "music_used": "beat: house 121bpm",
+ "sfx": 14,
+ "sfx_pack": "retro",
+ "recipe": {
+  "hook": "proof",
+  "body": "asmr",
+  "cta": "urgency",
+  "tone": "كأنه صديق يوصيك",
+  "voice_of": "صديق يوصي صديقه",
+  "twist": "",
+  "segment": ""
+ },
+ "scenes": {
+  "hook": [
+   0.0,
+   2.463
+  ],
+  "hero": [
+   2.463,
+   3.306
+  ],
+  "specs": [
+   5.77,
+   2.526
+  ],
+  "price": [
+   8.296,
+   4.228
+  ],
+  "cta": [
+   12.524,
+   4.391
+  ]
+ },
+ "template": "compose",
+ "seed": 455766,
+ "composition": {
+  "base": "ad-modern-kids",
+  "base_name": "عالم الأطفال",
+  "mode": "mix",
+  "industry": "electronics",
+  "scenes": {
+   "hook": {
+    "scene": "sc-hook-question",
+    "text_fx": "tx-elastic",
+    "product_fx": "pr-jelly"
+   },
+   "hero": {
+    "scene": "sc-hero-circle",
+    "text_fx": "tx-elastic",
+    "product_fx": "pr-drop"
+   },
+   "specs": {
+    "scene": "sc-specs-chips",
+    "text_fx": "tx-underline",
+    "product_fx": "pr-jelly"
+   },
+   "price": {
+    "scene": "sc-price-burst",
+    "text_fx": "tx-elastic",
+    "product_fx": "pr-jelly"
+   },
+   "cta": {
+    "scene": "sc-cta-mini",
+    "text_fx": "tx-wave",
+    "product_fx": "pr-spin3d"
+   }
+  },
+  "bg": "bg-dots",
+  "frame": null,
+  "overlays": [
+   "ov-bubbles"
+  ],
+  "transitions": [
+   "tr-rings",
+   "tr-flash",
+   "tr-halftone",
+   "tr-tiles"
+  ],
+  "fonts": {
+   "head": "font-marhey",
+   "body": "font-noto-kufi-arabic"
+  },
+  "palette": {
+   "acc": "#4361ee",
+   "acc2": "#ffd166"
+  },
+  "sounds": [
+   "snd-pack-retro",
+   "snd-bubble",
+   "snd-clap"
+  ],
+  "music": "house"
+ },
+ "compose_why": "mix: عالم الأطفال",
+ "version": 1,
+ "approved": false,
+ "cost": 0.02229,
+ "log": [
+  {
+   "t": "2026-12-20T19:57:12Z",
+   "msg": "الإعلان جاهز"
+  }
+ ]
+}
