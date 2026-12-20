@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar"><head><meta charset="utf-8">
+<link rel="stylesheet" href="base.css">
+<style>
+:root{--y:#ffd400}
+#bg{inset:0;background:var(--acc)}
+#rays{width:2600px;height:2600px;left:-760px;top:-340px;border-radius:50%;background:repeating-conic-gradient(from 0deg,rgba(255,255,255,.10) 0deg 10deg,transparent 10deg 20deg)}
+#glow{width:1200px;height:1200px;left:-60px;top:380px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.35),transparent 65%)}
+.stk{font-weight:900;line-height:.95;text-align:center;width:1080px;left:0;color:#fff;-webkit-text-stroke:0;text-shadow:0 12px 0 rgba(0,0,0,.25)}
+.stk .c{color:var(--y)}
+#h1{top:520px;font-size:230px}
+#h2{top:820px;font-size:150px}
+#badge{left:690px;top:330px;width:300px;height:300px;z-index:5}
+#badge svg{width:100%;height:100%}
+#badge b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:62px;font-weight:900;color:var(--acc);text-align:center;line-height:1}
+#prodbox{left:100px;top:470px;width:880px;height:950px}
+#prodbox img{filter:drop-shadow(0 50px 50px rgba(0,0,0,.35))}
+#name{top:200px;font-size:86px;direction:ltr}
+#name small{display:block;font-size:52px;color:var(--y);direction:rtl}
+.tagy{height:140px;padding:0 50px;background:var(--y);color:#14123a;border-radius:20px;display:flex;align-items:center;gap:22px;font-weight:900;box-shadow:0 14px 0 rgba(0,0,0,.2);white-space:nowrap}
+.tagy b{font-size:70px;direction:ltr}
+.tagy span{font-size:44px}
+#star{left:90px;top:520px;width:900px;height:900px}
+#pv{top:800px;font-size:280px;color:var(--acc);line-height:1;font-weight:900;text-align:center;width:1080px;left:0}
+#pv span{font-size:90px}
+#was{top:430px;font-size:110px;font-weight:900;width:1080px;left:0;text-align:center;color:#fff}
+#was s{text-decoration-thickness:12px;text-decoration-color:#ff3355}
+#now{top:690px;font-size:70px;font-weight:900;width:1080px;left:0;text-align:center;color:#14123a}
+#tam{top:1120px;font-size:52px;font-weight:900;color:#14123a;width:1080px;left:0;text-align:center}
+#endT{top:180px;font-size:130px}
+#lim{top:1290px;left:0;width:1080px;text-align:center}
+#lim span{display:inline-block;background:#ff3355;color:#fff;border-radius:20px;padding:8px 44px;font-size:58px;font-weight:900;box-shadow:0 10px 0 rgba(0,0,0,.2)}
+#cta{top:1430px;left:110px;width:860px;height:190px;border-radius:100px;background:var(--y);color:#14123a;box-shadow:0 16px 0 rgba(0,0,0,.25);font-size:92px;font-weight:900;display:flex;align-items:center;justify-content:center}
+#store{top:1670px;font-size:56px;font-weight:900;color:#fff}
+#store small{display:block;font-size:44px;color:var(--y);direction:ltr}
+.conf{left:0;top:0;width:22px;height:34px;border-radius:4px}
+.ring{border-color:var(--y)}.dust{background:var(--y)}
+</style></head><body>
+<div id="cam" class="a">
+ <div id="bg" class="a"></div><div id="rays" class="a"></div><div id="glow" class="a"></div>
+ <div id="h1" class="a stk"></div><div id="h2" class="a stk"></div>
+ <div id="prodbox" class="a pbox"><img id="pi"></div>
+ <div id="badge" class="a"><svg viewBox="0 0 100 100"><polygon id="bstar" fill="var(--y)"/></svg><b id="btxt"></b></div>
+ <div id="name" class="a big"></div>
+ <div id="tags"></div>
+ <svg id="star" class="a" viewBox="0 0 100 100"><polygon id="pstar" fill="var(--y)" stroke="#fff" stroke-width="1.5"/></svg>
+ <div id="was" class="a"></div><div id="now" class="a">السعر الحين</div>
+ <div id="pv" class="a"><b id="num"></b> <span>ر.س</span></div><div id="tam" class="a">أو قسّطها مع تمارا</div>
+ <div id="endT" class="a big stk"></div>
+ <div id="lim" class="a"><span>الكمية محدودة!</span></div>
+ <div id="cta" class="a"></div>
+ <div id="store" class="a big"></div>
+ <div id="conf"></div>
+</div>
+<script src="base.js"></script>
+<script>
+function starPts(n, r1, r2) { let s = []; for (let i = 0; i < n * 2; i++) { const r = i % 2 ? r2 : r1, a = Math.PI * i / n - Math.PI / 2; s.push((50 + r * Math.cos(a)).toFixed(2) + ',' + (50 + r * Math.sin(a)).toFixed(2)); } return s.join(' '); }
+let h1w, h2w, tagEls = [], tagT = [], confs = [], img2, spin;
+window.T = {
+ setup(ad) {
+  const H = sc('hook'), E = sc('hero'), Sp = sc('specs'), Q = sc('price'), Cc = sc('cta');
+  spin = pick([1, -1]);
+  h1w = words([ad.hook[0]], $('h1')); h2w = words([ad.hook[1]], $('h2'));
+  [...h1w, ...h2w].forEach((w, i) => { const t0 = H.s + .2 + i * Math.min(.45, (H.d - .7) / (h1w.length + h2w.length)); w.dataset.t = t0; sfx(t0, 'hit', .8); shakeAt(t0 + .05, 22); });
+  $('pi').src = ad.imgs[0]; img2 = ad.imgs[1] || ad.imgs[0];
+  $('bstar').setAttribute('points', starPts(14, 48, 40)); $('btxt').innerHTML = ad.old_price ? 'خصم<br>' + Math.round(100 - 100 * ad.price_value / parseFloat(ad.old_price)) + '%' : pick(['عرض<br>خاص', 'جديد', 'لا<br>يفوتك']);
+  $('name').innerHTML = esc(ad.title) + `<small>${esc(ad.subtitle)}</small>`; $('name').style.fontSize = (ad.title.length > 16 ? 66 : 86) + 'px';
+  ad.specs.slice(0, 4).forEach((s, i) => { const d = el('div', 'a tagy', `<b>${esc(s.value)}</b><span>${esc(s.label)}</span>`, $('tags')); d.style.top = (520 + i * 200) + 'px'; d.style.right = '50px';
+    tagEls.push(d); tagT.push(Sp.s + .35 + i * Math.min(.42, (Sp.d - 1) / 4)); sfx(tagT[i], 'whoosh', .5); sfx(tagT[i] + .18, 'pop', .9); });
+  $('pstar').setAttribute('points', starPts(18, 49, 41));
+  $('was').innerHTML = ad.old_price ? `بدل <s>${esc(ad.old_price)}</s>` : esc(lab('price_title', 'بسعر')); setText('now', lab('price_note', 'السعر الحين')); setText('tam', lab('installment', '')); $('lim').firstElementChild.textContent = lab('limited', '') || 'الكمية محدودة!';
+  $('endT').innerHTML = ad.end.map(hl).join('<br>'); $('lim').style.display = ad.limited && lab('limited', '') !== '' ? '' : 'none';
+  $('cta').textContent = ad.cta; $('store').innerHTML = esc(ad.brand) + `<small>${esc(ad.url)}</small>`;
+  for (let i = 0; i < 60; i++) { const c = el('div', 'a conf', '', $('conf')); c.style.background = ['#ffd400', '#fff', '#ff3355', '#4fe3ff'][i % 4]; confs.push([c, rnd(i) * 1080, rnd(i + 30) * 360, .6 + rnd(i + 60) * .8, rnd(i + 90) * 6.28]); }
+  sfx(E.s - .25, 'whoosh'); sfx(E.s + .45, 'hit', .9); shakeAt(E.s + .45, 30); sfx(E.s + .9, 'pop', .9); sfx(Sp.s - .2, 'whoosh', .8);
+  sfx(Q.s - .2, 'whoosh', .8); if (ad.old_price) sfx(Q.s + .5, 'hit_soft', .8); sfx(Q.s + .6, 'riser', .7); sfx(Q.s + 1.35, 'hit'); shakeAt(Q.s + 1.35, 46); sfx(Q.s + 1.5, 'ding');
+  impact(Q.s + 1.35, 540, 950, 24); sfx(Cc.s - .2, 'whoosh'); sfx(Cc.s + .7, 'hit', .9); shakeAt(Cc.s + .7, 24); sfx(Cc.s + .75, 'shimmer', .8); impact(Cc.s + .7, 540, 1525, 14);
+ },
+ render(t) {
+  const H = sc('hook'), E = sc('hero'), Sp = sc('specs'), Q = sc('price'), Cc = sc('cta');
+  $('rays').style.transform = `rotate(${t * 14 * spin}deg)`;
+  const hOn = t < E.s;
+  [...h1w, ...h2w].forEach(w => { const e = p(t, +w.dataset.t, .16); S(w, hOn ? cl(e * 4) : 0, `scale(${e < 1 ? 3.2 - 2.2 * ei(e) : 1}) rotate(${(1 - e) * -12}deg)`); });
+  const swap = t >= Sp.s && t < Cc.s; const src = swap ? img2 : A.imgs[0]; if ($('pi').src !== src) $('pi').src = src;
+  const pin = p(t, E.s, .45), spinE = eo(pin), toSide = eio(p(t, Sp.s, .45)), hide = t >= Q.s && t < Cc.s, end = eio(p(t, Cc.s, .55));
+  let rot = (1 - spinE) * 360 * spin, s = (.2 + .8 * spinE) * (1 - .38 * toSide * (1 - end)) * (1 - .12 * end);
+  const bounce = pin >= 1 ? 1 + .05 * Math.sin((t - E.s - .45) * 14) * Math.exp(-(t - E.s - .45) * 4) : 1;
+  S($('prodbox'), t >= E.s && !hide ? 1 : 0, `translate(${(-300 * toSide * (1 - end)) * (tagEls.length ? 1 : 0)}px,${(-30 * end)}px) rotate(${rot}deg) scale(${s * bounce})`);
+  const bOn = t >= E.s + .85 && t < Sp.s; const be = back(p(t, E.s + .85, .35)); S($('badge'), bOn ? 1 : 0, `scale(${be}) rotate(${t * 40}deg)`);
+  $('btxt').style.transform = `rotate(${-t * 40}deg)`;
+  const nOn = t >= E.s && t < Sp.s, ne = back(p(t, E.s + .5, .4)); S($('name'), nOn ? cl(p(t, E.s + .5, .1)) : 0, `scale(${ne})`);
+  const sOn = t >= Sp.s && t < Q.s;
+  tagEls.forEach((d, i) => { const e = p(t, tagT[i], .25), dx = -900 * (1 - eo(e)); S(d, sOn ? 1 : 0, `translateX(${dx}px) rotate(${(i % 2 ? 3 : -3)}deg) scale(${1 + .1 * Math.max(0, Math.sin((t - tagT[i] - .25) * 12)) * Math.exp(-(t - tagT[i]) * 3)})`); });
+  const qOn = t >= Q.s && t < Cc.s;
+  const se = back(p(t, Q.s + 1.3, .3)); S($('star'), qOn && t >= Q.s + 1.3 ? 1 : 0, `scale(${se}) rotate(${t * 20}deg)`);
+  S($('was'), qOn ? eo(p(t, Q.s + .1, .3)) * (A.old_price ? 1 : 1 - p(t, Q.s + 1.2, .1)) : 0, `scale(${1.3 - .3 * eo(p(t, Q.s + .1, .3))})`);
+  S($('now'), qOn && t >= Q.s + 1.3 ? 1 : 0, '');
+  const pe = p(t, Q.s + 1.3, .18); S($('pv'), qOn ? cl(pe * 5) : 0, `scale(${pe < 1 ? 3 - 2 * ei(pe) : 1 + .04 * Math.sin((t - Q.s) * 9) * Math.exp(-(t - Q.s - 1.5) * 2)}) rotate(${(1 - pe) * -10}deg)`);
+  $('num').textContent = A.price_text; $('pv').style.color = t >= Q.s + 1.3 ? '#14123a' : '';
+  S($('tam'), qOn ? eo(p(t, Q.s + 1.9, .3)) : 0, '');
+  const cOn = t >= Cc.s, ce = p(t, Cc.s + .05, .25);
+  S($('endT'), cOn ? cl(ce * 4) : 0, `scale(${ce < 1 ? 2 - ei(ce) : 1})`);
+  const ct = p(t, Cc.s + .7, .2), wob = t > Cc.s + 1 ? 1 + .05 * Math.max(0, Math.sin((t - Cc.s) * 7)) : 1;
+  S($('cta'), cOn ? cl(ct * 4) : 0, `scale(${(ct < 1 ? 2.2 - 1.2 * ei(ct) : 1) * wob}) rotate(${Math.sin(t * 5) * 1.5}deg)`);
+  S($('lim'), cOn ? cl(p(t, Cc.s + 1.1, .1)) : 0, `scale(${back(p(t, Cc.s + 1.1, .3))}) rotate(-5deg)`);
+  S($('store'), cOn ? eo(p(t, Cc.s + 1.4, .4)) : 0, '');
+  confs.forEach(([c, x, y0, sp, a]) => { const k = t - (Cc.s + .7); if (k < 0 || k > 3) { c.style.opacity = 0; return; }
+    c.style.opacity = 1; c.style.transform = `translate(${x + Math.sin(k * 3 + a) * 60}px,${-100 + y0 * 0 + k * 700 * sp}px) rotate(${k * 400 * sp + a * 57}deg)`; });
+ }
+};
+</script></body></html>

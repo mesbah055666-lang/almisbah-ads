@@ -25,6 +25,10 @@ DEFAULT_SETTINGS = {
     "claude_model": "claude-haiku-5-5",
     "voice_provider": "elevenlabs",       # elevenlabs | lahajati | edge | none
     "eleven_voice_id": "",
+    "eleven_voice_ids": [],               # more voices: the app rotates between them
+    "lahajati_voice_ids": [],
+    "edge_voices": ["ar-SA-HamedNeural", "ar-SA-ZariyahNeural", "ar-AE-HamdanNeural", "ar-AE-FatimaNeural", "ar-KW-FahedNeural", "ar-KW-NouraNeural"],
+    "sfx_pack": "random",                 # random | punchy | soft | cinematic | retro
     "eleven_model": "eleven_multilingual_v2",
     "lahajati_voice_id": "",
     "lahajati_dialect_id": "",
@@ -35,8 +39,14 @@ DEFAULT_SETTINGS = {
     "cta": "اطلبه الآن",
     "accent": "#3120ff",
     "accent2": "#4fe3ff",
-    "music": False,
+    "sfx": True,                          # sound effects on every ad
+    "sfx_level": "normal",               # light | normal | strong
+    "music_mode": "auto",                # auto | ai | beat | random | fixed | none
+    "music_track": "",
+    "music_volume": 0.22,
     "show_logo": True,
+    "templates": ["impact", "studio", "neon", "sale", "magazine", "gallery"],   # which looks the app may use
+    "transitions": True,                 # a different transition at every cut
     "hashtags": ["#المصباح_الأزرق", "#عروض"],
     "salla_client_id": "",
     "snap_client_id": "",
@@ -87,6 +97,29 @@ def state():
 
 
 def save_state(s): save(_p('state.json'), s)
+
+
+MUSIC = os.path.join(DATA, 'music')
+
+
+def music_tracks():
+    return sorted(f for f in os.listdir(MUSIC) if f.lower().endswith(('.mp3', '.m4a', '.wav', '.aac', '.ogg'))) if os.path.isdir(MUSIC) else []
+
+
+def pick_music(s, wanted=None):
+    """Returns a file path, or 'ai' (ElevenLabs makes a track for this ad), 'beat' (free beat made by the code), or None.
+    wanted: a file name, 'ai', 'beat', 'none', or None (follow the settings)."""
+    import random
+    tracks = music_tracks()
+    if wanted == 'none': return None
+    if wanted in ('ai', 'beat'): return wanted
+    if wanted and wanted in tracks: return os.path.join(MUSIC, wanted)
+    mode = s.get('music_mode', 'auto')
+    if mode == 'none': return None
+    if mode == 'fixed' and s.get('music_track') in tracks: return os.path.join(MUSIC, s['music_track'])
+    if mode in ('random', 'fixed') and tracks: return os.path.join(MUSIC, random.choice(tracks))
+    if mode == 'ai' or (mode == 'auto' and os.environ.get('ELEVEN_API_KEY')): return 'ai'
+    return 'beat'
 
 
 def ad_dir(aid): return _p('ads', aid)

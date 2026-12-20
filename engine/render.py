@@ -1,10 +1,11 @@
 """Builds the vertical 1080x1920 video: product pictures + the animated template, timed to the voice-over."""
 import asyncio, base64, io, os, subprocess, tempfile
 import requests
-from engine import voice
+from engine import voice, sfx
 
 HERE = os.path.dirname(__file__)
-TEMPLATE = os.path.join(HERE, 'template', 'ad.html')
+TEMPLATES = ['impact', 'studio', 'neon', 'sale', 'magazine', 'gallery']
+TDIR = os.path.join(HERE, 'template')
 FPS = 30
 MIN = {'hook': 2.4, 'hero': 3.2, 'specs': 2.8, 'price': 3.0, 'cta': 3.4}
 ORDER = ['hook', 'hero', 'specs', 'price', 'cta']
@@ -57,7 +58,10 @@ def data_url(path):
 
 
 # ---------------------------------------------------------------- voice + timing
-def voice_and_timing(script, s, work):
+def voice_and_timing(script, s, work, seed=1):
+    import random
+    rng = random.Random(seed)
+    pick = voice.choose(s, rng)
     clips, scenes, t = {}, {}, 0.0
     used = None
     for k in ORDER:
@@ -65,48 +69,99 @@ def voice_and_timing(script, s, work):
         d = 0.0
         if line and s.get('voice_provider') != 'none':
             path = os.path.join(work, f'vo_{k}.mp3')
-            used = voice.speak(line, path, s) or used
+            used = voice.speak(line, path, s, pick) or used
             d = voice.duration(path); clips[k] = path
-        dur = max(MIN[k], d + 0.5)
+        dur = max(MIN[k] * rng.uniform(.9, 1.15), d + rng.uniform(.35, .7))   # pacing breathes a little differently each time
         scenes[k] = [round(t, 3), round(dur, 3)]; t += dur
     total = min(59.0, t + 0.6)
     return scenes, clips, total, used
 
 
-def mix_audio(scenes, clips, total, out, music=None):
+def voice_track(scenes, clips, total, out):
+    """All voice lines placed on the ad's timeline, as one wav."""
+    if not clips:
+        voice.silence(out, total); return out
     inputs, filters = [], []
     for i, (k, path) in enumerate(clips.items()):
         delay = int((scenes[k][0] + (0.25 if k == 'hook' else 0.12)) * 1000)
         inputs += ['-i', path]; filters.append(f'[{i}:a]aformat=sample_rates=44100:channel_layouts=stereo,adelay={delay}|{delay}[a{i}]')
-    n = len(clips)
-    if music and os.path.exists(music):
-        inputs += ['-stream_loop', '-1', '-i', music]
-        filters.append(f'[{n}:a]aformat=sample_rates=44100:channel_layouts=stereo,volume=0.16,afade=t=out:st={total - 1.2:.2f}:d=1.2[m]')
-    lab = ''.join(f'[a{i}]' for i in range(n)) + ('[m]' if music and os.path.exists(music) else '')
-    cnt = n + (1 if music and os.path.exists(music) else 0)
-    if not cnt:
-        voice.silence(out, total); return out
-    filters.append(f'{lab}amix=inputs={cnt}:normalize=0:dropout_transition=0,apad,atrim=0:{total:.3f},alimiter=limit=0.95[out]')
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error'] + inputs + ['-filter_complex', ';'.join(filters), '-map', '[out]',
-                    '-c:a', 'aac', '-b:a', '160k', out], check=True)
+    lab = ''.join(f'[a{i}]' for i in range(len(clips)))
+    filters.append(f'{lab}amix=inputs={len(clips)}:normalize=0:dropout_transition=0,apad,atrim=0:{total:.3f}[out]')
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error'] + inputs + ['-filter_complex', ';'.join(filters), '-map', '[out]', '-c:a', 'pcm_s16le', out], check=True)
     return out
 
 
+def final_mix(vo, fx, music, total, out, music_volume=0.22):
+    """voice + effects + your music. The music dips under the voice (ducking) and fades in/out."""
+    if not fx:
+        fx = out + '.silent.wav'; voice.silence(fx, total)
+    inputs = ['-i', vo, '-i', fx]
+    f = ['[0:a]aformat=sample_rates=44100:channel_layouts=stereo,asplit=2[v][key]',
+         '[1:a]aformat=sample_rates=44100:channel_layouts=stereo[x]']
+    mix = '[v][x]'
+    n = 2
+    if music and os.path.exists(music):
+        inputs += ['-stream_loop', '-1', '-i', music]
+        f.append(f'[2:a]aformat=sample_rates=44100:channel_layouts=stereo,atrim=0:{total:.3f},volume={music_volume:.2f},'
+                 f'afade=t=in:d=0.4,afade=t=out:st={max(0, total - 1.5):.2f}:d=1.5[m0]')
+        f.append('[m0][key]sidechaincompress=threshold=0.04:ratio=6:attack=15:release=350[m]')
+        mix += '[m]'; n = 3
+    else:
+        f.append('[key]anullsink')
+    f.append(f'{mix}amix=inputs={n}:normalize=0:dropout_transition=0,atrim=0:{total:.3f},alimiter=limit=0.95[out]')
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error'] + inputs + ['-filter_complex', ';'.join(f), '-map', '[out]',
+                    '-c:a', 'aac', '-b:a', '192k', out], check=True)
+    return out
+
+
+def make_music(choice, scenes, total, work, s, prompt='', seed=1):
+    """choice: a file path, 'ai', 'beat' or None -> path of a music file (or None)."""
+    if choice in (None, '', 'none'): return None, None
+    if choice == 'ai':
+        try:
+            key = os.environ.get('ELEVEN_API_KEY', '').strip()
+            if not key: raise RuntimeError('no ElevenLabs key')
+            body = {'prompt': (prompt or 'energetic modern khaleeji percussion with trap drums, punchy commercial') +
+                    f'. Instrumental background for a {int(total)}-second product ad: strong start, build-up around second '
+                    f"{scenes['price'][0]:.0f}, big hit at second {scenes['price'][0] + 1.1:.0f}, clean ending.",
+                    'music_length_ms': int(max(10, total + 1) * 1000), 'force_instrumental': True}
+            r = requests.post('https://api.elevenlabs.io/v1/music?output_format=mp3_44100_128', json=body, timeout=300,
+                              headers={'xi-api-key': key, 'Content-Type': 'application/json'})
+            r.raise_for_status()
+            out = os.path.join(work, 'music_ai.mp3'); open(out, 'wb').write(r.content)
+            if voice.duration(out) > 3: return out, 'ai'
+        except Exception as e:
+            print('AI music failed, using the free beat:', e)
+        choice = 'beat'
+    if choice == 'beat':
+        path, desc = sfx.beat(scenes, total, os.path.join(work, 'music_beat.wav'), seed=seed)
+        return path, 'beat: ' + desc
+    return (choice, os.path.basename(choice)) if os.path.exists(choice) else (None, None)
+
+
+def remux(video_with_any_audio, audio, out):
+    tmp = out + '.part.mp4'
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', video_with_any_audio, '-i', audio, '-map', '0:v', '-map', '1:a',
+                    '-c:v', 'copy', '-c:a', 'copy', '-shortest', '-movflags', '+faststart', tmp], check=True)
+    os.replace(tmp, out)
+
+
 # ---------------------------------------------------------------- drawing
-async def _film(ad, total, out_video, stills=None):
+async def _film(ad, total, out_video, stills=None, template='impact'):
     from playwright.async_api import async_playwright
     frames = int(round(total * FPS))
     async with async_playwright() as pw:
         b = await pw.chromium.launch(args=['--disable-gpu'])
         pg = await b.new_page(viewport={'width': 1080, 'height': 1920})
-        await pg.goto('file://' + TEMPLATE)
+        await pg.goto('file://' + os.path.join(TDIR, template + '.html'))
         await pg.evaluate('ad => setup(ad)', ad)
         await pg.wait_for_timeout(300)
+        events = await pg.evaluate('window.SFX || []')
         if stills:                                     # a few frames to look at (tests, previews)
             for i, t in enumerate(stills):
                 await pg.evaluate(f'new Promise(r=>{{render({t});requestAnimationFrame(()=>requestAnimationFrame(r))}})')
                 await pg.screenshot(path=out_video.replace('.mp4', f'_{i}.jpg'), type='jpeg', quality=88)
-            await b.close(); return
+            await b.close(); return events
         enc = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', str(FPS), '-c:v', 'mjpeg', '-i', '-',
                                 '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', out_video], stdin=subprocess.PIPE)
         for i in range(frames):
@@ -115,10 +170,11 @@ async def _film(ad, total, out_video, stills=None):
         enc.stdin.close(); enc.wait()
         await b.close()
         if enc.returncode: raise RuntimeError('ffmpeg failed while drawing')
+        return events
 
 
-def build(product, script, s, out_mp4, stills=None, work=None):
-    work = work or tempfile.mkdtemp()
+def build(product, script, s, out_mp4, stills=None, work=None, music=None, template='impact', seed=1):
+    work = work or tempfile.mkdtemp(); os.makedirs(work, exist_ok=True)
     imgs = []
     for i, url in enumerate(product.get('images') or []):
         try:
@@ -126,29 +182,32 @@ def build(product, script, s, out_mp4, stills=None, work=None):
             imgs.append(cutout(raw, os.path.join(work, f'img{i}.png')))
         except Exception as e:
             print('picture skipped', url, e)
-        if len(imgs) == 2: break
+        if len(imgs) == 4: break
     if not imgs: raise RuntimeError('المنتج ما له صور أقدر أستخدمها')
-    scenes, clips, total, used = voice_and_timing(script, s, work)
+    scenes, clips, total, used = voice_and_timing(script, s, work, seed)
     price = product.get('price')
     qty = product.get('quantity')
     ad = {
         'scenes': scenes, 'hook': script['hook'], 'words': script.get('words') or [], 'title': script['title'], 'subtitle': script.get('subtitle', ''),
-        'specs': script['specs'], 'end': script['end'], 'img1': data_url(imgs[0]), 'img2': data_url(imgs[1] if len(imgs) > 1 else imgs[0]),
+        'specs': script['specs'], 'end': script['end'], 'imgs': [data_url(x) for x in imgs], 'seed': seed,
         'price_value': price or 0, 'price_text': f'{price:g}' if price else '', 'old_price': f"{product['regular_price']:g}" if product.get('regular_price') else '',
         'tamara': bool(s.get('tamara')), 'limited': (qty is not None and not product.get('unlimited') and qty <= 3),
-        'cta': s.get('cta') or 'اطلبه الآن', 'brand': s.get('brand', ''), 'url': s.get('store_url', ''),
-        'logo': s.get('show_logo', True), 'accent': s.get('accent') or '#3120ff', 'accent2': s.get('accent2') or '#4fe3ff',
+        'labels': script.get('labels') or {}, 'cta': (script.get('labels') or {}).get('cta') or s.get('cta') or 'اطلبه الآن', 'brand': s.get('brand', ''), 'url': s.get('store_url', ''),
+        'logo': s.get('show_logo', True), 'transitions': s.get('transitions', True), 'accent': s.get('accent') or '#3120ff', 'accent2': s.get('accent2') or '#4fe3ff',
     }
     if stills:
-        asyncio.run(_film(ad, total, out_mp4, stills=[min(total - 0.05, x) for x in stills])); return {'scenes': scenes, 'total': total}
+        asyncio.run(_film(ad, total, out_mp4, stills=[min(total - 0.05, x) for x in stills], template=template)); return {'scenes': scenes, 'total': total}
     silent = os.path.join(work, 'silent.mp4'); audio = os.path.join(work, 'audio.m4a')
-    asyncio.run(_film(ad, total, silent))
-    music = os.path.join(os.path.dirname(HERE), 'data', 'music.mp3') if s.get('music') else None
-    mix_audio(scenes, clips, total, audio, music)
-    tmp = out_mp4 + '.part.mp4'
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', silent, '-i', audio, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'copy',
-                    '-shortest', '-movflags', '+faststart', tmp], check=True)
-    os.replace(tmp, out_mp4)
+    events = asyncio.run(_film(ad, total, silent, template=template))
+    stems = os.path.dirname(out_mp4)
+    vo = voice_track(scenes, clips, total, os.path.join(stems, 'vo.wav'))
+    fx, sfx_pack = sfx.track(events if s.get('sfx', True) else [], total, os.path.join(stems, 'fx.wav'), s.get('sfx_level', 'normal'), seed=seed, pack=s.get('sfx_pack'))
+    music_file, music_used = make_music(music, scenes, total, work, s, script.get('music', ''), seed=seed)
+    final_mix(vo, fx, music_file, total, audio, float(s.get('music_volume', 0.22)))
+    remux(silent, audio, out_mp4)
+    for w in (vo, fx):                                   # keep small copies so the music can be changed later without redrawing
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', w, '-c:a', 'aac', '-b:a', '192k', w[:-4] + '.m4a'], check=True)
+        os.remove(w)
     thumb = out_mp4.replace('.mp4', '.jpg')
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', f"{scenes['price'][0] + 1.6:.2f}", '-i', out_mp4, '-frames:v', '1', '-vf', 'scale=540:-1', thumb], check=False)
-    return {'scenes': scenes, 'total': round(total, 2), 'voice': used}
+    return {'scenes': scenes, 'total': round(total, 2), 'voice': used, 'sfx': len(events), 'sfx_pack': sfx_pack, 'music': music_used, 'template': template}

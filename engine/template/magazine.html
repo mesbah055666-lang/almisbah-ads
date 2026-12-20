@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar"><head><meta charset="utf-8">
+<link rel="stylesheet" href="base.css">
+<style>
+body{color:#14123a}
+#bg{inset:0;background:#f6f4ef}
+.blk{background:var(--acc)}
+#wipe{left:0;top:0;width:1080px;height:1920px;transform-origin:bottom}
+#hook{top:560px;font-size:150px;color:#fff;text-align:right;padding:0 80px;line-height:1.05}
+#hook .c{color:var(--acc2)}
+#rule{top:520px;right:80px;width:200px;height:12px;background:#fff;transform-origin:right}
+#no{top:300px;right:80px;font-size:44px;font-weight:800;color:rgba(255,255,255,.7);direction:ltr;letter-spacing:6px}
+#heroImg{left:0;top:0;width:1080px;height:1180px;display:flex;align-items:center;justify-content:center;background:#fff}
+#heroImg img{max-width:84%;max-height:84%;filter:drop-shadow(0 30px 40px rgba(0,0,0,.18))}
+#panel{left:0;top:1180px;width:1080px;height:740px;transform-origin:bottom}
+#name{top:1260px;right:80px;width:920px;font-size:86px;font-weight:900;color:#fff;direction:ltr;text-align:right;line-height:1.05}
+#sub{top:1400px;right:80px;font-size:50px;font-weight:700;color:var(--acc2)}
+#idx{top:1560px;right:80px;font-size:40px;font-weight:800;color:rgba(255,255,255,.6);letter-spacing:6px;direction:ltr}
+#grid{left:40px;top:140px;width:1000px;height:1000px}
+.cell{width:490px;height:400px;background:#fff;border:4px solid #14123a;overflow:hidden}
+.cell i{position:absolute;inset:0;background:var(--acc);transform-origin:right}
+.cell em{position:absolute;top:26px;right:30px;font-style:normal;font-size:40px;font-weight:800;letter-spacing:4px;direction:ltr;color:#14123a}
+.cell b{position:absolute;bottom:110px;right:30px;font-size:86px;font-weight:900;direction:ltr}
+.cell span{position:absolute;bottom:40px;right:30px;font-size:44px;font-weight:700}
+#thumb{left:240px;top:1160px;width:600px;height:640px;display:flex;align-items:center;justify-content:center}
+#thumb img{max-width:100%;max-height:100%;filter:drop-shadow(0 30px 40px rgba(0,0,0,.2))}
+#pblk{left:0;top:0;width:1080px;height:1920px;transform-origin:left}
+#pl{top:420px;right:80px;font-size:60px;font-weight:800;color:rgba(255,255,255,.8)}
+#pv{top:540px;right:60px;font-size:330px;font-weight:900;color:#fff;line-height:1;direction:ltr;text-align:right;width:960px}
+#cur{top:880px;right:80px;font-size:110px;font-weight:900;color:var(--acc2)}
+#old{top:1060px;right:80px;font-size:72px;font-weight:800;color:rgba(255,255,255,.65);text-decoration:line-through;text-decoration-thickness:6px}
+#tam{top:1180px;right:80px;font-size:56px;font-weight:800;color:#fff}
+#tam i{font-style:normal;background:#fff;color:var(--acc);padding:2px 18px;border-radius:12px}
+#endT{top:250px;right:80px;width:920px;font-size:120px;font-weight:900;text-align:right;line-height:1.05}
+#endT .c{color:var(--acc)}
+#endImg{left:160px;top:560px;width:760px;height:740px;display:flex;align-items:center;justify-content:center}
+#endImg img{max-width:100%;max-height:100%;filter:drop-shadow(0 30px 40px rgba(0,0,0,.2))}
+#cta{top:1430px;left:80px;width:920px;height:180px;background:#14123a;color:#fff;font-size:86px;font-weight:900;display:flex;align-items:center;justify-content:center;overflow:hidden}
+#cta i{position:absolute;inset:0;background:var(--acc);transform-origin:right}
+#cta em{position:relative;font-style:normal}
+#store{top:1650px;right:80px;font-size:52px;font-weight:900}
+#store small{font-size:44px;color:var(--acc);direction:ltr;margin-right:20px}
+#lim{top:1330px;right:80px;font-size:48px;font-weight:900;color:#e0254b;letter-spacing:2px}
+#logo{border-radius:0;box-shadow:none;border:4px solid #14123a}
+.ring{border-color:var(--acc)}.dust{background:var(--acc)}
+</style></head><body>
+<div id="cam" class="a">
+ <div id="bg" class="a"></div>
+ <div id="heroImg" class="a"><img id="hi"></div>
+ <div id="panel" class="a blk"></div>
+ <div id="name" class="a"></div><div id="sub" class="a"></div><div id="idx" class="a">01 — NEW</div>
+ <div id="grid" class="a"></div>
+ <div id="thumb" class="a"><img id="ti"></div>
+ <div id="pblk" class="a blk"></div>
+ <div id="pl" class="a">السعر</div><div id="pv" class="a"><b id="num"></b></div><div id="cur" class="a">ر.س</div>
+ <div id="old" class="a"></div><div id="tam" class="a">أو قسّطها مع <i>تمارا</i></div>
+ <div id="endT" class="a"></div>
+ <div id="endImg" class="a"><img id="ei"></div>
+ <div id="lim" class="a">● الكمية محدودة</div>
+ <div id="cta" class="a"><i></i><em id="ctat"></em></div>
+ <div id="store" class="a"></div>
+ <div id="wipe" class="a blk"></div>
+ <div id="no" class="a">ISSUE · 2026</div><div id="rule" class="a"></div>
+ <div id="hook" class="a" style="left:0;width:1080px"></div>
+</div>
+<script src="base.js"></script>
+<script>
+let hw, cells = [], cellT = [], flip;
+window.T = {
+ setup(ad) {
+  const H = sc('hook'), E = sc('hero'), Sp = sc('specs'), Q = sc('price'), Cc = sc('cta');
+  flip = pick([0, 1]);
+  hw = words(ad.hook, $('hook')); hw.forEach((w, i) => { w.dataset.t = H.s + .3 + i * Math.min(.32, (H.d - .9) / hw.length); sfx(+w.dataset.t, 'pop', .5); });
+  $('no').textContent = 'NO. ' + String(1 + Math.floor(R() * 98)).padStart(2, '0') + ' · ' + new Date().getFullYear();
+  $('hi').src = ad.imgs[0]; $('ti').src = ad.imgs[1] || ad.imgs[0]; $('ei').src = ad.imgs[0];
+  $('name').textContent = ad.title; $('name').style.fontSize = (ad.title.length > 16 ? 70 : 86) + 'px'; $('sub').textContent = ad.subtitle;
+  const sp = ad.specs.slice(0, 4);
+  sp.forEach((s, i) => { const c = el('div', 'a cell', `<i></i><em>${String(i + 1).padStart(2, '0')}</em><b>${esc(s.value)}</b><span>${esc(s.label)}</span>`, $('grid'));
+    c.style.right = (i % 2 ? 510 : 0) + 'px'; c.style.top = (Math.floor(i / 2) * 420 + (sp.length <= 2 ? 200 : 0)) + 'px';
+    if (String(s.value).length > 6) c.querySelector('b').style.fontSize = '64px'; cells.push(c); cellT.push(Sp.s + .35 + i * Math.min(.4, (Sp.d - 1.1) / sp.length)); sfx(cellT[i], 'whoosh', .45); sfx(cellT[i] + .25, 'pop', .7); });
+  setText('pl', lab('price_title', 'السعر')); if (lab('installment', '')) $('tam').innerHTML = esc(lab('installment', '')).replace('تمارا', '<i>تمارا</i>'); else $('tam').style.display = 'none'; $('lim').textContent = '● ' + (lab('limited', '') || 'الكمية محدودة');
+  $('old').textContent = ad.old_price ? 'بدل ' + ad.old_price + ' ر.س' : '';  if (!ad.old_price) $('tam').style.top = '1080px';
+  $('endT').innerHTML = ad.end.map(hl).join('<br>'); $('lim').style.display = ad.limited && lab('limited', '') !== '' ? '' : 'none';
+  $('ctat').textContent = ad.cta; $('store').innerHTML = esc(ad.brand) + `<small>${esc(ad.url)}</small>`;
+  sfx(H.s, 'whoosh', .8); sfx(E.s - .15, 'whoosh', .9); sfx(E.s + .5, 'hit_soft', .7); sfx(E.s + .8, 'whoosh', .5);
+  sfx(Sp.s - .15, 'whoosh', .8); sfx(Q.s - .15, 'whoosh', 1); sfx(Q.s + .3, 'riser', .6); sfx(Q.s + 1, 'hit', .9); shakeAt(Q.s + 1, 30); sfx(Q.s + 1.5, 'ding', .8);
+  sfx(Cc.s - .15, 'whoosh', .9); sfx(Cc.s + 1, 'whoosh', .6); sfx(Cc.s + 1.3, 'hit_soft', .8); impact(Cc.s + 1.3, 540, 1520, 10);
+ },
+ render(t) {
+  const H = sc('hook'), E = sc('hero'), Sp = sc('specs'), Q = sc('price'), Cc = sc('cta');
+  // hook: blue page wipes up, then lifts away to reveal the product
+  const wIn = eio(p(t, H.s, .35)), wOut = eio(p(t, E.s - .1, .45));
+  $('wipe').style.transformOrigin = wOut > 0 ? 'top' : 'bottom'; S($('wipe'), t < E.s + .4 ? 1 : 0, `scaleY(${wOut > 0 ? 1 - wOut : wIn})`);
+  const hOn = t < E.s;
+  hw.forEach(w => { const e = eo(p(t, +w.dataset.t, .35)); S(w, hOn ? e : 0, `translateY(${(1 - e) * 80}px)`); w.style.clipPath = `inset(${(1 - e) * 100}% 0 0 0)`; });
+  S($('rule'), hOn ? 1 : 0, `scaleX(${eio(p(t, H.s + .25, .5))})`); S($('no'), hOn ? eo(p(t, H.s + .4, .4)) : 0, '');
+  // hero: picture reveal + blue panel with the name
+  const hr = eio(p(t, E.s - .1, .6)), heroOn = t >= E.s - .1 && t < Sp.s + .2;
+  $('heroImg').style.clipPath = `inset(0 0 ${(1 - hr) * 100}% 0)`; S($('heroImg'), heroOn ? 1 : 0, `scale(${1.08 - .08 * eo(p(t, E.s, E.d))})`);
+  $('hi').style.transform = `translateX(${(flip ? -1 : 1) * 40 * (1 - eo(p(t, E.s, E.d)))}px)`;
+  const pn = eio(p(t, E.s + .35, .45)); S($('panel'), heroOn ? 1 : 0, `scaleY(${pn})`);
+  [['name', .6], ['sub', .8], ['idx', 1]].forEach(([id, d]) => { const e = eo(p(t, E.s + d, .45)); S($(id), heroOn && t < Sp.s ? e : 0, `translateX(${(1 - e) * -60}px)`); });
+  // specs: numbered cells fill one by one
+  const sOn = t >= Sp.s && t < Q.s + .2;
+  cells.forEach((c, i) => { const e = eio(p(t, cellT[i], .4)); S(c, sOn ? cl(p(t, cellT[i], .15)) : 0, `translateY(${(1 - eo(p(t, cellT[i], .3))) * 40}px)`);
+    c.querySelector('i').style.transform = `scaleX(${e})`; const on = e > .5; c.style.color = on ? '#fff' : '#14123a'; c.querySelector('em').style.color = on ? 'rgba(255,255,255,.7)' : '#14123a'; });
+  const th = eo(p(t, Sp.s + .2, .5)); S($('thumb'), sOn ? th : 0, `translateY(${(1 - th) * 120}px) rotate(${Math.sin(t) * 2}deg)`);
+  // price: blue page slides across
+  const pb = eio(p(t, Q.s - .1, .45)), qOn = t >= Q.s - .1 && t < Cc.s + .3, pbOut = eio(p(t, Cc.s - .1, .45));
+  $('pblk').style.transformOrigin = pbOut > 0 ? 'right' : 'left'; S($('pblk'), qOn ? 1 : 0, `scaleX(${pbOut > 0 ? 1 - pbOut : pb})`);
+  const pt = t >= Q.s && t < Cc.s;
+  S($('pl'), pt ? eo(p(t, Q.s + .3, .4)) : 0, '');
+  const pe = p(t, Q.s + .5, .5); S($('pv'), pt ? cl(pe * 3) : 0, `translateY(${(1 - eo(pe)) * 100}px)`); $('num').textContent = priceNow(t, Q.s + .5, .5);
+  S($('cur'), pt ? eo(p(t, Q.s + 1, .3)) : 0, `scale(${back(p(t, Q.s + 1, .3))})`);
+  S($('old'), pt ? eo(p(t, Q.s + 1.3, .4)) : 0, ''); S($('tam'), pt ? eo(p(t, Q.s + 1.6, .4)) : 0, '');
+  // cta
+  const cOn = t >= Cc.s + .1;
+  const ee = eo(p(t, Cc.s + .2, .5)); S($('endT'), cOn ? ee : 0, `translateX(${(1 - ee) * -80}px)`);
+  const ie = eo(p(t, Cc.s + .3, .7)); S($('endImg'), cOn ? ie : 0, `scale(${.9 + .1 * ie + .015 * Math.sin(t * 2)})`);
+  const ce = eo(p(t, Cc.s + .9, .3)); S($('cta'), cOn ? ce : 0, `translateY(${(1 - ce) * 60}px)`); $('cta').firstElementChild.style.transform = `scaleX(${eio(p(t, Cc.s + 1.15, .4))})`;
+  S($('lim'), cOn ? eo(p(t, Cc.s + 1.3, .3)) : 0, ''); S($('store'), cOn ? eo(p(t, Cc.s + 1.5, .4)) : 0, '');
+ }
+};
+</script></body></html>

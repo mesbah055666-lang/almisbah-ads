@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar"><head><meta charset="utf-8">
+<link rel="stylesheet" href="base.css">
+<style>
+#bg{inset:0;background:linear-gradient(160deg,color-mix(in srgb,var(--acc) 85%,#fff) 0%,var(--acc) 45%,color-mix(in srgb,var(--acc) 55%,#000) 100%)}
+.bok{border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.35),transparent 70%)}
+#stage{inset:0;perspective:2200px}
+.card{left:290px;top:560px;width:500px;height:640px;border-radius:44px;background:#fff;box-shadow:0 40px 80px rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center;transform-style:preserve-3d;backface-visibility:hidden;overflow:hidden}
+.card img{max-width:86%;max-height:80%}
+.card.t1{background:#eef0ff}.card.t2{background:color-mix(in srgb,var(--acc2) 35%,#fff)}.card.t3{background:#fff6d6}
+#hook{top:240px;font-size:120px;text-shadow:0 10px 30px rgba(0,0,0,.35)}
+#name{top:1290px;font-size:84px;direction:ltr;text-shadow:0 10px 30px rgba(0,0,0,.35)}
+#name small{display:block;font-size:50px;color:var(--acc2);direction:rtl}
+.flip{width:440px;height:320px;perspective:1400px}
+.flip .in{position:absolute;inset:0;transform-style:preserve-3d}
+.flip .f,.flip .b{position:absolute;inset:0;border-radius:36px;backface-visibility:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 30px 60px rgba(0,0,0,.3)}
+.flip .b{background:#fff}
+.flip .b img{max-width:70%;max-height:60%}
+.flip .f{background:#fff;color:#14123a;transform:rotateY(180deg)}
+.flip .f b{font-size:84px;font-weight:900;direction:ltr;color:var(--acc);line-height:1.1}
+.flip .f span{font-size:44px;font-weight:800}
+#specT{top:220px;font-size:96px}
+#pcard{left:190px;top:560px;width:700px;height:760px;border-radius:56px;background:#fff;color:#14123a;box-shadow:0 50px 100px rgba(0,0,0,.4)}
+#pl{top:60px;width:100%;text-align:center;font-size:54px;font-weight:800;color:#6a6890}
+#pv{top:150px;width:100%;text-align:center;font-size:230px;font-weight:900;color:var(--acc);line-height:1}
+#cur{top:400px;width:100%;text-align:center;font-size:90px;font-weight:900}
+#old{top:530px;width:100%;text-align:center;font-size:60px;font-weight:800;color:#9a98b8;text-decoration:line-through;text-decoration-color:#ff3355;text-decoration-thickness:6px}
+#tam{top:620px;width:100%;text-align:center;font-size:46px;font-weight:900;color:#ff6a1a}
+#endT{top:200px;font-size:112px;text-shadow:0 10px 30px rgba(0,0,0,.35)}
+#lim{top:1300px;left:0;width:1080px;text-align:center}
+#lim span{display:inline-block;background:#ff3355;border-radius:22px;padding:6px 40px;font-size:50px;font-weight:900}
+#cta{top:1430px;left:130px;width:820px;height:180px;border-radius:100px;background:#fff;color:var(--acc);font-size:84px;font-weight:900;display:flex;align-items:center;justify-content:center;box-shadow:0 25px 60px rgba(0,0,0,.35)}
+#store{top:1660px;font-size:54px}
+#store small{display:block;font-size:42px;color:var(--acc2);direction:ltr}
+.ring{border-color:#fff}.dust{background:#fff}
+</style></head><body>
+<div id="cam" class="a">
+ <div id="bg" class="a"></div><div id="boks"></div>
+ <div id="stage" class="a"></div>
+ <div id="hook" class="a big"></div>
+ <div id="name" class="a big"></div>
+ <div id="specT" class="a big">كل اللي تحتاجه</div>
+ <div id="flips"></div>
+ <div id="pcard" class="a"><div id="pl" class="a">السعر شامل الضريبة</div><div id="pv" class="a"><b id="num"></b></div><div id="cur" class="a">ر.س</div><div id="old" class="a"></div><div id="tam" class="a">أو قسّطها مع تمارا</div></div>
+ <div id="endT" class="a big"></div>
+ <div id="lim" class="a"><span>الكمية محدودة جداً</span></div>
+ <div id="cta" class="a"></div>
+ <div id="store" class="a big"></div>
+</div>
+<script src="base.js"></script>
+<script>
+let cards = [], boks = [], hw, flips = [], flipT = [], turn;
+window.T = {
+ setup(ad) {
+  const H = sc('hook'), E = sc('hero'), Sp = sc('specs'), Q = sc('price'), Cc = sc('cta');
+  turn = pick([1, -1]);
+  for (let i = 0; i < 9; i++) { const b = el('div', 'a bok', '', $('boks')); const s = 160 + rnd(i * 3) * 380; b.style.width = b.style.height = s + 'px'; b.style.left = (rnd(i) * 1080 - s / 2) + 'px'; b.style.top = (rnd(i + 11) * 1920 - s / 2) + 'px'; boks.push([b, rnd(i + 5) * 2 + .5]); }
+  const n = 5, imgs = ad.imgs;
+  for (let i = 0; i < n; i++) { const c = el('div', 'a card t' + (i % 4), `<img src="${imgs[i % imgs.length]}">`, $('stage')); cards.push(c); }
+  hw = words(ad.hook, $('hook')); hw.forEach((w, i) => { w.dataset.t = H.s + .5 + i * Math.min(.3, (H.d - 1) / hw.length); sfx(+w.dataset.t, 'hit_soft', .6); });
+  cards.forEach((c, i) => sfx(H.s + .05 + i * .1, 'whoosh', .35));
+  $('name').innerHTML = esc(ad.title) + `<small>${esc(ad.subtitle)}</small>`; $('name').style.fontSize = (ad.title.length > 16 ? 66 : 84) + 'px';
+  const sp = ad.specs.slice(0, 4);
+  sp.forEach((s, i) => { const f = el('div', 'a flip', `<div class="in"><div class="b"><img src="logo.png"></div><div class="f"><b>${esc(s.value)}</b><span>${esc(s.label)}</span></div></div>`, $('flips'));
+    f.style.left = (i % 2 ? 80 : 560) + 'px'; f.style.top = (520 + Math.floor(i / 2) * 380 + (sp.length <= 2 ? 200 : 0)) + 'px'; if (String(s.value).length > 6) f.querySelector('.f b').style.fontSize = '60px';
+    flips.push(f); flipT.push(Sp.s + .6 + i * Math.min(.4, (Sp.d - 1.3) / sp.length)); sfx(flipT[i], 'whoosh', .4); sfx(flipT[i] + .25, 'pop', .8); });
+  setText('specT', lab('specs_title', 'كل اللي تحتاجه')); setText('pl', lab('price_note', 'السعر شامل الضريبة')); setText('tam', lab('installment', '')); $('lim').firstElementChild.textContent = lab('limited', '') || 'الكمية محدودة';
+  $('old').textContent = ad.old_price ? ad.old_price + ' ر.س' : '';  if (!ad.old_price) $('tam').style.top = '560px';
+  $('endT').innerHTML = ad.end.map(hl).join('<br>'); $('lim').style.display = ad.limited && lab('limited', '') !== '' ? '' : 'none';
+  $('cta').textContent = ad.cta; $('store').innerHTML = esc(ad.brand) + `<small>${esc(ad.url)}</small>`;
+  sfx(E.s - .2, 'whoosh', .8); sfx(E.s + .4, 'shimmer', .6); for (let k = 1; k < 4; k++) sfx(E.s + k * .8, 'whoosh', .3);
+  sfx(Sp.s - .2, 'whoosh', .8); sfx(Q.s - .2, 'whoosh', .8); sfx(Q.s + .2, 'riser', .7); sfx(Q.s + .95, 'hit'); shakeAt(Q.s + .95, 36); sfx(Q.s + 1.85, 'ding', .9);
+  impact(Q.s + .95, 540, 940, 18); sfx(Cc.s - .2, 'whoosh', .8); sfx(Cc.s + .8, 'hit', .8); impact(Cc.s + .8, 540, 1520, 12); shakeAt(Cc.s + .8, 18);
+ },
+ render(t) {
+  const H = sc('hook'), E = sc('hero'), Sp = sc('specs'), Q = sc('price'), Cc = sc('cta');
+  boks.forEach(([b, s], i) => { b.style.transform = `translateY(${-((t * 40 * s) % 400)}px)`; b.style.opacity = .5 + .3 * Math.sin(t * s + i); });
+  const n = cards.length;
+  cards.forEach((c, i) => {
+   let tf = '', o = 1, z = 0;
+   if (t < E.s) {                       // dealt in like playing cards
+    const e = eo(p(t, H.s + .05 + i * .1, .45)), a = (i - (n - 1) / 2);
+    tf = `translate(${a * 120 * e}px,${(1 - e) * 1400 + 420 + Math.abs(a) * 30}px) rotate(${a * 9 * e + (1 - e) * 40 * turn}deg) scale(.7)`; z = i;
+   } else if (t < Sp.s) {              // 3D carousel
+    const ang = (i / n) * 360 + (t - E.s) * 55 * turn - 360 * (1 - eo(p(t, E.s, .8))) * .25;
+    const r = 560 * eo(p(t, E.s, .6)), rad = ang * Math.PI / 180;
+    tf = `translateX(${Math.sin(rad) * r}px) translateZ(${Math.cos(rad) * r - r}px) rotateY(${ang}deg)`; z = Math.round(100 + Math.cos(rad) * 100); o = .35 + .65 * (Math.cos(rad) + 1) / 2;
+   } else if (t < Q.s) { o = 0; }
+   else if (t < Cc.s) {                // fanned out behind the price card
+    const e = eo(p(t, Q.s, .6)), a = (i - (n - 1) / 2);
+    tf = `translate(${a * 40}px,40px) rotate(${a * 14 * e}deg) scale(.95)`; c.style.transformOrigin = '50% 140%'; z = 1; o = e;
+   } else { o = i === 0 ? 1 : 0; const e = eo(p(t, Cc.s, .6)); tf = `translateY(${(1 - e) * 600 + 90}px) scale(${1.05 + .02 * Math.sin(t * 2)}) rotate(${Math.sin(t * 1.5) * 2}deg)`; z = 5; }
+   c.style.zIndex = z; S(c, o, tf);
+  });
+  const hOn = t < E.s; hw.forEach(w => { const e = p(t, +w.dataset.t, .2); S(w, hOn ? cl(e * 4) * (1 - p(t, E.s - .2, .2)) : 0, `translateY(${(1 - eo(e)) * -120}px) scale(${e < 1 ? 1.5 - .5 * eo(e) : 1})`); });
+  const nOn = t >= E.s && t < Sp.s; const ne = eo(p(t, E.s + .6, .5)); S($('name'), nOn ? ne * (1 - p(t, Sp.s - .3, .3)) : 0, `translateY(${(1 - ne) * 60}px)`);
+  const sOn = t >= Sp.s && t < Q.s; S($('specT'), sOn ? eo(p(t, Sp.s + .1, .4)) : 0, `scale(${1.3 - .3 * eo(p(t, Sp.s + .1, .4))})`);
+  flips.forEach((f, i) => { const inE = eo(p(t, Sp.s + .1 + i * .08, .4)), fl = eio(p(t, flipT[i], .5));
+    S(f, sOn ? inE : 0, `translateY(${(1 - inE) * 300}px)`); f.querySelector('.in').style.transform = `rotateY(${180 * fl}deg)`; });
+  const qOn = t >= Q.s && t < Cc.s, pe = p(t, Q.s + .75, .2);
+  S($('pcard'), qOn ? cl(pe * 4) : 0, `scale(${pe < 1 ? 2.2 - 1.2 * ei(pe) : 1}) rotate(${(1 - pe) * 6}deg)`);
+  $('num').textContent = priceNow(t, Q.s + .95, .9); $('old').style.opacity = eo(p(t, Q.s + 1.4, .3)); $('tam').style.opacity = eo(p(t, Q.s + 1.7, .3));
+  const cOn = t >= Cc.s, ee = eo(p(t, Cc.s + .1, .5)); S($('endT'), cOn ? ee : 0, `translateY(${(1 - ee) * -60}px)`);
+  const ce = p(t, Cc.s + .8, .2), beat = t > Cc.s + 1.1 ? 1 + .05 * Math.max(0, Math.sin((t - Cc.s) * 6.5)) : 1;
+  S($('cta'), cOn ? cl(ce * 4) : 0, `scale(${(ce < 1 ? 2 - ei(ce) : 1) * beat})`);
+  S($('lim'), cOn ? cl(p(t, Cc.s + 1.2, .1)) : 0, `scale(${back(p(t, Cc.s + 1.2, .3))}) rotate(-4deg)`); S($('store'), cOn ? eo(p(t, Cc.s + 1.5, .4)) : 0, '');
+ }
+};
+</script></body></html>

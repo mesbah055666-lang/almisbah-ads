@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ar"><head><meta charset="utf-8">
+<link rel="stylesheet" href="base.css">
+<style>
+#bg{inset:0;background:radial-gradient(90% 60% at 50% 45%,color-mix(in srgb,var(--acc) 75%,#fff 8%) 0%,color-mix(in srgb,var(--acc) 70%,#000) 40%,#07043a 75%,#03021a 100%)}
+#aur{width:1600px;height:1600px;left:-260px;top:160px;border-radius:50%;background:radial-gradient(circle at 35% 40%,color-mix(in srgb,var(--acc2) 30%,transparent),transparent 40%),radial-gradient(circle at 70% 65%,rgba(120,80,255,.35),transparent 45%)}
+#grid{inset:-200px;opacity:.5;background-image:linear-gradient(rgba(255,255,255,.05) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.05) 2px,transparent 2px);background-size:120px 120px}
+#words{inset:0;overflow:hidden}
+.w{left:540px;top:960px;font-weight:800;font-size:64px;white-space:nowrap;color:color-mix(in srgb,var(--acc2) 60%,#fff)}
+#hook{top:600px;font-size:140px;text-shadow:0 10px 40px rgba(0,0,0,.5)}
+#stage{inset:0;perspective:1800px}
+.pbox img{filter:drop-shadow(0 60px 70px rgba(0,0,0,.6))}
+#b1{left:110px;top:540px;width:860px;height:900px}
+#b2{left:60px;top:1160px;width:960px;height:760px;align-items:flex-start}
+#b3{left:190px;top:520px;width:700px;height:760px}
+#sheen{inset:0;overflow:hidden;mix-blend-mode:screen}
+#sheen div{position:absolute;width:260px;height:3000px;top:-600px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.5),transparent);transform:rotate(25deg)}
+#name{top:230px;font-size:92px;direction:ltr;letter-spacing:2px;text-shadow:0 10px 40px rgba(0,0,0,.5)}
+#name small{display:block;font-size:52px;color:var(--acc2);letter-spacing:0;font-weight:800;direction:rtl}
+.chip{height:150px;width:470px;border-radius:40px;background:linear-gradient(160deg,rgba(255,255,255,.16),rgba(255,255,255,.04));border:3px solid color-mix(in srgb,var(--acc2) 65%,transparent);box-shadow:0 0 40px color-mix(in srgb,var(--acc2) 35%,transparent)}
+.chip b{font-size:64px;font-weight:900;line-height:1}
+.chip span{font-size:38px;font-weight:700;color:color-mix(in srgb,var(--acc2) 55%,#fff)}
+#specT{top:270px;font-size:100px}
+#ptitle{top:330px;font-size:110px}
+#price{top:620px;left:90px;width:900px;height:560px;border-radius:60px;background:linear-gradient(170deg,#fff,#e8ecff);color:#1a1060;box-shadow:0 40px 100px rgba(0,0,0,.55)}
+#pl{top:46px;font-size:52px;font-weight:800;color:#5b52a8;width:100%;text-align:center}
+#pv{top:115px;width:100%;text-align:center;font-size:240px;font-weight:900;line-height:1;color:var(--acc)}
+#pv span{font-size:92px;color:#1a1060}
+#old{top:360px;width:100%;text-align:center;font-size:56px;font-weight:800;color:#8a86a8;text-decoration:line-through;text-decoration-thickness:6px;text-decoration-color:#ff3355}
+#tam{top:445px;width:100%;text-align:center;font-size:48px;font-weight:900;color:#ff6a1a}
+#endT{top:170px;font-size:116px}
+#lim{top:1310px;left:0;width:1080px;text-align:center}
+#lim span{display:inline-block;background:#ff3355;border-radius:24px;padding:6px 40px;font-size:52px;font-weight:900}
+#cta{top:1440px;left:120px;width:840px;height:180px;border-radius:100px;background:linear-gradient(180deg,color-mix(in srgb,var(--acc) 80%,#fff),var(--acc));box-shadow:0 0 0 6px rgba(255,255,255,.2),0 25px 60px color-mix(in srgb,var(--acc) 70%,transparent);font-size:84px;font-weight:900;display:flex;align-items:center;justify-content:center;overflow:hidden}
+#cta i{position:absolute;top:-50px;width:120px;height:300px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.6),transparent);transform:rotate(20deg)}
+#store{top:1660px;font-size:56px}
+#store small{display:block;font-size:44px;font-weight:700;color:color-mix(in srgb,var(--acc2) 55%,#fff);direction:ltr}
+#vig{inset:0;background:radial-gradient(75% 60% at 50% 50%,transparent 55%,rgba(0,0,0,.55))}
+</style></head><body>
+<div id="cam" class="a">
+ <div id="bg" class="a"></div><div id="grid" class="a"></div><div id="aur" class="a"></div>
+ <div id="words" class="a"></div>
+ <div id="hook" class="a big"></div>
+ <div id="stage" class="a"><div id="b1" class="a pbox"><img id="i1"></div><div id="b2" class="a pbox"><img id="i2"></div><div id="b3" class="a pbox"><img id="i3"></div></div>
+ <div id="sheen" class="a"><div></div></div>
+ <div id="name" class="a big"></div>
+ <div id="specT" class="a big">كل اللي تحتاجه</div>
+ <div id="chips"></div>
+ <div id="ptitle" class="a big">والسعر؟</div>
+ <div id="price" class="a"><div id="pl" class="a">السعر شامل الضريبة</div><div id="pv" class="a"><b id="num"></b> <span>ر.س</span></div><div id="old" class="a"></div><div id="tam" class="a">أو قسّطها مع تمارا</div></div>
+ <div id="endT" class="a big"></div>
+ <div id="lim" class="a"><span>الكمية محدودة جداً</span></div>
+ <div id="cta" class="a"><i></i><em id="ctat" style="font-style:normal"></em></div>
+ <div id="store" class="a big"></div>
+ <div id="vig" class="a"></div>
+</div>
+<script src="base.js"></script>
+<script>
+let hookW, hookT, wl = [], chipEls = [], chipT = [], dir;
+window.T = {
+ setup(ad) {
+  dir = pick([1, -1]);
+  hookW = words(ad.hook, $('hook')); const H = sc('hook'), E = sc('hero'), Sp = sc('specs'), Q = sc('price'), Cc = sc('cta');
+  hookT = hookW.map((_, i) => 0.25 + i * Math.min(0.5, (H.d - 0.9) / Math.max(1, hookW.length)));
+  $('hook').style.fontSize = (hookW.length > 5 ? 110 : 140) + 'px';
+  const W = ad.words.length ? ad.words : ['جديد'];
+  for (let i = 0; i < 22; i++) { const d = el('div', 'a w', esc(W[i % W.length]), $('words')); wl.push(d); }
+  $('i1').src = ad.imgs[0]; $('i2').src = ad.imgs[1] || ad.imgs[0]; $('i3').src = ad.imgs[0];
+  $('name').innerHTML = esc(ad.title) + `<small>${esc(ad.subtitle)}</small>`; $('name').style.fontSize = (ad.title.length > 16 ? 72 : 92) + 'px';
+  const sp = ad.specs.slice(0, 4), two = sp.length <= 2, top = two ? 640 : 520;
+  const pos = sp.length === 3 ? [[560, top], [50, top], [305, top + 200]] : [[560, top], [50, top], [560, top + 200], [50, top + 200]];
+  sp.forEach((s, i) => { const d = el('div', 'a chip', `<b>${esc(s.value)}</b><span>${esc(s.label)}</span>`, $('chips')); d.style.left = pos[i][0] + 'px'; d.style.top = pos[i][1] + 'px';
+    if (String(s.value).length > 6) d.querySelector('b').style.fontSize = '50px'; chipEls.push(d);
+    const t0 = Sp.s + 0.55 + i * Math.min(0.4, (Sp.d - 1.4) / sp.length); chipT.push(t0); impact(t0 + 0.18, pos[i][0] + 235, pos[i][1] + 75, 10); shakeAt(t0 + 0.18, 12); sfx(t0 + 0.14, 'pop', 0.9); });
+  $('b2').style.top = (two ? 1000 : 1160) + 'px';
+  setText('specT', lab('specs_title', 'كل اللي تحتاجه')); setText('ptitle', lab('price_title', 'والسعر؟')); setText('pl', lab('price_note', 'السعر شامل الضريبة')); setText('tam', lab('installment', '')); $('lim').firstElementChild.textContent = lab('limited', '') || 'الكمية محدودة';
+  $('old').textContent = ad.old_price ? ad.old_price + ' ر.س' : '';  if (!ad.old_price) $('tam').style.top = '380px';
+  $('endT').innerHTML = ad.end.map(hl).join('<br>'); $('lim').style.display = ad.limited && lab('limited', '') !== '' ? '' : 'none';
+  $('ctat').textContent = ad.cta; $('store').innerHTML = esc(ad.brand) + `<small>${esc(ad.url)}</small>`;
+  impact(Q.s + 1.15, 540, 900, 22); impact(Cc.s + 0.85, 540, 1530, 14);
+  [E.s, Sp.s, Q.s, Cc.s].forEach(t => flashAt(t));
+  hookT.forEach((x, i) => { shakeAt(H.s + x + 0.15, 20); sfx(H.s + x + 0.1, i === hookT.length - 1 ? 'hit' : 'hit_soft', i === hookT.length - 1 ? .9 : .7); });
+  shakeAt(E.s + 0.85, 26); shakeAt(Sp.s, 34); shakeAt(Q.s + 1.15, 44);
+  sfx(H.s + hookT[0] - 0.25, 'whoosh', .7); sfx(E.s - .3, 'whoosh', .9); sfx(E.s + .6, 'hit', .8); sfx(E.s + 1, 'shimmer', .8);
+  sfx(Sp.s - .35, 'whoosh'); sfx(Sp.s, 'hit', .7); sfx(Q.s - .25, 'whoosh', .8); sfx(Q.s + .15, 'riser', .8); sfx(Q.s + 1.12, 'hit');
+  for (let t = Q.s + 1.15; t < Q.s + 1.85; t += .07) sfx(t, 'tick', .6);
+  sfx(Q.s + 1.9, 'ding', .9); sfx(Cc.s - .3, 'whoosh', .9); sfx(Cc.s + .85, 'hit', .9); sfx(Cc.s + 1, 'shimmer', .6); if (ad.limited) sfx(Cc.s + 1.35, 'pop', .8);
+ },
+ render(t) {
+  const H = sc('hook'), E = sc('hero'), Sp = sc('specs'), Q = sc('price'), Cc = sc('cta');
+  $('aur').style.transform = `rotate(${t * 25 * dir}deg)`; $('grid').style.transform = `translateY(${(t * 140) % 120}px)`;
+  const inHook = t < E.s + 0.1; $('words').style.opacity = inHook ? 1 : 0; $('hook').style.opacity = inHook ? 1 : 0;
+  if (inHook) { wl.forEach((d, i) => { const a = i * 2.39996 + rnd(i * 7 + 1) * .8, r = 330 + rnd(i) * 420, ph = ((t * .55 + i / 22) % 1), z = -1800 + ph * 2700, s = 1100 / (1100 - z);
+      const o = ph < .15 ? ph / .15 : ph < .7 ? 1 : Math.max(0, 1 - (ph - .7) / .3);
+      d.style.opacity = o * .85; d.style.transform = `translate(-50%,-50%) translate(${Math.cos(a) * r * s}px,${Math.sin(a) * r * .8 * s}px) scale(${s})`; d.style.filter = s > 2 ? `blur(${(s - 2) * 3}px)` : ''; });
+    const out = p(t, E.s - .2, .2); hookW.forEach((w, i) => { const e = p(t, H.s + hookT[i], .15); S(w, cl(e * 3) * (1 - out), `scale(${e < 1 ? 3 - 2 * ei(e) : 1})`, (1 - e) * 14); }); }
+  const k = p(t, E.s + .05, .6), ke = eo(k), over = k >= 1 ? Math.sin(p(t, E.s + .65, .35) * Math.PI) * (1 - p(t, E.s + .65, .35)) : 0, push = p(t, E.s + .7, E.d - .7);
+  let rY = 62 * dir * (1 - ke) - 6 * dir * over, rX = -25 * (1 - ke), s = 1.9 - .9 * ke + .06 * push, ty = -40 * push;
+  const czE = ei(p(t, Sp.s - .2, .22)); s += czE * 2.2; ty += czE * 80;
+  const heroOn = t >= E.s && t < Sp.s + .02;
+  S($('b1'), heroOn ? cl(p(t, E.s + .05, .1)) : 0, `translate(${-czE * 160 * dir}px,${ty}px) rotateY(${rY}deg) rotateX(${rX}deg) scale(${s}) rotateZ(${Math.sin(t * 1.3) * 1.2}deg)`, (1 - ke) * 18 + czE * 25);
+  const sp = p(t, E.s + 1, 1); $('sheen').style.opacity = (t > E.s + 1 && t < E.s + 2.1) ? 1 : 0; $('sheen').firstElementChild.style.left = (-400 + sp * 1700) + 'px';
+  const nE = eo(p(t, E.s + .8, .5)), nOut = p(t, Sp.s - .35, .3); S($('name'), heroOn ? nE * (1 - nOut) : 0, `translateX(${(1 - nE) * -200 * dir}px)`, (1 - nE) * 20);
+  const b2on = t >= Sp.s && t < Cc.s, in2 = eo(p(t, Sp.s, .5)), m4 = eo(p(t, Q.s, .6));
+  S($('b2'), b2on ? 1 : 0, `translateY(${520 * (1 - in2) + 300 * m4 + 12 * Math.sin(t * 1.5)}px) rotateX(${18 * (1 - in2)}deg) rotateY(${-10 * m4 * dir}deg) scale(${1.25 - .25 * in2 + .04 * p(t, Sp.s, Sp.d)})`, (1 - in2) * 10);
+  const sOn = t >= Sp.s && t < Q.s + .1, stE = eo(p(t, Sp.s + .1, .4)); S($('specT'), sOn ? stE : 0, `scale(${1.4 - .4 * stE})`, (1 - stE) * 12);
+  chipEls.forEach((c, i) => { const e = p(t, chipT[i], .18); S(c, sOn ? cl(e * 4) : 0, `scale(${e < 1 ? 2.6 - 1.6 * ei(e) : 1}) rotate(${(1 - e) * 8 * (i % 2 ? 1 : -1)}deg)`, (1 - e) * 10); });
+  const qOn = t >= Q.s && t < Cc.s + .1; S($('ptitle'), qOn ? cl(p(t, Q.s + .1, .15)) : 0, `scale(${.4 + .6 * back(p(t, Q.s + .1, .4))})`);
+  const pe = p(t, Q.s + .95, .2); S($('price'), qOn ? cl(pe * 4) : 0, `scale(${pe < 1 ? 2.6 - 1.6 * ei(pe) : 1 + .02 * Math.sin((t - Q.s) * 6) * Math.exp(-(t - Q.s - 1.2))}) rotate(${(1 - pe) * 5}deg)`, (1 - pe) * 8);
+  $('num').textContent = priceNow(t, Q.s + .95); $('tam').style.opacity = eo(p(t, Q.s + 1.8, .4)); $('old').style.opacity = eo(p(t, Q.s + 1.5, .3));
+  const cOn = t >= Cc.s, eT = eo(p(t, Cc.s + .05, .5)); S($('endT'), cOn ? eT : 0, `translateY(${(1 - eT) * -80}px)`, (1 - eT) * 16);
+  const e3 = eo(p(t, Cc.s + .1, .8)); S($('b3'), cOn ? 1 : 0, `translateY(${(1 - e3) * 500}px) rotateY(${(-25 + 25 * e3 + Math.sin(t * 1.6) * 8) * dir}deg) scale(.85)`, (1 - e3) * 8);
+  const ce = p(t, Cc.s + .7, .18), beat = t > Cc.s + 1 ? 1 + .05 * Math.max(0, Math.sin((t - Cc.s - 1) * 6.5)) : 1;
+  S($('cta'), cOn ? cl(ce * 4) : 0, `scale(${(ce < 1 ? 2.4 - 1.4 * ei(ce) : 1) * beat})`, (1 - ce) * 8);
+  $('cta').firstElementChild.style.left = (-200 + ((Math.max(0, t - Cc.s - 1)) % 1.3) / 1.3 * 1300) + 'px';
+  S($('lim'), cOn ? cl(p(t, Cc.s + 1.3, .1)) : 0, `scale(${.3 + .7 * back(p(t, Cc.s + 1.3, .35))}) rotate(-4deg)`);
+  const se = eo(p(t, Cc.s + 1.6, .5)); S($('store'), cOn ? se : 0, `translateY(${(1 - se) * 50}px)`);
+ }
+};
+</script></body></html>

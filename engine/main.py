@@ -89,17 +89,26 @@ def make(aid, note=''):
     if note: m['note'] = note
     m['status'] = 'making'; m.pop('error', None); store.save_meta(aid, m)
     try:
-        script = writer.write(m['product'], s, m.get('note', ''))
+        st = store.state(); rng = random.Random()
+        script = writer.write(m['product'], s, m.get('note', ''), recent=st.get('recent_lines', []), rng=rng, recent_recipes=st.get('recent_recipes', []))
         out = store.media_path(aid, 'ad.mp4')
-        info = render.build(m['product'], script, s, out)
+        music = store.pick_music(s, m.get('music'))
+        tpl = choose_template(s, m, script)
+        seed = random.randint(1, 10**6)
+        info = render.build(m['product'], script, s, out, music=music, template=tpl, seed=seed)
     except Exception as e:
         m = store.meta(aid); m.update(status='failed', error=str(e)[:400], failed_action='make'); store.save_meta(aid, m)
         raise
     m = store.meta(aid)
     m.update(script=script, caption=script.get('caption', '')[:160], total=info['total'], voice=info.get('voice'),
+             music_used=info.get('music'), sfx=info.get('sfx', 0), sfx_pack=info.get('sfx_pack'), recipe=script.get('recipe'), scenes=info.get('scenes'), template=tpl, seed=seed,
              version=m.get('version', 0) + 1, status='approved' if s.get('mode') == 'auto' else 'ready',
              approved=s.get('mode') == 'auto', cost=round(writer.USAGE['cost'], 5))
     store.save_meta(aid, m); store.log(aid, 'الإعلان جاهز')
+    st = store.state()                                   # remember what was said, so the next ads say something else
+    st['recent_lines'] = (st.get('recent_lines', []) + writer.lines_of(script))[-40:]
+    st['recent_recipes'] = (st.get('recent_recipes', []) + [script.get('recipe') or {}])[-8:]
+    store.save_state(st)
     store.media_commit()
     if s.get('mode') != 'auto':
         notify('إعلان جاهز للمراجعة', f"{m['product']['name'][:60]}\nراجعه ووافق عليه قبل موعد النشر.", click=link(aid), tags='eyes',
@@ -107,8 +116,50 @@ def make(aid, note=''):
     return aid
 
 
+def choose_template(s, m, script):
+    """Never the same look twice in a row: your pick for this ad > Claude's suggestion > a fresh one at random."""
+    from engine import render
+    allowed = [t for t in (s.get('templates') or render.TEMPLATES) if t in render.TEMPLATES] or render.TEMPLATES
+    if m.get('template_pick') in render.TEMPLATES: return m['template_pick']
+    st = store.state(); recent = st.get('recent_templates', [])[-2:]
+    fresh = [t for t in allowed if t not in recent] or allowed
+    want = script.get('template')
+    if m['product'].get('regular_price') and 'sale' in fresh and random.random() < .6: want = 'sale'
+    if len(m['product'].get('images') or []) < 2 and want == 'gallery' and random.random() < .5: want = None
+    tpl = want if want in fresh else random.choice(fresh)
+    st['recent_templates'] = (st.get('recent_templates', []) + [tpl])[-6:]; store.save_state(st)
+    return tpl
+
+
+def remix(aid, track=''):
+    """Change only the music (or effects level) of a finished ad, without drawing it again: about a minute."""
+    from engine import render
+    s = store.settings(); m = store.meta(aid)
+    d = os.path.dirname(store.media_path(aid, 'ad.mp4'))
+    vo, fx, video = os.path.join(d, 'vo.m4a'), os.path.join(d, 'fx.m4a'), os.path.join(d, 'ad.mp4')
+    if not (os.path.exists(vo) and os.path.exists(fx)):
+        m['music'] = track or None; store.save_meta(aid, m); return make(aid)     # older ad: draw it again
+    choice = store.pick_music(s, track or 'none')
+    import tempfile
+    work = tempfile.mkdtemp()
+    scenes = m.get('scenes') or {'price': [max(0, float(m.get('total') or 15) - 7), 3]}
+    music_file, used = render.make_music(choice, scenes, float(m.get('total') or 15), work, s, (m.get('script') or {}).get('music', ''), seed=random.randint(1, 10**6))
+    audio = os.path.join(d, 'mix.m4a')
+    render.final_mix(vo, fx if s.get('sfx', True) else None, music_file, float(m.get('total') or 15), audio, float(s.get('music_volume', 0.22)))
+    render.remux(video, audio, video); os.remove(audio)
+    m = store.meta(aid); m.update(music=track or 'none', music_used=used, version=m.get('version', 0) + 1)
+    if m.get('status') == 'failed' and m.get('failed_action') == 'remix': m['status'] = 'ready'
+    store.save_meta(aid, m); store.media_commit()
+    notify('تغيّرت الموسيقى ✓', m['product']['name'][:60], click=link(aid), tags='musical_note')
+
+
 def redo(aid, note=''):
-    m = store.meta(aid); m['approved'] = False; store.save_meta(aid, m)
+    """note may start with 'template=NAME' (picked in the app) — the rest is your note to the writer."""
+    m = store.meta(aid); m['approved'] = False
+    if note.startswith('template='):
+        first, _, note = note.partition(' ')
+        m['template_pick'] = first.split('=', 1)[1] if first.split('=', 1)[1] != 'auto' else None
+    store.save_meta(aid, m)
     return make(aid, note)
 
 
@@ -189,7 +240,7 @@ def push_test(*_):
     notify('تجربة الإشعارات ✓', 'الإشعارات شغّالة على جوالك. بيوصلك هنا كل إعلان جاهز وكل نشر.')
 
 
-ACTIONS = {'oauth': oauth, 'push_setup': push_setup, 'push_test': push_test, 'sync': lambda i, a: sync(), 'make_product': make_product, 'add_url': add_url, 'make': lambda i, a: make(i, a), 'redo': lambda i, a: redo(i, a),
+ACTIONS = {'remix': remix, 'oauth': oauth, 'push_setup': push_setup, 'push_test': push_test, 'sync': lambda i, a: sync(), 'make_product': make_product, 'add_url': add_url, 'make': lambda i, a: make(i, a), 'redo': lambda i, a: redo(i, a),
            'prepare': prepare, 'publish': publish, 'remind': remind, 'expire': expire}
 
 

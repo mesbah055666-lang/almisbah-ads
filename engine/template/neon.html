@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar"><head><meta charset="utf-8">
+<link rel="stylesheet" href="base.css">
+<style>
+:root{--neon:#4fe3ff;--neon2:#ff3dcb}
+#bg{inset:0;background:radial-gradient(70% 50% at 50% 55%,#160d55 0%,#07051c 60%,#020109 100%)}
+#beams{inset:0;overflow:hidden}
+.beam{height:6px;width:1600px;left:-260px;border-radius:6px;background:linear-gradient(90deg,transparent,var(--neon),transparent);box-shadow:0 0 30px var(--neon),0 0 60px var(--neon)}
+.beam.m{background:linear-gradient(90deg,transparent,var(--neon2),transparent);box-shadow:0 0 30px var(--neon2),0 0 60px var(--neon2)}
+#floor{left:-100px;width:1280px;top:1420px;height:500px;background-image:linear-gradient(color-mix(in srgb,var(--acc) 70%,var(--neon)) 2px,transparent 2px),linear-gradient(90deg,color-mix(in srgb,var(--acc) 70%,var(--neon)) 2px,transparent 2px);background-size:160px 80px;opacity:.35;-webkit-mask-image:linear-gradient(0deg,#000,transparent)}
+#scan{inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 2px,transparent 2px 6px);pointer-events:none}
+.gl{font-weight:900;text-shadow:-6px 0 var(--neon2),6px 0 var(--neon),0 0 40px var(--neon)}
+#word{top:700px;width:1080px;left:0;text-align:center;font-size:190px;line-height:1.1}
+#prodbox{left:120px;top:520px;width:840px;height:880px}
+#prodbox img{filter:drop-shadow(0 0 22px var(--neon)) drop-shadow(0 0 60px color-mix(in srgb,var(--acc) 80%,transparent))}
+.br{width:110px;height:110px;border:8px solid var(--neon);box-shadow:0 0 20px var(--neon)}
+#name{top:210px;font-size:88px;direction:ltr;letter-spacing:4px}
+#sub{top:330px;font-size:48px;font-weight:800;color:var(--neon)}
+.tag{font-size:58px;font-weight:900;white-space:nowrap;padding:10px 26px;border:4px solid var(--neon);border-radius:14px;background:rgba(5,3,20,.75);box-shadow:0 0 26px color-mix(in srgb,var(--neon) 60%,transparent)}
+.tag small{display:block;font-size:34px;font-weight:700;color:var(--neon)}
+.tag b{direction:ltr;display:block}
+.wire{height:4px;background:var(--neon);box-shadow:0 0 16px var(--neon);transform-origin:left}
+#pq{top:360px;font-size:100px}
+#pv{top:640px;font-size:300px;line-height:1;color:#fff;direction:ltr}
+#pv span{font-size:100px;color:var(--neon)}
+#old{top:990px;font-size:70px;font-weight:800;color:#8c88b8;text-decoration:line-through;text-decoration-color:var(--neon2);text-decoration-thickness:7px}
+#tam{top:1090px;font-size:52px;font-weight:900;color:var(--neon2)}
+#endT{top:200px;font-size:118px}
+#cta{top:1450px;left:140px;width:800px;height:170px;border-radius:24px;border:6px solid var(--neon);box-shadow:0 0 40px var(--neon),inset 0 0 40px color-mix(in srgb,var(--neon) 40%,transparent);font-size:86px;font-weight:900;display:flex;align-items:center;justify-content:center}
+#store{top:1665px;font-size:54px}
+#store small{display:block;font-size:42px;color:var(--neon);direction:ltr}
+#lim{top:1320px;left:0;width:1080px;text-align:center;font-size:52px;font-weight:900;color:var(--neon2)}
+.ring{border-color:var(--neon);box-shadow:0 0 30px var(--neon)}.dust{background:var(--neon)}
+</style></head><body>
+<div id="cam" class="a">
+ <div id="bg" class="a"></div><div id="floor" class="a"></div><div id="beams" class="a"></div>
+ <div id="word" class="a gl"></div>
+ <div id="prodbox" class="a pbox"><img id="pi"></div>
+ <div id="brs"></div>
+ <div id="name" class="a big gl"></div><div id="sub" class="a big"></div>
+ <div id="tags"></div>
+ <div id="pq" class="a big gl">السعر؟</div>
+ <div id="pv" class="a big gl"><b id="num"></b> <span>SAR</span></div>
+ <div id="old" class="a big"></div><div id="tam" class="a big">أو قسّطها مع تمارا</div>
+ <div id="endT" class="a big gl"></div>
+ <div id="lim" class="a gl">⚡ الكمية محدودة ⚡</div>
+ <div id="cta" class="a gl"></div>
+ <div id="store" class="a big"></div>
+ <div id="scan" class="a"></div>
+</div>
+<script src="base.js"></script>
+<script>
+let beats = [], wlist = [], wT = [], tags = [], tagT = [], brs = [], img2, tilt;
+window.T = {
+ setup(ad) {
+  const H = sc('hook'), E = sc('hero'), Sp = sc('specs'), Q = sc('price'), Cc = sc('cta');
+  if (R() < .5) document.documentElement.style.setProperty('--neon2', '#ffd400');
+  tilt = pick([-14, -8, 8, 14]);
+  for (let i = 0; i < 7; i++) { const b = el('div', 'a beam' + (i % 3 === 1 ? ' m' : ''), '', $('beams')); b.style.top = (180 + rnd(i * 5) * 1500) + 'px'; beats.push([b, rnd(i + 2) * 2 + .6, rnd(i + 9)]); }
+  // hook: one word at a time, full screen, on the beat
+  ad.hook.join(' ').split(/\s+/).filter(Boolean).forEach(w => wlist.push(w));
+  const step = Math.min(.5, (H.d - .2) / wlist.length); wlist.forEach((w, i) => { wT.push(H.s + .1 + i * step); sfx(wT[i], i === wlist.length - 1 ? 'hit' : 'hit_soft', i === wlist.length - 1 ? 1 : .6); shakeAt(wT[i], 14); });
+  $('pi').src = ad.imgs[0]; img2 = ad.imgs[1] || ad.imgs[0];
+  [[100, 480, 'top', 'right'], [880, 480, 'top', 'left'], [100, 1300, 'bottom', 'right'], [880, 1300, 'bottom', 'left']].forEach(([x, y, v, h]) => {
+    const b = el('div', 'a br', ''); b.style.left = x + 'px'; b.style.top = y + 'px'; b.style['border-' + (v === 'top' ? 'bottom' : 'top')] = 'none'; b.style['border-' + (h === 'right' ? 'left' : 'right')] = 'none'; brs.push(b); });
+  $('name').textContent = ad.title; $('name').style.fontSize = (ad.title.length > 16 ? 66 : 88) + 'px'; $('sub').textContent = ad.subtitle;
+  const sp = ad.specs.slice(0, 4), spots = [[60, 470], [600, 640], [60, 1080], [600, 1250]];
+  sp.forEach((s, i) => { const d = el('div', 'a tag', `<b>${esc(s.value)}</b><small>${esc(s.label)}</small>`, $('tags')); d.style.left = spots[i][0] + 'px'; d.style.top = spots[i][1] + 'px';
+    const w = el('div', 'a wire', '', $('tags')); w.style.left = (i % 2 ? 420 : 470) + 'px'; w.style.top = (spots[i][1] + 70) + 'px'; w.style.width = '160px'; if (i % 2) { w.style.transformOrigin = 'right'; }
+    tags.push([d, w]); tagT.push(Sp.s + .4 + i * Math.min(.45, (Sp.d - 1.1) / sp.length)); sfx(tagT[i], 'pop', .8); for (let k = 0; k < 4; k++) sfx(tagT[i] + .05 + k * .05, 'tick', .4); });
+  setText('pq', lab('price_title', 'السعر؟')); setText('tam', lab('installment', '')); $('lim').textContent = '⚡ ' + (lab('limited', '') || 'الكمية محدودة') + ' ⚡';
+  $('old').textContent = ad.old_price ? ad.old_price + ' SAR' : '';  if (!ad.old_price) $('tam').style.top = '1000px';
+  $('endT').innerHTML = ad.end.map(hl).join('<br>'); $('lim').style.display = ad.limited && lab('limited', '') !== '' ? '' : 'none';
+  $('cta').textContent = ad.cta; $('store').innerHTML = esc(ad.brand) + `<small>${esc(ad.url)}</small>`;
+  [E.s, Sp.s, Q.s, Cc.s].forEach(t => { flashAt(t, .1); sfx(t - .25, 'whoosh', .9); });
+  sfx(E.s + .05, 'hit', .9); shakeAt(E.s + .05, 30); sfx(E.s + .9, 'shimmer', .7);
+  sfx(Q.s + .2, 'riser', .9); for (let t = Q.s + .5; t < Q.s + 1.3; t += .06) sfx(t, 'tick', .5); sfx(Q.s + 1.3, 'hit', 1); shakeAt(Q.s + 1.3, 40); sfx(Q.s + 1.4, 'ding', .8);
+  impact(Q.s + 1.3, 540, 790, 20); sfx(Cc.s + .7, 'hit', .9); impact(Cc.s + .7, 540, 1535, 12); shakeAt(Cc.s + .7, 20);
+ },
+ render(t) {
+  const H = sc('hook'), E = sc('hero'), Sp = sc('specs'), Q = sc('price'), Cc = sc('cta');
+  beats.forEach(([b, sp, ph], i) => { const x = ((t * sp * 600 + ph * 1600) % 2400) - 1200; b.style.transform = `translateX(${x * (i % 2 ? 1 : -1)}px) rotate(${tilt}deg)`; b.style.opacity = .35 + .35 * Math.sin(t * 3 + i); });
+  $('floor').style.backgroundPosition = `0 ${(t * 160) % 80}px`;
+  const g = (k) => `${(rnd(Math.floor(t * 30) + k) - .5) * 16}px`;   // glitch jitter
+  // hook words
+  const cur = wT.findIndex((x, i) => t >= x && (i === wT.length - 1 || t < wT[i + 1]));
+  if (t < E.s && cur >= 0) { const w = wlist[cur], c = /^\*|\*$/.test(w); $('word').innerHTML = `<span class="${c ? 'c' : ''}">${esc(w.replace(/\*/g, ''))}</span>`; const e = p(t, wT[cur], .12);
+    S($('word'), 1, `translate(${t - wT[cur] < .15 ? g(1) : 0},0) scale(${1.6 - .6 * eo(e)})`, (1 - e) * 10); } else S($('word'), 0, '');
+  // product
+  const swap = t >= Sp.s && t < Cc.s; const src = swap ? img2 : A.imgs[0]; if ($('pi').src !== src) $('pi').src = src;
+  const pin = eo(p(t, E.s, .25)), toLow = eio(p(t, Sp.s, .4)), price = eio(p(t, Q.s, .35)), end = eio(p(t, Cc.s, .5));
+  let o = t >= E.s ? 1 : 0; if (t >= Q.s && t < Cc.s) o = .18;
+  const jit = (t >= E.s && t < E.s + .25) || (t >= Sp.s && t < Sp.s + .2) ? g(2) : '0px';
+  const sCur = (1.25 - .25 * pin) * (1 - .25 * toLow * (1 - end)) * (1 + .2 * price * (1 - end)) * (1 - .15 * end);
+  S($('prodbox'), o, `translate(${jit},${(1 - pin) * 0 + 120 * toLow * (1 - end) - 60 * end}px) scale(${sCur + .015 * Math.sin(t * 4)})`, t >= Q.s && t < Cc.s ? 6 : 0);
+  brs.forEach((b, i) => { const e = back(p(t, E.s + .1 + i * .05, .3)); const show = t >= E.s && t < Sp.s; S(b, show ? cl(p(t, E.s + .1 + i * .05, .1)) : 0, `scale(${.4 + .6 * e})`); });
+  const nOn = t >= E.s && t < Sp.s, ne = p(t, E.s + .5, .4); S($('name'), nOn ? cl(ne * 3) : 0, `translateX(${ne < 1 ? g(3) : '0px'})`);
+  S($('sub'), nOn ? eo(p(t, E.s + .9, .4)) : 0, '');
+  // spec tags typed in with a wire to the product
+  const sOn = t >= Sp.s && t < Q.s;
+  tags.forEach(([d, w], i) => { const e = p(t, tagT[i], .3); S(d, sOn ? cl(e * 3) : 0, `translateX(${e < 1 ? g(4 + i) : '0px'})`); S(w, sOn ? 1 : 0, `scaleX(${eio(p(t, tagT[i] + .1, .3))})`);
+    const b = d.querySelector('b'), full = b.dataset.f || (b.dataset.f = b.textContent); b.textContent = full.slice(0, Math.ceil(full.length * cl(p(t, tagT[i], .35)))); });
+  // price: digits scramble then lock
+  const qOn = t >= Q.s && t < Cc.s; S($('pq'), qOn ? cl(p(t, Q.s + .1, .1)) * (1 - p(t, Q.s + 1.2, .15)) : 0, `scale(${1 + .3 * (1 - eo(p(t, Q.s + .1, .3)))})`);
+  const lock = t >= Q.s + 1.3; const v = String(A.price_text || '');
+  $('num').textContent = lock ? v : v.replace(/\d/g, () => Math.floor(rnd(Math.floor(t * 40) * 3.7) * 10));
+  S($('pv'), qOn && t >= Q.s + .45 ? 1 : 0, `scale(${lock ? 1 + .25 * (1 - eo(p(t, Q.s + 1.3, .3))) : .92}) translateX(${lock ? '0px' : g(5)})`);
+  S($('old'), qOn ? eo(p(t, Q.s + 1.55, .3)) : 0, ''); S($('tam'), qOn ? eo(p(t, Q.s + 1.8, .3)) : 0, '');
+  const cOn = t >= Cc.s; const ce = p(t, Cc.s + .05, .35); S($('endT'), cOn ? cl(ce * 3) : 0, `translateX(${ce < 1 ? g(6) : '0px'})`);
+  const be = p(t, Cc.s + .7, .2), pulse = 1 + .04 * Math.sin((t - Cc.s) * 8);
+  S($('cta'), cOn ? cl(be * 4) : 0, `scale(${(be < 1 ? 1.8 - .8 * ei(be) : 1) * pulse})`); $('cta').style.boxShadow = `0 0 ${40 + 30 * Math.sin(t * 8)}px var(--neon),inset 0 0 40px color-mix(in srgb,var(--neon) 40%,transparent)`;
+  S($('lim'), cOn ? cl(p(t, Cc.s + 1.2, .1)) * (.7 + .3 * Math.sin(t * 10)) : 0, ''); S($('store'), cOn ? eo(p(t, Cc.s + 1.5, .4)) : 0, '');
+ }
+};
+</script></body></html>
