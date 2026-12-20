@@ -1,0 +1,263 @@
+{
+ "format": "misbah-pack",
+ "version": 1,
+ "name": "حركات المنتجات",
+ "items": [
+  {
+   "id": "pr-float",
+   "type": "product_fx",
+   "name": "طفو هادئ",
+   "tags": [
+    "عام",
+    "ناعم"
+   ],
+   "code": "const e=back(q); S(n,cl(q*3)*(1-x),`translateY(${(1-e)*400+Math.sin(lt*1.6+i)*16-x*80}px) scale(${.6+.4*e})`);",
+   "author": "المصباح",
+   "name_en": "Float"
+  },
+  {
+   "id": "pr-spin3d",
+   "type": "product_fx",
+   "name": "دوران ثلاثي",
+   "tags": [
+    "إلكترونيات",
+    "تقني",
+    "حماسي"
+   ],
+   "code": "const e=eo(q); n.style.opacity=cl(q*3)*(1-x); n.style.transform=`perspective(1600px) rotateY(${(1-e)*110+Math.sin(lt*1.2)*14}deg) scale(${.7+.3*e+lt*.012})`;",
+   "author": "المصباح",
+   "name_en": "3D Spin"
+  },
+  {
+   "id": "pr-push",
+   "type": "product_fx",
+   "name": "زوم بطيء",
+   "tags": [
+    "سينمائي",
+    "فخم",
+    "عقارات"
+   ],
+   "code": "const e=eio(q); S(n,e*(1-x),`scale(${.94+lt*.022})`);",
+   "author": "المصباح",
+   "name_en": "Push"
+  },
+  {
+   "id": "pr-slide",
+   "type": "product_fx",
+   "name": "دخول جانبي",
+   "tags": [
+    "حماسي",
+    "عصري"
+   ],
+   "code": "const e=back(q),s=(P.side||1); S(n,cl(q*3)*(1-x),`translateX(${(1-e)*900*s-x*900*s}px) rotate(${(1-e)*14*s}deg)`);",
+   "params": {
+    "side": 1,
+    "sound": "whoosh",
+    "gain": 0.6
+   },
+   "author": "المصباح",
+   "name_en": "Slide"
+  },
+  {
+   "id": "pr-drop",
+   "type": "product_fx",
+   "name": "سقوط وارتداد",
+   "tags": [
+    "مرح",
+    "تخفيضات",
+    "أغذية"
+   ],
+   "code": "const b=q<1?Math.abs(Math.cos(q*Math.PI*2.2))*(1-q)**1.6:0; S(n,cl(q*6)*(1-x),`translateY(${-b*700}px) scale(${1+(q>.25&&q<.4?-.05:0)},${1-(q>.25&&q<.4?.07:0)})`);",
+   "params": {
+    "dur": 1.0,
+    "sound": "hit",
+    "sound_at": 0.3
+   },
+   "author": "المصباح",
+   "name_en": "Drop"
+  },
+  {
+   "id": "pr-tilt",
+   "type": "product_fx",
+   "name": "ميلان ثلاثي",
+   "tags": [
+    "إلكترونيات",
+    "فخم"
+   ],
+   "code": "const e=eo(q); n.style.opacity=e*(1-x); n.style.transform=`perspective(1400px) rotateX(${Math.sin(lt*1.1)*8}deg) rotateY(${Math.cos(lt*.9)*12}deg) scale(${.85+.15*e})`;",
+   "author": "المصباح",
+   "name_en": "Tilt"
+  },
+  {
+   "id": "pr-orbit",
+   "type": "product_fx",
+   "name": "مدار صغير",
+   "tags": [
+    "مرح",
+    "عام"
+   ],
+   "code": "const e=eo(q); S(n,e*(1-x),`translate(${Math.cos(lt*1.4)*30}px,${Math.sin(lt*1.4)*22}px) scale(${.8+.2*e})`);",
+   "author": "المصباح",
+   "name_en": "Orbit"
+  },
+  {
+   "id": "pr-wipe",
+   "type": "product_fx",
+   "name": "كشف دائري",
+   "tags": [
+    "عصري",
+    "سينمائي"
+   ],
+   "code": "const e=eio(q); n.style.opacity=1-x; n.style.clipPath=`circle(${e*80}% at 50% 50%)`; n.style.transform=`scale(${1.1-.1*e+lt*.01})`;",
+   "params": {
+    "sound": "shimmer",
+    "gain": 0.5
+   },
+   "author": "المصباح",
+   "name_en": "Wipe"
+  },
+  {
+   "id": "pr-pulse",
+   "type": "product_fx",
+   "name": "نبض",
+   "tags": [
+    "تخفيضات",
+    "حماسي"
+   ],
+   "code": "const e=back(q),b=1+Math.max(0,Math.sin(lt*5.5))**8*.06; S(n,cl(q*3)*(1-x),`scale(${(.5+.5*e)*b})`);",
+   "author": "المصباح",
+   "name_en": "Pulse"
+  },
+  {
+   "id": "pr-popspin",
+   "type": "product_fx",
+   "name": "لفّة مع قفزة",
+   "tags": [
+    "مرح",
+    "حماسي"
+   ],
+   "code": "const e=back(q); S(n,cl(q*3)*(1-x),`rotate(${(1-e)*-30}deg) scale(${.3+.7*e})`);",
+   "params": {
+    "sound": "pop"
+   },
+   "author": "المصباح",
+   "name_en": "Pop Spin"
+  },
+  {
+   "id": "pr-rise",
+   "type": "product_fx",
+   "name": "صعود مضيء",
+   "tags": [
+    "فخم",
+    "سينمائي",
+    "إلكترونيات"
+   ],
+   "code": "const e=eo(q); n.style.opacity=e*(1-x); n.style.transform=`translateY(${(1-e)*500}px)`; n.style.filter=`brightness(${.3+.7*e+Math.max(0,1-Math.abs(q-.8)*5)*.4})`;",
+   "params": {
+    "dur": 1.1
+   },
+   "author": "المصباح",
+   "name_en": "Rise"
+  },
+  {
+   "id": "pr-zoomblur",
+   "type": "product_fx",
+   "name": "زوم ضبابي",
+   "tags": [
+    "جريء",
+    "سينمائي"
+   ],
+   "code": "const e=eo(q); S(n,cl(q*2)*(1-x),`scale(${1.9-.9*e+lt*.01})`,(1-e)*30);",
+   "params": {
+    "dur": 0.6,
+    "sound": "whoosh"
+   },
+   "author": "المصباح",
+   "name_en": "Zoom Blur"
+  },
+  {
+   "id": "pr-swing",
+   "type": "product_fx",
+   "name": "تأرجح معلّق",
+   "tags": [
+    "مرح",
+    "أزياء"
+   ],
+   "code": "const e=eo(q),a=Math.sin(lt*2.4)*Math.exp(-lt*.6)*14; n.style.opacity=e*(1-x); n.style.transformOrigin='50% -20%'; n.style.transform=`translateY(${(1-e)*-600}px) rotate(${a}deg)`;",
+   "author": "المصباح",
+   "name_en": "Swing"
+  },
+  {
+   "id": "pr-flip",
+   "type": "product_fx",
+   "name": "قلبة كاملة",
+   "tags": [
+    "حماسي",
+    "إلكترونيات"
+   ],
+   "code": "const e=eo(q); n.style.opacity=cl(q*4)*(1-x); n.style.transform=`perspective(1600px) rotateY(${(1-e)*180}deg) scale(${.8+.2*e})`;",
+   "params": {
+    "sound": "whoosh"
+   },
+   "author": "المصباح",
+   "name_en": "Flip"
+  },
+  {
+   "id": "pr-lift",
+   "type": "product_fx",
+   "name": "ارتفاع مع ظل",
+   "tags": [
+    "فخم",
+    "عام"
+   ],
+   "code": "const e=eo(q),h=Math.sin(lt*1.8)*.5+.5; S(n,e*(1-x),`translateY(${(1-e)*120-h*24}px) scale(${.9+.1*e+h*.02})`);",
+   "author": "المصباح",
+   "name_en": "Lift"
+  },
+  {
+   "id": "pr-dolly",
+   "type": "product_fx",
+   "name": "دولي سينمائي",
+   "tags": [
+    "سينمائي",
+    "عقارات",
+    "فخم"
+   ],
+   "code": "const e=eio(q); S(n,e*(1-x),`scale(${1.12-.12*e+lt*.018}) rotate(${(1-e)*-4+lt*.4}deg) translateX(${lt*-6}px)`);",
+   "params": {
+    "dur": 1.2
+   },
+   "author": "المصباح",
+   "name_en": "Dolly"
+  },
+  {
+   "id": "pr-jelly",
+   "type": "product_fx",
+   "name": "جيلي",
+   "tags": [
+    "مرح",
+    "أغذية",
+    "أطفال"
+   ],
+   "code": "const w=q<1?Math.sin(q*Math.PI*4)*(1-q)*.25:0; n.style.opacity=cl(q*4)*(1-x); n.style.transform=`scale(${1+w},${1-w})`;",
+   "params": {
+    "sound": "pop"
+   },
+   "author": "المصباح",
+   "name_en": "Jelly"
+  },
+  {
+   "id": "pr-steam",
+   "type": "product_fx",
+   "name": "ظهور دافئ",
+   "tags": [
+    "أغذية",
+    "مطاعم",
+    "ناعم"
+   ],
+   "code": "const e=eo(q); S(n,e*(1-x),`translateY(${(1-e)*60}px) scale(${.92+.08*e+Math.sin(lt*1.3)*.008})`,(1-e)*10);",
+   "author": "المصباح",
+   "name_en": "Steam"
+  }
+ ]
+}

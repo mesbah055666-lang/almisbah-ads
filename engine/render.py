@@ -114,7 +114,7 @@ def final_mix(vo, fx, music, total, out, music_volume=0.22):
     return out
 
 
-def make_music(choice, scenes, total, work, s, prompt='', seed=1):
+def make_music(choice, scenes, total, work, s, prompt='', seed=1, style=None):
     """choice: a file path, 'ai', 'beat' or None -> path of a music file (or None)."""
     if choice in (None, '', 'none'): return None, None
     if choice == 'ai':
@@ -134,7 +134,7 @@ def make_music(choice, scenes, total, work, s, prompt='', seed=1):
             print('AI music failed, using the free beat:', e)
         choice = 'beat'
     if choice == 'beat':
-        path, desc = sfx.beat(scenes, total, os.path.join(work, 'music_beat.wav'), seed=seed)
+        path, desc = sfx.beat(scenes, total, os.path.join(work, 'music_beat.wav'), seed=seed, style=style if (style and __import__('random').random() < .7) else None)
         return path, 'beat: ' + desc
     return (choice, os.path.basename(choice)) if os.path.exists(choice) else (None, None)
 
@@ -153,10 +153,17 @@ async def _film(ad, total, out_video, stills=None, template='impact'):
     async with async_playwright() as pw:
         b = await pw.chromium.launch(args=['--disable-gpu'])
         pg = await b.new_page(viewport={'width': 1080, 'height': 1920})
+        _film.errors = []
+        pg.on('console', lambda m: _film.errors.append(m.text) if m.type == 'error' else None)
+        pg.on('pageerror', lambda e: _film.errors.append(str(e)))
         await pg.goto('file://' + os.path.join(TDIR, template + '.html'))
         await pg.evaluate('ad => setup(ad)', ad)
         await pg.wait_for_timeout(300)
         events = await pg.evaluate('window.SFX || []')
+        try: _film.fx = await pg.evaluate('window.fxInfo ? fxInfo() : {}')
+        except Exception: _film.fx = {}
+        errs = [m for m in getattr(_film, 'errors', [])]
+        if errs: print('page messages:', errs[:5])
         if stills:                                     # a few frames to look at (tests, previews)
             for i, t in enumerate(stills):
                 await pg.evaluate(f'new Promise(r=>{{render({t});requestAnimationFrame(()=>requestAnimationFrame(r))}})')
@@ -173,7 +180,8 @@ async def _film(ad, total, out_video, stills=None, template='impact'):
         return events
 
 
-def build(product, script, s, out_mp4, stills=None, work=None, music=None, template='impact', seed=1):
+def build(product, script, s, out_mp4, stills=None, work=None, music=None, template='impact', seed=1, plan=None):
+    """template: one of the six originals, or 'compose' with a plan from compose.py (parts taken from the library)."""
     work = work or tempfile.mkdtemp(); os.makedirs(work, exist_ok=True)
     imgs = []
     for i, url in enumerate(product.get('images') or []):
@@ -195,19 +203,30 @@ def build(product, script, s, out_mp4, stills=None, work=None, music=None, templ
         'labels': script.get('labels') or {}, 'cta': (script.get('labels') or {}).get('cta') or s.get('cta') or 'اطلبه الآن', 'brand': s.get('brand', ''), 'url': s.get('store_url', ''),
         'logo': s.get('show_logo', True), 'transitions': s.get('transitions', True), 'accent': s.get('accent') or '#3120ff', 'accent2': s.get('accent2') or '#4fe3ff',
     }
+    snd = {}
+    if plan:
+        template = 'compose'
+        if s.get('transitions', True) is False: plan['transitions'] = []
+        ad.update(plan=plan, transitions=False, total=total)
+        if (plan.get('palette') or {}).get('acc'): ad['accent'] = plan['palette']['acc']
+        if (plan.get('palette') or {}).get('acc2'): ad['accent2'] = plan['palette']['acc2']
+        snd = plan.get('sound') or {}
     if stills:
         asyncio.run(_film(ad, total, out_mp4, stills=[min(total - 0.05, x) for x in stills], template=template)); return {'scenes': scenes, 'total': total}
     silent = os.path.join(work, 'silent.mp4'); audio = os.path.join(work, 'audio.m4a')
     events = asyncio.run(_film(ad, total, silent, template=template))
     stems = os.path.dirname(out_mp4)
     vo = voice_track(scenes, clips, total, os.path.join(stems, 'vo.wav'))
-    fx, sfx_pack = sfx.track(events if s.get('sfx', True) else [], total, os.path.join(stems, 'fx.wav'), s.get('sfx_level', 'normal'), seed=seed, pack=s.get('sfx_pack'))
-    music_file, music_used = make_music(music, scenes, total, work, s, script.get('music', ''), seed=seed)
+    pack = s.get('sfx_pack') if s.get('sfx_pack') not in (None, '', 'random') else snd.get('pack')
+    fx, sfx_pack = sfx.track(events if s.get('sfx', True) else [], total, os.path.join(stems, 'fx.wav'), s.get('sfx_level', 'normal'), seed=seed, pack=pack,
+                             custom=snd.get('custom'), remap=snd.get('remap'))
+    music_file, music_used = make_music(music, scenes, total, work, s, script.get('music', ''), seed=seed, style=(plan or {}).get('music'))
     final_mix(vo, fx, music_file, total, audio, float(s.get('music_volume', 0.22)))
     remux(silent, audio, out_mp4)
+    fxinfo = getattr(_film, 'fx', {})
     for w in (vo, fx):                                   # keep small copies so the music can be changed later without redrawing
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', w, '-c:a', 'aac', '-b:a', '192k', w[:-4] + '.m4a'], check=True)
         os.remove(w)
     thumb = out_mp4.replace('.mp4', '.jpg')
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', f"{scenes['price'][0] + 1.6:.2f}", '-i', out_mp4, '-frames:v', '1', '-vf', 'scale=540:-1', thumb], check=False)
-    return {'scenes': scenes, 'total': round(total, 2), 'voice': used, 'sfx': len(events), 'sfx_pack': sfx_pack, 'music': music_used, 'template': template}
+    return {'scenes': scenes, 'total': round(total, 2), 'voice': used, 'sfx': len(events), 'sfx_pack': sfx_pack, 'music': music_used, 'template': template, 'fx': fxinfo}

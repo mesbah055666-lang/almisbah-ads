@@ -1,0 +1,360 @@
+{
+ "format": "misbah-pack",
+ "version": 1,
+ "name": "حركات النصوص",
+ "items": [
+  {
+   "id": "tx-rise",
+   "type": "text_fx",
+   "name": "صعود ناعم",
+   "tags": [
+    "ناعم",
+    "عام"
+   ],
+   "code": "const e=eo(q); S(n,e*(1-x),`translateY(${(1-e)*90-x*50}px)`);",
+   "author": "المصباح",
+   "name_en": "Rise"
+  },
+  {
+   "id": "tx-pop",
+   "type": "text_fx",
+   "name": "قفزة مرحة",
+   "tags": [
+    "حماسي",
+    "مرح",
+    "تخفيضات"
+   ],
+   "code": "const e=back(q); S(n,cl(q*3)*(1-x),`scale(${.2+.8*e-x*.3})`);",
+   "params": {
+    "sound": "pop",
+    "sound_each": true,
+    "gain": 0.5
+   },
+   "author": "المصباح",
+   "name_en": "Pop"
+  },
+  {
+   "id": "tx-blur",
+   "type": "text_fx",
+   "name": "وضوح تدريجي",
+   "tags": [
+    "فخم",
+    "سينمائي",
+    "ناعم"
+   ],
+   "code": "const e=eo(q); S(n,e*(1-x),`scale(${1.15-.15*e})`,(1-e)*24+x*16);",
+   "author": "المصباح",
+   "name_en": "Blur"
+  },
+  {
+   "id": "tx-drop",
+   "type": "text_fx",
+   "name": "سقوط مع ارتداد",
+   "tags": [
+    "حماسي",
+    "مرح"
+   ],
+   "code": "const e=back(q); S(n,cl(q*4)*(1-x),`translateY(${(1-e)*-260+x*120}px)`);",
+   "params": {
+    "sound": "hit_soft",
+    "gain": 0.5
+   },
+   "author": "المصباح",
+   "name_en": "Drop"
+  },
+  {
+   "id": "tx-slide-r",
+   "type": "text_fx",
+   "name": "دخول من اليمين",
+   "tags": [
+    "عام",
+    "عصري"
+   ],
+   "code": "const e=eo(q); S(n,e*(1-x),`translateX(${(1-e)*220-x*220}px)`);",
+   "author": "المصباح",
+   "name_en": "Slide In Right"
+  },
+  {
+   "id": "tx-slide-l",
+   "type": "text_fx",
+   "name": "دخول من اليسار",
+   "tags": [
+    "عام",
+    "عصري"
+   ],
+   "code": "const e=eo(q); S(n,e*(1-x),`translateX(${-(1-e)*220+x*220}px)`);",
+   "author": "المصباح",
+   "name_en": "Slide In Left"
+  },
+  {
+   "id": "tx-mask-up",
+   "type": "text_fx",
+   "name": "كشف من تحت",
+   "tags": [
+    "عصري",
+    "تحريري",
+    "فخم"
+   ],
+   "code": "const e=eio(q); n.style.opacity=1-x; n.style.clipPath=`inset(${(1-e)*100}% 0 0 0)`; n.style.transform=`translateY(${(1-e)*60}px)`;",
+   "author": "المصباح",
+   "name_en": "Mask Reveal Up"
+  },
+  {
+   "id": "tx-type",
+   "type": "text_fx",
+   "name": "كتابة من اليمين",
+   "tags": [
+    "عصري",
+    "تقني"
+   ],
+   "code": "const e=q<1?Math.floor(q*14)/14:1; n.style.opacity=(q>0?1:0)*(1-x); n.style.clipPath=`inset(-20% 0 -20% ${(1-e)*100}%)`;",
+   "params": {
+    "stagger": 0.25,
+    "dur": 0.7,
+    "sound": "tick",
+    "sound_each": true,
+    "gain": 0.5
+   },
+   "author": "المصباح",
+   "name_en": "Typewriter"
+  },
+  {
+   "id": "tx-stamp",
+   "type": "text_fx",
+   "name": "ختم قوي",
+   "tags": [
+    "حماسي",
+    "تخفيضات",
+    "جريء"
+   ],
+   "code": "const e=eo(q); S(n,cl(q*5)*(1-x),`scale(${2.6-1.6*e}) rotate(${-8*(1-e)}deg)`);",
+   "params": {
+    "dur": 0.28,
+    "sound": "hit",
+    "gain": 0.7
+   },
+   "author": "المصباح",
+   "name_en": "Stamp"
+  },
+  {
+   "id": "tx-flip",
+   "type": "text_fx",
+   "name": "قلب ثلاثي",
+   "tags": [
+    "عصري",
+    "مرح"
+   ],
+   "code": "const e=back(q); n.style.opacity=cl(q*3)*(1-x); n.style.transform=`perspective(900px) rotateX(${(1-e)*-95}deg)`;",
+   "author": "المصباح",
+   "name_en": "Flip"
+  },
+  {
+   "id": "tx-wave",
+   "type": "text_fx",
+   "name": "موجة مستمرة",
+   "tags": [
+    "مرح",
+    "أطفال",
+    "أغذية"
+   ],
+   "code": "const e=eo(q); S(n,e*(1-x),`translateY(${(1-e)*80+Math.sin(t*4+i*.9)*10}px)`);",
+   "author": "المصباح",
+   "name_en": "Wave"
+  },
+  {
+   "id": "tx-glitch",
+   "type": "text_fx",
+   "name": "تشويش رقمي",
+   "tags": [
+    "تقني",
+    "ألعاب",
+    "نيون"
+   ],
+   "code": "const on=q>0&&q<1,f=Math.floor(t*30); S(n,(q>0?1:0)*(1-x),on?`translate(${(rnd(f+i)-.5)*40}px,${(rnd(f*2+i)-.5)*14}px)`:''); n.style.textShadow=on?`${(rnd(f)-.5)*20}px 0 #ff2bd6,${(rnd(f+5)-.5)*20}px 0 #22f0ff`:'';",
+   "params": {
+    "dur": 0.45,
+    "sound": "tick",
+    "gain": 0.6
+   },
+   "author": "المصباح",
+   "name_en": "Glitch"
+  },
+  {
+   "id": "tx-neon",
+   "type": "text_fx",
+   "name": "نيون يومض",
+   "tags": [
+    "نيون",
+    "ليلي",
+    "ألعاب"
+   ],
+   "code": "const fl=q<1?(rnd(Math.floor(t*24)+i)>.45?1:.15):1; n.style.opacity=(q>0?fl:0)*(1-x); n.style.textShadow=`0 0 18px var(--acc2),0 0 40px var(--acc2)`;",
+   "dark_only": true,
+   "author": "المصباح",
+   "name_en": "Neon"
+  },
+  {
+   "id": "tx-zoom-out",
+   "type": "text_fx",
+   "name": "زوم من قريب",
+   "tags": [
+    "سينمائي",
+    "جريء"
+   ],
+   "code": "const e=eo(q); S(n,cl(q*2)*(1-x),`scale(${3-2*e})`,(1-e)*14);",
+   "author": "المصباح",
+   "name_en": "Zoom Out"
+  },
+  {
+   "id": "tx-highlight",
+   "type": "text_fx",
+   "name": "قلم تحديد",
+   "tags": [
+    "تحريري",
+    "عصري",
+    "ناعم"
+   ],
+   "code": "const e=eo(q),h=eio(p(q,.35,.65)); S(n,e*(1-x),`translateY(${(1-e)*40}px)`); n.style.backgroundImage='linear-gradient(transparent 74%,color-mix(in srgb,var(--acc2) 55%,transparent) 74%)'; n.style.backgroundRepeat='no-repeat'; n.style.backgroundPosition='right'; n.style.backgroundSize=`${h*100}% 100%`;",
+   "params": {
+    "stagger": 0.12
+   },
+   "author": "المصباح",
+   "name_en": "Highlight"
+  },
+  {
+   "id": "tx-spin",
+   "type": "text_fx",
+   "name": "دوران ودخول",
+   "tags": [
+    "مرح",
+    "حماسي"
+   ],
+   "code": "const e=back(q); S(n,cl(q*3)*(1-x),`rotate(${(1-e)*-160}deg) scale(${.3+.7*e})`);",
+   "author": "المصباح",
+   "name_en": "Spin"
+  },
+  {
+   "id": "tx-elastic",
+   "type": "text_fx",
+   "name": "مطاطي",
+   "tags": [
+    "مرح",
+    "أطفال",
+    "أغذية"
+   ],
+   "code": "const e=q<1?1-Math.cos(q*Math.PI*3.5)*Math.exp(-q*5):1; n.style.opacity=cl(q*4)*(1-x); n.style.transform=`scale(${1+.0*e},${e})`; n.style.transformOrigin='bottom';",
+   "params": {
+    "dur": 0.7
+   },
+   "author": "المصباح",
+   "name_en": "Elastic"
+  },
+  {
+   "id": "tx-fade",
+   "type": "text_fx",
+   "name": "ظهور هادئ",
+   "tags": [
+    "فخم",
+    "ناعم",
+    "عقارات"
+   ],
+   "code": "const e=eio(q); S(n,e*(1-x),`scale(${.96+.04*e})`);",
+   "params": {
+    "stagger": 0.1,
+    "dur": 0.7
+   },
+   "author": "المصباح",
+   "name_en": "Fade"
+  },
+  {
+   "id": "tx-kinetic",
+   "type": "text_fx",
+   "name": "حركي عريض",
+   "tags": [
+    "جريء",
+    "رياضي",
+    "عصري"
+   ],
+   "code": "const e=eo(q); n.style.opacity=cl(q*2)*(1-x); n.style.transform=`scale(${1.7-.7*e})`; n.style.letterSpacing=`${(1-e)*20}px`;",
+   "params": {
+    "dur": 0.45
+   },
+   "author": "المصباح",
+   "name_en": "Kinetic"
+  },
+  {
+   "id": "tx-skew",
+   "type": "text_fx",
+   "name": "انزلاق مائل",
+   "tags": [
+    "سرعة",
+    "رياضي",
+    "عصري"
+   ],
+   "code": "const e=eo(q); S(n,e*(1-x),`translateX(${(1-e)*160}px) skewX(${(1-e)*-25}deg)`);",
+   "author": "المصباح",
+   "name_en": "Skew"
+  },
+  {
+   "id": "tx-underline",
+   "type": "text_fx",
+   "name": "خط تحت يكبر",
+   "tags": [
+    "تحريري",
+    "عام"
+   ],
+   "code": "const e=eo(q),u=eo(p(q,.4,.6)); S(n,e*(1-x),`translateY(${(1-e)*50}px)`); n.style.boxShadow=`inset 0 -${8*u}px 0 var(--acc2)`;",
+   "author": "المصباح",
+   "name_en": "Underline"
+  },
+  {
+   "id": "tx-cinema",
+   "type": "text_fx",
+   "name": "تباعد سينمائي",
+   "tags": [
+    "سينمائي",
+    "فخم"
+   ],
+   "code": "const e=eio(q); n.style.opacity=e*(1-x); n.style.letterSpacing=`${(1-e)*26+2}px`; n.style.filter=e<1?`blur(${(1-e)*8}px)`:'';",
+   "params": {
+    "split": "lines",
+    "stagger": 0.35,
+    "dur": 1.1
+   },
+   "author": "المصباح",
+   "name_en": "Cinema"
+  },
+  {
+   "id": "tx-bounce-in",
+   "type": "text_fx",
+   "name": "نطّة",
+   "tags": [
+    "مرح",
+    "أطفال",
+    "أغذية"
+   ],
+   "code": "const b=q<1?Math.abs(Math.sin(q*Math.PI*2.5))*(1-q):0; S(n,cl(q*4)*(1-x),`translateY(${-b*120}px)`);",
+   "params": {
+    "dur": 0.8,
+    "stagger": 0.09
+   },
+   "author": "المصباح",
+   "name_en": "Bounce In"
+  },
+  {
+   "id": "tx-swing",
+   "type": "text_fx",
+   "name": "تأرجح",
+   "tags": [
+    "مرح",
+    "مطاعم"
+   ],
+   "code": "const e=q<1?Math.sin(q*Math.PI*3)*(1-q):0; n.style.opacity=cl(q*4)*(1-x); n.style.transformOrigin='top center'; n.style.transform=`rotate(${e*24}deg)`;",
+   "params": {
+    "dur": 0.9
+   },
+   "author": "المصباح",
+   "name_en": "Swing"
+  }
+ ]
+}

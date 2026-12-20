@@ -1,0 +1,487 @@
+{
+ "format": "misbah-pack",
+ "version": 1,
+ "name": "الإطارات والخلفيات",
+ "items": [
+  {
+   "id": "bg-aurora",
+   "type": "background",
+   "name": "شفق متحرك",
+   "tags": [
+    "إلكترونيات",
+    "تقني",
+    "عام",
+    "داكن"
+   ],
+   "code": "const {el,root}=api; root.style.background='radial-gradient(90% 60% at 50% 45%,color-mix(in srgb,var(--acc) 75%,#fff 8%),color-mix(in srgb,var(--acc) 70%,#000) 45%,#03021a)';\nconst b=[0,1,2].map(i=>{const d=el('div','a');Object.assign(d.style,{width:'1400px',height:'1400px',borderRadius:'50%',background:`radial-gradient(circle,${['color-mix(in srgb,var(--acc2) 40%,transparent)','rgba(140,90,255,.35)','rgba(255,90,200,.18)'][i]},transparent 62%)`});return d;});\nreturn t=>b.forEach((d,i)=>d.style.transform=`translate(${-400+500*Math.sin(t*.3+i*2)}px,${-200+900*(.5+.5*Math.cos(t*.25+i))}px)`);",
+   "css": "",
+   "author": "المصباح",
+   "name_en": "Aurora"
+  },
+  {
+   "id": "bg-grid",
+   "type": "background",
+   "name": "شبكة منسابة",
+   "tags": [
+    "تقني",
+    "عصري",
+    "داكن"
+   ],
+   "code": "const {el,root}=api; root.style.background='linear-gradient(180deg,var(--bg),color-mix(in srgb,var(--bg2) 55%,#000))';\nconst g=el('div','a');Object.assign(g.style,{inset:'-240px',opacity:.55,backgroundImage:'linear-gradient(rgba(255,255,255,.07) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.07) 2px,transparent 2px)',backgroundSize:'120px 120px'});\nreturn t=>g.style.transform=`translate(${(t*30)%120}px,${(t*55)%120}px)`;",
+   "css": "",
+   "author": "المصباح",
+   "name_en": "Grid"
+  },
+  {
+   "id": "bg-rays",
+   "type": "background",
+   "name": "أشعة دوّارة",
+   "tags": [
+    "تخفيضات",
+    "حماسي",
+    "مرح",
+    "فاتح"
+   ],
+   "code": "const {el,root}=api; root.style.background='var(--acc)';\nconst r=el('div','a');Object.assign(r.style,{left:'-900px',top:'-500px',width:'2880px',height:'2880px',background:'repeating-conic-gradient(from 0deg,color-mix(in srgb,var(--acc) 70%,#fff) 0 8deg,var(--acc) 8deg 16deg)',borderRadius:'50%'});\nconst v=el('div','a');Object.assign(v.style,{inset:0,background:'radial-gradient(60% 45% at 50% 45%,transparent,rgba(0,0,0,.45))'});\nreturn t=>r.style.transform=`rotate(${t*8}deg)`;",
+   "css": "",
+   "author": "المصباح",
+   "name_en": "Rays"
+  },
+  {
+   "id": "bg-bokeh",
+   "type": "background",
+   "name": "إضاءات بوكيه",
+   "tags": [
+    "فخم",
+    "سينمائي",
+    "ليلي",
+    "داكن"
+   ],
+   "code": "const {el,root}=api; root.style.background='radial-gradient(100% 70% at 50% 40%,color-mix(in srgb,var(--bg2) 45%,#111),#050508)';\nconst b=[];for(let i=0;i<22;i++){const d=el('div','a'),s=80+rnd(i)*260;Object.assign(d.style,{width:s+'px',height:s+'px',borderRadius:'50%',left:rnd(i+3)*1080-s/2+'px',top:rnd(i+7)*1920-s/2+'px',background:i%3?'var(--acc2)':'#ffd58a',opacity:.12+rnd(i+1)*.2,filter:`blur(${4+rnd(i+2)*18}px)`});b.push([d,rnd(i+9)]);}\nreturn t=>b.forEach(([d,k],i)=>d.style.transform=`translate(${Math.sin(t*.4*k+i)*40}px,${-t*20*k}px)`);",
+   "css": "",
+   "author": "المصباح",
+   "name_en": "Bokeh"
+  },
+  {
+   "id": "bg-dots",
+   "type": "background",
+   "name": "نقاط هافتون",
+   "tags": [
+    "عصري",
+    "مرح",
+    "تخفيضات",
+    "فاتح"
+   ],
+   "code": "const {el,root}=api; root.style.background='var(--acc)';\nconst g=el('div','a');Object.assign(g.style,{inset:'-100px',backgroundImage:'radial-gradient(color-mix(in srgb,var(--acc2) 55%,transparent) 22%,transparent 24%)',backgroundSize:'64px 64px',maskImage:'linear-gradient(160deg,#000,transparent 70%)',webkitMaskImage:'linear-gradient(160deg,#000,transparent 70%)'});\nreturn t=>g.style.transform=`translate(${(t*16)%64}px,0)`;",
+   "css": "",
+   "author": "المصباح",
+   "name_en": "Dots"
+  },
+  {
+   "id": "bg-waves",
+   "type": "background",
+   "name": "أمواج",
+   "tags": [
+    "ناعم",
+    "عام",
+    "منعش"
+   ],
+   "code": "const {el,root}=api; root.style.background='linear-gradient(180deg,color-mix(in srgb,var(--acc) 60%,#000),var(--acc))';\nconst ws=[0,1,2].map(i=>{const d=el('div','a');d.innerHTML=`<svg width=\"2400\" height=\"500\" viewBox=\"0 0 2400 500\"><path d=\"M0 250 Q 300 ${120+i*30} 600 250 T 1200 250 T 1800 250 T 2400 250 V500 H0Z\" fill=\"rgba(255,255,255,${.06+i*.04})\"/></svg>`;Object.assign(d.style,{left:0,top:1150+i*170+'px'});return d;});\nreturn t=>ws.forEach((d,i)=>d.style.transform=`translateX(${-((t*(60+i*40))%1200)}px)`);",
+   "css": "",
+   "author": "المصباح",
+   "name_en": "Waves"
+  },
+  {
+   "id": "bg-paper",
+   "type": "background",
+   "name": "ورق دافئ",
+   "tags": [
+    "أغذية",
+    "مطاعم",
+    "تحريري",
+    "فاتح"
+   ],
+   "code": "const {el,root}=api; root.style.background='#f6efe3'; root.style.setProperty('--ink','#2b1d12');\nconst n=el('div','a');Object.assign(n.style,{inset:0,opacity:.5,backgroundImage:'radial-gradient(rgba(120,80,40,.08) 1px,transparent 1.5px)',backgroundSize:'7px 7px'});\nconst s=el('div','a');Object.assign(s.style,{width:'1500px',height:'1500px',left:'-200px',top:'200px',borderRadius:'50%',background:'radial-gradient(circle,color-mix(in srgb,var(--acc) 22%,transparent),transparent 65%)'});\nreturn t=>s.style.transform=`translate(${Math.sin(t*.3)*60}px,${Math.cos(t*.2)*80}px)`;",
+   "css": "",
+   "ink": "#2b1d12",
+   "author": "المصباح",
+   "name_en": "Paper"
+  },
+  {
+   "id": "bg-marble",
+   "type": "background",
+   "name": "رخامي فاخر",
+   "tags": [
+    "فخم",
+    "عقارات",
+    "علامة تجارية",
+    "داكن",
+    "عطور"
+   ],
+   "code": "const {el,root}=api; root.style.background='linear-gradient(160deg,#141414,#050505)';\nconst l=[];for(let i=0;i<7;i++){const d=el('div','a');Object.assign(d.style,{left:'-300px',top:200+i*260+'px',width:'1700px',height:'2px',background:'linear-gradient(90deg,transparent,#d9b46a,transparent)',opacity:.25+rnd(i)*.35,transform:`rotate(${-20+rnd(i+4)*12}deg)`});l.push(d);}\nconst g=el('div','a');Object.assign(g.style,{inset:0,background:'radial-gradient(70% 50% at 50% 45%,rgba(217,180,106,.18),transparent 70%)'});\nreturn t=>l.forEach((d,i)=>d.style.translate=`${Math.sin(t*.4+i)*50}px 0`);",
+   "css": "",
+   "author": "المصباح",
+   "name_en": "Marble"
+  },
+  {
+   "id": "bg-studio",
+   "type": "background",
+   "name": "استوديو فاتح",
+   "tags": [
+    "فخم",
+    "علامة تجارية",
+    "عصري",
+    "فاتح",
+    "إلكترونيات"
+   ],
+   "code": "const {el,root}=api; root.style.background='radial-gradient(80% 55% at 50% 42%,#ffffff,#e9edf5 55%,#c9d1e0)'; root.style.setProperty('--ink','#151a2c');\nconst f=el('div','a');Object.assign(f.style,{left:0,top:'1380px',width:'1080px',height:'540px',background:'linear-gradient(180deg,rgba(0,0,0,.06),transparent)'});\nconst s=el('div','a');Object.assign(s.style,{left:'140px',top:'1300px',width:'800px',height:'120px',borderRadius:'50%',background:'radial-gradient(closest-side,rgba(0,0,0,.18),transparent)'});\nreturn t=>{};",
+   "css": "",
+   "ink": "#151a2c",
+   "author": "المصباح",
+   "name_en": "Studio"
+  },
+  {
+   "id": "bg-neon-city",
+   "type": "background",
+   "name": "مدينة نيون",
+   "tags": [
+    "نيون",
+    "ليلي",
+    "ألعاب",
+    "داكن"
+   ],
+   "code": "const {el,root}=api; root.style.background='linear-gradient(180deg,#0a0220,#1a0533 60%,#2a0845)';\nconst ls=[];for(let i=0;i<14;i++){const d=el('div','a'),w=60+rnd(i)*120,h=300+rnd(i+2)*700;Object.assign(d.style,{left:i*80-20+'px',bottom:0,top:1920-h+'px',width:w+'px',height:h+'px',background:'linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.01))',borderTop:`4px solid ${i%2?'#ff2bd6':'#22f0ff'}`,boxShadow:`0 -10px 30px ${i%2?'#ff2bd655':'#22f0ff55'}`});ls.push(d);}\nconst sun=el('div','a');Object.assign(sun.style,{left:'240px',top:'560px',width:'600px',height:'600px',borderRadius:'50%',background:'linear-gradient(180deg,#ffb36b,#ff2bd6)',opacity:.35,filter:'blur(2px)'});\nreturn t=>ls.forEach((d,i)=>d.style.opacity=.6+.4*Math.sin(t*2+i));",
+   "css": "",
+   "author": "المصباح",
+   "name_en": "Neon City"
+  },
+  {
+   "id": "bg-sunburst",
+   "type": "background",
+   "name": "انفجار تخفيضات",
+   "tags": [
+    "تخفيضات",
+    "حماسي",
+    "فاتح"
+   ],
+   "code": "const {el,root}=api; root.style.background='#ffd21f'; root.style.setProperty('--ink','#1d0f00');\nconst r=el('div','a');Object.assign(r.style,{left:'-900px',top:'-460px',width:'2880px',height:'2880px',borderRadius:'50%',background:'repeating-conic-gradient(#ffd21f 0 10deg,#ffb800 10deg 20deg)'});\nreturn t=>r.style.transform=`rotate(${-t*12}deg)`;",
+   "css": "",
+   "ink": "#1d0f00",
+   "author": "المصباح",
+   "name_en": "Sunburst"
+  },
+  {
+   "id": "bg-shift",
+   "type": "background",
+   "name": "تدرّج متحوّل",
+   "tags": [
+    "عصري",
+    "عام",
+    "علامة تجارية"
+   ],
+   "code": "const {root}=api; root.style.backgroundImage='linear-gradient(135deg,var(--acc),color-mix(in srgb,var(--acc2) 30%,var(--acc)),color-mix(in srgb,var(--acc) 45%,#000),var(--acc))'; root.style.backgroundSize='300% 300%';\nreturn t=>root.style.backgroundPosition=`${50+50*Math.sin(t*.35)}% ${50+50*Math.cos(t*.3)}%`;",
+   "css": "",
+   "author": "المصباح",
+   "name_en": "Shift"
+  },
+  {
+   "id": "bg-blueprint",
+   "type": "background",
+   "name": "مخطط هندسي",
+   "tags": [
+    "عقارات",
+    "تقني",
+    "إلكترونيات",
+    "داكن"
+   ],
+   "code": "const {el,root}=api; root.style.background='#0b3a7a';\nconst g=el('div','a');Object.assign(g.style,{inset:'-60px',backgroundImage:'linear-gradient(rgba(255,255,255,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.12) 1px,transparent 1px),linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px)',backgroundSize:'240px 240px,240px 240px,40px 40px,40px 40px'});\nconst c=el('div','a');c.innerHTML='<svg width=\"1080\" height=\"1920\"><circle cx=\"820\" cy=\"400\" r=\"160\" fill=\"none\" stroke=\"rgba(255,255,255,.25)\" stroke-width=\"3\" stroke-dasharray=\"14 10\"/><path d=\"M80 1700 H1000 M80 1680 V1720 M1000 1680 V1720\" stroke=\"rgba(255,255,255,.35)\" stroke-width=\"3\"/></svg>';\nreturn t=>{g.style.transform=`translate(${(t*8)%40}px,${(t*8)%40}px)`;c.style.opacity=.6+.4*Math.sin(t*1.5);};",
+   "css": "",
+   "author": "المصباح",
+   "name_en": "Blueprint"
+  },
+  {
+   "id": "bg-warm",
+   "type": "background",
+   "name": "مطبخ دافئ",
+   "tags": [
+    "أغذية",
+    "مطاعم",
+    "دافئ",
+    "داكن"
+   ],
+   "code": "const {el,root}=api; root.style.background='radial-gradient(90% 60% at 50% 45%,#c8541c,#6b2108 60%,#2a0c04)';\nconst s=[];for(let i=0;i<6;i++){const d=el('div','a');Object.assign(d.style,{left:200+i*120+'px',top:'1500px',width:'160px',height:'600px',borderRadius:'50%',background:'radial-gradient(closest-side,rgba(255,255,255,.12),transparent)',filter:'blur(18px)'});s.push(d);}\nreturn t=>s.forEach((d,i)=>{const k=((t*.25+i/6)%1);d.style.transform=`translate(${Math.sin(t+i)*60}px,${-k*1500}px) scale(${.6+k})`;d.style.opacity=Math.sin(k*Math.PI);});",
+   "css": "",
+   "author": "المصباح",
+   "name_en": "Warm"
+  },
+  {
+   "id": "bg-fresh",
+   "type": "background",
+   "name": "طازج أخضر",
+   "tags": [
+    "أغذية",
+    "صحي",
+    "منعش",
+    "فاتح"
+   ],
+   "code": "const {el,root}=api; root.style.background='linear-gradient(180deg,#f3fff1,#d5f5cf)'; root.style.setProperty('--ink','#123d17');\nconst c=[];for(let i=0;i<9;i++){const d=el('div','a'),s=140+rnd(i)*300;Object.assign(d.style,{width:s+'px',height:s+'px',left:rnd(i+2)*1080-s/2+'px',top:rnd(i+5)*1920-s/2+'px',borderRadius:'60% 40% 55% 45%',background:i%2?'rgba(76,175,80,.18)':'rgba(255,193,7,.16)'});c.push(d);}\nreturn t=>c.forEach((d,i)=>d.style.transform=`rotate(${t*10*(i%2?1:-1)}deg) translateY(${Math.sin(t+i)*20}px)`);",
+   "css": "",
+   "ink": "#123d17",
+   "author": "المصباح",
+   "name_en": "Fresh"
+  },
+  {
+   "id": "bg-cinema",
+   "type": "background",
+   "name": "ظلام سينمائي",
+   "tags": [
+    "سينمائي",
+    "فخم",
+    "داكن"
+   ],
+   "code": "const {el,root}=api; root.style.background='#030304';\nconst b=el('div','a');Object.assign(b.style,{left:'-400px',top:'-300px',width:'900px',height:'2600px',background:'linear-gradient(90deg,transparent,rgba(255,240,210,.10),transparent)',transformOrigin:'50% 0'});\nreturn t=>b.style.transform=`rotate(${-28+Math.sin(t*.3)*6}deg) translateX(${300+Math.sin(t*.2)*80}px)`;",
+   "css": "",
+   "author": "المصباح",
+   "name_en": "Cinema"
+  },
+  {
+   "id": "bg-mesh",
+   "type": "background",
+   "name": "تدرّج شبكي",
+   "tags": [
+    "عصري",
+    "علامة تجارية",
+    "مرح"
+   ],
+   "code": "const {el,root}=api; root.style.background='#101018';\nconst c=['var(--acc)','var(--acc2)','#ff6fb5','#ffc36b'];const b=c.map((k,i)=>{const d=el('div','a');Object.assign(d.style,{width:'1100px',height:'1100px',borderRadius:'50%',background:k,filter:'blur(150px)',opacity:.65});return d;});\nreturn t=>b.forEach((d,i)=>d.style.transform=`translate(${-300+700*(.5+.5*Math.sin(t*.25+i*1.7))}px,${-300+1400*(.5+.5*Math.cos(t*.2+i*1.3))}px)`);",
+   "css": "",
+   "author": "المصباح",
+   "name_en": "Mesh"
+  },
+  {
+   "id": "bg-split",
+   "type": "background",
+   "name": "لونين مائل",
+   "tags": [
+    "عصري",
+    "رياضي",
+    "تخفيضات"
+   ],
+   "code": "const {el,root}=api; root.style.background='var(--acc)';\nconst d=el('div','a');Object.assign(d.style,{left:'-600px',top:'900px',width:'2400px',height:'2000px',background:'color-mix(in srgb,var(--acc) 35%,#000)',transformOrigin:'50% 0'});\nreturn t=>d.style.transform=`rotate(${-12+Math.sin(t*.5)*2}deg)`;",
+   "css": "",
+   "author": "المصباح",
+   "name_en": "Split"
+  },
+  {
+   "id": "bg-confetti",
+   "type": "background",
+   "name": "قصاصات ملونة",
+   "tags": [
+    "تخفيضات",
+    "مرح",
+    "احتفال"
+   ],
+   "code": "const {el,root}=api; root.style.background='color-mix(in srgb,var(--acc) 85%,#fff)';\nconst c=[];for(let i=0;i<46;i++){const d=el('div','a');Object.assign(d.style,{width:(10+rnd(i)*18)+'px',height:(24+rnd(i+1)*30)+'px',borderRadius:'4px',background:['#ffd21f','#ff4d6d','#fff','var(--acc2)'][i%4],left:rnd(i+2)*1080+'px',top:0});c.push([d,rnd(i+3)*1920,.4+rnd(i+4)]);}\nreturn t=>c.forEach(([d,y,s],i)=>d.style.transform=`translateY(${(y+t*140*s)%2000-40}px) rotate(${t*200*s+i*40}deg)`);",
+   "css": "",
+   "author": "المصباح",
+   "name_en": "Confetti"
+  },
+  {
+   "id": "bg-sky",
+   "type": "background",
+   "name": "سماء صافية",
+   "tags": [
+    "عقارات",
+    "منعش",
+    "فاتح"
+   ],
+   "code": "const {el,root}=api; root.style.background='linear-gradient(180deg,#5fb2ff,#bfe3ff 60%,#fff5e1)'; root.style.setProperty('--ink','#0d2a4a');\nconst cl_=[];for(let i=0;i<5;i++){const d=el('div','a');Object.assign(d.style,{width:'520px',height:'160px',borderRadius:'100px',background:'rgba(255,255,255,.75)',filter:'blur(10px)',left:rnd(i)*900-200+'px',top:120+i*230+'px'});cl_.push([d,.3+rnd(i+1)]);}\nreturn t=>cl_.forEach(([d,s])=>d.style.translate=`${(t*30*s)%1400-200}px 0`);",
+   "css": "",
+   "ink": "#0d2a4a",
+   "author": "المصباح",
+   "name_en": "Sky"
+  },
+  {
+   "id": "bg-circuit",
+   "type": "background",
+   "name": "دوائر إلكترونية",
+   "tags": [
+    "تقني",
+    "إلكترونيات",
+    "ألعاب",
+    "داكن"
+   ],
+   "code": "const {el,root}=api; root.style.background='radial-gradient(80% 60% at 50% 40%,#0c2a3a,#03080d)';\nlet p='';for(let i=0;i<26;i++){const x=rnd(i)*1080,y=rnd(i+1)*1920,w=80+rnd(i+2)*260;p+=`M${x} ${y} h${w} l40 40 v${80+rnd(i+3)*200}`;}\nconst d=el('div','a');d.innerHTML=`<svg width=\"1080\" height=\"1920\"><path d=\"${p}\" fill=\"none\" stroke=\"#22f0ff\" stroke-width=\"3\" stroke-dasharray=\"1400\" opacity=\".35\"/></svg>`;const path=d.querySelector('path');\nreturn t=>path.style.strokeDashoffset=1400-((t*260)%2800);",
+   "css": "",
+   "author": "المصباح",
+   "name_en": "Circuit"
+  },
+  {
+   "id": "bg-checker",
+   "type": "background",
+   "name": "مربعات بوب",
+   "tags": [
+    "عصري",
+    "مرح",
+    "أطفال"
+   ],
+   "code": "const {el,root}=api; root.style.background='var(--acc)';\nconst g=el('div','a');Object.assign(g.style,{inset:'-200px',backgroundImage:'conic-gradient(rgba(255,255,255,.14) 25%,transparent 0 50%,rgba(255,255,255,.14) 0 75%,transparent 0)',backgroundSize:'180px 180px',transform:'rotate(-8deg)'});\nreturn t=>g.style.backgroundPosition=`${t*40}px ${t*40}px`;",
+   "css": "",
+   "author": "المصباح",
+   "name_en": "Checker"
+  },
+  {
+   "id": "bg-night-lux",
+   "type": "background",
+   "name": "ليل ذهبي",
+   "tags": [
+    "فخم",
+    "عطور",
+    "علامة تجارية",
+    "داكن"
+   ],
+   "code": "const {el,root}=api; root.style.background='radial-gradient(80% 50% at 50% 40%,#1d1a2e,#07060c)';\nconst st=[];for(let i=0;i<70;i++){const d=el('div','a'),s=2+rnd(i)*4;Object.assign(d.style,{width:s+'px',height:s+'px',borderRadius:'50%',background:'#f4d08b',left:rnd(i+1)*1080+'px',top:rnd(i+2)*1920+'px'});st.push(d);}\nreturn t=>st.forEach((d,i)=>d.style.opacity=.2+.8*Math.abs(Math.sin(t*1.2+i)));",
+   "css": "",
+   "author": "المصباح",
+   "name_en": "Golden Night"
+  },
+  {
+   "id": "fr-letterbox",
+   "type": "frame",
+   "name": "أشرطة سينما",
+   "tags": [
+    "سينمائي",
+    "فخم"
+   ],
+   "code": "const {el}=api; const t1=el('div','a'),t2=el('div','a');[t1,t2].forEach((d,i)=>Object.assign(d.style,{left:0,width:'1080px',height:'170px',background:'#000',[i?'bottom':'top']:0}));t2.style.top='1750px';\nreturn t=>{const k=eo(p(t,0,.8));t1.style.transform=`translateY(${-(1-k)*170}px)`;t2.style.transform=`translateY(${(1-k)*170}px)`;};",
+   "css": "",
+   "author": "المصباح",
+   "name_en": "Letterbox"
+  },
+  {
+   "id": "fr-glow",
+   "type": "frame",
+   "name": "إطار متوهج",
+   "tags": [
+    "نيون",
+    "ألعاب",
+    "ليلي"
+   ],
+   "code": "const {el}=api; const d=el('div','a');Object.assign(d.style,{left:'26px',top:'26px',width:'1028px',height:'1868px',borderRadius:'48px',border:'5px solid var(--acc2)',boxShadow:'0 0 30px var(--acc2),inset 0 0 30px color-mix(in srgb,var(--acc2) 50%,transparent)'});\nreturn t=>d.style.opacity=.55+.45*Math.sin(t*3);",
+   "css": "",
+   "author": "المصباح",
+   "name_en": "Glow"
+  },
+  {
+   "id": "fr-corners",
+   "type": "frame",
+   "name": "زوايا تقنية",
+   "tags": [
+    "تقني",
+    "إلكترونيات",
+    "عصري"
+   ],
+   "code": "const {el}=api; const cs=[[40,40,'0 0'],[1040,40,'90'],[1040,1880,'180'],[40,1880,'270']].map(([x,y,r],i)=>{const d=el('div','a');Object.assign(d.style,{left:x-0+'px',top:y+'px',width:'90px',height:'90px',borderTop:'6px solid var(--acc2)',borderLeft:'6px solid var(--acc2)',transformOrigin:'0 0',transform:`rotate(${i*90}deg)`});return d;});\nreturn t=>cs.forEach((d,i)=>d.style.opacity=eo(p(t,.1+i*.08,.3)));",
+   "css": "",
+   "author": "المصباح",
+   "name_en": "Corners"
+  },
+  {
+   "id": "fr-film",
+   "type": "frame",
+   "name": "شريط فيلم",
+   "tags": [
+    "سينمائي",
+    "تحريري",
+    "ريترو"
+   ],
+   "code": "const {el}=api; const s=[0,1].map(i=>{const d=el('div','a');Object.assign(d.style,{top:'-200px',height:'2400px',width:'70px',[i?'left':'right']:'0',left:i?'1010px':'0',background:'#0b0b0b',backgroundImage:'linear-gradient(#0b0b0b 30px,rgba(255,255,255,.85) 30px 70px,#0b0b0b 70px)',backgroundSize:'40px 100px',backgroundPosition:'center',backgroundRepeat:'repeat-y'});return d;});\nreturn t=>s.forEach(d=>d.style.transform=`translateY(${(t*120)%100}px)`);",
+   "css": "",
+   "author": "المصباح",
+   "name_en": "Film"
+  },
+  {
+   "id": "fr-ticker",
+   "type": "frame",
+   "name": "شريط متحرك",
+   "tags": [
+    "تخفيضات",
+    "عصري",
+    "حماسي"
+   ],
+   "code": "const {el,A}=api; const b=el('div','a');Object.assign(b.style,{left:0,top:'1830px',width:'1080px',height:'90px',background:'var(--acc2)',color:'#000',overflow:'hidden',display:'flex',alignItems:'center'});\nconst txt=` ${A.brand} • ${A.url} • ${A.cta} •`;const r=el('div','a',esc(txt.repeat(6)),b);Object.assign(r.style,{whiteSpace:'nowrap',fontSize:'44px',fontWeight:900,top:'14px',left:0,direction:'rtl'});\nreturn t=>r.style.transform=`translateX(${(t*160)%1600}px)`;",
+   "css": "",
+   "author": "المصباح",
+   "name_en": "Ticker"
+  },
+  {
+   "id": "fr-gold",
+   "type": "frame",
+   "name": "إطار ذهبي",
+   "tags": [
+    "فخم",
+    "عقارات",
+    "عطور",
+    "علامة تجارية"
+   ],
+   "code": "const {el}=api; const a=el('div','a'),b=el('div','a');Object.assign(a.style,{left:'34px',top:'34px',width:'1012px',height:'1852px',border:'3px solid #d9b46a'});Object.assign(b.style,{left:'50px',top:'50px',width:'980px',height:'1820px',border:'1px solid rgba(217,180,106,.6)'});\nreturn t=>{const k=eio(p(t,0,1.2));a.style.clipPath=b.style.clipPath=`inset(0 ${(1-k)*50}% 0 ${(1-k)*50}%)`;};",
+   "css": "",
+   "author": "المصباح",
+   "name_en": "Gold"
+  },
+  {
+   "id": "fr-stories",
+   "type": "frame",
+   "name": "شريط القصص",
+   "tags": [
+    "عصري",
+    "سوشال"
+   ],
+   "code": "const {el,A}=api; const bars=[];const n=5;for(let i=0;i<n;i++){const w=el('div','a');Object.assign(w.style,{left:30+i*(1020/n)+'px',top:'22px',width:(1020/n-12)+'px',height:'8px',borderRadius:'4px',background:'rgba(255,255,255,.35)',overflow:'hidden'});const f=el('div','a','',w);Object.assign(f.style,{inset:0,background:'#fff',transformOrigin:'right'});bars.push(f);}\nconst R0=['hook','hero','specs','price','cta'];\nreturn t=>bars.forEach((f,i)=>{const k=sc(R0[i]);f.style.transform=`scaleX(${cl((t-k.s)/k.d)})`;});",
+   "css": "",
+   "author": "المصباح",
+   "name_en": "Stories Bar"
+  },
+  {
+   "id": "fr-rec",
+   "type": "frame",
+   "name": "عدسة كاميرا",
+   "tags": [
+    "سينمائي",
+    "عصري",
+    "سوشال"
+   ],
+   "code": "const {el}=api; const d=el('div','a','<b style=\"display:inline-block;width:26px;height:26px;border-radius:50%;background:#ff2b2b;margin-left:12px\"></b>REC');Object.assign(d.style,{left:'70px',top:'1800px',fontSize:'40px',fontWeight:800,direction:'ltr',letterSpacing:'3px'});\nconst tc=el('div','a');Object.assign(tc.style,{right:'70px',left:'auto',top:'1800px',fontSize:'40px',fontWeight:700,direction:'ltr'});\nconst c=el('div','a');Object.assign(c.style,{left:'490px',top:'910px',width:'100px',height:'100px',border:'3px solid rgba(255,255,255,.4)',borderRadius:'50%'});\nreturn t=>{d.firstChild.style.opacity=Math.floor(t*2)%2?1:.2;const f=Math.floor(t*30);tc.textContent=`00:00:${String(Math.floor(t)).padStart(2,'0')}:${String(f%30).padStart(2,'0')}`;};",
+   "css": "",
+   "author": "المصباح",
+   "name_en": "Camera Viewfinder"
+  },
+  {
+   "id": "fr-tape",
+   "type": "frame",
+   "name": "شريط تنبيه",
+   "tags": [
+    "تخفيضات",
+    "جريء"
+   ],
+   "code": "const {el,A}=api; const mk=(y,r)=>{const d=el('div','a');Object.assign(d.style,{left:'-200px',top:y+'px',width:'1480px',height:'84px',background:'repeating-linear-gradient(45deg,#ffd21f 0 40px,#111 40px 80px)',transform:`rotate(${r}deg)`,opacity:.95});return d;};\nconst a=mk(-20,-4),b=mk(1860,-4);\nreturn t=>{a.style.translate=`${(t*60)%113}px 0`;b.style.translate=`${-(t*60)%113}px 0`;};",
+   "css": "",
+   "author": "المصباح",
+   "name_en": "Tape"
+  },
+  {
+   "id": "fr-soft",
+   "type": "frame",
+   "name": "حواف ناعمة",
+   "tags": [
+    "عام",
+    "سينمائي",
+    "ناعم"
+   ],
+   "code": "const {el}=api; const d=el('div','a');Object.assign(d.style,{inset:0,boxShadow:'inset 0 0 160px 40px rgba(0,0,0,.55)'}); return t=>{};",
+   "css": "",
+   "author": "المصباح",
+   "name_en": "Soft"
+  }
+ ]
+}

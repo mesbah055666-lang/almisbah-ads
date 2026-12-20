@@ -1,3 +1,4 @@
+import os
 """Sound made by code (no files, no licences), different for every ad.
 - Effects: 4 packs (punchy, soft, cinematic, retro), every sound re-tuned from the ad's seed, some light hits dropped at random.
 - Free beat: 4 styles (trap, house, khaleeji, lofi), random tempo, key and chord progression; builds up and drops on the price."""
@@ -103,15 +104,55 @@ LEVEL = {'light': 0.45, 'normal': 0.7, 'strong': 0.95}
 PACKS = ['punchy', 'soft', 'cinematic', 'retro']
 
 
-def track(events, total, out_wav, level='normal', seed=1, pack=None):
-    """events: [[time, kind, gain], ...] -> stereo wav of the whole ad. Returns (path, pack)."""
+def synth(recipe, rng):
+    """A sound described as data (library sound items): layers of noise / sine / square / saw / tri with sweeps and envelopes,
+    or a recorded file. New sounds are added from the app's studio, no code needed."""
+    if recipe.get('file'):
+        import subprocess
+        from engine import library
+        path = os.path.join(library.ROOT, recipe['file'])
+        raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', path, '-f', 'f32le', '-ac', '1', '-ar', str(SR), '-'], capture_output=True).stdout
+        x = np.frombuffer(raw, dtype='<f4').astype(float)
+        return x[:int(SR * float(recipe.get('max', 4)))] * float(recipe.get('gain', 1))
+    layers = recipe.get('layers') or []
+    n = int(SR * max([float(l.get('start', 0)) + float(l.get('dur', .3)) for l in layers] + [.05]))
+    out = np.zeros(n)
+    for l in layers:
+        d = float(l.get('dur', .3)); t = _t(d); m = len(t)
+        f0 = float(l.get('f0', 440)) * rng.uniform(.97, 1.03); f1 = float(l.get('f1', f0))
+        f = f0 * (f1 / f0) ** (t / d) if f0 > 0 and f1 > 0 else np.full(m, f0)
+        ph = 2 * np.pi * np.cumsum(f) / SR
+        w = l.get('wave', 'sine')
+        if w == 'noise': x = rng.standard_normal(m)
+        elif w == 'square': x = np.sign(np.sin(ph))
+        elif w == 'saw': x = 2 * ((ph / (2 * np.pi)) % 1) - 1
+        elif w == 'tri': x = 2 * np.abs(2 * ((ph / (2 * np.pi)) % 1) - 1) - 1
+        else: x = np.sin(ph)
+        if l.get('lp'): x = _lp(x, float(l['lp']))
+        if l.get('hp'): x = x - _lp(x, float(l['hp']))
+        if l.get('crackle'): x = x * (1 + (rng.random(m) < float(l['crackle']) * .02) * 6)
+        a = float(l.get('attack', .004)); env = np.minimum(1, t / max(a, 1e-4)) * np.exp(-np.clip(t - a, 0, None) * float(l.get('decay', 8)))
+        if l.get('sweep'): env = env * (1 + float(l['sweep']) * np.sin(np.pi * t / d))
+        x = x * env * float(l.get('gain', .5))
+        if l.get('drive'): x = np.tanh(x * float(l['drive'])) / max(1, float(l['drive']) * .6)
+        st = int(SR * float(l.get('start', 0))); out[st:st + m] += x[:n - st]
+    return out
+
+
+def track(events, total, out_wav, level='normal', seed=1, pack=None, custom=None, remap=None):
+    """events: [[time, kind, gain], ...] -> stereo wav of the whole ad. Returns (path, pack).
+    custom: {sound_id: recipe} from the library; remap: {built-in kind: sound_id} = use that sound instead (most of the time)."""
     rng = np.random.default_rng(seed)
     pack = pack if pack in PACKS else rng.choice(PACKS, p=[.35, .25, .25, .15])
     kit = Kit(rng, pack)
     make = {'whoosh': kit.whoosh, 'hit': kit.hit, 'hit_soft': lambda: kit.hit(True), 'pop': kit.pop, 'riser': kit.riser,
             'ding': kit.ding, 'shimmer': kit.shimmer, 'tick': kit.tick}
+    for sid, rc in (custom or {}).items():
+        make[sid] = (lambda rc=rc: synth(rc, rng))
+    remap = {k: v for k, v in (remap or {}).items() if v in make}
     buf = np.zeros((int(SR * (total + 2.5)), 2)); variants = {}
     for i, (at, kind, gain) in enumerate(events or []):
+        if kind in remap and rng.random() < .75: kind = remap[kind]
         if kind not in make: continue
         if kind in ('tick', 'pop', 'hit_soft', 'whoosh') and rng.random() < .15: continue        # not every beat gets a sound
         vs = variants.setdefault(kind, [make[kind]() for _ in range(2 if kind in ('whoosh', 'pop', 'hit_soft') else 1)])

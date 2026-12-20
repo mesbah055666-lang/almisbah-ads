@@ -1,0 +1,3148 @@
+{
+ "format": "misbah-pack",
+ "version": 1,
+ "name": "قوالب الإعلانات الكاملة",
+ "items": [
+  {
+   "id": "ad-sale-blast",
+   "type": "ad",
+   "name": "انفجار العروض",
+   "industry": [
+    "sale"
+   ],
+   "tags": [
+    "حماسي",
+    "جريء"
+   ],
+   "desc": "عد تنازلي ثم سعر داخل نجمة دوّارة وتذكرة طلب",
+   "palette": {
+    "acc": "#ff2d55",
+    "acc2": "#ffd21f"
+   },
+   "fonts": {
+    "head": "font-lalezar",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-rays",
+   "frame": "fr-ticker",
+   "overlays": [
+    "ov-confetti"
+   ],
+   "transitions": [
+    "tr-chevron",
+    "tr-stripes",
+    "tr-flash",
+    "tr-slices"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-cash"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-count",
+     "text_fx": "tx-stamp",
+     "product_fx": "pr-drop"
+    },
+    "hero": {
+     "scene": "sc-hero-center",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-popspin"
+    },
+    "specs": {
+     "scene": "sc-specs-stack",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-pulse"
+    },
+    "price": {
+     "scene": "sc-price-burst",
+     "text_fx": "tx-stamp",
+     "product_fx": "pr-pulse"
+    },
+    "cta": {
+     "scene": "sc-cta-ticket",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-jelly"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Sale Blast"
+  },
+  {
+   "id": "ad-sale-slash",
+   "type": "ad",
+   "name": "شطب السعر",
+   "industry": [
+    "sale"
+   ],
+   "tags": [
+    "جريء",
+    "عصري"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#111111",
+    "acc2": "#ffd21f"
+   },
+   "fonts": {
+    "head": "font-changa",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-split",
+   "frame": "fr-tape",
+   "overlays": [
+    "ov-vignette"
+   ],
+   "transitions": [
+    "tr-whip",
+    "tr-diag",
+    "tr-flash",
+    "tr-chevron"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-thud"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-big",
+     "text_fx": "tx-kinetic",
+     "product_fx": "pr-zoomblur"
+    },
+    "hero": {
+     "scene": "sc-hero-side",
+     "text_fx": "tx-skew",
+     "product_fx": "pr-slide"
+    },
+    "specs": {
+     "scene": "sc-specs-one",
+     "text_fx": "tx-stamp",
+     "product_fx": "pr-push"
+    },
+    "price": {
+     "scene": "sc-price-slash",
+     "text_fx": "tx-kinetic",
+     "product_fx": "pr-float"
+    },
+    "cta": {
+     "scene": "sc-cta-button",
+     "text_fx": "tx-skew",
+     "product_fx": "pr-pulse"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Price Slash"
+  },
+  {
+   "id": "ad-sale-yellow",
+   "type": "ad",
+   "name": "أصفر صارخ",
+   "industry": [
+    "sale"
+   ],
+   "tags": [
+    "مرح",
+    "حماسي"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#ff3b30",
+    "acc2": "#111111"
+   },
+   "fonts": {
+    "head": "font-baloo-bhaijaan-2",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-sunburst",
+   "frame": null,
+   "overlays": [
+    "ov-stars"
+   ],
+   "transitions": [
+    "tr-tiles",
+    "tr-halftone",
+    "tr-bubbles",
+    "tr-rings"
+   ],
+   "sounds": [
+    "snd-pack-retro",
+    "snd-coin"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-sticker",
+     "text_fx": "tx-bounce-in",
+     "product_fx": "pr-drop"
+    },
+    "hero": {
+     "scene": "sc-hero-circle",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-jelly"
+    },
+    "specs": {
+     "scene": "sc-specs-bubbles",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-orbit"
+    },
+    "price": {
+     "scene": "sc-price-tag",
+     "text_fx": "tx-bounce-in",
+     "product_fx": "pr-float"
+    },
+    "cta": {
+     "scene": "sc-cta-mini",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-popspin"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Yellow Shout"
+  },
+  {
+   "id": "ad-sale-ribbon",
+   "type": "ad",
+   "name": "شريط العرض",
+   "industry": [
+    "sale"
+   ],
+   "tags": [
+    "عصري",
+    "رياضي"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#0057ff",
+    "acc2": "#ffe600"
+   },
+   "fonts": {
+    "head": "font-mada",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-checker",
+   "frame": "fr-stories",
+   "overlays": [],
+   "transitions": [
+    "tr-slices",
+    "tr-stack",
+    "tr-chevron",
+    "tr-split"
+   ],
+   "sounds": [
+    "snd-pack-punchy"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-wall",
+     "text_fx": "tx-kinetic",
+     "product_fx": "pr-slide"
+    },
+    "hero": {
+     "scene": "sc-hero-card",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-tilt"
+    },
+    "specs": {
+     "scene": "sc-specs-chips",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-float"
+    },
+    "price": {
+     "scene": "sc-price-ribbon",
+     "text_fx": "tx-stamp",
+     "product_fx": "pr-spin3d"
+    },
+    "cta": {
+     "scene": "sc-cta-swipe",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-float"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Offer Ribbon"
+  },
+  {
+   "id": "ad-sale-party",
+   "type": "ad",
+   "name": "احتفال الخصم",
+   "industry": [
+    "sale"
+   ],
+   "tags": [
+    "احتفال",
+    "مرح"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#7b2cff",
+    "acc2": "#ffcf3f"
+   },
+   "fonts": {
+    "head": "font-lemonada",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-confetti",
+   "frame": null,
+   "overlays": [
+    "ov-sparks"
+   ],
+   "transitions": [
+    "tr-bubbles",
+    "tr-rings",
+    "tr-iris",
+    "tr-halftone"
+   ],
+   "sounds": [
+    "snd-pack-retro",
+    "snd-clap"
+   ],
+   "music": "khaleeji",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-question",
+     "text_fx": "tx-wave",
+     "product_fx": "pr-drop"
+    },
+    "hero": {
+     "scene": "sc-hero-fan",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-swing"
+    },
+    "specs": {
+     "scene": "sc-specs-stack",
+     "text_fx": "tx-elastic",
+     "product_fx": "pr-jelly"
+    },
+    "price": {
+     "scene": "sc-price-burst",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-pulse"
+    },
+    "cta": {
+     "scene": "sc-cta-delivery",
+     "text_fx": "tx-wave",
+     "product_fx": "pr-float"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Discount Party"
+  },
+  {
+   "id": "ad-sale-flash",
+   "type": "ad",
+   "name": "فلاش سريع",
+   "industry": [
+    "sale"
+   ],
+   "tags": [
+    "سرعة",
+    "جريء"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#e10600",
+    "acc2": "#ffffff"
+   },
+   "fonts": {
+    "head": "font-changa",
+    "body": "font-readex-pro"
+   },
+   "bg": "bg-shift",
+   "frame": "fr-corners",
+   "overlays": [
+    "ov-scan"
+   ],
+   "transitions": [
+    "tr-glitch",
+    "tr-whip",
+    "tr-zoomblur",
+    "tr-flash"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-zap"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-tunnel",
+     "text_fx": "tx-zoom-out",
+     "product_fx": "pr-zoomblur"
+    },
+    "hero": {
+     "scene": "sc-hero-closeup",
+     "text_fx": "tx-skew",
+     "product_fx": "pr-push"
+    },
+    "specs": {
+     "scene": "sc-specs-one",
+     "text_fx": "tx-kinetic",
+     "product_fx": "pr-push"
+    },
+    "price": {
+     "scene": "sc-price-slash",
+     "text_fx": "tx-stamp",
+     "product_fx": "pr-pulse"
+    },
+    "cta": {
+     "scene": "sc-cta-button",
+     "text_fx": "tx-kinetic",
+     "product_fx": "pr-pulse"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Flash Sale"
+  },
+  {
+   "id": "ad-food-fresh",
+   "type": "ad",
+   "name": "طازج وصحي",
+   "industry": [
+    "food"
+   ],
+   "tags": [
+    "صحي",
+    "منعش"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#2e9e44",
+    "acc2": "#ff9f1c",
+    "ink": "#123d17"
+   },
+   "fonts": {
+    "head": "font-lemonada",
+    "body": "font-almarai"
+   },
+   "bg": "bg-fresh",
+   "frame": null,
+   "overlays": [
+    "ov-bubbles"
+   ],
+   "transitions": [
+    "tr-ink",
+    "tr-bubbles",
+    "tr-iris",
+    "tr-curtain"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-bubble"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-sticker",
+     "text_fx": "tx-wave",
+     "product_fx": "pr-jelly"
+    },
+    "hero": {
+     "scene": "sc-hero-circle",
+     "text_fx": "tx-bounce-in",
+     "product_fx": "pr-float"
+    },
+    "specs": {
+     "scene": "sc-specs-bubbles",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-orbit"
+    },
+    "price": {
+     "scene": "sc-price-tag",
+     "text_fx": "tx-wave",
+     "product_fx": "pr-float"
+    },
+    "cta": {
+     "scene": "sc-cta-mini",
+     "text_fx": "tx-bounce-in",
+     "product_fx": "pr-jelly"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Fresh & Healthy"
+  },
+  {
+   "id": "ad-food-warm",
+   "type": "ad",
+   "name": "دفء البيت",
+   "industry": [
+    "food"
+   ],
+   "tags": [
+    "دافئ",
+    "تراثي"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#c8541c",
+    "acc2": "#ffd27a"
+   },
+   "fonts": {
+    "head": "font-el-messiri",
+    "body": "font-almarai"
+   },
+   "bg": "bg-warm",
+   "frame": "fr-soft",
+   "overlays": [
+    "ov-steam",
+    "ov-leak"
+   ],
+   "transitions": [
+    "tr-curtain",
+    "tr-burn",
+    "tr-iris",
+    "tr-ink"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-sizzle",
+    "snd-pluck"
+   ],
+   "music": "khaleeji",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-reveal",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-steam"
+    },
+    "hero": {
+     "scene": "sc-hero-plate",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-steam"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-lift"
+    },
+    "price": {
+     "scene": "sc-price-receipt",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-steam"
+    },
+    "cta": {
+     "scene": "sc-cta-delivery",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-float"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Home Warmth"
+  },
+  {
+   "id": "ad-food-snack",
+   "type": "ad",
+   "name": "سناك مرح",
+   "industry": [
+    "food"
+   ],
+   "tags": [
+    "مرح",
+    "أطفال"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#ff5d8f",
+    "acc2": "#ffd60a"
+   },
+   "fonts": {
+    "head": "font-marhey",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-dots",
+   "frame": null,
+   "overlays": [
+    "ov-confetti"
+   ],
+   "transitions": [
+    "tr-halftone",
+    "tr-bubbles",
+    "tr-rings",
+    "tr-clock"
+   ],
+   "sounds": [
+    "snd-pack-retro",
+    "snd-bubble"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-question",
+     "text_fx": "tx-bounce-in",
+     "product_fx": "pr-drop"
+    },
+    "hero": {
+     "scene": "sc-hero-fan",
+     "text_fx": "tx-elastic",
+     "product_fx": "pr-swing"
+    },
+    "specs": {
+     "scene": "sc-specs-bubbles",
+     "text_fx": "tx-bounce-in",
+     "product_fx": "pr-jelly"
+    },
+    "price": {
+     "scene": "sc-price-burst",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-jelly"
+    },
+    "cta": {
+     "scene": "sc-cta-mini",
+     "text_fx": "tx-wave",
+     "product_fx": "pr-popspin"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Fun Snack"
+  },
+  {
+   "id": "ad-food-paper",
+   "type": "ad",
+   "name": "ورق المطبخ",
+   "industry": [
+    "food"
+   ],
+   "tags": [
+    "تحريري",
+    "ناعم"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#d94f2b",
+    "acc2": "#2f7d5a",
+    "ink": "#2b1d12"
+   },
+   "fonts": {
+    "head": "font-aref-ruqaa",
+    "body": "font-almarai"
+   },
+   "bg": "bg-paper",
+   "frame": null,
+   "overlays": [
+    "ov-grain"
+   ],
+   "transitions": [
+    "tr-ink",
+    "tr-split",
+    "tr-curtain",
+    "tr-iris"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-pluck"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-split",
+     "text_fx": "tx-highlight",
+     "product_fx": "pr-steam"
+    },
+    "hero": {
+     "scene": "sc-hero-type",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-lift"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-highlight",
+     "product_fx": "pr-lift"
+    },
+    "price": {
+     "scene": "sc-price-tag",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-swing"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-float"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Kitchen Paper"
+  },
+  {
+   "id": "ad-food-juice",
+   "type": "ad",
+   "name": "عصير بارد",
+   "industry": [
+    "food"
+   ],
+   "tags": [
+    "منعش",
+    "صيفي"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#ff7a00",
+    "acc2": "#00c2ff"
+   },
+   "fonts": {
+    "head": "font-baloo-bhaijaan-2",
+    "body": "font-almarai"
+   },
+   "bg": "bg-waves",
+   "frame": null,
+   "overlays": [
+    "ov-bubbles"
+   ],
+   "transitions": [
+    "tr-rings",
+    "tr-ink",
+    "tr-bubbles",
+    "tr-curtain"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-bubble"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-big",
+     "text_fx": "tx-elastic",
+     "product_fx": "pr-jelly"
+    },
+    "hero": {
+     "scene": "sc-hero-podium",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-float"
+    },
+    "specs": {
+     "scene": "sc-specs-stack",
+     "text_fx": "tx-bounce-in",
+     "product_fx": "pr-orbit"
+    },
+    "price": {
+     "scene": "sc-price-neon",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-pulse"
+    },
+    "cta": {
+     "scene": "sc-cta-swipe",
+     "text_fx": "tx-wave",
+     "product_fx": "pr-float"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Cold Juice"
+  },
+  {
+   "id": "ad-food-dates",
+   "type": "ad",
+   "name": "تمور فاخرة",
+   "industry": [
+    "food",
+    "brand"
+   ],
+   "tags": [
+    "فخم",
+    "تراثي"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#6b3e1f",
+    "acc2": "#d9b46a"
+   },
+   "fonts": {
+    "head": "font-reem-kufi",
+    "body": "font-almarai"
+   },
+   "bg": "bg-marble",
+   "frame": "fr-gold",
+   "overlays": [
+    "ov-gold"
+   ],
+   "transitions": [
+    "tr-doors",
+    "tr-flare",
+    "tr-split",
+    "tr-curtain"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-glass",
+    "snd-pluck"
+   ],
+   "music": "khaleeji",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-cine",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-rise"
+    },
+    "hero": {
+     "scene": "sc-hero-podium",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-lift"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-lift"
+    },
+    "price": {
+     "scene": "sc-price-plaque",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-push"
+    },
+    "cta": {
+     "scene": "sc-cta-cine",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-dolly"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Premium Dates"
+  },
+  {
+   "id": "ad-tech-blue",
+   "type": "ad",
+   "name": "تقني أزرق",
+   "industry": [
+    "electronics"
+   ],
+   "tags": [
+    "تقني",
+    "حماسي"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#3120ff",
+    "acc2": "#4fe3ff"
+   },
+   "fonts": {
+    "head": "font-noto-kufi-arabic",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-aurora",
+   "frame": "fr-corners",
+   "overlays": [
+    "ov-sweep"
+   ],
+   "transitions": [
+    "tr-glitch",
+    "tr-tiles",
+    "tr-flare",
+    "tr-iris"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-zap",
+    "snd-blip"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-big",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-spin3d"
+    },
+    "hero": {
+     "scene": "sc-hero-podium",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-spin3d"
+    },
+    "specs": {
+     "scene": "sc-specs-callouts",
+     "text_fx": "tx-type",
+     "product_fx": "pr-tilt"
+    },
+    "price": {
+     "scene": "sc-price-card",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-float"
+    },
+    "cta": {
+     "scene": "sc-cta-button",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-float"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Tech Blue"
+  },
+  {
+   "id": "ad-tech-circuit",
+   "type": "ad",
+   "name": "لوحة دوائر",
+   "industry": [
+    "electronics"
+   ],
+   "tags": [
+    "تقني",
+    "داكن"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#00b4d8",
+    "acc2": "#22f0ff"
+   },
+   "fonts": {
+    "head": "font-changa",
+    "body": "font-readex-pro"
+   },
+   "bg": "bg-circuit",
+   "frame": "fr-corners",
+   "overlays": [
+    "ov-scan"
+   ],
+   "transitions": [
+    "tr-pixels",
+    "tr-glitch",
+    "tr-tiles",
+    "tr-flash"
+   ],
+   "sounds": [
+    "snd-pack-retro",
+    "snd-blip",
+    "snd-zap"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-tunnel",
+     "text_fx": "tx-glitch",
+     "product_fx": "pr-rise"
+    },
+    "hero": {
+     "scene": "sc-hero-card",
+     "text_fx": "tx-type",
+     "product_fx": "pr-tilt"
+    },
+    "specs": {
+     "scene": "sc-specs-bars",
+     "text_fx": "tx-type",
+     "product_fx": "pr-tilt"
+    },
+    "price": {
+     "scene": "sc-price-neon",
+     "text_fx": "tx-glitch",
+     "product_fx": "pr-pulse"
+    },
+    "cta": {
+     "scene": "sc-cta-swipe",
+     "text_fx": "tx-type",
+     "product_fx": "pr-float"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Circuit Board"
+  },
+  {
+   "id": "ad-tech-gaming",
+   "type": "ad",
+   "name": "قيمنق نيون",
+   "industry": [
+    "electronics",
+    "modern"
+   ],
+   "tags": [
+    "ألعاب",
+    "نيون"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#8a2be2",
+    "acc2": "#22f0ff"
+   },
+   "fonts": {
+    "head": "font-changa",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-neon-city",
+   "frame": "fr-glow",
+   "overlays": [
+    "ov-sparks",
+    "ov-scan"
+   ],
+   "transitions": [
+    "tr-glitch",
+    "tr-zoomblur",
+    "tr-pixels",
+    "tr-whip"
+   ],
+   "sounds": [
+    "snd-pack-retro",
+    "snd-zap",
+    "snd-coin"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-wall",
+     "text_fx": "tx-neon",
+     "product_fx": "pr-zoomblur"
+    },
+    "hero": {
+     "scene": "sc-hero-closeup",
+     "text_fx": "tx-glitch",
+     "product_fx": "pr-spin3d"
+    },
+    "specs": {
+     "scene": "sc-specs-one",
+     "text_fx": "tx-neon",
+     "product_fx": "pr-tilt"
+    },
+    "price": {
+     "scene": "sc-price-neon",
+     "text_fx": "tx-neon",
+     "product_fx": "pr-pulse"
+    },
+    "cta": {
+     "scene": "sc-cta-button",
+     "text_fx": "tx-glitch",
+     "product_fx": "pr-pulse"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Neon Gaming"
+  },
+  {
+   "id": "ad-tech-studio",
+   "type": "ad",
+   "name": "استوديو أبيض",
+   "industry": [
+    "electronics",
+    "brand"
+   ],
+   "tags": [
+    "نظيف",
+    "فخم"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#0a84ff",
+    "acc2": "#5ac8fa",
+    "ink": "#151a2c"
+   },
+   "fonts": {
+    "head": "font-readex-pro",
+    "body": "font-almarai"
+   },
+   "bg": "bg-studio",
+   "frame": null,
+   "overlays": [],
+   "transitions": [
+    "tr-split",
+    "tr-iris",
+    "tr-curtain",
+    "tr-flash"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-glass"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-reveal",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-rise"
+    },
+    "hero": {
+     "scene": "sc-hero-type",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-lift"
+    },
+    "specs": {
+     "scene": "sc-specs-bento",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-lift"
+    },
+    "price": {
+     "scene": "sc-price-card",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-lift"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-lift"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "White Studio"
+  },
+  {
+   "id": "ad-tech-blueprint",
+   "type": "ad",
+   "name": "مخطط تقني",
+   "industry": [
+    "electronics"
+   ],
+   "tags": [
+    "تقني",
+    "هندسي"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#0b3a7a",
+    "acc2": "#7fdbff"
+   },
+   "fonts": {
+    "head": "font-noto-kufi-arabic",
+    "body": "font-readex-pro"
+   },
+   "bg": "bg-blueprint",
+   "frame": "fr-corners",
+   "overlays": [],
+   "transitions": [
+    "tr-tiles",
+    "tr-blinds",
+    "tr-pixels",
+    "tr-iris"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-blip"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-split",
+     "text_fx": "tx-type",
+     "product_fx": "pr-wipe"
+    },
+    "hero": {
+     "scene": "sc-hero-blueprint",
+     "text_fx": "tx-type",
+     "product_fx": "pr-lift"
+    },
+    "specs": {
+     "scene": "sc-specs-callouts",
+     "text_fx": "tx-type",
+     "product_fx": "pr-tilt"
+    },
+    "price": {
+     "scene": "sc-price-card",
+     "text_fx": "tx-type",
+     "product_fx": "pr-float"
+    },
+    "cta": {
+     "scene": "sc-cta-swipe",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-float"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Tech Blueprint"
+  },
+  {
+   "id": "ad-tech-dark",
+   "type": "ad",
+   "name": "أسود فاخر",
+   "industry": [
+    "electronics",
+    "cinematic"
+   ],
+   "tags": [
+    "فخم",
+    "سينمائي"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#1c1c1e",
+    "acc2": "#ffd60a"
+   },
+   "fonts": {
+    "head": "font-mada",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-cinema",
+   "frame": "fr-letterbox",
+   "overlays": [
+    "ov-dust"
+   ],
+   "transitions": [
+    "tr-flare",
+    "tr-split",
+    "tr-burn",
+    "tr-iris"
+   ],
+   "sounds": [
+    "snd-pack-cinematic",
+    "snd-boom"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-reveal",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-rise"
+    },
+    "hero": {
+     "scene": "sc-hero-closeup",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-dolly"
+    },
+    "specs": {
+     "scene": "sc-specs-one",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-push"
+    },
+    "price": {
+     "scene": "sc-price-plaque",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-push"
+    },
+    "cta": {
+     "scene": "sc-cta-cine",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-dolly"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Luxury Black"
+  },
+  {
+   "id": "ad-resto-chalk",
+   "type": "ad",
+   "name": "لوح المطعم",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "دافئ",
+    "كلاسيكي"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#d35400",
+    "acc2": "#f6c667"
+   },
+   "fonts": {
+    "head": "font-rakkas",
+    "body": "font-almarai"
+   },
+   "bg": "bg-warm",
+   "frame": null,
+   "overlays": [
+    "ov-steam"
+   ],
+   "transitions": [
+    "tr-curtain",
+    "tr-ink",
+    "tr-burn",
+    "tr-iris"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-sizzle"
+   ],
+   "music": "khaleeji",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-menu",
+     "text_fx": "tx-swing",
+     "product_fx": "pr-steam"
+    },
+    "hero": {
+     "scene": "sc-hero-plate",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-steam"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-steam"
+    },
+    "price": {
+     "scene": "sc-price-receipt",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-lift"
+    },
+    "cta": {
+     "scene": "sc-cta-delivery",
+     "text_fx": "tx-swing",
+     "product_fx": "pr-float"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Chalkboard Menu"
+  },
+  {
+   "id": "ad-resto-burger",
+   "type": "ad",
+   "name": "برقر جريء",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "جريء",
+    "مرح"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#e63946",
+    "acc2": "#ffb703"
+   },
+   "fonts": {
+    "head": "font-lalezar",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-rays",
+   "frame": null,
+   "overlays": [
+    "ov-sparks"
+   ],
+   "transitions": [
+    "tr-chevron",
+    "tr-halftone",
+    "tr-flash",
+    "tr-slices"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-sizzle",
+    "snd-clap"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-big",
+     "text_fx": "tx-stamp",
+     "product_fx": "pr-drop"
+    },
+    "hero": {
+     "scene": "sc-hero-circle",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-zoomblur"
+    },
+    "specs": {
+     "scene": "sc-specs-bubbles",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-jelly"
+    },
+    "price": {
+     "scene": "sc-price-burst",
+     "text_fx": "tx-stamp",
+     "product_fx": "pr-pulse"
+    },
+    "cta": {
+     "scene": "sc-cta-ticket",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-jelly"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Bold Burger"
+  },
+  {
+   "id": "ad-resto-cafe",
+   "type": "ad",
+   "name": "كافيه هادئ",
+   "industry": [
+    "restaurant",
+    "food"
+   ],
+   "tags": [
+    "ناعم",
+    "تحريري"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#6f4e37",
+    "acc2": "#e9c46a",
+    "ink": "#2b1d12"
+   },
+   "fonts": {
+    "head": "font-amiri",
+    "body": "font-almarai"
+   },
+   "bg": "bg-paper",
+   "frame": "fr-soft",
+   "overlays": [
+    "ov-steam",
+    "ov-grain"
+   ],
+   "transitions": [
+    "tr-ink",
+    "tr-curtain",
+    "tr-split",
+    "tr-iris"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-pluck"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-cine",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-steam"
+    },
+    "hero": {
+     "scene": "sc-hero-plate",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-steam"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-lift"
+    },
+    "price": {
+     "scene": "sc-price-tag",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-swing"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-lift"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Quiet Café"
+  },
+  {
+   "id": "ad-resto-night",
+   "type": "ad",
+   "name": "سهرة المطعم",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "ليلي",
+    "فخم"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#9b2226",
+    "acc2": "#ee9b00"
+   },
+   "fonts": {
+    "head": "font-el-messiri",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-bokeh",
+   "frame": "fr-gold",
+   "overlays": [
+    "ov-dust"
+   ],
+   "transitions": [
+    "tr-flare",
+    "tr-doors",
+    "tr-burn",
+    "tr-curtain"
+   ],
+   "sounds": [
+    "snd-pack-cinematic",
+    "snd-glass"
+   ],
+   "music": "khaleeji",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-reveal",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-steam"
+    },
+    "hero": {
+     "scene": "sc-hero-podium",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-lift"
+    },
+    "specs": {
+     "scene": "sc-specs-callouts",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-tilt"
+    },
+    "price": {
+     "scene": "sc-price-plaque",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-push"
+    },
+    "cta": {
+     "scene": "sc-cta-cine",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-dolly"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Dinner Night"
+  },
+  {
+   "id": "ad-resto-delivery",
+   "type": "ad",
+   "name": "توصيل سريع",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "سرعة",
+    "عصري"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#00a86b",
+    "acc2": "#ffd60a"
+   },
+   "fonts": {
+    "head": "font-changa",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-split",
+   "frame": "fr-stories",
+   "overlays": [],
+   "transitions": [
+    "tr-whip",
+    "tr-chevron",
+    "tr-stack",
+    "tr-slices"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-cash"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-count",
+     "text_fx": "tx-kinetic",
+     "product_fx": "pr-slide"
+    },
+    "hero": {
+     "scene": "sc-hero-side",
+     "text_fx": "tx-skew",
+     "product_fx": "pr-slide"
+    },
+    "specs": {
+     "scene": "sc-specs-stack",
+     "text_fx": "tx-skew",
+     "product_fx": "pr-float"
+    },
+    "price": {
+     "scene": "sc-price-ribbon",
+     "text_fx": "tx-kinetic",
+     "product_fx": "pr-spin3d"
+    },
+    "cta": {
+     "scene": "sc-cta-delivery",
+     "text_fx": "tx-skew",
+     "product_fx": "pr-float"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Fast Delivery"
+  },
+  {
+   "id": "ad-estate-lux",
+   "type": "ad",
+   "name": "عقار فاخر",
+   "industry": [
+    "realestate"
+   ],
+   "tags": [
+    "فخم",
+    "هادئ"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#1d1d1b",
+    "acc2": "#d9b46a"
+   },
+   "fonts": {
+    "head": "font-el-messiri",
+    "body": "font-almarai"
+   },
+   "bg": "bg-marble",
+   "frame": "fr-gold",
+   "overlays": [
+    "ov-gold",
+    "ov-vignette"
+   ],
+   "transitions": [
+    "tr-doors",
+    "tr-flare",
+    "tr-split",
+    "tr-curtain"
+   ],
+   "sounds": [
+    "snd-pack-cinematic",
+    "snd-door"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-cine",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-dolly"
+    },
+    "hero": {
+     "scene": "sc-hero-closeup",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-dolly"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-push"
+    },
+    "price": {
+     "scene": "sc-price-plaque",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-push"
+    },
+    "cta": {
+     "scene": "sc-cta-cine",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-dolly"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Luxury Property"
+  },
+  {
+   "id": "ad-estate-sky",
+   "type": "ad",
+   "name": "سكن مشرق",
+   "industry": [
+    "realestate"
+   ],
+   "tags": [
+    "منعش",
+    "عائلي"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#0077b6",
+    "acc2": "#ffb703",
+    "ink": "#0d2a4a"
+   },
+   "fonts": {
+    "head": "font-almarai",
+    "body": "font-almarai"
+   },
+   "bg": "bg-sky",
+   "frame": null,
+   "overlays": [],
+   "transitions": [
+    "tr-split",
+    "tr-iris",
+    "tr-curtain",
+    "tr-blinds"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-door"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-split",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-push"
+    },
+    "hero": {
+     "scene": "sc-hero-blueprint",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-push"
+    },
+    "specs": {
+     "scene": "sc-specs-bento",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-lift"
+    },
+    "price": {
+     "scene": "sc-price-card",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-push"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-lift"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Bright Living"
+  },
+  {
+   "id": "ad-estate-plan",
+   "type": "ad",
+   "name": "مخطط الوحدة",
+   "industry": [
+    "realestate"
+   ],
+   "tags": [
+    "هندسي",
+    "تقني"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#0b3a7a",
+    "acc2": "#ffd166"
+   },
+   "fonts": {
+    "head": "font-readex-pro",
+    "body": "font-almarai"
+   },
+   "bg": "bg-blueprint",
+   "frame": "fr-corners",
+   "overlays": [],
+   "transitions": [
+    "tr-blinds",
+    "tr-tiles",
+    "tr-split",
+    "tr-iris"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-blip"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-big",
+     "text_fx": "tx-type",
+     "product_fx": "pr-wipe"
+    },
+    "hero": {
+     "scene": "sc-hero-blueprint",
+     "text_fx": "tx-type",
+     "product_fx": "pr-push"
+    },
+    "specs": {
+     "scene": "sc-specs-callouts",
+     "text_fx": "tx-type",
+     "product_fx": "pr-push"
+    },
+    "price": {
+     "scene": "sc-price-plaque",
+     "text_fx": "tx-type",
+     "product_fx": "pr-push"
+    },
+    "cta": {
+     "scene": "sc-cta-swipe",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-push"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Floor Plan"
+  },
+  {
+   "id": "ad-estate-night",
+   "type": "ad",
+   "name": "ليالي المدينة",
+   "industry": [
+    "realestate",
+    "cinematic"
+   ],
+   "tags": [
+    "ليلي",
+    "فخم"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#14213d",
+    "acc2": "#fca311"
+   },
+   "fonts": {
+    "head": "font-reem-kufi",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-night-lux",
+   "frame": "fr-letterbox",
+   "overlays": [
+    "ov-dust"
+   ],
+   "transitions": [
+    "tr-flare",
+    "tr-burn",
+    "tr-doors",
+    "tr-split"
+   ],
+   "sounds": [
+    "snd-pack-cinematic",
+    "snd-boom"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-reveal",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-dolly"
+    },
+    "hero": {
+     "scene": "sc-hero-closeup",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-dolly"
+    },
+    "specs": {
+     "scene": "sc-specs-one",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-push"
+    },
+    "price": {
+     "scene": "sc-price-plaque",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-push"
+    },
+    "cta": {
+     "scene": "sc-cta-cine",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-dolly"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "City Nights"
+  },
+  {
+   "id": "ad-estate-modern",
+   "type": "ad",
+   "name": "شقق عصرية",
+   "industry": [
+    "realestate",
+    "modern"
+   ],
+   "tags": [
+    "عصري",
+    "نظيف"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#2a9d8f",
+    "acc2": "#e9c46a"
+   },
+   "fonts": {
+    "head": "font-mada",
+    "body": "font-almarai"
+   },
+   "bg": "bg-mesh",
+   "frame": "fr-stories",
+   "overlays": [],
+   "transitions": [
+    "tr-split",
+    "tr-stack",
+    "tr-iris",
+    "tr-slices"
+   ],
+   "sounds": [
+    "snd-pack-soft"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-pov",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-push"
+    },
+    "hero": {
+     "scene": "sc-hero-card",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-tilt"
+    },
+    "specs": {
+     "scene": "sc-specs-bento",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-lift"
+    },
+    "price": {
+     "scene": "sc-price-ribbon",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-push"
+    },
+    "cta": {
+     "scene": "sc-cta-mini",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-float"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Modern Apartments"
+  },
+  {
+   "id": "ad-estate-land",
+   "type": "ad",
+   "name": "أرض وفرصة",
+   "industry": [
+    "realestate"
+   ],
+   "tags": [
+    "جريء",
+    "استثمار"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#386641",
+    "acc2": "#f2e8cf"
+   },
+   "fonts": {
+    "head": "font-changa",
+    "body": "font-almarai"
+   },
+   "bg": "bg-shift",
+   "frame": "fr-soft",
+   "overlays": [
+    "ov-leak"
+   ],
+   "transitions": [
+    "tr-diag",
+    "tr-split",
+    "tr-curtain",
+    "tr-flare"
+   ],
+   "sounds": [
+    "snd-pack-cinematic",
+    "snd-door"
+   ],
+   "music": "khaleeji",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-question",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-push"
+    },
+    "hero": {
+     "scene": "sc-hero-blueprint",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-dolly"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-push"
+    },
+    "price": {
+     "scene": "sc-price-slash",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-push"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-lift"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Land Opportunity"
+  },
+  {
+   "id": "ad-brand-story",
+   "type": "ad",
+   "name": "قصة العلامة",
+   "industry": [
+    "brand"
+   ],
+   "tags": [
+    "فخم",
+    "هادئ"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#111111",
+    "acc2": "#c9a227"
+   },
+   "fonts": {
+    "head": "font-reem-kufi",
+    "body": "font-almarai"
+   },
+   "bg": "bg-night-lux",
+   "frame": "fr-gold",
+   "overlays": [
+    "ov-stars"
+   ],
+   "transitions": [
+    "tr-flare",
+    "tr-doors",
+    "tr-curtain",
+    "tr-split"
+   ],
+   "sounds": [
+    "snd-pack-cinematic",
+    "snd-glass"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-cine",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-rise"
+    },
+    "hero": {
+     "scene": "sc-hero-logo",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-lift"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-lift"
+    },
+    "price": {
+     "scene": "sc-price-plaque",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-push"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-lift"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Brand Story"
+  },
+  {
+   "id": "ad-brand-perfume",
+   "type": "ad",
+   "name": "عطر ساحر",
+   "industry": [
+    "brand",
+    "cinematic"
+   ],
+   "tags": [
+    "عطور",
+    "فخم"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#4a0e4e",
+    "acc2": "#f4d08b"
+   },
+   "fonts": {
+    "head": "font-el-messiri",
+    "body": "font-almarai"
+   },
+   "bg": "bg-bokeh",
+   "frame": "fr-soft",
+   "overlays": [
+    "ov-gold",
+    "ov-leak"
+   ],
+   "transitions": [
+    "tr-flare",
+    "tr-ink",
+    "tr-curtain",
+    "tr-burn"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-glass"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-reveal",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-rise"
+    },
+    "hero": {
+     "scene": "sc-hero-podium",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-lift"
+    },
+    "specs": {
+     "scene": "sc-specs-callouts",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-tilt"
+    },
+    "price": {
+     "scene": "sc-price-plaque",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-push"
+    },
+    "cta": {
+     "scene": "sc-cta-cine",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-dolly"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Enchanting Fragrance"
+  },
+  {
+   "id": "ad-brand-clean",
+   "type": "ad",
+   "name": "بسيط ونظيف",
+   "industry": [
+    "brand",
+    "modern"
+   ],
+   "tags": [
+    "نظيف",
+    "عصري"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#3120ff",
+    "acc2": "#4fe3ff",
+    "ink": "#151a2c"
+   },
+   "fonts": {
+    "head": "font-readex-pro",
+    "body": "font-readex-pro"
+   },
+   "bg": "bg-studio",
+   "frame": null,
+   "overlays": [],
+   "transitions": [
+    "tr-split",
+    "tr-iris",
+    "tr-flash",
+    "tr-curtain"
+   ],
+   "sounds": [
+    "snd-pack-soft"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-split",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-lift"
+    },
+    "hero": {
+     "scene": "sc-hero-type",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-lift"
+    },
+    "specs": {
+     "scene": "sc-specs-bento",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-lift"
+    },
+    "price": {
+     "scene": "sc-price-card",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-lift"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-lift"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Clean & Simple"
+  },
+  {
+   "id": "ad-brand-heritage",
+   "type": "ad",
+   "name": "تراث وأصالة",
+   "industry": [
+    "brand"
+   ],
+   "tags": [
+    "تراثي",
+    "دافئ"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#7f4f24",
+    "acc2": "#e6ccb2"
+   },
+   "fonts": {
+    "head": "font-aref-ruqaa",
+    "body": "font-almarai"
+   },
+   "bg": "bg-paper",
+   "frame": "fr-gold",
+   "overlays": [
+    "ov-grain"
+   ],
+   "transitions": [
+    "tr-ink",
+    "tr-curtain",
+    "tr-burn",
+    "tr-doors"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-pluck"
+   ],
+   "music": "khaleeji",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-cine",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-rise"
+    },
+    "hero": {
+     "scene": "sc-hero-logo",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-lift"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-highlight",
+     "product_fx": "pr-lift"
+    },
+    "price": {
+     "scene": "sc-price-tag",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-swing"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-lift"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Heritage"
+  },
+  {
+   "id": "ad-brand-bold",
+   "type": "ad",
+   "name": "هوية جريئة",
+   "industry": [
+    "brand",
+    "modern"
+   ],
+   "tags": [
+    "جريء",
+    "عصري"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#ff4d00",
+    "acc2": "#111111"
+   },
+   "fonts": {
+    "head": "font-mada",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-split",
+   "frame": null,
+   "overlays": [],
+   "transitions": [
+    "tr-slices",
+    "tr-split",
+    "tr-chevron",
+    "tr-stack"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-thud"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-wall",
+     "text_fx": "tx-kinetic",
+     "product_fx": "pr-slide"
+    },
+    "hero": {
+     "scene": "sc-hero-type",
+     "text_fx": "tx-kinetic",
+     "product_fx": "pr-zoomblur"
+    },
+    "specs": {
+     "scene": "sc-specs-one",
+     "text_fx": "tx-kinetic",
+     "product_fx": "pr-push"
+    },
+    "price": {
+     "scene": "sc-price-ribbon",
+     "text_fx": "tx-kinetic",
+     "product_fx": "pr-pulse"
+    },
+    "cta": {
+     "scene": "sc-cta-mini",
+     "text_fx": "tx-kinetic",
+     "product_fx": "pr-popspin"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Bold Identity"
+  },
+  {
+   "id": "ad-brand-gradient",
+   "type": "ad",
+   "name": "تدرّج الهوية",
+   "industry": [
+    "brand"
+   ],
+   "tags": [
+    "عصري",
+    "ناعم"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#5f0f40",
+    "acc2": "#fb8b24"
+   },
+   "fonts": {
+    "head": "font-tajawal",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-mesh",
+   "frame": "fr-soft",
+   "overlays": [
+    "ov-sweep"
+   ],
+   "transitions": [
+    "tr-iris",
+    "tr-ink",
+    "tr-flare",
+    "tr-curtain"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-swish"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-pov",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-float"
+    },
+    "hero": {
+     "scene": "sc-hero-circle",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-float"
+    },
+    "specs": {
+     "scene": "sc-specs-stack",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-lift"
+    },
+    "price": {
+     "scene": "sc-price-card",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-float"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-lift"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Gradient Identity"
+  },
+  {
+   "id": "ad-cine-trailer",
+   "type": "ad",
+   "name": "تريلر فيلم",
+   "industry": [
+    "cinematic"
+   ],
+   "tags": [
+    "سينمائي",
+    "جريء"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#0b0b0b",
+    "acc2": "#e5383b"
+   },
+   "fonts": {
+    "head": "font-changa",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-cinema",
+   "frame": "fr-letterbox",
+   "overlays": [
+    "ov-dust",
+    "ov-grain"
+   ],
+   "transitions": [
+    "tr-flash",
+    "tr-burn",
+    "tr-flare",
+    "tr-flash"
+   ],
+   "sounds": [
+    "snd-pack-cinematic",
+    "snd-boom",
+    "snd-riser-up"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-cine",
+     "text_fx": "tx-zoom-out",
+     "product_fx": "pr-rise"
+    },
+    "hero": {
+     "scene": "sc-hero-closeup",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-dolly"
+    },
+    "specs": {
+     "scene": "sc-specs-one",
+     "text_fx": "tx-zoom-out",
+     "product_fx": "pr-push"
+    },
+    "price": {
+     "scene": "sc-price-slash",
+     "text_fx": "tx-zoom-out",
+     "product_fx": "pr-push"
+    },
+    "cta": {
+     "scene": "sc-cta-cine",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-dolly"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Movie Trailer"
+  },
+  {
+   "id": "ad-cine-noir",
+   "type": "ad",
+   "name": "نوار",
+   "industry": [
+    "cinematic"
+   ],
+   "tags": [
+    "داكن",
+    "غامض"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#222222",
+    "acc2": "#f1f1f1"
+   },
+   "fonts": {
+    "head": "font-amiri",
+    "body": "font-almarai"
+   },
+   "bg": "bg-cinema",
+   "frame": "fr-film",
+   "overlays": [
+    "ov-grain",
+    "ov-vignette"
+   ],
+   "transitions": [
+    "tr-burn",
+    "tr-iris",
+    "tr-flash",
+    "tr-split"
+   ],
+   "sounds": [
+    "snd-pack-cinematic",
+    "snd-thud"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-reveal",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-rise"
+    },
+    "hero": {
+     "scene": "sc-hero-type",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-dolly"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-push"
+    },
+    "price": {
+     "scene": "sc-price-plaque",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-push"
+    },
+    "cta": {
+     "scene": "sc-cta-cine",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-dolly"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Noir"
+  },
+  {
+   "id": "ad-cine-epic",
+   "type": "ad",
+   "name": "ملحمي",
+   "industry": [
+    "cinematic"
+   ],
+   "tags": [
+    "ملحمي",
+    "حماسي"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#1b263b",
+    "acc2": "#ffb703"
+   },
+   "fonts": {
+    "head": "font-mada",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-bokeh",
+   "frame": "fr-letterbox",
+   "overlays": [
+    "ov-sparks",
+    "ov-leak"
+   ],
+   "transitions": [
+    "tr-flare",
+    "tr-zoomblur",
+    "tr-burn",
+    "tr-flash"
+   ],
+   "sounds": [
+    "snd-pack-cinematic",
+    "snd-boom",
+    "snd-riser-up"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-tunnel",
+     "text_fx": "tx-zoom-out",
+     "product_fx": "pr-zoomblur"
+    },
+    "hero": {
+     "scene": "sc-hero-podium",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-rise"
+    },
+    "specs": {
+     "scene": "sc-specs-callouts",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-tilt"
+    },
+    "price": {
+     "scene": "sc-price-card",
+     "text_fx": "tx-zoom-out",
+     "product_fx": "pr-push"
+    },
+    "cta": {
+     "scene": "sc-cta-cine",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-dolly"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Epic"
+  },
+  {
+   "id": "ad-cine-camera",
+   "type": "ad",
+   "name": "عدسة المصوّر",
+   "industry": [
+    "cinematic",
+    "modern"
+   ],
+   "tags": [
+    "تصوير",
+    "عصري"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#101010",
+    "acc2": "#ff4d4d"
+   },
+   "fonts": {
+    "head": "font-readex-pro",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-grid",
+   "frame": "fr-rec",
+   "overlays": [
+    "ov-vignette"
+   ],
+   "transitions": [
+    "tr-shutter",
+    "tr-flash",
+    "tr-shutter",
+    "tr-whip"
+   ],
+   "sounds": [
+    "snd-pack-cinematic",
+    "snd-blip"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-pov",
+     "text_fx": "tx-type",
+     "product_fx": "pr-push"
+    },
+    "hero": {
+     "scene": "sc-hero-closeup",
+     "text_fx": "tx-type",
+     "product_fx": "pr-dolly"
+    },
+    "specs": {
+     "scene": "sc-specs-callouts",
+     "text_fx": "tx-type",
+     "product_fx": "pr-tilt"
+    },
+    "price": {
+     "scene": "sc-price-neon",
+     "text_fx": "tx-type",
+     "product_fx": "pr-push"
+    },
+    "cta": {
+     "scene": "sc-cta-swipe",
+     "text_fx": "tx-type",
+     "product_fx": "pr-float"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Photographer's Lens"
+  },
+  {
+   "id": "ad-cine-gold",
+   "type": "ad",
+   "name": "سجادة ذهبية",
+   "industry": [
+    "cinematic",
+    "brand"
+   ],
+   "tags": [
+    "فخم",
+    "احتفال"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#0d0d0d",
+    "acc2": "#e0b04a"
+   },
+   "fonts": {
+    "head": "font-el-messiri",
+    "body": "font-almarai"
+   },
+   "bg": "bg-night-lux",
+   "frame": "fr-letterbox",
+   "overlays": [
+    "ov-gold",
+    "ov-dust"
+   ],
+   "transitions": [
+    "tr-flare",
+    "tr-doors",
+    "tr-flare",
+    "tr-split"
+   ],
+   "sounds": [
+    "snd-pack-cinematic",
+    "snd-glass"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-cine",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-rise"
+    },
+    "hero": {
+     "scene": "sc-hero-podium",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-lift"
+    },
+    "specs": {
+     "scene": "sc-specs-one",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-push"
+    },
+    "price": {
+     "scene": "sc-price-plaque",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-push"
+    },
+    "cta": {
+     "scene": "sc-cta-cine",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-dolly"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Golden Carpet"
+  },
+  {
+   "id": "ad-modern-pop",
+   "type": "ad",
+   "name": "بوب ملوّن",
+   "industry": [
+    "modern"
+   ],
+   "tags": [
+    "مرح",
+    "عصري"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#ff006e",
+    "acc2": "#ffbe0b"
+   },
+   "fonts": {
+    "head": "font-baloo-bhaijaan-2",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-checker",
+   "frame": null,
+   "overlays": [
+    "ov-stars"
+   ],
+   "transitions": [
+    "tr-halftone",
+    "tr-rings",
+    "tr-tiles",
+    "tr-bubbles"
+   ],
+   "sounds": [
+    "snd-pack-retro",
+    "snd-bubble"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-sticker",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-popspin"
+    },
+    "hero": {
+     "scene": "sc-hero-fan",
+     "text_fx": "tx-bounce-in",
+     "product_fx": "pr-swing"
+    },
+    "specs": {
+     "scene": "sc-specs-bento",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-jelly"
+    },
+    "price": {
+     "scene": "sc-price-tag",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-swing"
+    },
+    "cta": {
+     "scene": "sc-cta-mini",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-popspin"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Colour Pop"
+  },
+  {
+   "id": "ad-modern-mesh",
+   "type": "ad",
+   "name": "تدرّج ناعم",
+   "industry": [
+    "modern"
+   ],
+   "tags": [
+    "ناعم",
+    "عصري"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#7209b7",
+    "acc2": "#4cc9f0"
+   },
+   "fonts": {
+    "head": "font-readex-pro",
+    "body": "font-readex-pro"
+   },
+   "bg": "bg-mesh",
+   "frame": "fr-stories",
+   "overlays": [],
+   "transitions": [
+    "tr-iris",
+    "tr-split",
+    "tr-ink",
+    "tr-stack"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-swish"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-pov",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-float"
+    },
+    "hero": {
+     "scene": "sc-hero-card",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-tilt"
+    },
+    "specs": {
+     "scene": "sc-specs-bento",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-lift"
+    },
+    "price": {
+     "scene": "sc-price-card",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-float"
+    },
+    "cta": {
+     "scene": "sc-cta-swipe",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-float"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Soft Gradient"
+  },
+  {
+   "id": "ad-modern-social",
+   "type": "ad",
+   "name": "ستوري سوشال",
+   "industry": [
+    "modern"
+   ],
+   "tags": [
+    "سوشال",
+    "سريع"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#111111",
+    "acc2": "#00f5d4"
+   },
+   "fonts": {
+    "head": "font-tajawal",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-shift",
+   "frame": "fr-stories",
+   "overlays": [],
+   "transitions": [
+    "tr-whip",
+    "tr-stack",
+    "tr-split",
+    "tr-chevron"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-swish"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-pov",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-slide"
+    },
+    "hero": {
+     "scene": "sc-hero-side",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-slide"
+    },
+    "specs": {
+     "scene": "sc-specs-stack",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-float"
+    },
+    "price": {
+     "scene": "sc-price-slash",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-pulse"
+    },
+    "cta": {
+     "scene": "sc-cta-swipe",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-float"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Social Story"
+  },
+  {
+   "id": "ad-modern-mag",
+   "type": "ad",
+   "name": "مجلة عصرية",
+   "industry": [
+    "modern"
+   ],
+   "tags": [
+    "تحريري",
+    "أزياء"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#e63946",
+    "acc2": "#f1faee",
+    "ink": "#1d1d1d"
+   },
+   "fonts": {
+    "head": "font-amiri",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-studio",
+   "frame": null,
+   "overlays": [
+    "ov-grain"
+   ],
+   "transitions": [
+    "tr-blinds",
+    "tr-split",
+    "tr-iris",
+    "tr-curtain"
+   ],
+   "sounds": [
+    "snd-pack-soft"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-split",
+     "text_fx": "tx-highlight",
+     "product_fx": "pr-lift"
+    },
+    "hero": {
+     "scene": "sc-hero-type",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-lift"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-highlight",
+     "product_fx": "pr-lift"
+    },
+    "price": {
+     "scene": "sc-price-tag",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-swing"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-lift"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Modern Magazine"
+  },
+  {
+   "id": "ad-modern-sport",
+   "type": "ad",
+   "name": "طاقة رياضية",
+   "industry": [
+    "modern"
+   ],
+   "tags": [
+    "رياضي",
+    "حماسي"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#06d6a0",
+    "acc2": "#ef476f"
+   },
+   "fonts": {
+    "head": "font-changa",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-split",
+   "frame": null,
+   "overlays": [
+    "ov-sparks"
+   ],
+   "transitions": [
+    "tr-slices",
+    "tr-diag",
+    "tr-whip",
+    "tr-chevron"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-thud"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-count",
+     "text_fx": "tx-kinetic",
+     "product_fx": "pr-zoomblur"
+    },
+    "hero": {
+     "scene": "sc-hero-side",
+     "text_fx": "tx-skew",
+     "product_fx": "pr-slide"
+    },
+    "specs": {
+     "scene": "sc-specs-bars",
+     "text_fx": "tx-skew",
+     "product_fx": "pr-tilt"
+    },
+    "price": {
+     "scene": "sc-price-ribbon",
+     "text_fx": "tx-kinetic",
+     "product_fx": "pr-spin3d"
+    },
+    "cta": {
+     "scene": "sc-cta-button",
+     "text_fx": "tx-skew",
+     "product_fx": "pr-pulse"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Sport Energy"
+  },
+  {
+   "id": "ad-modern-kids",
+   "type": "ad",
+   "name": "عالم الأطفال",
+   "industry": [
+    "modern"
+   ],
+   "tags": [
+    "أطفال",
+    "مرح"
+   ],
+   "desc": "",
+   "palette": {
+    "acc": "#4361ee",
+    "acc2": "#ffd166"
+   },
+   "fonts": {
+    "head": "font-marhey",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-dots",
+   "frame": null,
+   "overlays": [
+    "ov-bubbles"
+   ],
+   "transitions": [
+    "tr-bubbles",
+    "tr-rings",
+    "tr-clock",
+    "tr-halftone"
+   ],
+   "sounds": [
+    "snd-pack-retro",
+    "snd-bubble",
+    "snd-clap"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-question",
+     "text_fx": "tx-bounce-in",
+     "product_fx": "pr-jelly"
+    },
+    "hero": {
+     "scene": "sc-hero-circle",
+     "text_fx": "tx-elastic",
+     "product_fx": "pr-orbit"
+    },
+    "specs": {
+     "scene": "sc-specs-bubbles",
+     "text_fx": "tx-bounce-in",
+     "product_fx": "pr-jelly"
+    },
+    "price": {
+     "scene": "sc-price-burst",
+     "text_fx": "tx-bounce-in",
+     "product_fx": "pr-jelly"
+    },
+    "cta": {
+     "scene": "sc-cta-mini",
+     "text_fx": "tx-wave",
+     "product_fx": "pr-popspin"
+    }
+   },
+   "author": "المصباح",
+   "name_en": "Kids World"
+  },
+  {
+   "id": "ad-legacy-impact",
+   "type": "ad",
+   "name": "صدمة (الأصلي)",
+   "industry": [
+    "electronics",
+    "sale"
+   ],
+   "tags": [
+    "أصلي"
+   ],
+   "desc": "حماسي أزرق قوي",
+   "legacy": "impact",
+   "author": "المصباح",
+   "name_en": "Impact (original)"
+  },
+  {
+   "id": "ad-legacy-studio",
+   "type": "ad",
+   "name": "استوديو (الأصلي)",
+   "industry": [
+    "brand",
+    "electronics"
+   ],
+   "tags": [
+    "أصلي"
+   ],
+   "desc": "فاتح وفخم",
+   "legacy": "studio",
+   "author": "المصباح",
+   "name_en": "Studio (original)"
+  },
+  {
+   "id": "ad-legacy-neon",
+   "type": "ad",
+   "name": "نيون (الأصلي)",
+   "industry": [
+    "electronics",
+    "modern"
+   ],
+   "tags": [
+    "أصلي"
+   ],
+   "desc": "ليلي متوهج",
+   "legacy": "neon",
+   "author": "المصباح",
+   "name_en": "Neon (original)"
+  },
+  {
+   "id": "ad-legacy-sale",
+   "type": "ad",
+   "name": "تخفيضات (الأصلي)",
+   "industry": [
+    "sale"
+   ],
+   "tags": [
+    "أصلي"
+   ],
+   "desc": "عروض صارخة",
+   "legacy": "sale",
+   "author": "المصباح",
+   "name_en": "Sale (original)"
+  },
+  {
+   "id": "ad-legacy-magazine",
+   "type": "ad",
+   "name": "مجلة (الأصلي)",
+   "industry": [
+    "modern",
+    "brand"
+   ],
+   "tags": [
+    "أصلي"
+   ],
+   "desc": "تحريري أنيق",
+   "legacy": "magazine",
+   "author": "المصباح",
+   "name_en": "Magazine (original)"
+  },
+  {
+   "id": "ad-legacy-gallery",
+   "type": "ad",
+   "name": "معرض (الأصلي)",
+   "industry": [
+    "modern"
+   ],
+   "tags": [
+    "أصلي"
+   ],
+   "desc": "بطاقات تدور",
+   "legacy": "gallery",
+   "author": "المصباح",
+   "name_en": "Gallery (original)"
+  }
+ ]
+}

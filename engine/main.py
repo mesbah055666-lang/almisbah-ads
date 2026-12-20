@@ -1,6 +1,6 @@
 """Heavy job: python -m engine.main ACTION ID ARG
 Actions: sync | add_url | make | redo | prepare | publish | remind | expire | test"""
-import datetime, json, os, random, sys, traceback
+import datetime, json, os, random, subprocess, sys, traceback
 from zoneinfo import ZoneInfo
 from engine import store
 from engine.notify import notify, push_setup
@@ -52,7 +52,9 @@ def make_product(pid, note=''):
     if not p:
         from engine import salla
         p = salla.product(pid)
-    aid = new_ad(p, 'picked', note); q = store.queue(); q['items'].insert(0, aid); store.save_queue(q)
+    tmp = {}; note = parse_pins(tmp, note)
+    aid = new_ad(p, 'picked', note); q = store.queue()
+    if tmp: m = store.meta(aid); m.update(tmp); store.save_meta(aid, m); q['items'].insert(0, aid); store.save_queue(q)
     make(aid)
     return aid
 
@@ -84,7 +86,7 @@ def mark_used(pid):
 
 # ---------------------------------------------------------------- making the ad
 def make(aid, note=''):
-    from engine import writer, render
+    from engine import writer, render, compose
     s = store.settings(); m = store.meta(aid)
     if note: m['note'] = note
     m['status'] = 'making'; m.pop('error', None); store.save_meta(aid, m)
@@ -93,27 +95,63 @@ def make(aid, note=''):
         script = writer.write(m['product'], s, m.get('note', ''), recent=st.get('recent_lines', []), rng=rng, recent_recipes=st.get('recent_recipes', []))
         out = store.media_path(aid, 'ad.mp4')
         music = store.pick_music(s, m.get('music'))
-        tpl = choose_template(s, m, script)
+        rec, tpl, why, plan = compose_ad(s, m, script, st)
         seed = random.randint(1, 10**6)
-        info = render.build(m['product'], script, s, out, music=music, template=tpl, seed=seed)
+        info = render.build(m['product'], script, s, out, music=music, template=tpl or 'compose', seed=seed, plan=plan)
     except Exception as e:
         m = store.meta(aid); m.update(status='failed', error=str(e)[:400], failed_action='make'); store.save_meta(aid, m)
         raise
     m = store.meta(aid)
     m.update(script=script, caption=script.get('caption', '')[:160], total=info['total'], voice=info.get('voice'),
-             music_used=info.get('music'), sfx=info.get('sfx', 0), sfx_pack=info.get('sfx_pack'), recipe=script.get('recipe'), scenes=info.get('scenes'), template=tpl, seed=seed,
+             music_used=info.get('music'), sfx=info.get('sfx', 0), sfx_pack=info.get('sfx_pack'), recipe=script.get('recipe'), scenes=info.get('scenes'), template=tpl or 'compose', seed=seed,
+             composition=compose.summary(rec, tpl) if (rec or tpl) else None, compose_why=why,
              version=m.get('version', 0) + 1, status='approved' if s.get('mode') == 'auto' else 'ready',
              approved=s.get('mode') == 'auto', cost=round(writer.USAGE['cost'], 5))
     store.save_meta(aid, m); store.log(aid, 'الإعلان جاهز')
     st = store.state()                                   # remember what was said, so the next ads say something else
     st['recent_lines'] = (st.get('recent_lines', []) + writer.lines_of(script))[-40:]
     st['recent_recipes'] = (st.get('recent_recipes', []) + [script.get('recipe') or {}])[-8:]
+    if rec:
+        st['recent_parts'] = (st.get('recent_parts', []) + compose.parts_of(rec))[-60:]
+        if rec.get('base'): st['recent_ads'] = (st.get('recent_ads', []) + [rec['base']])[-6:]
+    if tpl: st['recent_templates'] = (st.get('recent_templates', []) + [tpl])[-6:]
     store.save_state(st)
     store.media_commit()
     if s.get('mode') != 'auto':
         notify('إعلان جاهز للمراجعة', f"{m['product']['name'][:60]}\nراجعه ووافق عليه قبل موعد النشر.", click=link(aid), tags='eyes',
                actions=[('افتح الإعلان', link(aid))] if APP else None)
     return aid
+
+
+def compose_ad(s, m, script, st):
+    """-> (recipe, legacy template or None, why, plan). Library first; if anything about the library breaks, the six originals still work."""
+    from engine import compose
+    try:
+        rec, tpl, why = compose.decide(m['product'], script, s, st, pin=m.get('template_pick'), force=m.get('force_parts') or ())
+        if tpl: return None, tpl, why, None
+        return rec, None, why, compose.resolve(rec, s)
+    except Exception as e:
+        traceback.print_exc(); print('library composer failed, using an original template:', e)
+        return None, choose_template(s, m, script), 'احتياطي', None
+
+
+def parse_pins(m, note):
+    """'template=ID' and 'part=ID,ID' at the start of a note come from the app (redo sheet / studio 'try it')."""
+    words = (note or '').split(' ')
+    while words and ('=' in words[0]) and words[0].split('=', 1)[0] in ('template', 'part'):
+        k, v = words.pop(0).split('=', 1)
+        if k == 'template': m['template_pick'] = None if v in ('auto', '') else v
+        else: m['force_parts'] = [x for x in v.split(',') if x]
+    return ' '.join(words).strip()
+
+
+def lib_index(*_):
+    from engine import library
+    library.rebuild_index()
+    bad = library.check()
+    if bad: print('\n'.join(bad))
+    subprocess.run(['git', 'add', 'library/index.json'], cwd=library.ROOT)
+    notify('تحدّث فهرس المكتبة', f"{len(library.load())} عنصر" + (f" — {len(bad)} ملاحظة" if bad else ''), tags='books')
 
 
 def choose_template(s, m, script):
@@ -156,9 +194,8 @@ def remix(aid, track=''):
 def redo(aid, note=''):
     """note may start with 'template=NAME' (picked in the app) — the rest is your note to the writer."""
     m = store.meta(aid); m['approved'] = False
-    if note.startswith('template='):
-        first, _, note = note.partition(' ')
-        m['template_pick'] = first.split('=', 1)[1] if first.split('=', 1)[1] != 'auto' else None
+    m.pop('force_parts', None)
+    note = parse_pins(m, note)
     store.save_meta(aid, m)
     return make(aid, note)
 
@@ -240,7 +277,7 @@ def push_test(*_):
     notify('تجربة الإشعارات ✓', 'الإشعارات شغّالة على جوالك. بيوصلك هنا كل إعلان جاهز وكل نشر.')
 
 
-ACTIONS = {'remix': remix, 'oauth': oauth, 'push_setup': push_setup, 'push_test': push_test, 'sync': lambda i, a: sync(), 'make_product': make_product, 'add_url': add_url, 'make': lambda i, a: make(i, a), 'redo': lambda i, a: redo(i, a),
+ACTIONS = {'lib_index': lib_index, 'remix': remix, 'oauth': oauth, 'push_setup': push_setup, 'push_test': push_test, 'sync': lambda i, a: sync(), 'make_product': make_product, 'add_url': add_url, 'make': lambda i, a: make(i, a), 'redo': lambda i, a: redo(i, a),
            'prepare': prepare, 'publish': publish, 'remind': remind, 'expire': expire}
 
 

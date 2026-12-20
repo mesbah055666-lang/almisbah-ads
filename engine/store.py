@@ -45,6 +45,7 @@ DEFAULT_SETTINGS = {
     "music_track": "",
     "music_volume": 0.22,
     "show_logo": True,
+    "compose_mode": "mix", "mix_rate": 0.45, "industry": "auto", "palette_mode": "mix", "legacy_share": 0.1, "ai_compose": True, "text_unity": 0.5, "lib_disabled": [],   # creative library (library/)
     "templates": ["impact", "studio", "neon", "sale", "magazine", "gallery"],   # which looks the app may use
     "transitions": True,                 # a different transition at every cut
     "hashtags": ["#المصباح_الأزرق", "#عروض"],

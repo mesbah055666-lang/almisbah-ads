@@ -1,0 +1,2039 @@
+{
+ "format": "misbah-pack",
+ "version": 1,
+ "name": "الخطوط والأيقونات والعناصر",
+ "items": [
+  {
+   "id": "font-cairo",
+   "type": "font",
+   "name": "القاهرة (Cairo)",
+   "family": "Cairo",
+   "tags": [
+    "عام",
+    "عصري"
+   ],
+   "faces": [
+    {
+     "src": "engine/template/cairo-arabic-900-normal.woff2",
+     "weight": 900,
+     "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "engine/template/cairo-latin-900-normal.woff2",
+     "weight": 900
+    }
+   ],
+   "license": "OFL",
+   "author": "المصباح",
+   "name_en": "Cairo"
+  },
+  {
+   "id": "font-tajawal",
+   "type": "font",
+   "name": "Tajawal",
+   "family": "Tajawal",
+   "tags": [
+    "عصري",
+    "نظيف",
+    "عام"
+   ],
+   "faces": [
+    {
+     "src": "library/assets/fonts/tajawal-arabic-900-normal.woff2",
+     "weight": 900,
+     "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/tajawal-latin-900-normal.woff2",
+     "weight": 900
+    },
+    {
+     "src": "library/assets/fonts/tajawal-arabic-700-normal.woff2",
+     "weight": 700,
+     "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/tajawal-latin-700-normal.woff2",
+     "weight": 700
+    }
+   ],
+   "weights": [
+    900,
+    700
+   ],
+   "license": "OFL (Google Fonts)",
+   "author": "المصباح",
+   "name_en": "Tajawal"
+  },
+  {
+   "id": "font-almarai",
+   "type": "font",
+   "name": "Almarai",
+   "family": "Almarai",
+   "tags": [
+    "نظيف",
+    "علامة تجارية",
+    "عام"
+   ],
+   "faces": [
+    {
+     "src": "library/assets/fonts/almarai-arabic-800-normal.woff2",
+     "weight": 800,
+     "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/almarai-latin-800-normal.woff2",
+     "weight": 800
+    },
+    {
+     "src": "library/assets/fonts/almarai-arabic-700-normal.woff2",
+     "weight": 700,
+     "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/almarai-latin-700-normal.woff2",
+     "weight": 700
+    }
+   ],
+   "weights": [
+    800,
+    700
+   ],
+   "license": "OFL (Google Fonts)",
+   "author": "المصباح",
+   "name_en": "Almarai"
+  },
+  {
+   "id": "font-changa",
+   "type": "font",
+   "name": "Changa",
+   "family": "Changa",
+   "tags": [
+    "تقني",
+    "رياضي",
+    "جريء"
+   ],
+   "faces": [
+    {
+     "src": "library/assets/fonts/changa-arabic-800-normal.woff2",
+     "weight": 800,
+     "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/changa-latin-800-normal.woff2",
+     "weight": 800
+    },
+    {
+     "src": "library/assets/fonts/changa-arabic-600-normal.woff2",
+     "weight": 600,
+     "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/changa-latin-600-normal.woff2",
+     "weight": 600
+    }
+   ],
+   "weights": [
+    800,
+    600
+   ],
+   "license": "OFL (Google Fonts)",
+   "author": "المصباح",
+   "name_en": "Changa"
+  },
+  {
+   "id": "font-el-messiri",
+   "type": "font",
+   "name": "El Messiri",
+   "family": "El Messiri",
+   "tags": [
+    "فخم",
+    "عقارات",
+    "عطور",
+    "تراثي"
+   ],
+   "faces": [
+    {
+     "src": "library/assets/fonts/el-messiri-arabic-700-normal.woff2",
+     "weight": 700,
+     "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/el-messiri-latin-700-normal.woff2",
+     "weight": 700
+    },
+    {
+     "src": "library/assets/fonts/el-messiri-arabic-600-normal.woff2",
+     "weight": 600,
+     "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/el-messiri-latin-600-normal.woff2",
+     "weight": 600
+    }
+   ],
+   "weights": [
+    700,
+    600
+   ],
+   "license": "OFL (Google Fonts)",
+   "author": "المصباح",
+   "name_en": "El Messiri"
+  },
+  {
+   "id": "font-reem-kufi",
+   "type": "font",
+   "name": "Reem Kufi",
+   "family": "Reem Kufi",
+   "tags": [
+    "تراثي",
+    "فخم",
+    "علامة تجارية"
+   ],
+   "faces": [
+    {
+     "src": "library/assets/fonts/reem-kufi-arabic-700-normal.woff2",
+     "weight": 700,
+     "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/reem-kufi-latin-700-normal.woff2",
+     "weight": 700
+    },
+    {
+     "src": "library/assets/fonts/reem-kufi-arabic-500-normal.woff2",
+     "weight": 500,
+     "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/reem-kufi-latin-500-normal.woff2",
+     "weight": 500
+    }
+   ],
+   "weights": [
+    700,
+    500
+   ],
+   "license": "OFL (Google Fonts)",
+   "display_only": true,
+   "author": "المصباح",
+   "name_en": "Reem Kufi"
+  },
+  {
+   "id": "font-lalezar",
+   "type": "font",
+   "name": "Lalezar",
+   "family": "Lalezar",
+   "tags": [
+    "جريء",
+    "تخفيضات",
+    "مرح"
+   ],
+   "faces": [
+    {
+     "src": "library/assets/fonts/lalezar-arabic-400-normal.woff2",
+     "weight": 400,
+     "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/lalezar-latin-400-normal.woff2",
+     "weight": 400
+    }
+   ],
+   "weights": [
+    400
+   ],
+   "license": "OFL (Google Fonts)",
+   "display_only": true,
+   "author": "المصباح",
+   "name_en": "Lalezar"
+  },
+  {
+   "id": "font-amiri",
+   "type": "font",
+   "name": "Amiri",
+   "family": "Amiri",
+   "tags": [
+    "فخم",
+    "كلاسيكي",
+    "تحريري"
+   ],
+   "faces": [
+    {
+     "src": "library/assets/fonts/amiri-arabic-700-normal.woff2",
+     "weight": 700,
+     "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/amiri-latin-700-normal.woff2",
+     "weight": 700
+    },
+    {
+     "src": "library/assets/fonts/amiri-arabic-400-normal.woff2",
+     "weight": 400,
+     "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/amiri-latin-400-normal.woff2",
+     "weight": 400
+    }
+   ],
+   "weights": [
+    700,
+    400
+   ],
+   "license": "OFL (Google Fonts)",
+   "display_only": true,
+   "author": "المصباح",
+   "name_en": "Amiri"
+  },
+  {
+   "id": "font-noto-kufi-arabic",
+   "type": "font",
+   "name": "Noto Kufi Arabic",
+   "family": "Noto Kufi Arabic",
+   "tags": [
+    "تقني",
+    "عصري",
+    "إلكترونيات"
+   ],
+   "faces": [
+    {
+     "src": "library/assets/fonts/noto-kufi-arabic-arabic-900-normal.woff2",
+     "weight": 900,
+     "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/noto-kufi-arabic-latin-900-normal.woff2",
+     "weight": 900
+    },
+    {
+     "src": "library/assets/fonts/noto-kufi-arabic-arabic-600-normal.woff2",
+     "weight": 600,
+     "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/noto-kufi-arabic-latin-600-normal.woff2",
+     "weight": 600
+    }
+   ],
+   "weights": [
+    900,
+    600
+   ],
+   "license": "OFL (Google Fonts)",
+   "author": "المصباح",
+   "name_en": "Noto Kufi Arabic"
+  },
+  {
+   "id": "font-rakkas",
+   "type": "font",
+   "name": "Rakkas",
+   "family": "Rakkas",
+   "tags": [
+    "جريء",
+    "تراثي",
+    "مطاعم"
+   ],
+   "faces": [
+    {
+     "src": "library/assets/fonts/rakkas-arabic-400-normal.woff2",
+     "weight": 400,
+     "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/rakkas-latin-400-normal.woff2",
+     "weight": 400
+    }
+   ],
+   "weights": [
+    400
+   ],
+   "license": "OFL (Google Fonts)",
+   "display_only": true,
+   "author": "المصباح",
+   "name_en": "Rakkas"
+  },
+  {
+   "id": "font-lemonada",
+   "type": "font",
+   "name": "Lemonada",
+   "family": "Lemonada",
+   "tags": [
+    "مرح",
+    "أغذية",
+    "أطفال"
+   ],
+   "faces": [
+    {
+     "src": "library/assets/fonts/lemonada-arabic-700-normal.woff2",
+     "weight": 700,
+     "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/lemonada-latin-700-normal.woff2",
+     "weight": 700
+    },
+    {
+     "src": "library/assets/fonts/lemonada-arabic-500-normal.woff2",
+     "weight": 500,
+     "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/lemonada-latin-500-normal.woff2",
+     "weight": 500
+    }
+   ],
+   "weights": [
+    700,
+    500
+   ],
+   "license": "OFL (Google Fonts)",
+   "display_only": true,
+   "author": "المصباح",
+   "name_en": "Lemonada"
+  },
+  {
+   "id": "font-marhey",
+   "type": "font",
+   "name": "Marhey",
+   "family": "Marhey",
+   "tags": [
+    "مرح",
+    "أطفال",
+    "أغذية"
+   ],
+   "faces": [
+    {
+     "src": "library/assets/fonts/marhey-arabic-700-normal.woff2",
+     "weight": 700,
+     "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/marhey-latin-700-normal.woff2",
+     "weight": 700
+    },
+    {
+     "src": "library/assets/fonts/marhey-arabic-500-normal.woff2",
+     "weight": 500,
+     "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/marhey-latin-500-normal.woff2",
+     "weight": 500
+    }
+   ],
+   "weights": [
+    700,
+    500
+   ],
+   "license": "OFL (Google Fonts)",
+   "display_only": true,
+   "author": "المصباح",
+   "name_en": "Marhey"
+  },
+  {
+   "id": "font-aref-ruqaa",
+   "type": "font",
+   "name": "Aref Ruqaa",
+   "family": "Aref Ruqaa",
+   "tags": [
+    "خط عربي",
+    "فخم",
+    "تراثي",
+    "مطاعم"
+   ],
+   "faces": [
+    {
+     "src": "library/assets/fonts/aref-ruqaa-arabic-700-normal.woff2",
+     "weight": 700,
+     "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/aref-ruqaa-latin-700-normal.woff2",
+     "weight": 700
+    }
+   ],
+   "weights": [
+    700
+   ],
+   "license": "OFL (Google Fonts)",
+   "display_only": true,
+   "author": "المصباح",
+   "name_en": "Aref Ruqaa"
+  },
+  {
+   "id": "font-readex-pro",
+   "type": "font",
+   "name": "Readex Pro",
+   "family": "Readex Pro",
+   "tags": [
+    "عصري",
+    "نظيف",
+    "تقني"
+   ],
+   "faces": [
+    {
+     "src": "library/assets/fonts/readex-pro-arabic-700-normal.woff2",
+     "weight": 700,
+     "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/readex-pro-latin-700-normal.woff2",
+     "weight": 700
+    },
+    {
+     "src": "library/assets/fonts/readex-pro-arabic-500-normal.woff2",
+     "weight": 500,
+     "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/readex-pro-latin-500-normal.woff2",
+     "weight": 500
+    }
+   ],
+   "weights": [
+    700,
+    500
+   ],
+   "license": "OFL (Google Fonts)",
+   "author": "المصباح",
+   "name_en": "Readex Pro"
+  },
+  {
+   "id": "font-baloo-bhaijaan-2",
+   "type": "font",
+   "name": "Baloo Bhaijaan 2",
+   "family": "Baloo Bhaijaan 2",
+   "tags": [
+    "مرح",
+    "أطفال",
+    "تخفيضات"
+   ],
+   "faces": [
+    {
+     "src": "library/assets/fonts/baloo-bhaijaan-2-arabic-800-normal.woff2",
+     "weight": 800,
+     "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/baloo-bhaijaan-2-latin-800-normal.woff2",
+     "weight": 800
+    },
+    {
+     "src": "library/assets/fonts/baloo-bhaijaan-2-arabic-600-normal.woff2",
+     "weight": 600,
+     "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/baloo-bhaijaan-2-latin-600-normal.woff2",
+     "weight": 600
+    }
+   ],
+   "weights": [
+    800,
+    600
+   ],
+   "license": "OFL (Google Fonts)",
+   "author": "المصباح",
+   "name_en": "Baloo Bhaijaan 2"
+  },
+  {
+   "id": "font-mada",
+   "type": "font",
+   "name": "Mada",
+   "family": "Mada",
+   "tags": [
+    "عصري",
+    "رياضي",
+    "عام"
+   ],
+   "faces": [
+    {
+     "src": "library/assets/fonts/mada-arabic-900-normal.woff2",
+     "weight": 900,
+     "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/mada-latin-900-normal.woff2",
+     "weight": 900
+    },
+    {
+     "src": "library/assets/fonts/mada-arabic-600-normal.woff2",
+     "weight": 600,
+     "range": "U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/mada-latin-600-normal.woff2",
+     "weight": 600
+    }
+   ],
+   "weights": [
+    900,
+    600
+   ],
+   "license": "OFL (Google Fonts)",
+   "author": "المصباح",
+   "name_en": "Mada"
+  },
+  {
+   "id": "ic-truck",
+   "type": "icon",
+   "name": "توصيل",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "توصيل",
+    "شحن مجاني",
+    "مندوب"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2\" /><path d=\"M15 18H9\" /><path d=\"M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14\" /><circle cx=\"17\" cy=\"18\" r=\"2\" /><circle cx=\"7\" cy=\"18\" r=\"2\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Truck"
+  },
+  {
+   "id": "ic-shield-check",
+   "type": "icon",
+   "name": "ضمان",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "ضمان",
+    "حماية",
+    "أمان"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\" /><path d=\"m9 12 2 2 4-4\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Shield Check"
+  },
+  {
+   "id": "ic-star",
+   "type": "icon",
+   "name": "نجمة",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "تقييم",
+    "مميز"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Star"
+  },
+  {
+   "id": "ic-zap",
+   "type": "icon",
+   "name": "شحن سريع",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "شحن",
+    "سريع",
+    "واط",
+    "w"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Zap"
+  },
+  {
+   "id": "ic-battery-full",
+   "type": "icon",
+   "name": "بطارية",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "بطارية",
+    "mah",
+    "ملي أمبير"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M10 10v4\" /><path d=\"M14 10v4\" /><path d=\"M22 14v-4\" /><path d=\"M6 10v4\" /><rect x=\"2\" y=\"6\" width=\"16\" height=\"12\" rx=\"2\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Battery Full"
+  },
+  {
+   "id": "ic-cpu",
+   "type": "icon",
+   "name": "معالج",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "معالج",
+    "chip",
+    "رام",
+    "ram",
+    "نواة"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M12 20v2\" /><path d=\"M12 2v2\" /><path d=\"M17 20v2\" /><path d=\"M17 2v2\" /><path d=\"M2 12h2\" /><path d=\"M2 17h2\" /><path d=\"M2 7h2\" /><path d=\"M20 12h2\" /><path d=\"M20 17h2\" /><path d=\"M20 7h2\" /><path d=\"M7 20v2\" /><path d=\"M7 2v2\" /><rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"2\" /><rect x=\"8\" y=\"8\" width=\"8\" height=\"8\" rx=\"1\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Cpu"
+  },
+  {
+   "id": "ic-hard-drive",
+   "type": "icon",
+   "name": "تخزين",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "تخزين",
+    "ذاكرة",
+    "gb",
+    "جيجا",
+    "tb"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M10 16h.01\" /><path d=\"M2.212 11.577a2 2 0 0 0-.212.896V18a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5.527a2 2 0 0 0-.212-.896L18.55 5.11A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z\" /><path d=\"M21.946 12.013H2.054\" /><path d=\"M6 16h.01\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Hard Drive"
+  },
+  {
+   "id": "ic-smartphone",
+   "type": "icon",
+   "name": "جوال",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "جوال",
+    "هاتف",
+    "phone"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><rect x=\"6\" y=\"2\" width=\"12\" height=\"20\" rx=\"2\" ry=\"2\" /><path d=\"M12 18h.01\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Smartphone"
+  },
+  {
+   "id": "ic-tablet",
+   "type": "icon",
+   "name": "تابلت",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "تابلت",
+    "tab",
+    "ايباد"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><rect width=\"16\" height=\"20\" x=\"4\" y=\"2\" rx=\"2\" ry=\"2\" /><line x1=\"12\" x2=\"12.01\" y1=\"18\" y2=\"18\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Tablet"
+  },
+  {
+   "id": "ic-monitor",
+   "type": "icon",
+   "name": "شاشة",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "شاشة",
+    "إنش",
+    "انش",
+    "hz",
+    "دقة",
+    "عرض"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><rect width=\"20\" height=\"14\" x=\"2\" y=\"3\" rx=\"2\" /><line x1=\"8\" x2=\"16\" y1=\"21\" y2=\"21\" /><line x1=\"12\" x2=\"12\" y1=\"17\" y2=\"21\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Monitor"
+  },
+  {
+   "id": "ic-camera",
+   "type": "icon",
+   "name": "كاميرا",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "كاميرا",
+    "ميجا",
+    "mp",
+    "تصوير"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z\" /><circle cx=\"12\" cy=\"13\" r=\"3\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Camera"
+  },
+  {
+   "id": "ic-headphones",
+   "type": "icon",
+   "name": "سماعة",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "سماعة",
+    "صوت",
+    "ستيريو"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Headphones"
+  },
+  {
+   "id": "ic-wifi",
+   "type": "icon",
+   "name": "واي فاي",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "wifi",
+    "واي فاي",
+    "لاسلكي",
+    "بلوتوث",
+    "5g",
+    "4g",
+    "شبكة"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M12 20h.01\" /><path d=\"M2 8.82a15 15 0 0 1 20 0\" /><path d=\"M5 12.859a10 10 0 0 1 14 0\" /><path d=\"M8.5 16.429a5 5 0 0 1 7 0\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Wifi"
+  },
+  {
+   "id": "ic-signal",
+   "type": "icon",
+   "name": "شبكة",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "5g",
+    "4g",
+    "lte",
+    "شريحة"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M2 20h.01\" /><path d=\"M7 20v-4\" /><path d=\"M12 20v-8\" /><path d=\"M17 20V8\" /><path d=\"M22 4v16\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Signal"
+  },
+  {
+   "id": "ic-gamepad-2",
+   "type": "icon",
+   "name": "ألعاب",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "ألعاب",
+    "قيمنق",
+    "gaming"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><line x1=\"6\" x2=\"10\" y1=\"11\" y2=\"11\" /><line x1=\"8\" x2=\"8\" y1=\"9\" y2=\"13\" /><line x1=\"15\" x2=\"15.01\" y1=\"12\" y2=\"12\" /><line x1=\"18\" x2=\"18.01\" y1=\"10\" y2=\"10\" /><path d=\"M17.32 5H6.68a4 4 0 0 0-3.978 3.59l-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258q-.01-.075-.017-.151A4 4 0 0 0 17.32 5\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Gamepad 2"
+  },
+  {
+   "id": "ic-watch",
+   "type": "icon",
+   "name": "ساعة",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "ساعة",
+    "وقت"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M12 10v2.2l1.6 1\" /><path d=\"m16.13 7.66-.81-4.05a2 2 0 0 0-2-1.61h-2.68a2 2 0 0 0-2 1.61l-.78 4.05\" /><path d=\"m7.88 16.36.8 4a2 2 0 0 0 2 1.61h2.72a2 2 0 0 0 2-1.61l.81-4.05\" /><circle cx=\"12\" cy=\"12\" r=\"6\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Watch"
+  },
+  {
+   "id": "ic-timer",
+   "type": "icon",
+   "name": "مؤقت",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "دقيقة",
+    "دقائق",
+    "ساعات",
+    "مدة"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><line x1=\"10\" x2=\"14\" y1=\"2\" y2=\"2\" /><line x1=\"12\" x2=\"15\" y1=\"14\" y2=\"11\" /><circle cx=\"12\" cy=\"14\" r=\"8\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Timer"
+  },
+  {
+   "id": "ic-clock",
+   "type": "icon",
+   "name": "وقت",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "يوم",
+    "أيام",
+    "24"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><circle cx=\"12\" cy=\"12\" r=\"10\" /><path d=\"M12 6v6l4 2\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Clock"
+  },
+  {
+   "id": "ic-shopping-cart",
+   "type": "icon",
+   "name": "سلة",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "سلة",
+    "اطلب",
+    "شراء"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18\" /><path d=\"M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25\" /><circle cx=\"18\" cy=\"20\" r=\"2\" /><circle cx=\"8\" cy=\"20\" r=\"2\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Shopping Cart"
+  },
+  {
+   "id": "ic-gift",
+   "type": "icon",
+   "name": "هدية",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "هدية",
+    "هدايا"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M12 7v14\" /><path d=\"M20 11v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8\" /><path d=\"M7.5 7a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5 1 1 0 0 1 0 5\" /><rect x=\"3\" y=\"7\" width=\"18\" height=\"4\" rx=\"1\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Gift"
+  },
+  {
+   "id": "ic-tag",
+   "type": "icon",
+   "name": "سعر",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "سعر",
+    "ريال"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z\" /><circle cx=\"7.5\" cy=\"7.5\" r=\".5\" fill=\"currentColor\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Tag"
+  },
+  {
+   "id": "ic-percent",
+   "type": "icon",
+   "name": "خصم",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "خصم",
+    "تخفيض",
+    "%"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><line x1=\"19\" x2=\"5\" y1=\"5\" y2=\"19\" /><circle cx=\"6.5\" cy=\"6.5\" r=\"2.5\" /><circle cx=\"17.5\" cy=\"17.5\" r=\"2.5\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Percent"
+  },
+  {
+   "id": "ic-badge-percent",
+   "type": "icon",
+   "name": "عرض",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "عرض",
+    "كوبون"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76\" /><path d=\"m15 9-6 6\" /><path d=\"M9 9h.01\" /><path d=\"M15 15h.01\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Badge Percent"
+  },
+  {
+   "id": "ic-credit-card",
+   "type": "icon",
+   "name": "دفع",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "دفع",
+    "تقسيط",
+    "تمارا",
+    "تابي"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><rect width=\"20\" height=\"14\" x=\"2\" y=\"5\" rx=\"2\" /><line x1=\"2\" x2=\"22\" y1=\"10\" y2=\"10\" /><path d=\"M6 14h2\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Credit Card"
+  },
+  {
+   "id": "ic-wallet",
+   "type": "icon",
+   "name": "محفظة",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "توفير",
+    "اقتصادي"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1\" /><path d=\"M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Wallet"
+  },
+  {
+   "id": "ic-package",
+   "type": "icon",
+   "name": "علبة",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "علبة",
+    "كرتون",
+    "محتويات",
+    "قطعة",
+    "قطع"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z\" /><path d=\"M12 22V12\" /><polyline points=\"3.29 7 12 12 20.71 7\" /><path d=\"m7.5 4.27 9 5.15\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Package"
+  },
+  {
+   "id": "ic-rocket",
+   "type": "icon",
+   "name": "صاروخ",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "أداء",
+    "قوي",
+    "سرعة"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5\" /><path d=\"M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09\" /><path d=\"M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z\" /><path d=\"M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Rocket"
+  },
+  {
+   "id": "ic-sparkles",
+   "type": "icon",
+   "name": "لمعة",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "جديد",
+    "لامع",
+    "نظيف"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z\" /><path d=\"M20 2v4\" /><path d=\"M22 4h-4\" /><circle cx=\"4\" cy=\"20\" r=\"2\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Sparkles"
+  },
+  {
+   "id": "ic-crown",
+   "type": "icon",
+   "name": "تاج",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "فاخر",
+    "ملكي",
+    "premium"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M11.562 3.266a.5.5 0 0 1 .876 0L15.39 8.87a1 1 0 0 0 1.516.294L21.183 5.5a.5.5 0 0 1 .798.519l-2.834 10.246a1 1 0 0 1-.956.734H5.81a1 1 0 0 1-.957-.734L2.02 6.02a.5.5 0 0 1 .798-.519l4.276 3.664a1 1 0 0 0 1.516-.294z\" /><path d=\"M5 21h14\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Crown"
+  },
+  {
+   "id": "ic-gem",
+   "type": "icon",
+   "name": "جوهرة",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "ألماس",
+    "ذهب",
+    "فخم"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M10.5 3 8 9l4 13 4-13-2.5-6\" /><path d=\"M17 3a2 2 0 0 1 1.6.8l3 4a2 2 0 0 1 .013 2.382l-7.99 10.986a2 2 0 0 1-3.247 0l-7.99-10.986A2 2 0 0 1 2.4 7.8l2.998-3.997A2 2 0 0 1 7 3z\" /><path d=\"M2 9h20\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Gem"
+  },
+  {
+   "id": "ic-award",
+   "type": "icon",
+   "name": "جائزة",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "جودة",
+    "أصلي",
+    "معتمد"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526\" /><circle cx=\"12\" cy=\"8\" r=\"6\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Award"
+  },
+  {
+   "id": "ic-heart",
+   "type": "icon",
+   "name": "قلب",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "حب",
+    "مفضل"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Heart"
+  },
+  {
+   "id": "ic-thumbs-up",
+   "type": "icon",
+   "name": "إعجاب",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "ممتاز",
+    "رائع"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88\" /><path d=\"M7 10v12\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Thumbs Up"
+  },
+  {
+   "id": "ic-check-circle",
+   "type": "icon",
+   "name": "صح",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "متوفر",
+    "نعم"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M21.801 10A10 10 0 1 1 17 3.335\" /><path d=\"m9 11 3 3L22 4\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Check Circle"
+  },
+  {
+   "id": "ic-home",
+   "type": "icon",
+   "name": "بيت",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "بيت",
+    "منزل",
+    "فيلا",
+    "شقة"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\" /><path d=\"M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Home"
+  },
+  {
+   "id": "ic-bed-double",
+   "type": "icon",
+   "name": "غرف",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "غرف",
+    "غرفة",
+    "نوم"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8\" /><path d=\"M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4\" /><path d=\"M12 4v6\" /><path d=\"M2 18h20\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Bed Double"
+  },
+  {
+   "id": "ic-bath",
+   "type": "icon",
+   "name": "حمام",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "حمام",
+    "دورات"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M10 4 8 6\" /><path d=\"M17 19v2\" /><path d=\"M2 12h20\" /><path d=\"M7 19v2\" /><path d=\"M9 5 7.621 3.621A2.121 2.121 0 0 0 4 5v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Bath"
+  },
+  {
+   "id": "ic-ruler",
+   "type": "icon",
+   "name": "مساحة",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "مساحة",
+    "متر",
+    "م²",
+    "طول",
+    "سم",
+    "مقاس"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z\" /><path d=\"m14.5 12.5 2-2\" /><path d=\"m11.5 9.5 2-2\" /><path d=\"m8.5 6.5 2-2\" /><path d=\"m17.5 15.5 2-2\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Ruler"
+  },
+  {
+   "id": "ic-map-pin",
+   "type": "icon",
+   "name": "موقع",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "موقع",
+    "حي",
+    "شارع",
+    "قريب"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0\" /><circle cx=\"12\" cy=\"10\" r=\"3\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Map Pin"
+  },
+  {
+   "id": "ic-key",
+   "type": "icon",
+   "name": "مفتاح",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "تسليم",
+    "مفتاح",
+    "جاهز"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"m2 21 9.6-9.6\" /><path d=\"m7.5 15.5 2.3 2.3a1 1 0 0 1 0 1.4l-2.1 2.1a1 1 0 0 1-1.4 0L4 19\" /><circle cx=\"15.5\" cy=\"7.5\" r=\"5.5\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Key"
+  },
+  {
+   "id": "ic-building-2",
+   "type": "icon",
+   "name": "مبنى",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "عمارة",
+    "برج",
+    "دور",
+    "أدوار"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M10 12h4\" /><path d=\"M10 8h4\" /><path d=\"M14 21v-3a2 2 0 0 0-4 0v3\" /><path d=\"M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2\" /><path d=\"M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Building 2"
+  },
+  {
+   "id": "ic-car",
+   "type": "icon",
+   "name": "موقف",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "موقف",
+    "سيارة",
+    "مواقف"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2\" /><circle cx=\"7\" cy=\"17\" r=\"2\" /><path d=\"M9 17h6\" /><circle cx=\"17\" cy=\"17\" r=\"2\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Car"
+  },
+  {
+   "id": "ic-trees",
+   "type": "icon",
+   "name": "حديقة",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "حديقة",
+    "أشجار",
+    "مسبح"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M10 10v.2A3 3 0 0 1 8.9 16H5a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0\" /><path d=\"M7 16v6\" /><path d=\"M13 19v3\" /><path d=\"M12 19h8.3a1 1 0 0 0 .7-1.7L18 14h.3a1 1 0 0 0 .7-1.7L16 9h.2a1 1 0 0 0 .8-1.7L13 3l-1.4 1.5\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Trees"
+  },
+  {
+   "id": "ic-utensils",
+   "type": "icon",
+   "name": "أكل",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "وجبة",
+    "أكل",
+    "طعام"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2\" /><path d=\"M7 2v20\" /><path d=\"M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2zm0 0v7\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Utensils"
+  },
+  {
+   "id": "ic-pizza",
+   "type": "icon",
+   "name": "بيتزا",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "بيتزا"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"m12 14-1 1\" /><path d=\"m13.75 18.25-1.25 1.42\" /><path d=\"M17.775 5.654a15.68 15.68 0 0 0-12.121 12.12\" /><path d=\"M18.8 9.3a1 1 0 0 0 2.1 7.7\" /><path d=\"M21.964 20.732a1 1 0 0 1-1.232 1.232l-18-5a1 1 0 0 1-.695-1.232A19.68 19.68 0 0 1 15.732 2.037a1 1 0 0 1 1.232.695z\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Pizza"
+  },
+  {
+   "id": "ic-coffee",
+   "type": "icon",
+   "name": "قهوة",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "قهوة",
+    "كوفي",
+    "مشروب"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M10 2v2\" /><path d=\"M14 2v2\" /><path d=\"M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1\" /><path d=\"M6 2v2\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Coffee"
+  },
+  {
+   "id": "ic-cake-slice",
+   "type": "icon",
+   "name": "حلى",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "حلى",
+    "كيك",
+    "حلويات"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M16 13H3\" /><path d=\"M16 17H3\" /><path d=\"m7.2 7.9-3.388 2.5A2 2 0 0 0 3 12.01V20a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-8.654c0-2-2.44-6.026-6.44-8.026a1 1 0 0 0-1.082.057L10.4 5.6\" /><circle cx=\"9\" cy=\"7\" r=\"2\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Cake Slice"
+  },
+  {
+   "id": "ic-leaf",
+   "type": "icon",
+   "name": "طبيعي",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "طبيعي",
+    "عضوي",
+    "نباتي",
+    "صحي"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M11 20a10 10 0 0 0 10-10 25.9 25.9 0 0 0-1.04-7.281 1 1 0 0 0-1.755-.325C15.833 5.5 13 5.5 9.8 6.1A7 7 0 0 0 11 20\" /><path d=\"M2 21a5 5 0 0 1 2.911-4.544C7.613 15.212 8.351 15.24 11 13\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Leaf"
+  },
+  {
+   "id": "ic-flame",
+   "type": "icon",
+   "name": "حار",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "حار",
+    "مشوي",
+    "فحم",
+    "سعرات"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Flame"
+  },
+  {
+   "id": "ic-chef-hat",
+   "type": "icon",
+   "name": "شيف",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "شيف",
+    "طبخ",
+    "وصفة"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M10 11v5\" /><path d=\"M14 11v5\" /><path d=\"M6 12.65c0-.457-.316-.844-.727-1.041A4 4 0 0 1 7.52 4.034a1.53 1.53 0 0 0 1.367-.547 4 4 0 0 1 6.225 0 1.53 1.53 0 0 0 1.367.547 4 4 0 0 1 2.248 7.575c-.411.197-.727.584-.727 1.04V19a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z\" /><path d=\"M6 16h12\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Chef Hat"
+  },
+  {
+   "id": "ic-soup",
+   "type": "icon",
+   "name": "شوربة",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "شوربة",
+    "ساخن"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M11.248 3c.273.1.808.53.747 1.36-.05.83-.938 1.2-.989 2.02-.06.78.333 1.24.727 1.62\" /><path d=\"M16.252 3c.268.1.794.53.745 1.36-.06.83-.923 1.2-.993 2.02-.05.78.338 1.24.725 1.62\" /><path d=\"M19.5 12 22 6\" /><path d=\"M4 12a1 1 0 0 0-.99 1.133A9 9 0 0 0 12 21a9 9 0 0 0 8.99-7.867A1 1 0 0 0 20 12z\" /><path d=\"M6.252 3c.268.1.794.53.745 1.36-.06.83-.923 1.2-.993 2.02-.05.78.338 1.24.735 1.62\" /><path d=\"M7 21h10\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Soup"
+  },
+  {
+   "id": "ic-apple",
+   "type": "icon",
+   "name": "فاكهة",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "فاكهة",
+    "فواكه",
+    "طازج"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M12 6.528V3a1 1 0 0 1 1-1\" /><path d=\"M18.237 21A15 15 0 0 0 22 11a6 6 0 0 0-10-4.472A6 6 0 0 0 2 11a15.1 15.1 0 0 0 3.763 10 3 3 0 0 0 3.648.648 5.5 5.5 0 0 1 5.178 0A3 3 0 0 0 18.237 21\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Apple"
+  },
+  {
+   "id": "ic-drumstick",
+   "type": "icon",
+   "name": "دجاج",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "دجاج",
+    "لحم",
+    "بروتين"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M15.4 15.63a7.875 6 135 1 1 6.23-6.23 4.5 3.43 135 0 0-6.23 6.23\" /><path d=\"m8.29 12.71-2.6 2.6a2.5 2.5 0 1 0-1.65 4.65A2.5 2.5 0 1 0 8.7 18.3l2.59-2.59\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Drumstick"
+  },
+  {
+   "id": "ic-droplet",
+   "type": "icon",
+   "name": "سائل",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "ماء",
+    "مقاوم للماء",
+    "مل",
+    "لتر"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5S5 13 5 15a7 7 0 0 0 7 7\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Droplet"
+  },
+  {
+   "id": "ic-snowflake",
+   "type": "icon",
+   "name": "بارد",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "بارد",
+    "تبريد",
+    "مثلج"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"m10 20-1.25-2.5L6 18\" /><path d=\"M10 4 8.75 6.5 6 6\" /><path d=\"m14 20 1.25-2.5L18 18\" /><path d=\"m14 4 1.25 2.5L18 6\" /><path d=\"m17 21-3-6h-4\" /><path d=\"m17 3-3 6 1.5 3\" /><path d=\"M2 12h6.5L10 9\" /><path d=\"m20 10-1.5 2 1.5 2\" /><path d=\"M22 12h-6.5L14 15\" /><path d=\"m4 10 1.5 2L4 14\" /><path d=\"m7 21 3-6-1.5-3\" /><path d=\"m7 3 3 6h4\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Snowflake"
+  },
+  {
+   "id": "ic-sun",
+   "type": "icon",
+   "name": "شمس",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "شمس",
+    "صيف",
+    "إضاءة"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><circle cx=\"12\" cy=\"12\" r=\"4\" /><path d=\"M12 2v2\" /><path d=\"M12 20v2\" /><path d=\"m4.93 4.93 1.41 1.41\" /><path d=\"m17.66 17.66 1.41 1.41\" /><path d=\"M2 12h2\" /><path d=\"M20 12h2\" /><path d=\"m6.34 17.66-1.41 1.41\" /><path d=\"m19.07 4.93-1.41 1.41\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Sun"
+  },
+  {
+   "id": "ic-baby",
+   "type": "icon",
+   "name": "أطفال",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "أطفال",
+    "طفل",
+    "بيبي"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5\" /><path d=\"M15 12h.01\" /><path d=\"M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1\" /><path d=\"M9 12h.01\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Baby"
+  },
+  {
+   "id": "ic-shirt",
+   "type": "icon",
+   "name": "ملابس",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "قماش",
+    "قطن",
+    "مقاس",
+    "لبس"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Shirt"
+  },
+  {
+   "id": "ic-dumbbell",
+   "type": "icon",
+   "name": "رياضة",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "رياضة",
+    "تمارين",
+    "لياقة"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M17.596 12.768a2 2 0 1 0 2.829-2.829l-1.768-1.767a2 2 0 0 0 2.828-2.829l-2.828-2.828a2 2 0 0 0-2.829 2.828l-1.767-1.768a2 2 0 1 0-2.829 2.829z\" /><path d=\"m2.5 21.5 1.4-1.4\" /><path d=\"m20.1 3.9 1.4-1.4\" /><path d=\"M5.343 21.485a2 2 0 1 0 2.829-2.828l1.767 1.768a2 2 0 1 0 2.829-2.829l-6.364-6.364a2 2 0 1 0-2.829 2.829l1.768 1.767a2 2 0 0 0-2.828 2.829z\" /><path d=\"m9.6 14.4 4.8-4.8\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Dumbbell"
+  },
+  {
+   "id": "ic-palette",
+   "type": "icon",
+   "name": "ألوان",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "لون",
+    "ألوان"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z\" /><circle cx=\"13.5\" cy=\"6.5\" r=\".5\" fill=\"currentColor\" /><circle cx=\"17.5\" cy=\"10.5\" r=\".5\" fill=\"currentColor\" /><circle cx=\"6.5\" cy=\"12.5\" r=\".5\" fill=\"currentColor\" /><circle cx=\"8.5\" cy=\"7.5\" r=\".5\" fill=\"currentColor\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Palette"
+  },
+  {
+   "id": "ic-scale",
+   "type": "icon",
+   "name": "وزن",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "وزن",
+    "كجم",
+    "جرام",
+    "غرام"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M12 3v18\" /><path d=\"m19 8 3 8a5 5 0 0 1-6 0zV7\" /><path d=\"M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1\" /><path d=\"m5 8 3 8a5 5 0 0 1-6 0zV7\" /><path d=\"M7 21h10\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Scale"
+  },
+  {
+   "id": "ic-volume-2",
+   "type": "icon",
+   "name": "صوت عالي",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "ديسيبل",
+    "مكبر"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z\" /><path d=\"M16 9a5 5 0 0 1 0 6\" /><path d=\"M19.364 18.364a9 9 0 0 0 0-12.728\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Volume 2"
+  },
+  {
+   "id": "ic-plug-zap",
+   "type": "icon",
+   "name": "كهرباء",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "كهرباء",
+    "فولت",
+    "شاحن"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M6.3 20.3a2.4 2.4 0 0 0 3.4 0L12 18l-6-6-2.3 2.3a2.4 2.4 0 0 0 0 3.4Z\" /><path d=\"m2 22 3-3\" /><path d=\"M7.5 13.5 10 11\" /><path d=\"M10.5 16.5 13 14\" /><path d=\"m18 3-4 4h6l-4 4\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Plug Zap"
+  },
+  {
+   "id": "ic-usb",
+   "type": "icon",
+   "name": "منفذ",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "usb",
+    "type-c",
+    "منفذ"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><circle cx=\"10\" cy=\"7\" r=\"1\" /><circle cx=\"4\" cy=\"20\" r=\"1\" /><path d=\"M4.7 19.3 19 5\" /><path d=\"m21 3-3 1 2 2Z\" /><path d=\"M9.26 7.68 5 12l2 5\" /><path d=\"m10 14 5 2 3.5-3.5\" /><path d=\"m18 12 1-1 1 1-1 1Z\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Usb"
+  },
+  {
+   "id": "ic-fingerprint",
+   "type": "icon",
+   "name": "بصمة",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "بصمة",
+    "وجه"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4\" /><path d=\"M14 13.12c0 2.38 0 6.38-1 8.88\" /><path d=\"M17.29 21.02c.12-.6.43-2.3.5-3.02\" /><path d=\"M2 12a10 10 0 0 1 18-6\" /><path d=\"M2 16h.01\" /><path d=\"M21.8 16c.2-2 .131-5.354 0-6\" /><path d=\"M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2\" /><path d=\"M8.65 22c.21-.66.45-1.32.57-2\" /><path d=\"M9 6.8a6 6 0 0 1 9 5.2v2\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Fingerprint"
+  },
+  {
+   "id": "ic-eye",
+   "type": "icon",
+   "name": "رؤية",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "رؤية",
+    "عين"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\" /><circle cx=\"12\" cy=\"12\" r=\"3\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Eye"
+  },
+  {
+   "id": "ic-film",
+   "type": "icon",
+   "name": "فيلم",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "فيديو",
+    "4k",
+    "فيلم"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\" /><path d=\"M7 3v18\" /><path d=\"M3 7.5h4\" /><path d=\"M3 12h18\" /><path d=\"M3 16.5h4\" /><path d=\"M17 3v18\" /><path d=\"M17 7.5h4\" /><path d=\"M17 16.5h4\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Film"
+  },
+  {
+   "id": "ic-music",
+   "type": "icon",
+   "name": "موسيقى",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "موسيقى",
+    "أغاني"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M21 16V3a1 1 0 0 0-1.28-.96l-10 2.917a1 1 0 0 0-.72.96V19\" /><circle cx=\"18\" cy=\"16\" r=\"3\" /><circle cx=\"6\" cy=\"19\" r=\"3\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Music"
+  },
+  {
+   "id": "ic-phone-call",
+   "type": "icon",
+   "name": "اتصال",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "اتصل",
+    "واتساب",
+    "تواصل"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M13 2a9 9 0 0 1 9 9\" /><path d=\"M13 6a5 5 0 0 1 5 5\" /><path d=\"M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Phone Call"
+  },
+  {
+   "id": "ic-store",
+   "type": "icon",
+   "name": "متجر",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "متجر",
+    "فرع"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5\" /><path d=\"M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244\" /><path d=\"M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Store"
+  },
+  {
+   "id": "ic-calendar",
+   "type": "icon",
+   "name": "تاريخ",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "موعد",
+    "تاريخ",
+    "شهر",
+    "سنة",
+    "سنتين"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M8 2v3\" /><path d=\"M16 2v3\" /><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\" /><path d=\"M3 9h18\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Calendar"
+  },
+  {
+   "id": "ic-globe",
+   "type": "icon",
+   "name": "عالمي",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "عالمي",
+    "دولي"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><circle cx=\"12\" cy=\"12\" r=\"10\" /><path d=\"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20\" /><path d=\"M2 12h20\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Globe"
+  },
+  {
+   "id": "ic-lock",
+   "type": "icon",
+   "name": "قفل",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "قفل",
+    "خصوصية"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><rect width=\"18\" height=\"11\" x=\"3\" y=\"11\" rx=\"2\" ry=\"2\" /><path d=\"M7 11V7a5 5 0 0 1 10 0v4\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Lock"
+  },
+  {
+   "id": "ic-recycle",
+   "type": "icon",
+   "name": "صديق للبيئة",
+   "tags": [
+    "أيقونة"
+   ],
+   "keywords": [
+    "بيئة",
+    "إعادة تدوير"
+   ],
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" ><path d=\"M7 19H4.815a1.83 1.83 0 0 1-1.57-.881 1.79 1.79 0 0 1-.004-1.784L7.196 9.5\" /><path d=\"M11 19h8.203a1.83 1.83 0 0 0 1.556-.89 1.78 1.78 0 0 0 0-1.775l-1.226-2.12\" /><path d=\"m14 16-3 3 3 3\" /><path d=\"M8.293 13.596 7.196 9.5 3.1 10.598\" /><path d=\"m9.344 5.811 1.093-1.892A1.83 1.83 0 0 1 11.985 3a1.78 1.78 0 0 1 1.546.888l3.943 6.843\" /><path d=\"m13.378 9.633 4.096 1.098 1.097-4.096\" /></svg>",
+   "license": "Lucide (ISC)",
+   "author": "المصباح",
+   "name_en": "Recycle"
+  },
+  {
+   "id": "gr-burst",
+   "type": "graphic",
+   "name": "نجمة انفجار",
+   "tags": [
+    "تخفيضات",
+    "سعر"
+   ],
+   "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><polygon fill=\"currentColor\" points=\"100.0,2.0 112.8,27.1 133.5,7.9 137.0,35.9 163.0,24.9 156.7,52.4 184.9,51.0 169.5,74.7 196.5,83.0 174.0,100.0 196.5,117.0 169.5,125.3 184.9,149.0 156.7,147.6 163.0,175.1 137.0,164.1 133.5,192.1 112.8,172.9 100.0,198.0 87.2,172.9 66.5,192.1 63.0,164.1 37.0,175.1 43.3,147.6 15.1,149.0 30.5,125.3 3.5,117.0 26.0,100.0 3.5,83.0 30.5,74.7 15.1,51.0 43.3,52.4 37.0,24.9 63.0,35.9 66.5,7.9 87.2,27.1\"/></svg>",
+   "author": "المصباح",
+   "name_en": "Burst"
+  },
+  {
+   "id": "gr-star",
+   "type": "graphic",
+   "name": "نجمة",
+   "tags": [
+    "مرح",
+    "تقييم"
+   ],
+   "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><polygon fill=\"currentColor\" points=\"100.0,5.0 123.5,67.6 190.4,70.6 138.0,112.4 155.8,176.9 100.0,140.0 44.2,176.9 62.0,112.4 9.6,70.6 76.5,67.6\"/></svg>",
+   "author": "المصباح",
+   "name_en": "Star"
+  },
+  {
+   "id": "gr-badge",
+   "type": "graphic",
+   "name": "شارة متموجة",
+   "tags": [
+    "تخفيضات",
+    "جودة"
+   ],
+   "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"currentColor\"><circle cx=\"188.0\" cy=\"100.0\" r=\"20\"/><circle cx=\"181.3\" cy=\"133.7\" r=\"20\"/><circle cx=\"162.2\" cy=\"162.2\" r=\"20\"/><circle cx=\"133.7\" cy=\"181.3\" r=\"20\"/><circle cx=\"100.0\" cy=\"188.0\" r=\"20\"/><circle cx=\"66.3\" cy=\"181.3\" r=\"20\"/><circle cx=\"37.8\" cy=\"162.2\" r=\"20\"/><circle cx=\"18.7\" cy=\"133.7\" r=\"20\"/><circle cx=\"12.0\" cy=\"100.0\" r=\"20\"/><circle cx=\"18.7\" cy=\"66.3\" r=\"20\"/><circle cx=\"37.8\" cy=\"37.8\" r=\"20\"/><circle cx=\"66.3\" cy=\"18.7\" r=\"20\"/><circle cx=\"100.0\" cy=\"12.0\" r=\"20\"/><circle cx=\"133.7\" cy=\"18.7\" r=\"20\"/><circle cx=\"162.2\" cy=\"37.8\" r=\"20\"/><circle cx=\"181.3\" cy=\"66.3\" r=\"20\"/><circle cx=\"100\" cy=\"100\" r=\"88\"/></g></svg>",
+   "author": "المصباح",
+   "name_en": "Badge"
+  },
+  {
+   "id": "gr-sparkle",
+   "type": "graphic",
+   "name": "لمعة",
+   "tags": [
+    "فخم",
+    "جديد"
+   ],
+   "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path fill=\"currentColor\" d=\"M100 0 C108 70 130 92 200 100 C130 108 108 130 100 200 C92 130 70 108 0 100 C70 92 92 70 100 0Z\"/></svg>",
+   "author": "المصباح",
+   "name_en": "Sparkle"
+  },
+  {
+   "id": "gr-blob",
+   "type": "graphic",
+   "name": "بقعة ناعمة",
+   "tags": [
+    "عصري",
+    "مرح"
+   ],
+   "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path fill=\"currentColor\" d=\"M152 46c22 26 30 64 14 94s-56 50-92 44S8 146 6 108 26 32 62 18s68 2 90 28z\"/></svg>",
+   "author": "المصباح",
+   "name_en": "Blob"
+  },
+  {
+   "id": "gr-arrow",
+   "type": "graphic",
+   "name": "سهم مرسوم",
+   "tags": [
+    "سوشال",
+    "مرح"
+   ],
+   "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"12\" stroke-linecap=\"round\" d=\"M20 160 C60 60 120 40 170 60 M140 30 L172 60 L136 86\"/></svg>",
+   "author": "المصباح",
+   "name_en": "Arrow"
+  },
+  {
+   "id": "gr-brush",
+   "type": "graphic",
+   "name": "ضربة فرشاة",
+   "tags": [
+    "تحريري",
+    "مرح"
+   ],
+   "svg": "<svg viewBox=\"0 0 400 80\" xmlns=\"http://www.w3.org/2000/svg\"><path fill=\"currentColor\" d=\"M6 46c40-22 90-30 150-28s120 6 180-4c30-5 58 4 58 16s-26 22-70 24c-70 4-150-2-220 6-40 5-90 12-96 2-4-6-6-12-2-16z\"/></svg>",
+   "author": "المصباح",
+   "name_en": "Brush"
+  },
+  {
+   "id": "gr-ribbon",
+   "type": "graphic",
+   "name": "شريط",
+   "tags": [
+    "تخفيضات",
+    "هدية"
+   ],
+   "svg": "<svg viewBox=\"0 0 400 120\" xmlns=\"http://www.w3.org/2000/svg\"><path fill=\"currentColor\" d=\"M0 20h60v80H0l20-40zM400 20h-60v80h60l-20-40z\" opacity=\".7\"/><rect fill=\"currentColor\" x=\"40\" y=\"0\" width=\"320\" height=\"100\" rx=\"8\"/></svg>",
+   "author": "المصباح",
+   "name_en": "Ribbon"
+  },
+  {
+   "id": "gr-bubble",
+   "type": "graphic",
+   "name": "فقاعة كلام",
+   "tags": [
+    "سوشال",
+    "مرح"
+   ],
+   "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path fill=\"currentColor\" d=\"M30 20h140a20 20 0 0 1 20 20v90a20 20 0 0 1-20 20H80l-40 36 6-36H30a20 20 0 0 1-20-20V40a20 20 0 0 1 20-20z\"/></svg>",
+   "author": "المصباح",
+   "name_en": "Bubble"
+  },
+  {
+   "id": "gr-ring-dash",
+   "type": "graphic",
+   "name": "حلقة متقطعة",
+   "tags": [
+    "تقني",
+    "عصري"
+   ],
+   "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"100\" cy=\"100\" r=\"88\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"6\" stroke-dasharray=\"14 10\"/></svg>",
+   "author": "المصباح",
+   "name_en": "Ring Dash"
+  },
+  {
+   "id": "gr-wave",
+   "type": "graphic",
+   "name": "خط موجي",
+   "tags": [
+    "ناعم",
+    "منعش"
+   ],
+   "svg": "<svg viewBox=\"0 0 400 60\" xmlns=\"http://www.w3.org/2000/svg\"><path fill=\"none\" stroke=\"currentColor\" stroke-width=\"8\" stroke-linecap=\"round\" d=\"M4 30 Q 54 0 104 30 T 204 30 T 304 30 T 396 30\"/></svg>",
+   "author": "المصباح",
+   "name_en": "Wave"
+  },
+  {
+   "id": "gr-crown",
+   "type": "graphic",
+   "name": "تاج",
+   "tags": [
+    "فخم",
+    "علامة تجارية"
+   ],
+   "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path fill=\"currentColor\" d=\"M20 150 L30 60 L70 100 L100 40 L130 100 L170 60 L180 150 Z M24 162h152v18H24z\"/></svg>",
+   "author": "المصباح",
+   "name_en": "Crown"
+  },
+  {
+   "id": "gr-tag",
+   "type": "graphic",
+   "name": "بطاقة سعر",
+   "tags": [
+    "تخفيضات",
+    "سعر"
+   ],
+   "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path fill=\"currentColor\" d=\"M110 10h70a10 10 0 0 1 10 10v70L90 190 10 110zM150 40a10 10 0 1 0 .1 0z\"/></svg>",
+   "author": "المصباح",
+   "name_en": "Tag"
+  },
+  {
+   "id": "gr-circle",
+   "type": "graphic",
+   "name": "دائرة",
+   "tags": [
+    "عام"
+   ],
+   "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"100\" cy=\"100\" r=\"96\" fill=\"currentColor\"/></svg>",
+   "author": "المصباح",
+   "name_en": "Circle"
+  },
+  {
+   "id": "gr-hex",
+   "type": "graphic",
+   "name": "سداسي",
+   "tags": [
+    "تقني",
+    "إلكترونيات"
+   ],
+   "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><polygon fill=\"currentColor\" points=\"100.0,4.0 183.1,52.0 183.1,148.0 100.0,196.0 16.9,148.0 16.9,52.0\"/></svg>",
+   "author": "المصباح",
+   "name_en": "Hex"
+  },
+  {
+   "id": "gr-leaf",
+   "type": "graphic",
+   "name": "ورقة",
+   "tags": [
+    "أغذية",
+    "صحي",
+    "طبيعي"
+   ],
+   "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path fill=\"currentColor\" d=\"M30 170C30 80 90 20 180 20c0 90-60 150-150 150zM40 160L140 60\" stroke=\"#0003\" stroke-width=\"6\"/></svg>",
+   "author": "المصباح",
+   "name_en": "Leaf"
+  }
+ ]
+}
