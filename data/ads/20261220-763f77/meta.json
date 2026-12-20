@@ -1,0 +1,198 @@
+{
+ "id": "20261220-763f77",
+ "created": "2026-12-20T18:50:53Z",
+ "status": "ready",
+ "source": "url",
+ "product": {
+  "id": "2044444147",
+  "name": "I TEL A100 CS 128 GB 6 GB RAM GREEN",
+  "url": "https://bluem.co/ar/azlORVX",
+  "price": 450.0,
+  "regular_price": null,
+  "currency": "SAR",
+  "images": [
+   "https://cdn.salla.sa/dPNRyP/1f06e76a-f067-43c1-b454-c323055df3fa-366.66666666667x500-byDdIl5Y8eYO9UKUVSlwEHX2ujRV0r0XSM0XufOD.jpg",
+   "https://cdn.salla.sa/dPNRyP/2446598f-ac5b-490f-aff4-426b2db9af2e-733.33333333333x1000-byDdIl5Y8eYO9UKUVSlwEHX2ujRV0r0XSM0XufOD.jpg",
+   "https://cdn.salla.sa/dPNRyP/7a8128e3-36d8-443f-9766-2e6f35794743-644x1000-jlFPvoCxzhQaaqR3vhORvpr8TlGbxegePr11rSeU.jpg",
+   "https://cdn.salla.sa/dPNRyP/d2c8ddce-4202-448e-a0b5-ed9b994ca998-733.94495412844x1000-lA8WY1PGoNclIxXKQaczmIYKC995sxoVlu6N2dtm.jpg",
+   "https://cdn.salla.sa/dPNRyP/GUK9dSyzrPXB54HA1tpPTHKQV4CkVH8AcsO90t05.png",
+   "https://cdn.salla.sa/dPNRyP/GUK9dSyzrPXB54HA1tpPTHKQV4CkVH8AcsO90t05.png"
+  ],
+  "description": "متجر المصباح الأزرق",
+  "quantity": null,
+  "unlimited": false,
+  "status": "sale",
+  "categories": [],
+  "brand": null
+ },
+ "note": "",
+ "updated": "2026-12-20T18:51:58Z",
+ "script": {
+  "hook": [
+   "لا *تحتار*",
+   "خذ هذا"
+  ],
+  "words": [
+   "جديد",
+   "توصيل",
+   "ضمان المتجر",
+   "يومي",
+   "هدية",
+   "جودة",
+   "عملي",
+   "عروض"
+  ],
+  "title": "I TEL A100 CS",
+  "subtitle": "متوفر الحين في المتجر",
+  "specs": [
+   {
+    "value": "128GB",
+    "label": "سعة"
+   },
+   {
+    "value": "6GB",
+    "label": "سعة"
+   }
+  ],
+  "labels": {
+   "specs_title": "المواصفات",
+   "price_title": "وأحلى شي",
+   "price_note": "السعر شامل الضريبة",
+   "installment": "أو قسّطها مع تمارا",
+   "limited": "",
+   "cta": "تسوّق الآن"
+  },
+  "end": [
+   "خطوة *وحدة*",
+   "ويوصلك"
+  ],
+  "vo": {
+   "hook": "تدوّر على شي يستاهل؟",
+   "hero": "هذا I TEL A100 CS.",
+   "specs": "أداء يريّحك.",
+   "price": "سعره 450 ريال، ويستاهل.",
+   "cta": "اطلبه الحين من متجر المصباح الأزرق."
+  },
+  "caption": "I TEL A100 CS 128 GB 6 GB RAM GREEN بـ 450 ريال #المصباح_الأزرق #عروض",
+  "music": "",
+  "template": null,
+  "angle": "بنك العبارات",
+  "tone": "",
+  "recipe": {
+   "hook": "confession",
+   "body": "dayinlife",
+   "cta": "gift",
+   "tone": "عملي ومباشر",
+   "voice_of": "صديق يوصي صديقه",
+   "twist": "خلّ الهوك على الشاشة مختلف عن اللي يقوله المعلّق، وكل واحد يكمّل الثاني",
+   "segment": ""
+  }
+ },
+ "caption": "I TEL A100 CS 128 GB 6 GB RAM GREEN بـ 450 ريال #المصباح_الأزرق #عروض",
+ "total": 18.61,
+ "voice": "edge",
+ "music_used": "beat: trap 136bpm",
+ "sfx": 10,
+ "sfx_pack": "punchy",
+ "recipe": {
+  "hook": "confession",
+  "body": "dayinlife",
+  "cta": "gift",
+  "tone": "عملي ومباشر",
+  "voice_of": "صديق يوصي صديقه",
+  "twist": "خلّ الهوك على الشاشة مختلف عن اللي يقوله المعلّق، وكل واحد يكمّل الثاني",
+  "segment": ""
+ },
+ "scenes": {
+  "hook": [
+   0.0,
+   2.978
+  ],
+  "hero": [
+   2.978,
+   3.331
+  ],
+  "specs": [
+   6.308,
+   3.157
+  ],
+  "price": [
+   9.465,
+   4.655
+  ],
+  "cta": [
+   14.12,
+   3.887
+  ]
+ },
+ "template": "compose",
+ "seed": 166842,
+ "composition": {
+  "base": "ad-sale-flash",
+  "base_name": "فلاش سريع",
+  "mode": "mix",
+  "industry": "electronics",
+  "scenes": {
+   "hook": {
+    "scene": "sc-hook-tunnel",
+    "text_fx": "tx-skew",
+    "product_fx": "pr-zoomblur"
+   },
+   "hero": {
+    "scene": "sc-hero-closeup",
+    "text_fx": "tx-skew",
+    "product_fx": "pr-push"
+   },
+   "specs": {
+    "scene": "sc-specs-bars",
+    "text_fx": "tx-skew",
+    "product_fx": "pr-flip"
+   },
+   "price": {
+    "scene": "sc-price-slash",
+    "text_fx": "tx-skew",
+    "product_fx": "pr-rise"
+   },
+   "cta": {
+    "scene": "sc-cta-button",
+    "text_fx": "tx-skew",
+    "product_fx": "pr-pulse"
+   }
+  },
+  "bg": "bg-shift",
+  "frame": null,
+  "overlays": [
+   "ov-confetti"
+  ],
+  "transitions": [
+   "tr-burn",
+   "tr-doors",
+   "tr-whip",
+   "tr-split"
+  ],
+  "fonts": {
+   "head": "font-changa",
+   "body": "font-readex-pro"
+  },
+  "palette": {
+   "acc": "#2e9e44",
+   "acc2": "#ff9f1c",
+   "ink": "#123d17"
+  },
+  "sounds": [
+   "snd-pack-punchy",
+   "snd-zap"
+  ],
+  "music": "trap"
+ },
+ "compose_why": "mix: فلاش سريع",
+ "version": 1,
+ "approved": false,
+ "cost": 0.0,
+ "log": [
+  {
+   "t": "2026-12-20T18:51:58Z",
+   "msg": "الإعلان جاهز"
+  }
+ ]
+}
