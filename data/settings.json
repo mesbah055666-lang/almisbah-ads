@@ -24,7 +24,7 @@
  "repeat_after_days": 30,
  "skip_out_of_stock": true,
  "llm_provider": "claude",
- "claude_model": "claude-haiku-5-5",
+ "claude_model": "claude-sonnet-5-5",
  "voice_provider": "elevenlabs",
  "eleven_voice_id": "",
  "eleven_model": "eleven_multilingual_v2",
@@ -45,5 +45,22 @@
  ],
  "salla_client_id": "",
  "snap_client_id": "",
- "snap_profile_id": ""
+ "snap_profile_id": "",
+ "sfx_level": "normal",
+ "music_mode": "auto",
+ "eleven_voice_ids": [],
+ "lahajati_voice_ids": [],
+ "sfx_pack": "random",
+ "music_volume": 0.22,
+ "paused": false,
+ "sfx": true,
+ "transitions": true,
+ "templates": [
+  "impact",
+  "studio",
+  "neon",
+  "sale",
+  "magazine",
+  "gallery"
+ ]
 }
