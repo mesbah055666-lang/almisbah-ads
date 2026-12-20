@@ -1,0 +1,139 @@
+{
+ "id": "20261220-f89e7e",
+ "created": "2026-12-20T15:24:07Z",
+ "status": "ready",
+ "source": "url",
+ "product": {
+  "id": "1533814088",
+  "name": "سماعة بلاي ستيشن اسود HOOTOO PLUS EP84",
+  "url": "https://bluem.co/ar/EXWoYEq",
+  "price": 52.0,
+  "regular_price": null,
+  "currency": "SAR",
+  "images": [
+   "https://cdn.files.salla.network/products/1303026490/73616356-f999-40c4-9dfb-75e0d4be0506-original.webp",
+   "https://cdn.salla.sa/dPNRyP/GUK9dSyzrPXB54HA1tpPTHKQV4CkVH8AcsO90t05.png",
+   "https://cdn.salla.sa/dPNRyP/GUK9dSyzrPXB54HA1tpPTHKQV4CkVH8AcsO90t05.png",
+   "https://cdn.salla.sa/dPNRyP/GUK9dSyzrPXB54HA1tpPTHKQV4CkVH8AcsO90t05.png",
+   "https://cdn.salla.sa/dPNRyP/GUK9dSyzrPXB54HA1tpPTHKQV4CkVH8AcsO90t05.png",
+   "https://cdn.salla.sa/cdn-cgi/image/fit=scale-down,width=400,height=400,onerror=redirect,format=auto/dPNRyP/GA3FEG7nDBd2pzV8Ato4e8rqtofUsKvymTlz3LEi.png"
+  ],
+  "description": "متجر المصباح الأزرق",
+  "quantity": null,
+  "unlimited": false,
+  "status": "sale",
+  "categories": [],
+  "brand": null
+ },
+ "note": "",
+ "updated": "2026-12-20T15:25:41Z",
+ "script": {
+  "hook": [
+   "تبي *شي*",
+   "*يستاهل؟*"
+  ],
+  "words": [
+   "متوفر",
+   "توصيل",
+   "جودة",
+   "ضمان المتجر",
+   "هدية",
+   "جديد",
+   "يومي",
+   "عملي"
+  ],
+  "title": "سماعة بلاي ستيشن اسود ",
+  "subtitle": "متوفر الحين في المتجر",
+  "specs": [
+   {
+    "value": "جديد",
+    "label": "أصلي"
+   },
+   {
+    "value": "✓",
+    "label": "متوفر الآن"
+   }
+  ],
+  "labels": {
+   "specs_title": "كل اللي تحتاجه",
+   "price_title": "وأحلى شي",
+   "price_note": "شامل الضريبة",
+   "installment": "وتقدر تقسّط مع تمارا",
+   "limited": "",
+   "cta": "تسوّق الآن"
+  },
+  "end": [
+   "اطلبه *الحين*",
+   "قبل لا يخلص"
+  ],
+  "vo": {
+   "hook": "وش رايكم بهذا؟",
+   "hero": "تعرّف على سماعة بلاي ستيشن اسود .",
+   "specs": "",
+   "price": "وسعره 52 ريال بس.",
+   "cta": "لا تفوّته، موجود في متجر المصباح الأزرق."
+  },
+  "caption": "سماعة بلاي ستيشن اسود HOOTOO PLUS EP84 بـ 52 ريال #المصباح_الأزرق #عروض",
+  "music": "",
+  "template": null,
+  "angle": "بنك العبارات",
+  "tone": "",
+  "recipe": {
+   "hook": "assumption",
+   "body": "beforeafter",
+   "cta": "direct",
+   "tone": "ودود وخفيف دم",
+   "voice_of": "صديق يوصي صديقه",
+   "twist": "",
+   "segment": "أم أو أب"
+  }
+ },
+ "caption": "سماعة بلاي ستيشن اسود HOOTOO PLUS EP84 بـ 52 ريال #المصباح_الأزرق #عروض",
+ "total": 19.1,
+ "voice": "edge",
+ "music_used": "beat: trap 146bpm",
+ "sfx": 15,
+ "sfx_pack": "punchy",
+ "recipe": {
+  "hook": "assumption",
+  "body": "beforeafter",
+  "cta": "direct",
+  "tone": "ودود وخفيف دم",
+  "voice_of": "صديق يوصي صديقه",
+  "twist": "",
+  "segment": "أم أو أب"
+ },
+ "scenes": {
+  "hook": [
+   0.0,
+   2.918
+  ],
+  "hero": [
+   2.918,
+   3.883
+  ],
+  "specs": [
+   6.801,
+   2.802
+  ],
+  "price": [
+   9.604,
+   3.856
+  ],
+  "cta": [
+   13.46,
+   5.038
+  ]
+ },
+ "template": "studio",
+ "seed": 716647,
+ "version": 1,
+ "approved": false,
+ "cost": 0.0,
+ "log": [
+  {
+   "t": "2026-12-20T15:25:41Z",
+   "msg": "الإعلان جاهز"
+  }
+ ]
+}
