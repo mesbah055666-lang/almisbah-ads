@@ -2,7 +2,7 @@
 Actions: sync | add_url | make | redo | prepare | publish | remind | expire | test"""
 import datetime, json, os, random, subprocess, sys, traceback
 from zoneinfo import ZoneInfo
-from engine import store
+from engine import store, progress
 from engine.notify import notify, push_setup
 
 APP = os.environ.get('APP_URL', '').rstrip('/')
@@ -92,9 +92,13 @@ def make(aid, note=''):
     m['status'] = 'making'; m.pop('error', None); store.save_meta(aid, m)
     try:
         st = store.state(); rng = random.Random()
+        progress.phase('product')
+        m['product'] = enrich(m['product']); store.save_meta(aid, m)
+        progress.phase('script')
         script = writer.write(m['product'], s, m.get('note', ''), recent=st.get('recent_lines', []), rng=rng, recent_recipes=st.get('recent_recipes', []))
         out = store.media_path(aid, 'ad.mp4')
         music = store.pick_music(s, m.get('music'))
+        progress.phase('compose')
         rec, tpl, why, plan = compose_ad(s, m, script, st)
         seed = random.randint(1, 10**6)
         info = render.build(m['product'], script, s, out, music=music, template=tpl or 'compose', seed=seed, plan=plan)
@@ -122,6 +126,20 @@ def make(aid, note=''):
         notify('إعلان جاهز للمراجعة', f"{m['product']['name'][:60]}\nراجعه ووافق عليه قبل موعد النشر.", click=link(aid), tags='eyes',
                actions=[('افتح الإعلان', link(aid))] if APP else None)
     return aid
+
+
+def enrich(p):
+    """Fresh full details from Salla (description, options, specs) when the store is connected; the saved copy otherwise."""
+    try:
+        if str(p.get('id', '')).isdigit() and (os.environ.get('SALLA_REFRESH_TOKEN') or os.path.exists(os.path.join(store.DATA, 'vault.json'))):
+            from engine import salla
+            full = salla.product(p['id'])
+            if full.get('name'): return {**p, **{k: v for k, v in full.items() if v not in (None, '', [], {})}}
+    except Exception as e: print('Salla details skipped:', e)
+    if not p.get('specs') and p.get('description'):
+        from engine import salla
+        p = {**p, 'specs': salla.extract_specs(p['description'])}
+    return p
 
 
 def warnings_of(s):
@@ -282,6 +300,7 @@ def publish(aid, key=''):
     video = store.media_path(aid, 'ad.mp4')
     if not os.path.exists(video): raise RuntimeError('ملف الفيديو مفقود، أعد صنع الإعلان')
     m['status'] = 'publishing'; store.save_meta(aid, m)
+    progress.phase('publish')
     res = snap.publish(video, m.get('caption') or m['product']['name'], s)
     m = store.meta(aid); m.update(status='published', snap=res, published=store.now_iso()); store.save_meta(aid, m)
     mark_used(m['product']['id'])
@@ -338,9 +357,12 @@ ACTIONS = {'diag': diag, 'lib_index': lib_index, 'remix': remix, 'oauth': oauth,
 
 def main():
     action, aid, arg = (sys.argv[1:] + ['', '', ''])[:3]
+    if action in ('make', 'redo', 'prepare', 'add_url', 'make_product', 'publish', 'remix', 'sync'): progress.start()
     try:
         ACTIONS[action](aid, arg)
+        progress.stop(False)
     except Exception as e:
+        progress.stop(True)
         traceback.print_exc()
         msg = str(e)[:400]
         if aid and store.meta(aid):

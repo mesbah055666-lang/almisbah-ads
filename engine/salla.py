@@ -68,13 +68,42 @@ def _amount(v):
 def clean_text(h):
     t = re.sub(r'<(br|/p|/li|/div)[^>]*>', '\n', h or '', flags=re.I)
     t = html.unescape(re.sub(r'<[^>]+>', ' ', t))
-    return re.sub(r'[ \t]+', ' ', re.sub(r'\n\s*\n+', '\n', t)).strip()[:1500]
+    return re.sub(r'[ \t]+', ' ', re.sub(r'\n\s*\n+', '\n', t)).strip()[:4000]
+
+
+SPEC_HINT = re.compile(r'(شاشة|ذاكرة|رام|تخزين|سعة|بطارية|معالج|كاميرا|دقة|وزن|مقاس|حجم|أبعاد|لون|خامة|قماش|مادة|ضمان|منشأ|صنع|موديل|إصدار|نظام|شبكة|منفذ|شحن|قوة|واط|سرعة|مكونات|محتويات|عدد|طول|عرض|ارتفاع|سعرات|الوزن|الحجم|النوع|الماركة|بلد)', re.I)
+
+
+def extract_specs(text_or_html, extra=None):
+    """Specs the merchant wrote: table rows, 'label: value' lines and short bullet lines — taken as written, never invented."""
+    h = text_or_html or ''
+    out, seen = [], set()
+    def add(label, value):
+        label, value = re.sub(r'\s+', ' ', html.unescape(label or '')).strip(' :-–•*|'), re.sub(r'\s+', ' ', html.unescape(value or '')).strip(' :-–•*|')
+        if not value or len(value) > 60 or len(label) > 30: return
+        k = (label + value).lower()
+        if k in seen: return
+        seen.add(k); out.append({'label': label, 'value': value})
+    for row in re.findall(r'<tr[^>]*>(.*?)</tr>', h, re.S | re.I):
+        cells = [re.sub(r'<[^>]+>', ' ', c) for c in re.findall(r'<t[hd][^>]*>(.*?)</t[hd]>', row, re.S | re.I)]
+        if len(cells) >= 2: add(cells[0], cells[1])
+    text = clean_text(h) if '<' in h else h
+    for line in text.split('\n'):
+        line = line.strip(' •*-–✓✔▪◆')
+        if not line: continue
+        m = re.match(r'^([^:：|]{2,30})\s*[:：|]\s*(.{1,60})$', line)
+        if m: add(m.group(1), m.group(2)); continue
+        if len(line) <= 45 and (SPEC_HINT.search(line) or re.search(r'\d', line)): add('', line)
+    for k, v in (extra or []): add(k, v)
+    return out[:14]
 
 
 def normalize(p):
     imgs = [i.get('url') for i in (p.get('images') or []) if i.get('url') and (i.get('type') in (None, 'image'))]
     if p.get('main_image') and p['main_image'] not in imgs: imgs.insert(0, p['main_image'])
     price = _amount(p.get('taxed_price')) or _amount(p.get('price'))
+    opts = [{'name': (o.get('name') or '').strip(), 'values': [(v.get('name') or '').strip() for v in (o.get('values') or []) if isinstance(v, dict) and v.get('name')]}
+            for o in (p.get('options') or []) if isinstance(o, dict)]
     regular = _amount(p.get('regular_price')); sale = _amount(p.get('sale_price'))
     return {
         'id': str(p['id']), 'name': (p.get('name') or '').strip(), 'url': (p.get('urls') or {}).get('customer') or p.get('url', ''),
@@ -84,6 +113,10 @@ def normalize(p):
         'unlimited': bool(p.get('unlimited_quantity')), 'status': p.get('status', 'sale'),
         'categories': [str(c.get('id')) for c in (p.get('categories') or [])],
         'brand': ((p.get('brand') or {}) or {}).get('name') if isinstance(p.get('brand'), dict) else None,
+        'subtitle': (p.get('subtitle') or '').strip(), 'promotion': ((p.get('promotion') or {}).get('title') if isinstance(p.get('promotion'), dict) else '') or '',
+        'options': opts, 'weight': p.get('weight'), 'sku': p.get('sku'),
+        'specs': extract_specs(p.get('description') or '', [(o['name'], '، '.join(o['values'][:5])) for o in opts if o['values']] +
+                               [(x.get('name') or x.get('key') or '', str(x.get('value') or '')) for x in (p.get('specs') or p.get('specifications') or p.get('attributes') or []) if isinstance(x, dict)]),
     }
 
 
@@ -125,10 +158,20 @@ def from_url(url):
     name = ld.get('name') or meta('og:title') or (re.search(r'<title>(.*?)</title>', h, re.S) or [None, ''])[1]
     pid = re.search(r'/p(\d+)', r.url) or re.search(r'product[_-]?id["\']?\s*[:=]\s*["\']?(\d+)', h)
     qty = re.search(r'الكمية المتبقية\s*(\d+)', h)
+    # the full description is usually inside the page's data (longer than the meta description)
+    desc = ld.get('description') or meta('og:description') or ''
+    for raw in re.findall(r'"description"\s*:\s*"((?:[^"\\]|\\.){80,})"', h):
+        try: d = json.loads('"' + raw + '"')
+        except Exception: continue
+        if len(clean_text(d)) > len(clean_text(desc)): desc = d
+    block = re.search(r'<(?:div|section|article)[^>]+class="[^"]*(?:product[-_]?description|description|article)[^"]*"[^>]*>(.*?)</(?:div|section|article)>\s*</', h, re.S | re.I)
+    if block and len(clean_text(block.group(1))) > len(clean_text(desc)): desc = block.group(1)
+    props = [(x.get('name', ''), str(x.get('value', ''))) for x in (ld.get('additionalProperty') or []) if isinstance(x, dict)]
+    tables = ''.join(re.findall(r'<table[^>]*>.*?</table>', h, re.S | re.I))
     return {
         'id': (pid.group(1) if pid else 'url-' + str(abs(hash(r.url)) % 10**8)), 'name': html.unescape(name or '').strip(),
         'url': r.url, 'price': price, 'regular_price': None, 'currency': offers.get('priceCurrency') or 'SAR',
-        'images': [i for i in imgs if i][:6], 'description': clean_text(ld.get('description') or meta('og:description')),
+        'images': [i for i in imgs if i][:6], 'description': clean_text(desc), 'specs': extract_specs(tables + '\n' + (desc or ''), props),
         'quantity': int(qty.group(1)) if qty else None, 'unlimited': False,
         'status': 'out' if 'OutOfStock' in str(offers.get('availability')) else 'sale', 'categories': [], 'brand': None,
     }

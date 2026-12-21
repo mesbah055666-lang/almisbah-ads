@@ -315,7 +315,9 @@ async def _film(ad, total, out_video, stills=None, template='impact'):
             await b.close(); return events
         enc = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', str(FPS), '-c:v', 'mjpeg', '-i', '-',
                                 '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-maxrate', '9M', '-bufsize', '18M', '-pix_fmt', 'yuv420p', out_video], stdin=subprocess.PIPE)
+        from engine import progress
         for i in range(frames):
+            if i % 15 == 0 and not stills: progress.phase('draw', i, frames)
             await pg.evaluate(f'new Promise(r=>{{render({i / FPS});requestAnimationFrame(()=>requestAnimationFrame(r))}})')
             enc.stdin.write(await pg.screenshot(type='jpeg', quality=90))
         enc.stdin.close(); enc.wait()
@@ -327,6 +329,8 @@ async def _film(ad, total, out_video, stills=None, template='impact'):
 def build(product, script, s, out_mp4, stills=None, work=None, music=None, template='impact', seed=1, plan=None):
     """template: one of the six originals, or 'compose' with a plan from compose.py (parts taken from the library)."""
     work = work or tempfile.mkdtemp(); os.makedirs(work, exist_ok=True)
+    from engine import progress
+    progress.phase('images')
     imgs = []
     for i, url in enumerate(product.get('images') or []):
         try:
@@ -336,6 +340,7 @@ def build(product, script, s, out_mp4, stills=None, work=None, music=None, templ
             print('picture skipped', url, e)
         if len(imgs) >= 4: imgs = imgs[:4]; break
     if not imgs: raise RuntimeError('المنتج ما له صور أقدر أستخدمها')
+    progress.phase('voice')
     scenes, clips, total, used = voice_and_timing(script, s, work, seed)
     price = product.get('price')
     qty = product.get('quantity')
@@ -372,7 +377,9 @@ def build(product, script, s, out_mp4, stills=None, work=None, music=None, templ
     pack = s.get('sfx_pack') if s.get('sfx_pack') not in (None, '', 'random') else snd.get('pack')
     fx, sfx_pack = sfx.track(events if s.get('sfx', True) else [], total, os.path.join(stems, 'fx.wav'), s.get('sfx_level', 'normal'), seed=seed, pack=pack,
                              custom=snd.get('custom'), remap=snd.get('remap'))
+    progress.phase('music')
     music_file, music_used = make_music(music, scenes, total, work, s, script.get('music', ''), seed=seed, style=(plan or {}).get('music'))
+    progress.phase('mix')
     final_mix(vo, fx, music_file, total, audio, float(s.get('music_volume', 0.22)))
     remux(silent, audio, out_mp4)
     fxinfo = getattr(_film, 'fx', {})

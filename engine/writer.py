@@ -38,6 +38,8 @@ SYSTEM = """أنت كاتب إعلانات قصيرة لسناب شات لمتج
 القواعد:
 - استخدم فقط المعلومات الموجودة في بيانات المنتج. لا تخترع مواصفات أو أرقام أو مزايا أو ضمان أو خصم غير مذكور.
 - إذا ما فيه سعر قديم، لا تقول "خصم" ولا "تخفيض".
+- المواصفات: خذها أولاً من specs_found ومن الوصف (description) والخيارات (options) كما كتبها التاجر، واختر أقواها وأكثرها إبهاراً للمشتري. لا تكتفي باسم المنتج.
+- اكتب كأنك أقوى صانع إعلانات في الخليج: أول ثانية تخطف، صور ذهنية حيّة، إيقاع سريع، وجملة ختام تعلق في الذاكرة. كل كلمة لها وظيفة، وبلا حشو.
 - النص الصوتي باللهجة السعودية البيضاء، طبيعي كأنه شخص حقيقي يتكلم، جمل قصيرة، بدون مبالغة كاذبة.
 - لا تستخدم قوالب جاهزة مكررة مثل "لا يفوتك" و"بسعر ما يتفوّت" و"اطلبه الحين قبل لا يخلص" إلا نادراً. نوّع.
 - اكتب الأرقام في النص الصوتي بالكلمات العربية (مثلاً: خمسمية وثلاثين ريال).
@@ -58,7 +60,7 @@ SHAPE = """أعد JSON بهذا الشكل بالضبط:
  "template": "واحد من: impact, studio, neon, sale, magazine, gallery (impact حماسي أزرق للإلكترونيات، studio فخم فاتح للعطور والأشياء الأنيقة، neon ليلي للقيمنق والسماعات، sale للخصومات والكمية القليلة، magazine للأزياء والمنزل، gallery لما يكون للمنتج أكثر من صورة)",
  "music": "English prompt for instrumental background music that fits this product, the angle and the tone (genre, mood, instruments, tempo)"
 }
-specs: من 2 إلى 4، value قصيرة، label كلمة أو كلمتين.
+specs: من 2 إلى 4 مأخوذة من specs_found أو الوصف إن وُجدت (اختصر الصياغة فقط)، value قصيرة، label كلمة أو كلمتين.
 vo: أي جزء ممكن يكون فاضي "" لو الأحلى إن الموسيقى تتكلم فيه، لكن لازم hero أو specs فيه كلام، و price و cta فيهم كلام."""
 
 
@@ -85,7 +87,8 @@ def write(product, settings, note='', recent=None, rng=None, recent_recipes=()):
 
 
 def _claude(product, settings, note, recent, rng, recipe):
-    facts = {k: product.get(k) for k in ('name', 'price', 'regular_price', 'currency', 'description', 'quantity', 'brand')}
+    facts = {k: product.get(k) for k in ('name', 'subtitle', 'promotion', 'price', 'regular_price', 'currency', 'description', 'quantity', 'brand', 'options', 'weight') if product.get(k)}
+    if product.get('specs'): facts['specs_found'] = product['specs']
     h, b, c = recipe['_h'], recipe['_b'], recipe['_c']
     extra = [f"وصفة هذا الإعلان (اختيرت عشوائياً عشان ما يتشابه مع اللي قبله):",
              f"- الافتتاحية: {h['name']} — {h['how']}",
@@ -198,7 +201,8 @@ def simple(product, settings, rng=None, recent=()):
         return rng.choice(fresh or opts)
     price = product.get('price'); p = f"{price:g}" if price else ''
     t = _title(product.get('name', ''))
-    specs = _specs_from_name(product.get('name', '')) or [{'value': 'جديد', 'label': 'أصلي'}, {'value': '✓', 'label': 'متوفر الآن'}]
+    found = [x for x in (product.get('specs') or []) if x.get('value') and len(x['value']) <= 22]
+    specs = (found[:4] if len(found) >= 2 else None) or _specs_from_name(product.get('name', '')) or [{'value': 'جديد', 'label': 'أصلي'}, {'value': '✓', 'label': 'متوفر الآن'}]
     words = ['جديد', 'أصلي', 'متوفر', 'توصيل', 'عروض', 'جودة', 'ضمان المتجر', 'هدية', 'يومي', 'عملي']
     rng.shuffle(words)
     cta = settings.get('cta') if settings.get('cta') and settings.get('cta') not in ('اطلبه الآن',) else c(BANK['cta'])

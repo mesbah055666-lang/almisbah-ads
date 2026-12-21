@@ -176,6 +176,9 @@ def media_path(aid, name):
 
 def media_commit(keep=30):
     if os.environ.get('MISBAH_LOCAL') or not os.path.isdir(MEDIA): return
+    try:
+        from engine import progress; progress.phase('save')
+    except Exception: pass
     dirs = sorted([d for d in os.listdir(MEDIA) if not d.startswith('.')])
     for d in dirs[:-keep]:
         shutil.rmtree(os.path.join(MEDIA, d), ignore_errors=True)
