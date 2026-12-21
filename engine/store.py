@@ -34,7 +34,8 @@ DEFAULT_SETTINGS = {
     "lahajati_dialect_id": "",
     "lahajati_performance_id": "",
     "edge_voice": "ar-SA-HamedNeural",
-    "tamara": True,                       # mention installments
+    "tamara": True,                       # mention installments (all products)
+    "tamara_categories": [],              # Salla categories whose products are always sold with Tamara
     "delivery_note": "",                  # e.g. "توصيل داخل ضباء"
     "cta": "اطلبه الآن",
     "accent": "#3120ff",

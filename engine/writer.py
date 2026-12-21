@@ -70,6 +70,13 @@ def _parse(t):
     return json.loads(t[i:j + 1])
 
 
+def tamara_ok(product, settings):
+    """Installments with Tamara: always for products in your Tamara categories (from Salla), otherwise per the general switch."""
+    cats = {str(c) for c in (settings.get('tamara_categories') or [])}
+    if cats and cats & {str(c) for c in (product.get('categories') or [])}: return True
+    return bool(settings.get('tamara'))
+
+
 WARN = []                     # why the paid writer was skipped (shown on the ad in the app)
 
 
@@ -105,7 +112,9 @@ def _claude(product, settings, note, recent, rng, recipe):
     if recipe['twist']: extra.append(f"- لمسة مفاجئة: {recipe['twist']}")
     extra.append('القاعدة الأهم: صدق المعلومات. لا تخترع تقييمات أو أعداد عملاء أو آراء ناس.')
     angle, tone = h['name'] + ' + ' + b['name'], recipe['tone']
-    if settings.get('tamara'): extra.append('المتجر يدعم التقسيط مع تمارا، تقدر تذكره أو لا حسب ما يناسب.')
+    in_cat = {str(c) for c in (settings.get('tamara_categories') or [])} & {str(c) for c in (product.get('categories') or [])}
+    if in_cat: extra.append('هذا المنتج متاح بالتقسيط مع تمارا: اذكر ذلك بوضوح في labels.installment وفي التعليق الصوتي.')
+    elif tamara_ok(product, settings): extra.append('المتجر يدعم التقسيط مع تمارا، تقدر تذكره أو لا حسب ما يناسب.')
     else: extra.append('لا تذكر التقسيط. خلّ labels.installment فاضي.')
     if settings.get('delivery_note'): extra.append('ملاحظة التوصيل: ' + settings['delivery_note'])
     if product.get('quantity') is not None and not product.get('unlimited') and (product.get('quantity') or 0) <= 3:
@@ -147,7 +156,7 @@ def fix(s, product, settings, rng):
     for k, v in base['labels'].items():
         if k not in lab or lab[k] is None: lab[k] = v
     if not lab.get('cta'): lab['cta'] = base['labels']['cta']
-    if not settings.get('tamara'): lab['installment'] = ''
+    if not tamara_ok(product, settings): lab['installment'] = ''
     if not _limited(product): lab['limited'] = ''
     s['labels'] = lab
     s['hook'] = (s['hook'] + base['hook'])[:2]; s['end'] = (s['end'] + base['end'])[:2]
@@ -215,7 +224,7 @@ def simple(product, settings, rng=None, recent=()):
     return {
         'hook': c(BANK['hook']), 'words': words[:8], 'title': t, 'subtitle': c(BANK['subtitle']), 'specs': specs,
         'labels': {'specs_title': c(BANK['specs_title']), 'price_title': c(BANK['price_title']), 'price_note': c(BANK['price_note']),
-                   'installment': c(BANK['installment']) if settings.get('tamara') else '', 'limited': c(BANK['limited']) if _limited(product) else '', 'cta': cta},
+                   'installment': c(BANK['installment']) if tamara_ok(product, settings) else '', 'limited': c(BANK['limited']) if _limited(product) else '', 'cta': cta},
         'end': c(BANK['end']),
         'vo': {'hook': c(BANK['vo_hook']), 'hero': c(BANK['vo_hero']).format(t=t), 'specs': c(BANK['vo_specs']),
                'price': c(BANK['vo_price']).format(p=p) if p else 'وسعره يرضيك.', 'cta': c(BANK['vo_cta']).format(b=settings.get('brand', 'متجرنا'))},
