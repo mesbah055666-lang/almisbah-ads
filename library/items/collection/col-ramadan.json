@@ -1,0 +1,40 @@
+{
+ "id": "col-ramadan",
+ "type": "collection",
+ "name": "رمضاني",
+ "name_en": "Ramadan",
+ "colors": {
+  "acc": "#2b1055",
+  "acc2": "#f5c518",
+  "head": "#f5c518",
+  "ink": "#ffffff",
+  "bg": "#18092f",
+  "bg2": "#442d69",
+  "card": "#ffffff",
+  "card_ink": "#111111",
+  "tx": [
+   "#2b1055",
+   "#f5c518"
+  ]
+ },
+ "fonts": {
+  "head": "font-el-messiri",
+  "body": "font-almarai"
+ },
+ "backgrounds": [
+  "bg-bokeh",
+  "bg-marble",
+  "bg-night-lux"
+ ],
+ "overlays": [
+  "ov-gold",
+  "ov-stars"
+ ],
+ "tags": [
+  "مناسبات"
+ ],
+ "author": "المصباح",
+ "bg_mode": "palette",
+ "desc": "",
+ "updated": "2026-12-21"
+}
