@@ -180,6 +180,16 @@ def voices(*_):
                 row.update(name=j.get('name') or vid, gender=lab.get('gender'), accent=lab.get('accent'), age=lab.get('age'), preview=j.get('preview_url'))
             else: row['error'] = f'HTTP {r.status_code}'
         except Exception as e: row['error'] = str(e)[:120]
+        try:                                       # an Arabic sample at your speed, so you hear how it will sound in the ads
+            from engine import voice
+            import random as _r
+            d = os.path.join(store.DATA, 'voices'); os.makedirs(d, exist_ok=True)
+            path = os.path.join(d, f'{vid}.mp3')
+            v = voice.line_voice({**voice.choose({**s, 'pace_vary': False}, _r.Random(1)), 'eleven': vid}, _r.Random(1))
+            voice._eleven(f"أهلاً بكم في {s.get('brand') or 'متجرنا'}، عروض جديدة وصلت، واطلبها الآن قبل نفادها.", path, s, v)
+            if v.get('tempo', 1) > 1.02: voice._tempo(path, v['tempo'])
+            row['sample'] = f'data/voices/{vid}.mp3'
+        except Exception as e: row.setdefault('error', 'sample: ' + str(e)[:100])
         out.append(row)
     store.save(os.path.join(store.DATA, 'voices.json'), {'time': store.now_iso(), 'voices': out})
     notify('تم تحديث قائمة الأصوات', '، '.join(v['name'] for v in out)[:300], tags='microphone')
