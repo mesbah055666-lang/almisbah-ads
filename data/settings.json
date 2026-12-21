@@ -77,5 +77,8 @@
  "ai_compose": true,
  "pace": "auto",
  "collections": [],
- "collections_off": []
+ "collections_off": [],
+ "speech_speed": 1.35,
+ "pace_vary": false,
+ "voice_rotate": false
 }
