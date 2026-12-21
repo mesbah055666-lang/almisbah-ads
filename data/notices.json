@@ -1,12 +1,5 @@
 [
  {
-  "id": "20261220160900393337",
-  "t": "2026-12-20T16:09:00Z",
-  "title": "إعلان جاهز للمراجعة",
-  "body": "LENOVO TAB TB305FU 8IN WIFI4+128GB GRAY\nراجعه ووافق عليه قبل موعد النشر.",
-  "hash": "#ad/20261220-0c4e70"
- },
- {
   "id": "20261220161301851008",
   "t": "2026-12-20T16:13:01Z",
   "title": "إعلان جاهز للمراجعة",
@@ -208,5 +201,12 @@
   "title": "إعلان جاهز للمراجعة",
   "body": "اسبيكر ANKER SOUNDCORE NANO\nيرجى مراجعته والموافقة عليه قبل موعد النشر.",
   "hash": "#ad/20261221-96d519"
+ },
+ {
+  "id": "20261221214737062544",
+  "t": "2026-12-21T21:47:37Z",
+  "title": "فحص الخدمات: كل شيء يعمل ✓",
+  "body": "Claude: يعمل ✓ (claude-sonnet-5-5)\nElevenLabs: الاشتراك: المفتاح لا يملك صلاحية قراءة الحساب، وهذا لا يؤثر على الصوت أو الموسيقى ✓\nElevenLabs: الصوت JIAxGmc1VaVSBIoJ66Ck: يعمل ✓\nElevenLabs: الصوت qIEmD8sfi4dghtzs0qfd: يعمل ✓\nElevenLabs: الصوت DOgkJZvyheHnj1tX3CoK: يعمل ✓\nElevenLabs: الصوت LYrMhu3Gk4GkcHRl2Eoa: يعمل ✓\nElevenLabs: الصوت 5HAezIQAaoSgJypcI0NP: يعمل ✓\nElevenLabs: الموسيقى: تعمل ✓\nسلة: ",
+  "hash": ""
  }
 ]

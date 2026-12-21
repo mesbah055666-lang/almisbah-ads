@@ -1,5 +1,5 @@
 {
- "time": "2026-12-21T10:55:25Z",
+ "time": "2026-12-21T21:47:28Z",
  "checks": [
   {
    "name": "Claude",
@@ -8,8 +8,13 @@
   },
   {
    "name": "ElevenLabs: الاشتراك",
-   "ok": false,
-   "msg": "HTTP 401: {\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The API key you used is missing the permission user_read to execute this operation.\",\"status\":\"missing_permissions\",\"request_id\":\"3b054c626a52e1cced37e30df314dc0a\"}}"
+   "ok": true,
+   "msg": "المفتاح لا يملك صلاحية قراءة الحساب، وهذا لا يؤثر على الصوت أو الموسيقى ✓"
+  },
+  {
+   "name": "ElevenLabs: الصوت JIAxGmc1VaVSBIoJ66Ck",
+   "ok": true,
+   "msg": "يعمل ✓"
   },
   {
    "name": "ElevenLabs: الصوت qIEmD8sfi4dghtzs0qfd",
@@ -17,9 +22,44 @@
    "msg": "يعمل ✓"
   },
   {
+   "name": "ElevenLabs: الصوت DOgkJZvyheHnj1tX3CoK",
+   "ok": true,
+   "msg": "يعمل ✓"
+  },
+  {
+   "name": "ElevenLabs: الصوت LYrMhu3Gk4GkcHRl2Eoa",
+   "ok": true,
+   "msg": "يعمل ✓"
+  },
+  {
+   "name": "ElevenLabs: الصوت 5HAezIQAaoSgJypcI0NP",
+   "ok": true,
+   "msg": "يعمل ✓"
+  },
+  {
    "name": "ElevenLabs: الموسيقى",
    "ok": true,
    "msg": "تعمل ✓"
+  },
+  {
+   "name": "سلة: الدخول",
+   "ok": true,
+   "msg": "الرمز صالح ✓"
+  },
+  {
+   "name": "سلة: المتجر",
+   "ok": true,
+   "msg": "متجر المصباح الأزرق · https://bluem.co/ar · الصلاحيات: settings.read categories.read products.read offline_access"
+  },
+  {
+   "name": "سلة: التصنيفات",
+   "ok": true,
+   "msg": "تُقرأ ✓"
+  },
+  {
+   "name": "سلة: المنتجات",
+   "ok": true,
+   "msg": "تُقرأ ✓"
   }
  ]
 }
