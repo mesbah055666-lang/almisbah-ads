@@ -1,0 +1,31 @@
+{
+ "id": "hallo-ween",
+ "type": "collection",
+ "name": "halloween",
+ "name_en": "",
+ "tags": [],
+ "colors": {
+  "acc": "#ec5f0a",
+  "acc2": "#f3b33e",
+  "head": "#ec5f0a",
+  "ink": "#f3b33e",
+  "bg": "#330072",
+  "bg2": "#8c0dce",
+  "card": "#ffffff",
+  "card_ink": "#330072",
+  "tx": [
+   "#ec5f0a",
+   "#f3b33e"
+  ]
+ },
+ "bg_mode": "palette",
+ "fonts": {
+  "head": "font-tajawal",
+  "body": "font-tajawal"
+ },
+ "backgrounds": [],
+ "overlays": [],
+ "desc": "",
+ "author": "studio",
+ "updated": "2026-12-21"
+}
