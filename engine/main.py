@@ -130,7 +130,7 @@ def make(aid, note=''):
     m = store.meta(aid)
     m.update(script=script, caption=script.get('caption', '')[:160], total=info['total'], voice=info.get('voice'),
              music_used=info.get('music'), sfx=info.get('sfx', 0), sfx_pack=info.get('sfx_pack'), recipe=script.get('recipe'), scenes=info.get('scenes'), template=tpl or 'compose', seed=seed,
-             composition=compose.summary(rec, tpl) if (rec or tpl) else None, compose_why=why, pace=render.LAST_PACE, logo=render.LAST_LOGO[0], speaker=voice_mod.voice_label(s, render.LAST_VOICE, info.get('voice')),
+             composition=compose.summary(rec, tpl) if (rec or tpl) else None, compose_why=why, pace=render.LAST_PACE, speech_speed=round(render.LAST_VOICE.get('speed', 1), 2), logo=render.LAST_LOGO[0], speaker=voice_mod.voice_label(s, render.LAST_VOICE, info.get('voice')),
              version=m.get('version', 0) + 1, status='approved' if s.get('mode') == 'auto' else 'ready',
              approved=s.get('mode') == 'auto', cost=round(writer.USAGE['cost'], 5), warnings=warnings_of(s))
     store.save_meta(aid, m); store.log(aid, 'الإعلان جاهز')

@@ -15,19 +15,24 @@ def choose(s, rng):
         ids = [x.strip() for x in (s.get(many) or []) if x and x.strip()]
         if (s.get(one) or '').strip() and s[one].strip() not in ids: ids.append(s[one].strip())
         return ids
-    pace = s.get('pace') or 'auto'
-    if pace not in PACES: pace = rng.choices(['fast', 'medium', 'slow'], weights=[45, 40, 15])[0]
-    lo, hi = PACES[pace]['speed']
+    vary = bool(s.get('pace_vary'))                # off: your fixed speed every time. on: fast / medium / calm per ad
+    if vary:
+        pace = rng.choices(['fast', 'medium', 'slow'], weights=[45, 40, 15])[0]
+        speed = rng.uniform(*PACES[pace]['speed']) * float(s.get('speech_speed') or 1.25) / 1.1
+    else:
+        pace, speed = 'fixed', float(s.get('speech_speed') or 1.25)
+    speed = max(.8, min(1.8, speed))
     rotate = bool(s.get('voice_rotate'))           # off: always your default voice. on: a different one of your list each ad
     one = lambda k, many: (s.get(k) or '').strip() or (pool(k, many) or [''])[0]
     return {'eleven': rng.choice(pool('eleven_voice_id', 'eleven_voice_ids') or ['']) if rotate else one('eleven_voice_id', 'eleven_voice_ids'),
             'lahajati': rng.choice(pool('lahajati_voice_id', 'lahajati_voice_ids') or ['']) if rotate else one('lahajati_voice_id', 'lahajati_voice_ids'),
             'edge': rng.choice(s.get('edge_voices') or ['ar-SA-HamedNeural']) if rotate else (s.get('edge_voice') or 'ar-SA-HamedNeural'),
-            'stability': rng.uniform(.3, .55), 'style': rng.uniform(.3, .7), 'speed': rng.uniform(lo, hi), 'pace': pace}
+            'stability': rng.uniform(.3, .55), 'style': rng.uniform(.3, .7), 'speed': speed, 'pace': pace, 'vary': vary}
 
 
 # speaking pace of a whole ad. ElevenLabs accepts speed 0.7–1.2; the free voice takes a +% rate.
-PACES = {'fast': {'speed': (1.12, 1.2), 'pad': (.12, .3), 'min': .78},
+PACES = {'fixed': {'speed': (1, 1), 'pad': (.1, .25), 'min': .72},
+         'fast': {'speed': (1.12, 1.2), 'pad': (.12, .3), 'min': .78},
          'medium': {'speed': (1.04, 1.12), 'pad': (.25, .45), 'min': .88},
          'slow': {'speed': (.95, 1.03), 'pad': (.4, .65), 'min': 1.0}}
 
@@ -51,9 +56,11 @@ def voice_label(s, v, used):
 
 
 def line_voice(v, rng):
-    """Same voice, a little faster or slower on this line, so the delivery is not flat (hooks quicker, prices slower…)."""
-    x = dict(v); x['speed'] = max(.8, min(1.2, v.get('speed', 1.08) + rng.uniform(-.06, .06)))
-    x['rate'] = f"+{int(round((x['speed'] - 1) * 100 * 1.6)) + 4}%" if x['speed'] >= 1 else f"{int(round((x['speed'] - 1) * 100))}%"
+    """This line's delivery. ElevenLabs talks at most at 1.2×, so anything faster is added after with ffmpeg (pitch kept)."""
+    x = dict(v); sp = v.get('speed', 1.25)
+    if v.get('vary'): sp = max(.8, min(1.8, sp + rng.uniform(-.06, .06)))
+    x['speed'] = min(1.2, sp); x['tempo'] = sp / x['speed']
+    x['rate'] = f"+{int(round((sp - 1) * 100))}%" if sp >= 1 else f"{int(round((sp - 1) * 100))}%"
     return x
 
 
@@ -110,6 +117,13 @@ def _why(e):
     return str(e)[:300]
 
 
+def _tempo(path, t):
+    tmp = path + '.t.mp3'
+    chain = ','.join(['atempo=2.0'] * int(t // 2) + [f'atempo={t / 2 ** int(t // 2):.3f}'])
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', path, '-filter:a', chain, '-q:a', '2', tmp], check=True)
+    os.replace(tmp, path)
+
+
 def speak(text, out, s, v=None):
     """Write an mp3 for one line. Falls back to the free voice if the paid one fails, so the ad is never silent by accident."""
     prov = s.get('voice_provider', 'elevenlabs')
@@ -118,6 +132,9 @@ def speak(text, out, s, v=None):
     for fn in order:
         try:
             fn(text, out, s, v or {})
+            t = (v or {}).get('tempo', 1) if fn is not _edge else 1     # the free voice already took the full speed as its rate
+            if fn is _lahajati: t = (v or {}).get('speed', 1) * (v or {}).get('tempo', 1)
+            if t and abs(t - 1) > .02: _tempo(out, t)
             if duration(out) > 0.2: return fn.__name__.strip('_')
         except Exception as e:
             err = e; print('voice', fn.__name__, 'failed:', e)
