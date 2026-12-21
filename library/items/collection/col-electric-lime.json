@@ -1,0 +1,39 @@
+{
+ "id": "col-electric-lime",
+ "type": "collection",
+ "name": "ليموني كهربائي",
+ "name_en": "Electric Lime",
+ "colors": {
+  "acc": "#111111",
+  "acc2": "#c6ff00",
+  "head": "#c6ff00",
+  "ink": "#ffffff",
+  "bg": "#090909",
+  "bg2": "#2e2e2e",
+  "card": "#ffffff",
+  "card_ink": "#111111",
+  "tx": [
+   "#111111",
+   "#c6ff00"
+  ]
+ },
+ "fonts": {
+  "head": "font-changa",
+  "body": "font-tajawal"
+ },
+ "backgrounds": [
+  "bg-checker",
+  "bg-grid",
+  "bg-split"
+ ],
+ "overlays": [
+  "ov-sparks"
+ ],
+ "tags": [
+  "جريء"
+ ],
+ "author": "المصباح",
+ "bg_mode": "palette",
+ "desc": "",
+ "updated": "2026-12-21"
+}
