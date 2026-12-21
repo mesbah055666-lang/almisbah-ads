@@ -141,7 +141,7 @@
       const cuts = ['hero', 'specs', 'price', 'cta'];
       B.txNames = []; B.ovNames = [];
       (plan.transitions || []).slice(0, 4).forEach((part, i) => {
-        if (!part) { flashAt(sc(cuts[i]).s); return; }
+        if (!part || ((plan.palette || {}).fixed && part.id === 'tr-burn')) { flashAt(sc(cuts[i]).s); return; }   // fire colours don't belong to a colour collection
         addCss(part);
         const txc = (plan.palette || {}).tx || [];
         const c = sc(cuts[i]).s, col = txc.length ? txc[i % txc.length] : pick(['var(--acc)', 'var(--acc)', 'var(--acc2)', '#fff', 'color-mix(in srgb,var(--acc) 60%,#000)']);

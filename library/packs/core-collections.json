@@ -41,7 +41,7 @@
     "الهوية"
    ],
    "author": "المصباح",
-   "bg_mode": "both"
+   "bg_mode": "palette"
   },
   {
    "id": "col-misbah-rainbow",
@@ -81,7 +81,7 @@
     "مرح"
    ],
    "author": "المصباح",
-   "bg_mode": "both"
+   "bg_mode": "palette"
   },
   {
    "id": "col-sunset",
@@ -119,7 +119,7 @@
     "دافئ"
    ],
    "author": "المصباح",
-   "bg_mode": "both"
+   "bg_mode": "palette"
   },
   {
    "id": "col-mint",
@@ -157,7 +157,7 @@
     "منعش"
    ],
    "author": "المصباح",
-   "bg_mode": "both"
+   "bg_mode": "palette"
   },
   {
    "id": "col-royal-gold",
@@ -196,7 +196,7 @@
     "فخم"
    ],
    "author": "المصباح",
-   "bg_mode": "both"
+   "bg_mode": "palette"
   },
   {
    "id": "col-coral",
@@ -233,7 +233,7 @@
     "مرح"
    ],
    "author": "المصباح",
-   "bg_mode": "both"
+   "bg_mode": "palette"
   },
   {
    "id": "col-neon-night",
@@ -272,7 +272,7 @@
     "نيون"
    ],
    "author": "المصباح",
-   "bg_mode": "both"
+   "bg_mode": "palette"
   },
   {
    "id": "col-desert",
@@ -310,7 +310,7 @@
     "تراثي"
    ],
    "author": "المصباح",
-   "bg_mode": "both"
+   "bg_mode": "palette"
   },
   {
    "id": "col-ocean",
@@ -348,7 +348,7 @@
     "منعش"
    ],
    "author": "المصباح",
-   "bg_mode": "both"
+   "bg_mode": "palette"
   },
   {
    "id": "col-berry",
@@ -385,7 +385,7 @@
     "مرح"
    ],
    "author": "المصباح",
-   "bg_mode": "both"
+   "bg_mode": "palette"
   },
   {
    "id": "col-forest",
@@ -423,7 +423,7 @@
     "طبيعي"
    ],
    "author": "المصباح",
-   "bg_mode": "both"
+   "bg_mode": "palette"
   },
   {
    "id": "col-mono",
@@ -461,7 +461,7 @@
     "بسيط"
    ],
    "author": "المصباح",
-   "bg_mode": "both"
+   "bg_mode": "palette"
   },
   {
    "id": "col-mono-light",
@@ -494,7 +494,7 @@
     "نظيف"
    ],
    "author": "المصباح",
-   "bg_mode": "both"
+   "bg_mode": "palette"
   },
   {
    "id": "col-pastel",
@@ -532,7 +532,7 @@
     "ناعم"
    ],
    "author": "المصباح",
-   "bg_mode": "both"
+   "bg_mode": "palette"
   },
   {
    "id": "col-saudi-green",
@@ -571,7 +571,7 @@
     "مناسبات"
    ],
    "author": "المصباح",
-   "bg_mode": "both"
+   "bg_mode": "palette"
   },
   {
    "id": "col-ramadan",
@@ -609,7 +609,7 @@
     "مناسبات"
    ],
    "author": "المصباح",
-   "bg_mode": "both"
+   "bg_mode": "palette"
   },
   {
    "id": "col-coffee",
@@ -647,7 +647,7 @@
     "دافئ"
    ],
    "author": "المصباح",
-   "bg_mode": "both"
+   "bg_mode": "palette"
   },
   {
    "id": "col-rose-gold",
@@ -685,7 +685,7 @@
     "فخم"
    ],
    "author": "المصباح",
-   "bg_mode": "both"
+   "bg_mode": "palette"
   },
   {
    "id": "col-electric-lime",
@@ -722,7 +722,7 @@
     "جريء"
    ],
    "author": "المصباح",
-   "bg_mode": "both"
+   "bg_mode": "palette"
   },
   {
    "id": "col-sky",
@@ -757,7 +757,7 @@
     "منعش"
    ],
    "author": "المصباح",
-   "bg_mode": "both"
+   "bg_mode": "palette"
   },
   {
    "id": "col-cherry",
@@ -795,7 +795,7 @@
     "تخفيضات"
    ],
    "author": "المصباح",
-   "bg_mode": "both"
+   "bg_mode": "palette"
   },
   {
    "id": "col-lavender",
@@ -832,7 +832,7 @@
     "ناعم"
    ],
    "author": "المصباح",
-   "bg_mode": "both"
+   "bg_mode": "palette"
   },
   {
    "id": "col-terracotta",
@@ -869,7 +869,7 @@
     "تراثي"
    ],
    "author": "المصباح",
-   "bg_mode": "both"
+   "bg_mode": "palette"
   },
   {
    "id": "col-midnight",
@@ -908,7 +908,7 @@
     "تقني"
    ],
    "author": "المصباح",
-   "bg_mode": "both"
+   "bg_mode": "palette"
   }
  ]
 }

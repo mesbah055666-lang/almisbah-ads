@@ -287,12 +287,16 @@ def _collection(rec, s, st, rng):
     if mode == 'mix' and rng.random() < .35: return          # 'mix': now and then keep the template's own colours
     recent = st.get('recent_collections', [])[-max(1, len(on) // 2):]
     c = library.get(rng.choice([x for x in on if x not in recent] or on))
-    col = c.get('colors') or {}
+    col = dict(c.get('colors') or {})
+    if col.get('acc') and not col.get('bg'):                  # a collection with no background colour gets one from its main colour
+        col['bg'], col['bg2'] = _mix(col['acc'], '#000000', .75), _mix(col['acc'], '#000000', .45)
     pal = {k: col[k] for k in ('acc', 'acc2', 'head', 'card', 'card_ink') if col.get(k)}
     if col.get('tx'): pal['tx'] = [x for x in col['tx'] if x][:3]
+    if not pal.get('tx'): pal['tx'] = [x for x in (pal.get('acc'), pal.get('acc2')) if x]   # transitions in the collection's colours only
+    pal['fixed'] = True                                       # tells the video page not to add colours of its own
     f = c.get('fonts') or {}
     rec['fonts'] = {**(rec.get('fonts') or {}), **{k: v for k, v in f.items() if v and library.get(v)}}
-    bg_mode = c.get('bg_mode') or ('both' if col.get('bg') else 'library')
+    bg_mode = c.get('bg_mode') or 'palette'                  # by default a collection shows only its own colours
     own = [x['id'] for x in library.of('background') if x.get('palette')] if col.get('bg') and bg_mode in ('palette', 'both') else []
     lib = [b for b in (c.get('backgrounds') or []) if library.get(b)] if bg_mode in ('library', 'both') else []
     if own or lib:
