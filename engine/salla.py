@@ -35,8 +35,9 @@ def _get(path, **params):
         r = requests.get(API + path, params=params, timeout=40, headers={'Authorization': 'Bearer ' + _token(), 'Accept': 'application/json'})
         if r.status_code == 429: time.sleep(10 * (attempt + 1)); continue
         if r.status_code == 401 and attempt == 0: _tok.clear(); continue
-        r.raise_for_status(); return r.json()
-    r.raise_for_status()
+        if not r.ok: raise RuntimeError(f'سلة رفضت الطلب {path} (HTTP {r.status_code}): {r.text[:250]}')
+        return r.json()
+    raise RuntimeError(f'سلة رفضت الطلب {path} (HTTP {r.status_code}): {r.text[:250]}')
 
 
 def _pages(path, **params):

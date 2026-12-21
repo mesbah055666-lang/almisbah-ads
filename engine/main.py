@@ -243,6 +243,19 @@ def diag(*_):
                                   json={'prompt': 'short upbeat instrumental', 'music_length_ms': 3000, 'force_instrumental': True})
                 add('ElevenLabs: الموسيقى', r.ok, 'تعمل ✓' if r.ok else f'HTTP {r.status_code}: {r.text[:300]}')
             except Exception as e: add('ElevenLabs: الموسيقى', False, str(e)[:300])
+    if (store.state().get('connected') or {}).get('salla') or os.environ.get('SALLA_CLIENT_SECRET'):
+        from engine import salla
+        try:
+            t = salla._token(); add('سلة: الدخول', True, 'الرمز صالح ✓')
+            r = requests.get('https://accounts.salla.sa/oauth2/user/info', headers={'Authorization': 'Bearer ' + t}, timeout=30)
+            if r.ok:
+                d = (r.json() or {}).get('data') or {}; m = d.get('merchant') or {}
+                add('سلة: المتجر', True, f"{m.get('name') or '?'} · {m.get('domain') or m.get('username') or ''} · الصلاحيات: {d.get('context', {}).get('scope') or (r.json() or {}).get('scope') or 'غير معروفة'}")
+            else: add('سلة: المتجر', False, f'HTTP {r.status_code}: {r.text[:300]}')
+            for path, ar in (('/categories', 'التصنيفات'), ('/products', 'المنتجات')):
+                r = requests.get(salla.API + path, params={'per_page': 1}, headers={'Authorization': 'Bearer ' + t, 'Accept': 'application/json'}, timeout=30)
+                add(f'سلة: {ar}', r.ok, 'تُقرأ ✓' if r.ok else f'HTTP {r.status_code}: {r.text[:300]}')
+        except Exception as e: add('سلة: الدخول', False, str(e)[:300])
     store.save(os.path.join(store.DATA, 'diagnostics.json'), res)
     try: os.remove(os.path.join(store.DATA, 'diag_request.json'))
     except FileNotFoundError: pass
