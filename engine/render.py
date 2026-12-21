@@ -9,6 +9,7 @@ TDIR = os.path.join(HERE, 'template')
 FPS = 30
 MIN = {'hook': 2.4, 'hero': 3.2, 'specs': 2.8, 'price': 3.0, 'cta': 3.4}
 LAST_PACE = None
+LAST_VOICE = {}
 LAST_LOGO = [None]
 ORDER = ['hook', 'hero', 'specs', 'price', 'cta']
 
@@ -212,7 +213,7 @@ def voice_and_timing(script, s, work, seed=1):
         dur = max(MIN[k] * pc['min'] * rng.uniform(.92, 1.1), d + rng.uniform(*pc['pad']))   # fast ads cut quicker, calm ones breathe
         scenes[k] = [round(t, 3), round(dur, 3)]; t += dur
     total = min(59.0, t + 0.6)
-    global LAST_PACE; LAST_PACE = pick.get('pace')
+    global LAST_PACE, LAST_VOICE; LAST_PACE = pick.get('pace'); LAST_VOICE = pick
     return scenes, clips, total, used
 
 

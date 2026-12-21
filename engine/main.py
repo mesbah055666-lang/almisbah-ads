@@ -108,6 +108,7 @@ def mark_used(pid):
 # ---------------------------------------------------------------- making the ad
 def make(aid, note=''):
     from engine import writer, render, compose
+    from engine import voice as voice_mod
     s = store.settings(); m = store.meta(aid)
     if note: m['note'] = note
     m['status'] = 'making'; m.pop('error', None); store.save_meta(aid, m)
@@ -129,7 +130,7 @@ def make(aid, note=''):
     m = store.meta(aid)
     m.update(script=script, caption=script.get('caption', '')[:160], total=info['total'], voice=info.get('voice'),
              music_used=info.get('music'), sfx=info.get('sfx', 0), sfx_pack=info.get('sfx_pack'), recipe=script.get('recipe'), scenes=info.get('scenes'), template=tpl or 'compose', seed=seed,
-             composition=compose.summary(rec, tpl) if (rec or tpl) else None, compose_why=why, pace=render.LAST_PACE, logo=render.LAST_LOGO[0],
+             composition=compose.summary(rec, tpl) if (rec or tpl) else None, compose_why=why, pace=render.LAST_PACE, logo=render.LAST_LOGO[0], speaker=voice_mod.voice_label(s, render.LAST_VOICE, info.get('voice')),
              version=m.get('version', 0) + 1, status='approved' if s.get('mode') == 'auto' else 'ready',
              approved=s.get('mode') == 'auto', cost=round(writer.USAGE['cost'], 5), warnings=warnings_of(s))
     store.save_meta(aid, m); store.log(aid, 'الإعلان جاهز')

@@ -30,6 +30,24 @@ PACES = {'fast': {'speed': (1.12, 1.2), 'pad': (.12, .3), 'min': .78},
          'slow': {'speed': (.95, 1.03), 'pad': (.4, .65), 'min': 1.0}}
 
 
+_NAMES = {}
+
+
+def voice_label(s, v, used):
+    """Who spoke this ad, for the app: the ElevenLabs voice's name (asked once), or the free / Lahajati voice id."""
+    if used == 'eleven':
+        vid = v.get('eleven') or s.get('eleven_voice_id') or ''
+        if vid and vid not in _NAMES:
+            try:
+                r = requests.get(f'https://api.elevenlabs.io/v1/voices/{vid}', headers={'xi-api-key': os.environ.get('ELEVEN_API_KEY', '')}, timeout=20)
+                _NAMES[vid] = r.json().get('name') if r.ok else None
+            except Exception: _NAMES[vid] = None
+        return {'provider': 'ElevenLabs', 'id': vid, 'name': _NAMES.get(vid) or vid}
+    if used == 'lahajati': return {'provider': 'لهجاتي', 'id': v.get('lahajati'), 'name': v.get('lahajati')}
+    if used == 'edge': return {'provider': 'المجاني', 'id': v.get('edge'), 'name': v.get('edge')}
+    return None
+
+
 def line_voice(v, rng):
     """Same voice, a little faster or slower on this line, so the delivery is not flat (hooks quicker, prices slower…)."""
     x = dict(v); x['speed'] = max(.8, min(1.2, v.get('speed', 1.08) + rng.uniform(-.06, .06)))
