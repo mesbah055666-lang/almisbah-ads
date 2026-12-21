@@ -70,9 +70,10 @@
   "gallery"
  ],
  "compose_mode": "mix",
- "palette_mode": "mix",
+ "palette_mode": "collection",
  "mix_rate": 0.45,
  "legacy_share": 0.1,
  "industry": "auto",
- "ai_compose": true
+ "ai_compose": true,
+ "pace": "auto"
 }

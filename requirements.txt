@@ -6,3 +6,4 @@ cryptography
 playwright
 edge-tts
 pywebpush
+onnxruntime

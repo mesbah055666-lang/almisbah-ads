@@ -37,7 +37,9 @@ function waitImages() { return Promise.all([...document.images].map(im => im.com
 window.setup = async ad => {
   A = ad; SC = ad.scenes; R = seeded(ad.seed || 1);
   const r = document.documentElement.style; r.setProperty('--acc', ad.accent || '#3120ff'); r.setProperty('--acc2', ad.accent2 || '#4fe3ff');
-  if (ad.logo !== false) el('div', 'a', '<img src="logo.png">').id = 'logo';
+  if (ad.logo && typeof ad.logo === 'object') {          // a logo from your logo library: style, corner and size chosen per video
+    const L = el('div', `a lg-${ad.logo.style || 'card'} lg-${ad.logo.pos || 'tr'} lg-${ad.logo.size || 'm'}`, `<img src="${ad.logo.src}">`); L.id = 'logo';
+  } else if (ad.logo !== false) el('div', 'a', '<img src="logo.png">').id = 'logo';
   el('div', 'a', null).id = 'fx'; $('fx').style.inset = '0'; $('fx').style.zIndex = 30;
   await T.setup(ad);
   if (ad.transitions !== false) { B.flashes.length = 0; setupFx(ad); }

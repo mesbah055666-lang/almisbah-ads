@@ -8,6 +8,8 @@ TEMPLATES = ['impact', 'studio', 'neon', 'sale', 'magazine', 'gallery']
 TDIR = os.path.join(HERE, 'template')
 FPS = 30
 MIN = {'hook': 2.4, 'hero': 3.2, 'specs': 2.8, 'price': 3.0, 'cta': 3.4}
+LAST_PACE = None
+LAST_LOGO = [None]
 ORDER = ['hook', 'hero', 'specs', 'price', 'cta']
 
 
@@ -19,38 +21,173 @@ def fetch_image(url, out):
     im.save(out); return out
 
 
-def cutout(src, out):
-    """Remove a plain white or black studio background (the usual store photo) so the product floats on our scene."""
+ISNET_URL = 'https://github.com/danielgatis/rembg/releases/download/v0.0.0/isnet-general-use.onnx'
+_ISNET = None
+
+
+def _ai_mask(rgb):
+    """Product mask from IS-Net (the background-removal model rembg uses), run with onnxruntime. None if unavailable."""
+    global _ISNET
+    import numpy as np, cv2
+    try:
+        import onnxruntime as ort
+    except Exception:
+        return None
+    if _ISNET is None:
+        path = os.path.expanduser('~/.misbah/isnet-general-use.onnx')
+        if not os.path.exists(path):
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            r = requests.get(ISNET_URL, timeout=300, stream=True); r.raise_for_status()
+            with open(path + '.part', 'wb') as f:
+                for ch in r.iter_content(1 << 20): f.write(ch)
+            os.replace(path + '.part', path)
+        _ISNET = ort.InferenceSession(path, providers=['CPUExecutionProvider'])
+    x = cv2.resize(cv2.cvtColor(rgb, cv2.COLOR_BGR2RGB), (1024, 1024), interpolation=cv2.INTER_AREA).astype(np.float32)
+    x = x / max(float(x.max()), 1e-6) - 0.5
+    pred = _ISNET.run(None, {_ISNET.get_inputs()[0].name: x.transpose(2, 0, 1)[None]})[0][0, 0]
+    pred = (pred - pred.min()) / max(float(pred.max() - pred.min()), 1e-6)
+    return cv2.resize((pred * 255).astype(np.uint8), (rgb.shape[1], rgb.shape[0]), interpolation=cv2.INTER_CUBIC)
+
+
+def _classic_mask(rgb):
+    """Fallback: a plain white or black studio background connected to the picture's edge."""
     import cv2, numpy as np
-    im = cv2.imread(src, cv2.IMREAD_UNCHANGED)
-    if im is None: raise RuntimeError('صورة المنتج ما انقرت')
-    if im.shape[2] == 4 and (im[..., 3] < 250).mean() > 0.05:          # already transparent
-        a = im[..., 3]; rgb = im[..., :3]
-    else:
-        rgb = im[..., :3]
-        a = None
-        # studio background = near-white or near-black pixels connected to the picture's edge (also strips letterbox bars)
-        def edge_parts(mask, seed=None):
-            n, lab = cv2.connectedComponents(mask.astype(np.uint8))
-            hit = set(lab[0, :]) | set(lab[-1, :]) | set(lab[:, 0]) | set(lab[:, -1])
-            if seed is not None: hit |= set(np.unique(lab[cv2.dilate(seed.astype(np.uint8), np.ones((5, 5), np.uint8)) > 0]))
-            return np.isin(lab, [b for b in hit if b]) & mask
-        dark = edge_parts(rgb.max(axis=2) < 22)                  # black studio or letterbox bars
-        bg = dark | edge_parts(rgb.min(axis=2) > 236, dark)     # then the white studio around the product
-        if bg.mean() > 0.08:
-            a = np.where(bg, 0, 255).astype(np.uint8)
-        if a is None: a = np.full(rgb.shape[:2], 255, np.uint8)        # busy photo: keep it as a card
-        a = cv2.GaussianBlur(cv2.erode(a, np.ones((3, 3), np.uint8)), (3, 3), 0)
+    def edge_parts(mask, seed=None):
+        n, lab = cv2.connectedComponents(mask.astype(np.uint8))
+        hit = set(lab[0, :]) | set(lab[-1, :]) | set(lab[:, 0]) | set(lab[:, -1])
+        if seed is not None: hit |= set(np.unique(lab[cv2.dilate(seed.astype(np.uint8), np.ones((5, 5), np.uint8)) > 0]))
+        return np.isin(lab, [b for b in hit if b]) & mask
+    dark = edge_parts(rgb.max(axis=2) < 22)
+    bg = dark | edge_parts(rgb.min(axis=2) > 236, dark)
+    if bg.mean() <= 0.08: return None
+    a = np.where(bg, 0, 255).astype(np.uint8)
+    return cv2.GaussianBlur(cv2.erode(a, np.ones((3, 3), np.uint8)), (3, 3), 0)
+
+
+def _refine(rgb, a):
+    """Clean edges: drop the faint halo, remove specks, and pull edge colours from inside the product (no white fringe)."""
+    import cv2, numpy as np
+    a = np.clip((a.astype(np.float32) - 24) * (255 / (240 - 24)), 0, 255)
+    solid = (a > 128).astype(np.uint8)
+    n, lab, st, _ = cv2.connectedComponentsWithStats(solid, 8)
+    if n > 1:
+        big = st[1:, cv2.CC_STAT_AREA].max()
+        keep = np.isin(lab, [k for k in range(1, n) if st[k, cv2.CC_STAT_AREA] >= big * .015])
+        near = cv2.dilate(keep.astype(np.uint8), np.ones((9, 9), np.uint8)) > 0
+        a = np.where(near, a, 0)
+    af = a / 255.0
+    band = (af > 0) & (af < .97)
+    if band.any():
+        w = cv2.erode((af > .97).astype(np.float32), np.ones((3, 3), np.uint8))
+        num = cv2.blur(rgb.astype(np.float32) * w[..., None], (15, 15)); den = cv2.blur(w, (15, 15))[..., None]
+        inner = np.where(den > 1e-3, num / np.maximum(den, 1e-3), rgb)
+        mix = (1 - af)[..., None] * band[..., None]
+        rgb = (rgb * (1 - mix) + inner * mix).astype(np.uint8)
+    a = cv2.GaussianBlur(a.astype(np.uint8), (3, 3), 0)
+    return rgb, a
+
+
+def _split(a):
+    """Boxes of separate products in one photo (front + back, or two colours): 2–4 pieces of similar size."""
+    import cv2, numpy as np
+    solid = cv2.morphologyEx((a > 100).astype(np.uint8), cv2.MORPH_CLOSE, np.ones((15, 15), np.uint8))
+    n, lab, st, _ = cv2.connectedComponentsWithStats(solid, 8)
+    parts = sorted([st[k] for k in range(1, n)], key=lambda r: -r[cv2.CC_STAT_AREA])
+    if len(parts) < 2: return _split_columns(a)
+    big = parts[0][cv2.CC_STAT_AREA]
+    same = [p for p in parts if p[cv2.CC_STAT_AREA] >= big * .3][:4]
+    if len(same) < 2: return _split_columns(a)
+    def box(p): x, y, w, h = p[:4]; return x, y, x + w, y + h
+    bs = [box(p) for p in same]
+    for i in range(len(bs)):                    # pieces that overlap a lot are one product with a gap, not two
+        for j in range(i + 1, len(bs)):
+            ix = max(0, min(bs[i][2], bs[j][2]) - max(bs[i][0], bs[j][0])); iy = max(0, min(bs[i][3], bs[j][3]) - max(bs[i][1], bs[j][1]))
+            if ix * iy > .25 * min((bs[i][2] - bs[i][0]) * (bs[i][3] - bs[i][1]), (bs[j][2] - bs[j][0]) * (bs[j][3] - bs[j][1])): return None
+    return sorted(bs, key=lambda b: (b[0], b[1]))
+
+
+def _split_columns(a):
+    """Copies standing side by side and almost touching (front + back of a phone): a near-empty column between two
+    similar-width blocks."""
+    import numpy as np
+    solid = a > 128
+    ys, xs = np.where(solid)
+    if not len(xs): return None
+    y0, y1, x0, x1 = ys.min(), ys.max() + 1, xs.min(), xs.max() + 1
+    prof = solid[y0:y1, x0:x1].sum(axis=0).astype(float)
+    if prof.max() <= 0: return None
+    low = prof < prof.max() * .06
+    w = x1 - x0; cuts = []
+    i = int(w * .2)
+    while i < int(w * .8):
+        if low[i]:
+            j = i
+            while j < w and low[j]: j += 1
+            cuts.append((i + j) // 2); i = j
+        i += 1
+    if not cuts: return None
+    edges = [0] + cuts + [w]
+    segs = [(edges[k], edges[k + 1]) for k in range(len(edges) - 1)]
+    mass = [prof[s0:s1].sum() for s0, s1 in segs]
+    if min(mass) < max(mass) * .35 or len(segs) > 4: return None
+    out = []
+    for s0, s1 in segs:
+        cols = solid[y0:y1, x0 + s0:x0 + s1]; rr = np.where(cols.any(axis=1))[0]
+        out.append((x0 + s0, y0 + rr.min(), x0 + s1, y0 + rr.max() + 1))
+    return out
+
+
+def _save_piece(rgb, a, out):
+    import cv2, numpy as np
     ys, xs = np.where(a > 8)
     if len(xs):
         y0, y1, x0, x1 = ys.min(), ys.max() + 1, xs.min(), xs.max() + 1
         rgb, a = rgb[y0:y1, x0:x1], a[y0:y1, x0:x1]
     h, w = a.shape
-    if max(h, w) < 900:                                                    # small store photos: upscale smoothly
+    if max(h, w) < 900:
         f = 900 / max(h, w)
         rgb = cv2.resize(rgb, (int(w * f), int(h * f)), interpolation=cv2.INTER_CUBIC)
         a = cv2.resize(a, (int(w * f), int(h * f)), interpolation=cv2.INTER_CUBIC)
     cv2.imwrite(out, np.dstack([rgb, a])); return out
+
+
+def cutout(src, out):
+    """Product photo -> transparent PNG(s). Uses the IS-Net model when it can (clean edges on any background), the classic
+    white/black-studio method otherwise. A photo showing the product more than once is split, one picture per copy.
+    Returns a list of paths."""
+    import cv2, numpy as np
+    im = cv2.imread(src, cv2.IMREAD_UNCHANGED)
+    if im is None: raise RuntimeError('تعذّرت قراءة صورة المنتج')
+    if im.ndim == 2: im = cv2.cvtColor(im, cv2.COLOR_GRAY2BGR)
+    rgb = np.ascontiguousarray(im[..., :3])
+    if im.shape[2] == 4 and (im[..., 3] < 250).mean() > 0.05:
+        a = im[..., 3]
+    else:
+        a = None
+        try:
+            a = _ai_mask(rgb)
+            # a filled rectangle = the model found a framed picture (a card or bars around the photo): look inside it again
+            for _ in range(2):
+                ys, xs = np.where(a > 128)
+                if not len(xs): break
+                y0, y1, x0, x1 = ys.min(), ys.max() + 1, xs.min(), xs.max() + 1
+                fill = (a[y0:y1, x0:x1] > 128).mean(); area = (y1 - y0) * (x1 - x0) / a.size
+                if fill < .9 or area > .97 or area < .05: break
+                inner = _ai_mask(np.ascontiguousarray(rgb[y0:y1, x0:x1]))
+                if (inner > 128).mean() > .9: break
+                a = np.zeros_like(a); a[y0:y1, x0:x1] = inner
+        except Exception as e: print('AI cutout unavailable, using the classic one:', e); a = None
+        if a is not None and not (0.02 < (a > 128).mean() < 0.97): a = None     # model found nothing sensible
+        if a is None: a = _classic_mask(rgb)
+        if a is None: a = np.full(rgb.shape[:2], 255, np.uint8)                   # busy photo: keep it as a card
+    rgb, a = _refine(rgb, a)
+    boxes = _split(a)
+    if not boxes: return [_save_piece(rgb, a, out)]
+    outs = []
+    for k, (x0, y0, x1, y1) in enumerate(boxes):
+        m = np.zeros_like(a); m[y0:y1, x0:x1] = a[y0:y1, x0:x1]
+        outs.append(_save_piece(rgb, m, out.replace('.png', f'_{k}.png')))
+    return outs
 
 
 def data_url(path):
@@ -69,11 +206,13 @@ def voice_and_timing(script, s, work, seed=1):
         d = 0.0
         if line and s.get('voice_provider') != 'none':
             path = os.path.join(work, f'vo_{k}.mp3')
-            used = voice.speak(line, path, s, pick) or used
+            used = voice.speak(line, path, s, voice.line_voice(pick, rng)) or used
             d = voice.duration(path); clips[k] = path
-        dur = max(MIN[k] * rng.uniform(.9, 1.15), d + rng.uniform(.35, .7))   # pacing breathes a little differently each time
+        pc = voice.PACES.get(pick.get('pace')) or voice.PACES['medium']
+        dur = max(MIN[k] * pc['min'] * rng.uniform(.92, 1.1), d + rng.uniform(*pc['pad']))   # fast ads cut quicker, calm ones breathe
         scenes[k] = [round(t, 3), round(dur, 3)]; t += dur
     total = min(59.0, t + 0.6)
+    global LAST_PACE; LAST_PACE = pick.get('pace')
     return scenes, clips, total, used
 
 
@@ -192,10 +331,10 @@ def build(product, script, s, out_mp4, stills=None, work=None, music=None, templ
     for i, url in enumerate(product.get('images') or []):
         try:
             raw = fetch_image(url, os.path.join(work, f'raw{i}.png')) if url.startswith('http') else url
-            imgs.append(cutout(raw, os.path.join(work, f'img{i}.png')))
+            imgs.extend(cutout(raw, os.path.join(work, f'img{i}.png')))
         except Exception as e:
             print('picture skipped', url, e)
-        if len(imgs) == 4: break
+        if len(imgs) >= 4: imgs = imgs[:4]; break
     if not imgs: raise RuntimeError('المنتج ما له صور أقدر أستخدمها')
     scenes, clips, total, used = voice_and_timing(script, s, work, seed)
     price = product.get('price')
@@ -208,6 +347,14 @@ def build(product, script, s, out_mp4, stills=None, work=None, music=None, templ
         'labels': script.get('labels') or {}, 'cta': (script.get('labels') or {}).get('cta') or s.get('cta') or 'اطلبه الآن', 'brand': s.get('brand', ''), 'url': s.get('store_url', ''),
         'logo': s.get('show_logo', True), 'transitions': s.get('transitions', True), 'accent': s.get('accent') or '#3120ff', 'accent2': s.get('accent2') or '#4fe3ff',
     }
+    if s.get('show_logo', True):
+        try:
+            from engine import compose
+            import random as _r
+            light = plan.get('light_bg') if plan else template in ('studio', 'magazine')
+            lg = compose.pick_logo(s, light, _r.Random(seed))
+            if lg: ad['logo'] = lg; LAST_LOGO[0] = lg['id']
+        except Exception as e: print('logo library skipped:', e)
     snd = {}
     if plan:
         template = 'compose'

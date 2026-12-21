@@ -13,6 +13,13 @@ body{font-family:C;color:#fff}
 #flash{inset:0;background:#fff;opacity:0;z-index:50}
 #logo{top:44px;right:44px;width:190px;height:150px;border-radius:30px;background:rgba(255,255,255,.96);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.3);z-index:40}
 #logo img{max-width:160px;max-height:126px}
+#logo[class*=lg-]{width:auto;height:auto;right:auto;padding:0;background:none;box-shadow:none;border-radius:0}
+#logo.lg-card{background:rgba(255,255,255,.96);padding:14px 18px;border-radius:30px;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+#logo.lg-glow img{filter:drop-shadow(0 0 18px rgba(255,255,255,.55)) drop-shadow(0 6px 16px rgba(0,0,0,.35))}
+#logo.lg-plain img{filter:drop-shadow(0 6px 14px rgba(0,0,0,.3))}
+#logo.lg-s img{max-width:150px;max-height:110px}#logo.lg-m img{max-width:210px;max-height:150px}#logo.lg-l img{max-width:290px;max-height:200px}
+#logo.lg-tr{top:44px;right:44px}#logo.lg-tl{top:44px;left:44px}#logo.lg-tc{top:40px;left:50%;translate:-50% 0}
+#logo.lg-br{bottom:60px;right:44px;top:auto}#logo.lg-bl{bottom:60px;left:44px;top:auto}
 .ring{width:300px;height:300px;margin:-150px 0 0 -150px;border-radius:50%;border:10px solid var(--acc2);opacity:0}
 .dust{width:16px;height:16px;border-radius:50%;background:#dff7ff;margin:-8px 0 0 -8px;opacity:0}
 .big{font-weight:900;text-align:center;width:1080px;left:0;line-height:1.12;padding:0 50px}

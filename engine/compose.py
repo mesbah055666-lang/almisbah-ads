@@ -155,7 +155,9 @@ def decide(product, script, s, st, pin=None, force=()):
     if not base or base.get('type') != 'ad' or base.get('legacy'):
         base = _weighted(rng, modern, [_score(x, ind, tags, recent) for x in modern])
     rec = _from_ad(base) if mode != 'free' else {'base': None, 'scenes': {r: {} for r in ROLES}}
-    if mode == 'whole' and not force: return rec, None, why or f"قالب كامل: {base.get('name')}"
+    if mode == 'whole' and not force:
+        _collection(rec, s, st, rng)
+        return rec, None, why or f"قالب كامل: {base.get('name')}"
 
     rate = float(s.get('mix_rate', .45)) if mode == 'mix' else 1.0
     used = set()
@@ -233,9 +235,52 @@ def decide(product, script, s, st, pin=None, force=()):
         elif k == 'transition': rec['transitions'] = [fid] * 4
         elif k == 'sound': rec['sounds'] = [fid] + rec['sounds']
         elif k == 'font': rec['fonts']['head'] = fid
+    _collection(rec, s, st, rng)
     _fit_light(rec, rng, ind, tags, recent)
     rec['industry'] = ind; rec['mode'] = mode
     return rec, None, why or (f"{mode}: {base.get('name', '')}" if base else mode)
+
+
+def _collection(rec, s, st, rng):
+    """Colour collections chosen in the studio: the design stays, its colours / fonts / backgrounds come from one collection."""
+    mode = s.get('palette_mode') or 'collection'
+    if mode not in ('collection', 'mix'): return
+    on = [c for c in (s.get('collections') or []) if (library.get(c) or {}).get('type') == 'collection']
+    if not on: on = [c['id'] for c in library.of('collection') if c['id'] not in (s.get('lib_disabled') or [])]   # none picked = all of them
+    if not on: return
+    if mode == 'mix' and rng.random() < .35: return          # 'mix': now and then keep the template's own colours
+    recent = st.get('recent_collections', [])[-max(1, len(on) // 2):]
+    c = library.get(rng.choice([x for x in on if x not in recent] or on))
+    col = c.get('colors') or {}
+    rec['palette'] = {k: col[k] for k in ('acc', 'acc2') if col.get(k)} or rec.get('palette')
+    f = c.get('fonts') or {}
+    rec['fonts'] = {**(rec.get('fonts') or {}), **{k: v for k, v in f.items() if v and library.get(v)}}
+    bgs = [b for b in (c.get('backgrounds') or []) if library.get(b)]
+    if bgs: rec['bg'] = rng.choice(bgs)
+    ovs = [o for o in (c.get('overlays') or []) if library.get(o)]
+    if ovs and rng.random() < .6: rec['overlays'] = [rng.choice(ovs)]
+    if col.get('ink'): rec['ink'] = col['ink']
+    rec['collection'] = c['id']
+
+
+def pick_logo(s, light_bg, rng):
+    """One of your logos for this video: one that reads well on this background, placed and sized from your logo settings."""
+    import base64
+    pool = [x for x in library.of('logo') if x.get('file') and x['id'] not in (s.get('lib_disabled') or [])]
+    if s.get('logos'): pool = [x for x in pool if x['id'] in s['logos']] or pool
+    if not pool: return None
+    tone = 'light' if light_bg else 'dark'
+    fits = [x for x in pool if x.get('suits') in (tone, 'any', None)] or pool
+    lg = rng.choice(fits)
+    path = os.path.join(library.ROOT, lg['file'])
+    if not os.path.exists(path): return None
+    style = s.get('logo_style') or 'auto'
+    if style == 'auto': style = lg.get('style') or ('plain' if lg.get('suits') in (tone, 'any') else 'card')
+    if lg.get('suits') not in (tone, 'any', None): style = 'card'       # wrong tone for this background: put it on a card
+    pos = rng.choice(s.get('logo_positions') or ['tr'])
+    size = s.get('logo_size') or 'm'
+    mime = 'image/svg+xml' if path.endswith('.svg') else 'image/png'
+    return {'src': f'data:{mime};base64,' + base64.b64encode(open(path, 'rb').read()).decode(), 'style': style, 'pos': pos, 'size': size, 'id': lg['id']}
 
 
 def _fit_light(rec, rng, ind, tags, recent):
@@ -283,9 +328,11 @@ def resolve(rec, s, root_prefix='../../'):
     plan['fonts'] = fonts
     pal = dict(rec.get('palette') or {})
     mode = s.get('palette_mode', 'mix')
-    if mode == 'store' or (mode == 'mix' and rng.random() < .35):
+    if rec.get('collection'): pass
+    elif mode == 'store' or (mode == 'mix' and rng.random() < .35):
         pal.update(acc=s.get('accent') or '#3120ff', acc2=s.get('accent2') or '#4fe3ff')
-    pal['ink'] = (plan['bg'] or {}).get('ink') or '#ffffff'      # text colour follows the background, whoever chose the palette
+    pal['ink'] = (plan['bg'] or {}).get('ink') or rec.get('ink') or '#ffffff'      # text colour follows the background
+    plan['light_bg'] = bool((plan['bg'] or {}).get('ink'))
     plan['palette'] = pal
     # icons + graphics travel with the plan (small svg strings)
     assets, keys = {}, []
@@ -313,7 +360,8 @@ def summary(rec, legacy=None):
     return {'base': rec.get('base'), 'base_name': name(rec.get('base')), 'mode': rec.get('mode'), 'industry': rec.get('industry'),
             'scenes': {r: {k: v for k, v in (rec['scenes'].get(r) or {}).items()} for r in ROLES},
             'bg': rec.get('bg'), 'frame': rec.get('frame'), 'overlays': rec.get('overlays'), 'transitions': rec.get('transitions'),
-            'fonts': rec.get('fonts'), 'palette': rec.get('palette'), 'sounds': rec.get('sounds'), 'music': rec.get('music')}
+            'fonts': rec.get('fonts'), 'palette': rec.get('palette'), 'sounds': rec.get('sounds'), 'music': rec.get('music'),
+            'collection': rec.get('collection'), 'collection_name': name(rec.get('collection'))}
 
 
 def parts_of(rec):

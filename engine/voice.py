@@ -15,10 +15,26 @@ def choose(s, rng):
         ids = [x.strip() for x in (s.get(many) or []) if x and x.strip()]
         if (s.get(one) or '').strip() and s[one].strip() not in ids: ids.append(s[one].strip())
         return ids
+    pace = s.get('pace') or 'auto'
+    if pace not in PACES: pace = rng.choices(['fast', 'medium', 'slow'], weights=[45, 40, 15])[0]
+    lo, hi = PACES[pace]['speed']
     return {'eleven': rng.choice(pool('eleven_voice_id', 'eleven_voice_ids') or ['']),
             'lahajati': rng.choice(pool('lahajati_voice_id', 'lahajati_voice_ids') or ['']),
             'edge': rng.choice(s.get('edge_voices') or ['ar-SA-HamedNeural']),
-            'stability': rng.uniform(.3, .55), 'style': rng.uniform(.3, .7), 'speed': rng.uniform(.96, 1.12), 'rate': f"+{rng.randint(4, 18)}%"}
+            'stability': rng.uniform(.3, .55), 'style': rng.uniform(.3, .7), 'speed': rng.uniform(lo, hi), 'pace': pace}
+
+
+# speaking pace of a whole ad. ElevenLabs accepts speed 0.7–1.2; the free voice takes a +% rate.
+PACES = {'fast': {'speed': (1.12, 1.2), 'pad': (.12, .3), 'min': .78},
+         'medium': {'speed': (1.04, 1.12), 'pad': (.25, .45), 'min': .88},
+         'slow': {'speed': (.95, 1.03), 'pad': (.4, .65), 'min': 1.0}}
+
+
+def line_voice(v, rng):
+    """Same voice, a little faster or slower on this line, so the delivery is not flat (hooks quicker, prices slower…)."""
+    x = dict(v); x['speed'] = max(.8, min(1.2, v.get('speed', 1.08) + rng.uniform(-.06, .06)))
+    x['rate'] = f"+{int(round((x['speed'] - 1) * 100 * 1.6)) + 4}%" if x['speed'] >= 1 else f"{int(round((x['speed'] - 1) * 100))}%"
+    return x
 
 
 def _eleven(text, out, s, v):

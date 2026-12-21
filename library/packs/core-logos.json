@@ -1,0 +1,47 @@
+{
+ "format": "misbah-pack",
+ "version": 1,
+ "name": "الشعارات",
+ "items": [
+  {
+   "id": "logo-classic",
+   "type": "logo",
+   "name": "الشعار الكلاسيكي",
+   "name_en": "Classic logo",
+   "file": "library/assets/logos/misbah-classic.png",
+   "suits": "any",
+   "style": "card",
+   "tags": [
+    "أساسي"
+   ],
+   "author": "المصباح"
+  },
+  {
+   "id": "logo-color",
+   "type": "logo",
+   "name": "الشعار الملوّن",
+   "name_en": "Colour logo",
+   "file": "library/assets/logos/misbah-color.png",
+   "suits": "light",
+   "style": "plain",
+   "tags": [
+    "ملوّن"
+   ],
+   "author": "المصباح"
+  },
+  {
+   "id": "logo-color-sticker",
+   "type": "logo",
+   "name": "الشعار الملوّن بإطار أبيض",
+   "name_en": "Colour logo sticker",
+   "file": "library/assets/logos/misbah-color-sticker.png",
+   "suits": "dark",
+   "style": "plain",
+   "tags": [
+    "ملوّن",
+    "ملصق"
+   ],
+   "author": "المصباح"
+  }
+ ]
+}

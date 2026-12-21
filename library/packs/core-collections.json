@@ -1,0 +1,650 @@
+{
+ "format": "misbah-pack",
+ "version": 1,
+ "name": "مجموعات الألوان",
+ "items": [
+  {
+   "id": "col-misbah-blue",
+   "type": "collection",
+   "name": "أزرق المصباح",
+   "name_en": "Misbah Blue",
+   "colors": {
+    "acc": "#3120ff",
+    "acc2": "#4fe3ff"
+   },
+   "fonts": {
+    "head": "font-tajawal",
+    "body": "font-tajawal"
+   },
+   "backgrounds": [
+    "bg-aurora",
+    "bg-grid",
+    "bg-shift",
+    "bg-mesh",
+    "bg-circuit"
+   ],
+   "overlays": [
+    "ov-sweep",
+    "ov-sparks"
+   ],
+   "tags": [
+    "الهوية"
+   ],
+   "author": "المصباح"
+  },
+  {
+   "id": "col-misbah-rainbow",
+   "type": "collection",
+   "name": "ألوان الشعار",
+   "name_en": "Logo Rainbow",
+   "colors": {
+    "acc": "#2433c8",
+    "acc2": "#ffb400"
+   },
+   "fonts": {
+    "head": "font-lemonada",
+    "body": "font-almarai"
+   },
+   "backgrounds": [
+    "bg-mesh",
+    "bg-shift",
+    "bg-confetti",
+    "bg-dots"
+   ],
+   "overlays": [
+    "ov-confetti",
+    "ov-stars"
+   ],
+   "tags": [
+    "الهوية",
+    "مرح"
+   ],
+   "author": "المصباح"
+  },
+  {
+   "id": "col-sunset",
+   "type": "collection",
+   "name": "غروب",
+   "name_en": "Sunset",
+   "colors": {
+    "acc": "#ff4e50",
+    "acc2": "#f9d423"
+   },
+   "fonts": {
+    "head": "font-changa",
+    "body": "font-tajawal"
+   },
+   "backgrounds": [
+    "bg-shift",
+    "bg-rays",
+    "bg-mesh",
+    "bg-split"
+   ],
+   "overlays": [
+    "ov-leak"
+   ],
+   "tags": [
+    "دافئ"
+   ],
+   "author": "المصباح"
+  },
+  {
+   "id": "col-mint",
+   "type": "collection",
+   "name": "نعناع",
+   "name_en": "Mint",
+   "colors": {
+    "acc": "#0fa47a",
+    "acc2": "#b8ffde"
+   },
+   "fonts": {
+    "head": "font-readex-pro",
+    "body": "font-readex-pro"
+   },
+   "backgrounds": [
+    "bg-waves",
+    "bg-shift",
+    "bg-mesh",
+    "bg-grid"
+   ],
+   "overlays": [
+    "ov-bubbles"
+   ],
+   "tags": [
+    "منعش"
+   ],
+   "author": "المصباح"
+  },
+  {
+   "id": "col-royal-gold",
+   "type": "collection",
+   "name": "ذهبي ملكي",
+   "name_en": "Royal Gold",
+   "colors": {
+    "acc": "#1b1b2f",
+    "acc2": "#e0b04a"
+   },
+   "fonts": {
+    "head": "font-el-messiri",
+    "body": "font-almarai"
+   },
+   "backgrounds": [
+    "bg-marble",
+    "bg-night-lux",
+    "bg-cinema",
+    "bg-bokeh"
+   ],
+   "overlays": [
+    "ov-gold",
+    "ov-dust"
+   ],
+   "tags": [
+    "فخم"
+   ],
+   "author": "المصباح"
+  },
+  {
+   "id": "col-coral",
+   "type": "collection",
+   "name": "مرجاني",
+   "name_en": "Coral",
+   "colors": {
+    "acc": "#ff6f61",
+    "acc2": "#ffe0d6"
+   },
+   "fonts": {
+    "head": "font-baloo-bhaijaan-2",
+    "body": "font-tajawal"
+   },
+   "backgrounds": [
+    "bg-shift",
+    "bg-dots",
+    "bg-mesh"
+   ],
+   "overlays": [
+    "ov-stars"
+   ],
+   "tags": [
+    "مرح"
+   ],
+   "author": "المصباح"
+  },
+  {
+   "id": "col-neon-night",
+   "type": "collection",
+   "name": "ليل نيون",
+   "name_en": "Neon Night",
+   "colors": {
+    "acc": "#7b2cff",
+    "acc2": "#22f0ff"
+   },
+   "fonts": {
+    "head": "font-changa",
+    "body": "font-tajawal"
+   },
+   "backgrounds": [
+    "bg-neon-city",
+    "bg-circuit",
+    "bg-grid",
+    "bg-aurora"
+   ],
+   "overlays": [
+    "ov-scan",
+    "ov-sparks"
+   ],
+   "tags": [
+    "نيون"
+   ],
+   "author": "المصباح"
+  },
+  {
+   "id": "col-desert",
+   "type": "collection",
+   "name": "رمل الصحراء",
+   "name_en": "Desert Sand",
+   "colors": {
+    "acc": "#b5651d",
+    "acc2": "#ffd8a8"
+   },
+   "fonts": {
+    "head": "font-reem-kufi",
+    "body": "font-almarai"
+   },
+   "backgrounds": [
+    "bg-warm",
+    "bg-shift",
+    "bg-split"
+   ],
+   "overlays": [
+    "ov-leak",
+    "ov-dust"
+   ],
+   "tags": [
+    "تراثي"
+   ],
+   "author": "المصباح"
+  },
+  {
+   "id": "col-ocean",
+   "type": "collection",
+   "name": "محيط",
+   "name_en": "Ocean",
+   "colors": {
+    "acc": "#0077b6",
+    "acc2": "#90e0ef"
+   },
+   "fonts": {
+    "head": "font-mada",
+    "body": "font-almarai"
+   },
+   "backgrounds": [
+    "bg-waves",
+    "bg-aurora",
+    "bg-shift",
+    "bg-grid"
+   ],
+   "overlays": [
+    "ov-bubbles"
+   ],
+   "tags": [
+    "منعش"
+   ],
+   "author": "المصباح"
+  },
+  {
+   "id": "col-berry",
+   "type": "collection",
+   "name": "توت",
+   "name_en": "Berry",
+   "colors": {
+    "acc": "#9d174d",
+    "acc2": "#f9a8d4"
+   },
+   "fonts": {
+    "head": "font-marhey",
+    "body": "font-tajawal"
+   },
+   "backgrounds": [
+    "bg-mesh",
+    "bg-shift",
+    "bg-bokeh"
+   ],
+   "overlays": [
+    "ov-stars"
+   ],
+   "tags": [
+    "مرح"
+   ],
+   "author": "المصباح"
+  },
+  {
+   "id": "col-forest",
+   "type": "collection",
+   "name": "غابة",
+   "name_en": "Forest",
+   "colors": {
+    "acc": "#1b4332",
+    "acc2": "#95d5b2"
+   },
+   "fonts": {
+    "head": "font-almarai",
+    "body": "font-almarai"
+   },
+   "backgrounds": [
+    "bg-shift",
+    "bg-aurora",
+    "bg-split",
+    "bg-waves"
+   ],
+   "overlays": [
+    "ov-dust"
+   ],
+   "tags": [
+    "طبيعي"
+   ],
+   "author": "المصباح"
+  },
+  {
+   "id": "col-mono",
+   "type": "collection",
+   "name": "أبيض وأسود",
+   "name_en": "Monochrome",
+   "colors": {
+    "acc": "#111111",
+    "acc2": "#ffffff"
+   },
+   "fonts": {
+    "head": "font-mada",
+    "body": "font-readex-pro"
+   },
+   "backgrounds": [
+    "bg-cinema",
+    "bg-grid",
+    "bg-split"
+   ],
+   "overlays": [
+    "ov-grain",
+    "ov-vignette"
+   ],
+   "tags": [
+    "بسيط"
+   ],
+   "author": "المصباح"
+  },
+  {
+   "id": "col-mono-light",
+   "type": "collection",
+   "name": "استوديو أبيض",
+   "name_en": "White Studio",
+   "colors": {
+    "acc": "#111111",
+    "acc2": "#3a86ff"
+   },
+   "fonts": {
+    "head": "font-readex-pro",
+    "body": "font-readex-pro"
+   },
+   "backgrounds": [
+    "bg-studio"
+   ],
+   "overlays": [],
+   "tags": [
+    "نظيف"
+   ],
+   "author": "المصباح"
+  },
+  {
+   "id": "col-pastel",
+   "type": "collection",
+   "name": "باستيل",
+   "name_en": "Pastel",
+   "colors": {
+    "acc": "#8e7dff",
+    "acc2": "#ffd6e8"
+   },
+   "fonts": {
+    "head": "font-lemonada",
+    "body": "font-almarai"
+   },
+   "backgrounds": [
+    "bg-mesh",
+    "bg-dots",
+    "bg-checker"
+   ],
+   "overlays": [
+    "ov-bubbles",
+    "ov-stars"
+   ],
+   "tags": [
+    "ناعم"
+   ],
+   "author": "المصباح"
+  },
+  {
+   "id": "col-saudi-green",
+   "type": "collection",
+   "name": "أخضر وطني",
+   "name_en": "National Green",
+   "colors": {
+    "acc": "#006c35",
+    "acc2": "#ffffff"
+   },
+   "fonts": {
+    "head": "font-reem-kufi",
+    "body": "font-tajawal"
+   },
+   "backgrounds": [
+    "bg-shift",
+    "bg-split",
+    "bg-waves",
+    "bg-aurora"
+   ],
+   "overlays": [
+    "ov-confetti",
+    "ov-sweep"
+   ],
+   "tags": [
+    "مناسبات"
+   ],
+   "author": "المصباح"
+  },
+  {
+   "id": "col-ramadan",
+   "type": "collection",
+   "name": "رمضاني",
+   "name_en": "Ramadan",
+   "colors": {
+    "acc": "#2b1055",
+    "acc2": "#f5c518"
+   },
+   "fonts": {
+    "head": "font-el-messiri",
+    "body": "font-almarai"
+   },
+   "backgrounds": [
+    "bg-night-lux",
+    "bg-bokeh",
+    "bg-marble"
+   ],
+   "overlays": [
+    "ov-stars",
+    "ov-gold"
+   ],
+   "tags": [
+    "مناسبات"
+   ],
+   "author": "المصباح"
+  },
+  {
+   "id": "col-coffee",
+   "type": "collection",
+   "name": "قهوة",
+   "name_en": "Coffee",
+   "colors": {
+    "acc": "#6f4e37",
+    "acc2": "#e9c46a"
+   },
+   "fonts": {
+    "head": "font-amiri",
+    "body": "font-almarai"
+   },
+   "backgrounds": [
+    "bg-warm",
+    "bg-paper",
+    "bg-cinema"
+   ],
+   "overlays": [
+    "ov-steam",
+    "ov-grain"
+   ],
+   "tags": [
+    "دافئ"
+   ],
+   "author": "المصباح"
+  },
+  {
+   "id": "col-rose-gold",
+   "type": "collection",
+   "name": "روز جولد",
+   "name_en": "Rose Gold",
+   "colors": {
+    "acc": "#b76e79",
+    "acc2": "#f7d6c4"
+   },
+   "fonts": {
+    "head": "font-el-messiri",
+    "body": "font-almarai"
+   },
+   "backgrounds": [
+    "bg-bokeh",
+    "bg-mesh",
+    "bg-night-lux"
+   ],
+   "overlays": [
+    "ov-gold",
+    "ov-sweep"
+   ],
+   "tags": [
+    "فخم"
+   ],
+   "author": "المصباح"
+  },
+  {
+   "id": "col-electric-lime",
+   "type": "collection",
+   "name": "ليموني كهربائي",
+   "name_en": "Electric Lime",
+   "colors": {
+    "acc": "#111111",
+    "acc2": "#c6ff00"
+   },
+   "fonts": {
+    "head": "font-changa",
+    "body": "font-tajawal"
+   },
+   "backgrounds": [
+    "bg-split",
+    "bg-grid",
+    "bg-checker"
+   ],
+   "overlays": [
+    "ov-sparks"
+   ],
+   "tags": [
+    "جريء"
+   ],
+   "author": "المصباح"
+  },
+  {
+   "id": "col-sky",
+   "type": "collection",
+   "name": "سماء",
+   "name_en": "Sky",
+   "colors": {
+    "acc": "#0d6efd",
+    "acc2": "#ffd166"
+   },
+   "fonts": {
+    "head": "font-almarai",
+    "body": "font-almarai"
+   },
+   "backgrounds": [
+    "bg-sky",
+    "bg-waves",
+    "bg-shift"
+   ],
+   "overlays": [],
+   "tags": [
+    "منعش"
+   ],
+   "author": "المصباح"
+  },
+  {
+   "id": "col-cherry",
+   "type": "collection",
+   "name": "كرزي",
+   "name_en": "Cherry",
+   "colors": {
+    "acc": "#c1121f",
+    "acc2": "#ffd6d6"
+   },
+   "fonts": {
+    "head": "font-lalezar",
+    "body": "font-tajawal"
+   },
+   "backgrounds": [
+    "bg-rays",
+    "bg-shift",
+    "bg-split",
+    "bg-sunburst"
+   ],
+   "overlays": [
+    "ov-confetti"
+   ],
+   "tags": [
+    "تخفيضات"
+   ],
+   "author": "المصباح"
+  },
+  {
+   "id": "col-lavender",
+   "type": "collection",
+   "name": "لافندر",
+   "name_en": "Lavender",
+   "colors": {
+    "acc": "#5a189a",
+    "acc2": "#e0aaff"
+   },
+   "fonts": {
+    "head": "font-tajawal",
+    "body": "font-tajawal"
+   },
+   "backgrounds": [
+    "bg-mesh",
+    "bg-aurora",
+    "bg-bokeh"
+   ],
+   "overlays": [
+    "ov-stars"
+   ],
+   "tags": [
+    "ناعم"
+   ],
+   "author": "المصباح"
+  },
+  {
+   "id": "col-terracotta",
+   "type": "collection",
+   "name": "طين",
+   "name_en": "Terracotta",
+   "colors": {
+    "acc": "#c65d3b",
+    "acc2": "#f2cc8f"
+   },
+   "fonts": {
+    "head": "font-rakkas",
+    "body": "font-almarai"
+   },
+   "backgrounds": [
+    "bg-warm",
+    "bg-paper",
+    "bg-shift"
+   ],
+   "overlays": [
+    "ov-grain"
+   ],
+   "tags": [
+    "تراثي"
+   ],
+   "author": "المصباح"
+  },
+  {
+   "id": "col-midnight",
+   "type": "collection",
+   "name": "منتصف الليل",
+   "name_en": "Midnight",
+   "colors": {
+    "acc": "#0b132b",
+    "acc2": "#5bc0be"
+   },
+   "fonts": {
+    "head": "font-noto-kufi-arabic",
+    "body": "font-readex-pro"
+   },
+   "backgrounds": [
+    "bg-aurora",
+    "bg-circuit",
+    "bg-grid",
+    "bg-bokeh"
+   ],
+   "overlays": [
+    "ov-sweep",
+    "ov-dust"
+   ],
+   "tags": [
+    "تقني"
+   ],
+   "author": "المصباح"
+  }
+ ]
+}

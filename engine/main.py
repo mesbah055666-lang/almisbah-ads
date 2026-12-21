@@ -104,7 +104,7 @@ def make(aid, note=''):
     m = store.meta(aid)
     m.update(script=script, caption=script.get('caption', '')[:160], total=info['total'], voice=info.get('voice'),
              music_used=info.get('music'), sfx=info.get('sfx', 0), sfx_pack=info.get('sfx_pack'), recipe=script.get('recipe'), scenes=info.get('scenes'), template=tpl or 'compose', seed=seed,
-             composition=compose.summary(rec, tpl) if (rec or tpl) else None, compose_why=why,
+             composition=compose.summary(rec, tpl) if (rec or tpl) else None, compose_why=why, pace=render.LAST_PACE, logo=render.LAST_LOGO[0],
              version=m.get('version', 0) + 1, status='approved' if s.get('mode') == 'auto' else 'ready',
              approved=s.get('mode') == 'auto', cost=round(writer.USAGE['cost'], 5), warnings=warnings_of(s))
     store.save_meta(aid, m); store.log(aid, 'الإعلان جاهز')
@@ -114,6 +114,7 @@ def make(aid, note=''):
     if rec:
         st['recent_parts'] = (st.get('recent_parts', []) + compose.parts_of(rec))[-60:]
         if rec.get('base'): st['recent_ads'] = (st.get('recent_ads', []) + [rec['base']])[-6:]
+        if rec.get('collection'): st['recent_collections'] = (st.get('recent_collections', []) + [rec['collection']])[-10:]
     if tpl: st['recent_templates'] = (st.get('recent_templates', []) + [tpl])[-6:]
     store.save_state(st)
     store.media_commit()
