@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
 
 jobs:
   decide:
@@ -29,7 +30,10 @@ jobs:
           IN_ACTION: ${{ inputs.action }}
           IN_ID: ${{ inputs.id }}
           IN_ARG: ${{ inputs.arg }}
+          GH_TOKEN: ${{ github.token }}
         run: |
+          # the same job started twice (same action and target, still running or waiting) runs only once
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && python3 engine/dupe.py; then echo "duplicate: skipped"; exit 0; fi
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "$IN_ACTION" != "check" ]; then
             { echo "action=$IN_ACTION"; echo "id=$IN_ID"; echo "arg<<MISBAH_EOF"; echo "$IN_ARG"; echo "MISBAH_EOF"; } >> "$GITHUB_OUTPUT"
           else
