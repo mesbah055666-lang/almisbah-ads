@@ -1,0 +1,40 @@
+{
+ "id": "col-forest",
+ "type": "collection",
+ "name": "غابة",
+ "name_en": "Forest",
+ "colors": {
+  "acc": "#1b4332",
+  "acc2": "#95d5b2",
+  "head": "#95d5b2",
+  "ink": "#ffffff",
+  "bg": "#0f251c",
+  "bg2": "#163628",
+  "card": "#ffffff",
+  "card_ink": "#122c20",
+  "tx": [
+   "#1b4332",
+   "#95d5b2"
+  ]
+ },
+ "fonts": {
+  "head": "font-almarai",
+  "body": "font-almarai"
+ },
+ "backgrounds": [
+  "bg-aurora",
+  "bg-shift",
+  "bg-split",
+  "bg-waves"
+ ],
+ "overlays": [
+  "ov-dust"
+ ],
+ "tags": [
+  "طبيعي"
+ ],
+ "author": "المصباح",
+ "bg_mode": "palette",
+ "desc": "",
+ "updated": "2026-12-21"
+}
