@@ -12,16 +12,6 @@
   "studio"
  ],
  "recent_lines": [
-  "زمان: تمسح صورك الحين: 128GB",
-  "فاجئ أحد تحبه هديتك جاهزة",
-  "[laughs] زمان كنت أمسح صوري عشان أصوّر غيرها. الحين؟ مئة وثمانية وعشرين جيجا.",
-  "جرّبت إنفينكس سمارت عشرين بلون تيتانيوم، وقلت: هذي هدية. لو عندك أحد قريب منك يشتكي دايم إن المساحة امتلت، هذا جوّاله الجديد.",
-  "رام أربعة جيجا، وتخزين مئة وثمانية وعشرين، وشبكة فور جي. يعني صوره وتطبيقاته كلها لها مكان.",
-  "السعر ستمية وثمانين ريال، وإذا تحب تقسّط، تمارا معاك.",
-  "[whispers] فاجئ أحد تحبه، من متجر المصباح الأزرق. هديتك جاهزة.",
-  "اللي يفرّح فيه",
-  "سعر الفرحة",
-  "اطلب هديتك",
   "وصل لبابي والأحلى بالآخر",
   "وصل لين بابك متجر المصباح الأزرق",
   "[excited] هذا التابلت وصلني لين الباب، بخطوة وحدة. خلني أرجع لك من البداية، وفي الآخر أحلى شي.",
@@ -51,18 +41,19 @@
   "من المصباح الأزرق. شوفها بنفسك وتعرف ليش تلفت. [calm] عينك تشكرك.",
   "وش يميزها",
   "وسعرها؟",
-  "اطلبها الحين"
+  "اطلبها الحين",
+  "وقف لحظة عيالك مليّوا؟",
+  "خل العصر يضحك المصباح الأزرق",
+  "وقف لحظة يا أبو العيال. [pause] الساعة خمسة العصر، وعيالك يقولون: مليّنا.",
+  "هنا تبدأ القصة. بيت كامل يدور على شي يلعبون فيه، والحل أقرب مما تتخيل.",
+  "عندنا دباديب، وسيارات، وألعاب. [excited] وإذا في البيت مغامر؟ مسدس خرز.",
+  "والجديد؟ وصلتنا حاجات جديدة من جدة. وإذا تحب التقسيط، تمارا معك.",
+  "افتح المتجر، واختر لعيالك اللي يعجبهم. من المصباح الأزرق.",
+  "وش عندنا؟",
+  "وصلنا حديثاً",
+  "افتح المتجر"
  ],
  "recent_recipes": [
-  {
-   "hook": "choice",
-   "body": "cascade",
-   "cta": "direct",
-   "tone": "كأنه صديق يوصيك",
-   "voice_of": "صديق يوصي صديقه",
-   "twist": "استخدم سؤال في النص الصوتي وجوابه على الشاشة",
-   "segment": "يحب التوفير"
-  },
   {
    "hook": "confession",
    "body": "dayinlife",
@@ -125,31 +116,18 @@
    "voice_of": "صديق يوصي صديقه",
    "twist": "اختم بجملة قصيرة جداً من كلمتين",
    "segment": ""
+  },
+  {
+   "hook": "pattern",
+   "body": "pas",
+   "cta": "direct",
+   "tone": "ودود وخفيف دم",
+   "voice_of": "راوي قصة",
+   "twist": "كلّم المشاهد باسم فئته (يا الطلاب / يا اللي تحب القيمنق...) حسب المنتج",
+   "segment": "رياضي"
   }
  ],
  "recent_parts": [
-  "tr-diag",
-  "tr-zoomblur",
-  "tr-ink",
-  "tr-iris",
-  "sc-hook-big",
-  "tx-cinema",
-  "pr-tilt",
-  "sc-hero-side",
-  "tx-slide-r",
-  "pr-slide",
-  "sc-specs-stack",
-  "tx-glitch",
-  "pr-float",
-  "sc-price-slash",
-  "tx-skew",
-  "pr-dolly",
-  "sc-cta-delivery",
-  "tx-pop",
-  "pr-float",
-  "bg-blueprint",
-  "ov-bubbles",
-  "tr-curtain",
   "tr-burn",
   "tr-curtain",
   "tr-shutter",
@@ -187,16 +165,43 @@
   "pr-lift",
   "sc-cta-card",
   "tx-zoom-out",
-  "pr-lift"
+  "pr-lift",
+  "bg-palette",
+  "fr-letterbox",
+  "ov-gold",
+  "tr-split",
+  "tr-zoomblur",
+  "tr-glitch",
+  "tr-flash",
+  "sc-hook-cine",
+  "tx-cinema",
+  "pr-rise",
+  "sc-hero-podium",
+  "tx-blur",
+  "pr-lift",
+  "sc-specs-one",
+  "tx-blur",
+  "pr-tilt",
+  "sc-price-message",
+  "tx-spin",
+  "pr-push",
+  "sc-cta-cine",
+  "tx-blur",
+  "pr-tilt"
  ],
  "recent_ads": [
   "ad-sale-flash",
   "ad-modern-kids",
   "ad-modern-social",
   "ad-food-juice",
-  "ad-tech-studio"
+  "ad-tech-studio",
+  "ad-cine-gold"
  ],
  "recent_collections": [
-  "col-electric-lime"
+  "col-electric-lime",
+  "col-royal-gold"
+ ],
+ "recent_fontsets": [
+  "fs-kids"
  ]
 }

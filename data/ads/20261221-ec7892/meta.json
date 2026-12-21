@@ -1,0 +1,221 @@
+{
+ "id": "20261221-ec7892",
+ "created": "2026-12-21T13:52:47Z",
+ "status": "ready",
+ "source": "text",
+ "product": {
+  "id": "text-96ffc13b",
+  "kind": "text",
+  "name": "عندنا دباديب",
+  "description": "عندنا دباديب \nوسيارات والعاب\nوحاجات جديده من جدة\nومسدس خرز",
+  "price": null,
+  "images": [
+   "/home/runner/work/almisbah-ads/almisbah-ads/library/assets/logos/misbah-classic.png"
+  ],
+  "url": "bluem.co",
+  "categories": []
+ },
+ "note": "",
+ "updated": "2026-12-21T13:55:15Z",
+ "script": {
+  "hook": [
+   "وقف لحظة",
+   "عيالك مليّوا؟"
+  ],
+  "words": [
+   "دباديب",
+   "سيارات",
+   "ألعاب",
+   "مسدس خرز",
+   "جديد من جدة",
+   "هدية للعيال",
+   "لعب وضحك",
+   "مرح للبيت",
+   "عصرية حلوة"
+  ],
+  "title": "وصل جديد من جدة",
+  "subtitle": "دباديب وسيارات وألعاب",
+  "specs": [
+   {
+    "value": "دباديب",
+    "label": "عندنا"
+   },
+   {
+    "value": "سيارات",
+    "label": "عندنا"
+   },
+   {
+    "value": "مسدس خرز",
+    "label": "جديد"
+   },
+   {
+    "value": "من جدة",
+    "label": "وصل"
+   }
+  ],
+  "labels": {
+   "specs_title": "وش عندنا؟",
+   "price_title": "وصلنا حديثاً",
+   "price_note": "",
+   "installment": "التقسيط متوفر مع تمارا",
+   "limited": "",
+   "cta": "افتح المتجر"
+  },
+  "highlight": "جديد من جدة",
+  "end": [
+   "خل العصر *يضحك*",
+   "المصباح الأزرق"
+  ],
+  "vo": {
+   "hook": "وقف لحظة يا أبو العيال. [pause] الساعة خمسة العصر، وعيالك يقولون: مليّنا.",
+   "hero": "هنا تبدأ القصة. بيت كامل يدور على شي يلعبون فيه، والحل أقرب مما تتخيل.",
+   "specs": "عندنا دباديب، وسيارات، وألعاب. [excited] وإذا في البيت مغامر؟ مسدس خرز.",
+   "price": "والجديد؟ وصلتنا حاجات جديدة من جدة. وإذا تحب التقسيط، تمارا معك.",
+   "cta": "افتح المتجر، واختر لعيالك اللي يعجبهم. من المصباح الأزرق."
+  },
+  "caption": "دباديب وسيارات وألعاب ومسدس خرز، وحاجات جديدة من جدة وصلت 🧸 #المصباح_الأزرق #ألعاب_أطفال #هدايا",
+  "template": "impact",
+  "music": "Playful upbeat instrumental, kids toy-store vibe, bouncy ukulele plucks, glockenspiel, light hand claps and soft pop drums, cheerful and warm, around 110 BPM",
+  "angle": "كسر التمرير + مشكلة ← توتر ← حل",
+  "tone": "ودود وخفيف دم",
+  "recipe": {
+   "hook": "pattern",
+   "body": "pas",
+   "cta": "direct",
+   "tone": "ودود وخفيف دم",
+   "voice_of": "راوي قصة",
+   "twist": "كلّم المشاهد باسم فئته (يا الطلاب / يا اللي تحب القيمنق...) حسب المنتج",
+   "segment": "رياضي"
+  }
+ },
+ "caption": "دباديب وسيارات وألعاب ومسدس خرز، وحاجات جديدة من جدة وصلت 🧸 #المصباح_الأزرق #ألعاب_أطفال #هدايا",
+ "total": 31.03,
+ "voice": "eleven",
+ "music_used": "ai",
+ "sfx": 12,
+ "sfx_pack": "cinematic",
+ "recipe": {
+  "hook": "pattern",
+  "body": "pas",
+  "cta": "direct",
+  "tone": "ودود وخفيف دم",
+  "voice_of": "راوي قصة",
+  "twist": "كلّم المشاهد باسم فئته (يا الطلاب / يا اللي تحب القيمنق...) حسب المنتج",
+  "segment": "رياضي"
+ },
+ "scenes": {
+  "hook": [
+   0.0,
+   6.894
+  ],
+  "hero": [
+   6.894,
+   6.969
+  ],
+  "specs": [
+   13.863,
+   6.75
+  ],
+  "price": [
+   20.613,
+   5.616
+  ],
+  "cta": [
+   26.229,
+   4.205
+  ]
+ },
+ "template": "compose",
+ "seed": 377026,
+ "composition": {
+  "base": "ad-cine-gold",
+  "base_name": "سجادة ذهبية",
+  "mode": "mix",
+  "industry": "electronics",
+  "scenes": {
+   "hook": {
+    "scene": "sc-hook-cine",
+    "text_fx": "tx-cinema",
+    "product_fx": "pr-rise"
+   },
+   "hero": {
+    "scene": "sc-hero-podium",
+    "text_fx": "tx-blur",
+    "product_fx": "pr-lift"
+   },
+   "specs": {
+    "scene": "sc-specs-one",
+    "text_fx": "tx-blur",
+    "product_fx": "pr-tilt"
+   },
+   "price": {
+    "scene": "sc-price-message",
+    "text_fx": "tx-spin",
+    "product_fx": "pr-push"
+   },
+   "cta": {
+    "scene": "sc-cta-cine",
+    "text_fx": "tx-blur",
+    "product_fx": "pr-tilt"
+   }
+  },
+  "bg": "bg-palette",
+  "frame": "fr-letterbox",
+  "overlays": [
+   "ov-gold"
+  ],
+  "transitions": [
+   "tr-split",
+   "tr-zoomblur",
+   "tr-glitch",
+   "tr-flash"
+  ],
+  "fonts": {
+   "head": "font-lemonada",
+   "body": "font-baloo-bhaijaan-2"
+  },
+  "palette": {
+   "acc": "#1b1b2f",
+   "acc2": "#e0b04a",
+   "head": "#e0b04a",
+   "card": "#ffffff",
+   "card_ink": "#111111",
+   "tx": [
+    "#1b1b2f",
+    "#e0b04a"
+   ],
+   "fixed": true,
+   "bg": "#0f0f1a",
+   "bg2": "#363648"
+  },
+  "sounds": [
+   "snd-pack-cinematic",
+   "snd-glass",
+   "snd-blip"
+  ],
+  "music": "lofi",
+  "collection": "col-royal-gold",
+  "collection_name": "ذهبي ملكي",
+  "fontset": "fs-kids",
+  "fontset_name": "أطفال"
+ },
+ "compose_why": "mix: سجادة ذهبية",
+ "pace": "fixed",
+ "speech_speed": 1.35,
+ "logo": "logo-classic",
+ "speaker": {
+  "provider": "ElevenLabs",
+  "id": "JIAxGmc1VaVSBIoJ66Ck",
+  "name": "JIAxGmc1VaVSBIoJ66Ck"
+ },
+ "version": 1,
+ "approved": false,
+ "cost": 0.03143,
+ "warnings": [],
+ "log": [
+  {
+   "t": "2026-12-21T13:55:15Z",
+   "msg": "الإعلان جاهز"
+  }
+ ]
+}
