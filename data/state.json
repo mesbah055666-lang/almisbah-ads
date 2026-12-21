@@ -12,16 +12,6 @@
   "studio"
  ],
  "recent_lines": [
-  "العروض كلها وحدة؟ أو لا؟",
-  "المصباح الأزرق يحبكم جداً",
-  "[excited] الكل متفق: العروض كلها نفس بعض. أو لا؟",
-  "أنا صاحب المتجر، وجايكم بخبر جديد. تشتري منتج واحد بس. وش يصير؟ [pause] شوف الشاشة.",
-  "ثلاثة منتجات تنضاف لك، كأنك فتحت صندوق مكافآت. والعرض معاك قبل الخصم الهندليزي، وبعده.",
-  "[excited] والمفاجأة؟ اشتري منتج، واربح ثلاثة منتجات.",
-  "[whispers] ادخل المتجر وشوف وش ينتظرك. المصباح الأزرق، يحبكم جداً.",
-  "وش يصير؟",
-  "الخبر الأحلى",
-  "تسوّق الحين",
   "إطار شبه معدوم من ثلاث جهات",
   "شوفها بنفسك عينك تشكرك",
   "[excited] إطار شبه معدوم، من ثلاث جهات. [pause] هذا مو تصميم عادي.",
@@ -51,18 +41,19 @@
   "تطلب بخطوة وحدة، والتوصيل لين بابك. [calm] من المصباح الأزرق.",
   "ثلاث أسباب",
   "كم يكلفك؟",
-  "اطلب بخطوة"
+  "اطلب بخطوة",
+  "كان ٥٨ صار ١٩",
+  "من ٥٨ إلى ١٩ المصباح الأزرق",
+  "كان بثمانية وخمسين ريال. [pause] واليوم؟ تسعة عشر.",
+  "صباحك، دوامك، مسائك... وبين كل هذا ما تحتاج وقت طويل عشان تقرر. الفرق واضح قدامك.",
+  "قبل العرض ثمانية وخمسين، وبعده تسعة عشر. يعني توفّر تسعة وثلاثين ريال.",
+  "تسعة عشر ريال بس.",
+  "[calm] ضيفه لسلتك، وإذا تبي تقسّط، تمارا معك. المصباح الأزرق.",
+  "الفرق بالأرقام",
+  "بدل ٥٨ صار",
+  "أضفه لسلتك"
  ],
  "recent_recipes": [
-  {
-   "hook": "proof",
-   "body": "asmr",
-   "cta": "urgency",
-   "tone": "كأنه صديق يوصيك",
-   "voice_of": "صديق يوصي صديقه",
-   "twist": "",
-   "segment": ""
-  },
   {
    "hook": "assumption",
    "body": "three",
@@ -125,31 +116,18 @@
    "voice_of": "عميل جرّبه",
    "twist": "",
    "segment": ""
+  },
+  {
+   "hook": "bold",
+   "body": "dayinlife",
+   "cta": "urgency",
+   "tone": "واثق وهادئ",
+   "voice_of": "صاحب المتجر",
+   "twist": "",
+   "segment": ""
   }
  ],
  "recent_parts": [
-  "tr-split",
-  "tr-curtain",
-  "sc-hook-reveal",
-  "tx-zoom-out",
-  "pr-spin3d",
-  "sc-hero-closeup",
-  "tx-zoom-out",
-  "pr-lift",
-  "sc-specs-bento",
-  "tx-zoom-out",
-  "pr-lift",
-  "sc-price-message",
-  "tx-zoom-out",
-  "pr-lift",
-  "sc-cta-card",
-  "tx-zoom-out",
-  "pr-lift",
-  "bg-palette",
-  "fr-letterbox",
-  "ov-gold",
-  "tr-split",
-  "tr-zoomblur",
   "tr-glitch",
   "tr-flash",
   "sc-hook-cine",
@@ -187,23 +165,47 @@
   "pr-swing",
   "sc-cta-button",
   "tx-slide-l",
-  "pr-spin3d"
+  "pr-spin3d",
+  "bg-palette-dots",
+  "fr-stories",
+  "ov-stars",
+  "tr-slices",
+  "tr-doors",
+  "tr-iris",
+  "tr-stack",
+  "sc-hook-reveal",
+  "tx-rise",
+  "pr-push",
+  "sc-hero-card",
+  "tx-highlight",
+  "pr-tilt",
+  "sc-specs-bento",
+  "tx-pop",
+  "pr-popspin",
+  "sc-price-message",
+  "tx-underline",
+  "pr-push",
+  "sc-cta-mini",
+  "tx-flip",
+  "pr-float"
  ],
  "recent_ads": [
-  "ad-modern-kids",
   "ad-modern-social",
   "ad-food-juice",
   "ad-tech-studio",
   "ad-cine-gold",
-  "ad-food-paper"
+  "ad-food-paper",
+  "ad-estate-modern"
  ],
  "recent_collections": [
   "col-electric-lime",
   "col-royal-gold",
-  "col-mono-light"
+  "col-mono-light",
+  "col-misbah-rainbow"
  ],
  "recent_fontsets": [
   "fs-kids",
-  "fs-fun"
+  "fs-fun",
+  "fs-calligraphy"
  ]
 }

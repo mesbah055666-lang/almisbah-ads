@@ -1,0 +1,217 @@
+{
+ "id": "20261221-609eba",
+ "created": "2026-12-21T14:44:12Z",
+ "status": "ready",
+ "source": "text",
+ "product": {
+  "id": "text-e6d64b59",
+  "kind": "text",
+  "name": "اريد عرض لهاذا المتتج",
+  "description": "اريد عرض لهاذا المتتج \nقبل العرض ٥٨ ريال بعد العرض ١٩ ريال \n\nاريد استخدام خط أبل سان فرانسيسكو + تصميم جذاب للعميل",
+  "price": null,
+  "images": [
+   "/home/runner/work/almisbah-ads/almisbah-ads/library/assets/logos/misbah-classic.png"
+  ],
+  "url": "bluem.co",
+  "categories": []
+ },
+ "note": "",
+ "updated": "2026-12-21T14:46:54Z",
+ "script": {
+  "hook": [
+   "كان ٥٨",
+   "صار ١٩"
+  ],
+  "words": [
+   "عرض",
+   "قبل ٥٨",
+   "بعد ١٩",
+   "وفّر ٣٩",
+   "سعر جديد",
+   "فرصة",
+   "المصباح الأزرق",
+   "تسعة عشر ريال",
+   "الفرق واضح",
+   "تمارا"
+  ],
+  "title": "عرض المصباح الأزرق",
+  "subtitle": "من ٥٨ إلى ١٩ ريال",
+  "specs": [
+   {
+    "value": "58 ريال",
+    "label": "قبل"
+   },
+   {
+    "value": "19 ريال",
+    "label": "بعد"
+   },
+   {
+    "value": "39 ريال",
+    "label": "توفير"
+   }
+  ],
+  "highlight": "19 ريال",
+  "labels": {
+   "specs_title": "الفرق بالأرقام",
+   "price_title": "بدل ٥٨ صار",
+   "price_note": "سعر بعد العرض",
+   "installment": "التقسيط متاح مع تمارا",
+   "limited": "",
+   "cta": "أضفه لسلتك"
+  },
+  "end": [
+   "من ٥٨ إلى ١٩",
+   "المصباح الأزرق"
+  ],
+  "vo": {
+   "hook": "كان بثمانية وخمسين ريال. [pause] واليوم؟ تسعة عشر.",
+   "hero": "صباحك، دوامك، مسائك... وبين كل هذا ما تحتاج وقت طويل عشان تقرر. الفرق واضح قدامك.",
+   "specs": "قبل العرض ثمانية وخمسين، وبعده تسعة عشر. يعني توفّر تسعة وثلاثين ريال.",
+   "price": "تسعة عشر ريال بس.",
+   "cta": "[calm] ضيفه لسلتك، وإذا تبي تقسّط، تمارا معك. المصباح الأزرق."
+  },
+  "caption": "كان ٥٨ ريال وصار ١٩ ريال فقط 💙 وفّر ٣٩ ريال مع المصباح الأزرق #المصباح_الأزرق #عروض #السعودية",
+  "template": "sale",
+  "music": "Upbeat modern pop-electronic instrumental, bright and confident, punchy claps and finger snaps, light synth plucks, warm bass, clean percussion, around 110 BPM, positive energetic mood with a satisfying drop on the price reveal",
+  "angle": "ادعاء جريء صادق + يوم من حياتك",
+  "tone": "واثق وهادئ",
+  "recipe": {
+   "hook": "bold",
+   "body": "dayinlife",
+   "cta": "urgency",
+   "tone": "واثق وهادئ",
+   "voice_of": "صاحب المتجر",
+   "twist": "",
+   "segment": ""
+  }
+ },
+ "caption": "كان ٥٨ ريال وصار ١٩ ريال فقط 💙 وفّر ٣٩ ريال مع المصباح الأزرق #المصباح_الأزرق #عروض #السعودية",
+ "total": 27.15,
+ "voice": "eleven",
+ "music_used": "ai",
+ "sfx": 15,
+ "sfx_pack": "soft",
+ "recipe": {
+  "hook": "bold",
+  "body": "dayinlife",
+  "cta": "urgency",
+  "tone": "واثق وهادئ",
+  "voice_of": "صاحب المتجر",
+  "twist": "",
+  "segment": ""
+ },
+ "scenes": {
+  "hook": [
+   0.0,
+   5.813
+  ],
+  "hero": [
+   5.813,
+   7.483
+  ],
+  "specs": [
+   13.296,
+   6.211
+  ],
+  "price": [
+   19.507,
+   1.996
+  ],
+  "cta": [
+   21.503,
+   5.052
+  ]
+ },
+ "template": "compose",
+ "seed": 419992,
+ "composition": {
+  "base": "ad-estate-modern",
+  "base_name": "شقق عصرية",
+  "mode": "mix",
+  "industry": "electronics",
+  "scenes": {
+   "hook": {
+    "scene": "sc-hook-reveal",
+    "text_fx": "tx-rise",
+    "product_fx": "pr-push"
+   },
+   "hero": {
+    "scene": "sc-hero-card",
+    "text_fx": "tx-highlight",
+    "product_fx": "pr-tilt"
+   },
+   "specs": {
+    "scene": "sc-specs-bento",
+    "text_fx": "tx-pop",
+    "product_fx": "pr-popspin"
+   },
+   "price": {
+    "scene": "sc-price-message",
+    "text_fx": "tx-underline",
+    "product_fx": "pr-push"
+   },
+   "cta": {
+    "scene": "sc-cta-mini",
+    "text_fx": "tx-flip",
+    "product_fx": "pr-float"
+   }
+  },
+  "bg": "bg-palette-dots",
+  "frame": "fr-stories",
+  "overlays": [
+   "ov-stars"
+  ],
+  "transitions": [
+   "tr-slices",
+   "tr-doors",
+   "tr-iris",
+   "tr-stack"
+  ],
+  "fonts": {
+   "head": "font-aref-ruqaa",
+   "body": "font-el-messiri"
+  },
+  "palette": {
+   "acc": "#2433c8",
+   "acc2": "#ffb400",
+   "head": "#ffb400",
+   "card": "#ffffff",
+   "card_ink": "#172182",
+   "tx": [
+    "#2433c8",
+    "#ffb400"
+   ],
+   "fixed": true,
+   "bg": "#141c6e",
+   "bg2": "#1d29a0"
+  },
+  "sounds": [
+   "snd-pack-soft",
+   "snd-pack-cinematic"
+  ],
+  "music": "house",
+  "collection": "col-misbah-rainbow",
+  "collection_name": "ألوان الشعار",
+  "fontset": "fs-calligraphy",
+  "fontset_name": "خط عربي"
+ },
+ "compose_why": "mix: شقق عصرية",
+ "pace": "fixed",
+ "speech_speed": 1.35,
+ "logo": "logo-classic",
+ "speaker": {
+  "provider": "ElevenLabs",
+  "id": "JIAxGmc1VaVSBIoJ66Ck",
+  "name": "JIAxGmc1VaVSBIoJ66Ck"
+ },
+ "version": 1,
+ "approved": false,
+ "cost": 0.03139,
+ "warnings": [],
+ "log": [
+  {
+   "t": "2026-12-21T14:46:54Z",
+   "msg": "الإعلان جاهز"
+  }
+ ]
+}
