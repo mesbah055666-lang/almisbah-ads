@@ -79,7 +79,8 @@
  "collections": [],
  "collections_off": [
   "col-forest",
-  "col-electric-lime"
+  "col-electric-lime",
+  "col-terracotta"
  ],
  "speech_speed": 1.35,
  "pace_vary": false,
