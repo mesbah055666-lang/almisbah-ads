@@ -10,16 +10,6 @@
   "impact"
  ],
  "recent_lines": [
-  "خذه الحين",
-  "لا تحتار خذ هذا",
-  "خطوة وحدة ويوصلك",
-  "تدوّر على شي يستاهل؟",
-  "هذا I TEL A100 CS.",
-  "أداء يريّحك.",
-  "سعره 450 ريال، ويستاهل.",
-  "اطلبه الحين من متجر المصباح الأزرق.",
-  "المواصفات",
-  "وأحلى شي",
   "تسوّق الآن",
   "تبي شي يستاهل؟",
   "المتجر بانتظارك",
@@ -49,18 +39,19 @@
   "[whispers] فاجئ أحد تحبه، من متجر المصباح الأزرق. هديتك جاهزة.",
   "اللي يفرّح فيه",
   "سعر الفرحة",
-  "اطلب هديتك"
+  "اطلب هديتك",
+  "وصل لبابي والأحلى بالآخر",
+  "وصل لين بابك متجر المصباح الأزرق",
+  "[excited] هذا التابلت وصلني لين الباب، بخطوة وحدة. خلني أرجع لك من البداية، وفي الآخر أحلى شي.",
+  "سامسونج تاب إيه إحدى عشر، بلون رمادي أنيق. للأفلام، للقراءة، وللشغل الخفيف.",
+  "الأول: أربعة جيجا رام. [pause] والثاني: أربعة وستين جيجا تخزين.",
+  "والأحلى، زي ما وعدتك: سبعمية وعشرين ريال. [calm] لقيت أحسن منه بهالسعر؟ دوّر وقارن. وإذا تفضّل التقسيط، تمارا موجودة.",
+  "تطلبه بخطوة وحدة، ويوصلك لين بابك. من متجر المصباح الأزرق.",
+  "الأول والثاني",
+  "الأحلى بالأخير",
+  "اطلب بخطوة"
  ],
  "recent_recipes": [
-  {
-   "hook": "countdown",
-   "body": "unbox",
-   "cta": "easy",
-   "tone": "عملي ومباشر",
-   "voice_of": "عميل جرّبه",
-   "twist": "اختم بجملة قصيرة جداً من كلمتين",
-   "segment": "مسافر"
-  },
   {
    "hook": "question",
    "body": "story",
@@ -123,30 +114,18 @@
    "voice_of": "عميل جرّبه",
    "twist": "اختم بجملة قصيرة جداً من كلمتين",
    "segment": ""
+  },
+  {
+   "hook": "countdown",
+   "body": "challenge",
+   "cta": "easy",
+   "tone": "عملي ومباشر",
+   "voice_of": "عميل جرّبه",
+   "twist": "ابدأ بالنتيجة النهائية وارجع للبداية",
+   "segment": "محب للفخامة"
   }
  ],
  "recent_parts": [
-  "tr-doors",
-  "tr-whip",
-  "tr-split",
-  "sc-hook-tunnel",
-  "tx-skew",
-  "pr-zoomblur",
-  "sc-hero-closeup",
-  "tx-skew",
-  "pr-push",
-  "sc-specs-bars",
-  "tx-skew",
-  "pr-flip",
-  "sc-price-slash",
-  "tx-skew",
-  "pr-rise",
-  "sc-cta-button",
-  "tx-skew",
-  "pr-pulse",
-  "bg-dots",
-  "ov-bubbles",
-  "tr-rings",
   "tr-flash",
   "tr-halftone",
   "tr-tiles",
@@ -185,11 +164,33 @@
   "pr-dolly",
   "sc-cta-delivery",
   "tx-pop",
-  "pr-float"
+  "pr-float",
+  "bg-blueprint",
+  "ov-bubbles",
+  "tr-curtain",
+  "tr-burn",
+  "tr-curtain",
+  "tr-shutter",
+  "sc-hook-big",
+  "tx-pop",
+  "pr-jelly",
+  "sc-hero-podium",
+  "tx-pop",
+  "pr-float",
+  "sc-specs-stack",
+  "tx-pop",
+  "pr-rise",
+  "sc-price-neon",
+  "tx-rise",
+  "pr-rise",
+  "sc-cta-button",
+  "tx-wave",
+  "pr-flip"
  ],
  "recent_ads": [
   "ad-sale-flash",
   "ad-modern-kids",
-  "ad-modern-social"
+  "ad-modern-social",
+  "ad-food-juice"
  ]
 }

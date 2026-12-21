@@ -1,0 +1,205 @@
+{
+ "id": "20261221-048e95",
+ "created": "2026-12-21T11:15:19Z",
+ "status": "ready",
+ "source": "url",
+ "product": {
+  "id": "659434668",
+  "name": "SAMSUNG TAB A11X1354G 64 RAM4 GRAY",
+  "url": "https://bluem.co/ar/YzNByoO",
+  "price": 720.0,
+  "regular_price": null,
+  "currency": "SAR",
+  "images": [
+   "https://cdn.salla.sa/dPNRyP/55cb1e96-2697-4771-890e-f7af0ca1835c-500x500-4Rho0dbyCSS5oIwgWqBn4aOrtlo6kwp5whveYfbO.jpg",
+   "https://cdn.salla.sa/dPNRyP/daf7a7d4-5d61-4325-8116-7b4a8756b533-1000x1000-4Rho0dbyCSS5oIwgWqBn4aOrtlo6kwp5whveYfbO.jpg",
+   "https://cdn.salla.sa/dPNRyP/c4a803fb-f7fc-4f66-a4ad-1271dff47aaf-1000x706.93512304251-oOiQZUj7YXdkRJUXLmX5Yi6Se0Qaf2K84OcmqW3m.jpg",
+   "https://cdn.files.salla.network/products/1303026490/b6c90100-dc3a-4c64-9135-32ea3a4b07ef-original.webp",
+   "https://cdn.salla.sa/dPNRyP/GUK9dSyzrPXB54HA1tpPTHKQV4CkVH8AcsO90t05.png",
+   "https://cdn.salla.sa/dPNRyP/GUK9dSyzrPXB54HA1tpPTHKQV4CkVH8AcsO90t05.png"
+  ],
+  "description": "متجر المصباح الأزرق",
+  "quantity": null,
+  "unlimited": false,
+  "status": "sale",
+  "categories": [],
+  "brand": null
+ },
+ "note": "",
+ "updated": "2026-12-21T11:18:10Z",
+ "script": {
+  "hook": [
+   "وصل *لبابي*",
+   "والأحلى بالآخر"
+  ],
+  "words": [
+   "أفلام",
+   "مسلسلات",
+   "قراءة",
+   "رسم",
+   "دراسة",
+   "تصفح",
+   "يوتيوب",
+   "ملاحظات",
+   "مكالمات فيديو",
+   "ألعاب خفيفة"
+  ],
+  "title": "Samsung Tab A11",
+  "subtitle": "تابلت سامسونج رمادي",
+  "specs": [
+   {
+    "value": "4GB",
+    "label": "رام"
+   },
+   {
+    "value": "64GB",
+    "label": "تخزين"
+   },
+   {
+    "value": "رمادي",
+    "label": "اللون"
+   }
+  ],
+  "labels": {
+   "specs_title": "الأول والثاني",
+   "price_title": "الأحلى بالأخير",
+   "price_note": "",
+   "installment": "التقسيط متاح مع تمارا",
+   "limited": "",
+   "cta": "اطلب بخطوة"
+  },
+  "end": [
+   "وصل لين *بابك*",
+   "متجر المصباح الأزرق"
+  ],
+  "vo": {
+   "hook": "[excited] هذا التابلت وصلني لين الباب، بخطوة وحدة. خلني أرجع لك من البداية، وفي الآخر أحلى شي.",
+   "hero": "سامسونج تاب إيه إحدى عشر، بلون رمادي أنيق. للأفلام، للقراءة، وللشغل الخفيف.",
+   "specs": "الأول: أربعة جيجا رام. [pause] والثاني: أربعة وستين جيجا تخزين.",
+   "price": "والأحلى، زي ما وعدتك: سبعمية وعشرين ريال. [calm] لقيت أحسن منه بهالسعر؟ دوّر وقارن. وإذا تفضّل التقسيط، تمارا موجودة.",
+   "cta": "تطلبه بخطوة وحدة، ويوصلك لين بابك. من متجر المصباح الأزرق."
+  },
+  "caption": "تابلت سامسونج Tab A11 رمادي، رام ٤ وتخزين ٦٤، بسبعمية وعشرين ريال. #سامسونج #تابلت #المصباح_الأزرق",
+  "template": "impact",
+  "music": "Modern upbeat electronic pop instrumental, confident and sleek, mid-tempo around 105 BPM, punchy synth bass, light claps, crisp hi-hats, a short rising build-up like a countdown, then a satisfying drop at the price reveal, premium tech-commercial feel",
+  "angle": "عد تنازلي + تحدي",
+  "tone": "عملي ومباشر",
+  "recipe": {
+   "hook": "countdown",
+   "body": "challenge",
+   "cta": "easy",
+   "tone": "عملي ومباشر",
+   "voice_of": "عميل جرّبه",
+   "twist": "ابدأ بالنتيجة النهائية وارجع للبداية",
+   "segment": "محب للفخامة"
+  }
+ },
+ "caption": "تابلت سامسونج Tab A11 رمادي، رام ٤ وتخزين ٦٤، بسبعمية وعشرين ريال. #سامسونج #تابلت #المصباح_الأزرق",
+ "total": 40.27,
+ "voice": "eleven",
+ "music_used": "ai",
+ "sfx": 25,
+ "sfx_pack": "soft",
+ "recipe": {
+  "hook": "countdown",
+  "body": "challenge",
+  "cta": "easy",
+  "tone": "عملي ومباشر",
+  "voice_of": "عميل جرّبه",
+  "twist": "ابدأ بالنتيجة النهائية وارجع للبداية",
+  "segment": "محب للفخامة"
+ },
+ "scenes": {
+  "hook": [
+   0.0,
+   7.684
+  ],
+  "hero": [
+   7.684,
+   8.16
+  ],
+  "specs": [
+   15.844,
+   7.195
+  ],
+  "price": [
+   23.039,
+   10.556
+  ],
+  "cta": [
+   33.595,
+   6.079
+  ]
+ },
+ "template": "compose",
+ "seed": 804950,
+ "composition": {
+  "base": "ad-food-juice",
+  "base_name": "عصير بارد",
+  "mode": "mix",
+  "industry": "electronics",
+  "scenes": {
+   "hook": {
+    "scene": "sc-hook-big",
+    "text_fx": "tx-pop",
+    "product_fx": "pr-jelly"
+   },
+   "hero": {
+    "scene": "sc-hero-podium",
+    "text_fx": "tx-pop",
+    "product_fx": "pr-float"
+   },
+   "specs": {
+    "scene": "sc-specs-stack",
+    "text_fx": "tx-pop",
+    "product_fx": "pr-rise"
+   },
+   "price": {
+    "scene": "sc-price-neon",
+    "text_fx": "tx-rise",
+    "product_fx": "pr-rise"
+   },
+   "cta": {
+    "scene": "sc-cta-button",
+    "text_fx": "tx-wave",
+    "product_fx": "pr-flip"
+   }
+  },
+  "bg": "bg-blueprint",
+  "frame": null,
+  "overlays": [
+   "ov-bubbles"
+  ],
+  "transitions": [
+   "tr-curtain",
+   "tr-burn",
+   "tr-curtain",
+   "tr-shutter"
+  ],
+  "fonts": {
+   "head": "font-baloo-bhaijaan-2",
+   "body": "font-noto-kufi-arabic"
+  },
+  "palette": {
+   "acc": "#00ffd5",
+   "acc2": "#000000"
+  },
+  "sounds": [
+   "snd-bubble",
+   "snd-pack-soft",
+   "snd-sizzle"
+  ],
+  "music": "house"
+ },
+ "compose_why": "mix: عصير بارد",
+ "version": 1,
+ "approved": false,
+ "cost": 0.03278,
+ "warnings": [],
+ "log": [
+  {
+   "t": "2026-12-21T11:18:10Z",
+   "msg": "الإعلان جاهز"
+  }
+ ]
+}
