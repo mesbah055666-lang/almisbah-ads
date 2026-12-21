@@ -12,16 +12,6 @@
   "studio"
  ],
  "recent_lines": [
-  "وصل لبابي والأحلى بالآخر",
-  "وصل لين بابك متجر المصباح الأزرق",
-  "[excited] هذا التابلت وصلني لين الباب، بخطوة وحدة. خلني أرجع لك من البداية، وفي الآخر أحلى شي.",
-  "سامسونج تاب إيه إحدى عشر، بلون رمادي أنيق. للأفلام، للقراءة، وللشغل الخفيف.",
-  "الأول: أربعة جيجا رام. [pause] والثاني: أربعة وستين جيجا تخزين.",
-  "والأحلى، زي ما وعدتك: سبعمية وعشرين ريال. [calm] لقيت أحسن منه بهالسعر؟ دوّر وقارن. وإذا تفضّل التقسيط، تمارا موجودة.",
-  "تطلبه بخطوة وحدة، ويوصلك لين بابك. من متجر المصباح الأزرق.",
-  "الأول والثاني",
-  "الأحلى بالأخير",
-  "اطلب بخطوة",
   "العروض كلها وحدة؟ أو لا؟",
   "المصباح الأزرق يحبكم جداً",
   "[excited] الكل متفق: العروض كلها نفس بعض. أو لا؟",
@@ -51,18 +41,19 @@
   "افتح المتجر، واختر لعيالك اللي يعجبهم. من المصباح الأزرق.",
   "وش عندنا؟",
   "وصلنا حديثاً",
-  "افتح المتجر"
+  "افتح المتجر",
+  "زمان تلف؟ الحين خطوة",
+  "خطوة وحدة وتوصلك لين بابك",
+  "زمان تلف على المحلات عشان تلقى الماركة اللي تبيها. [pause] الحين؟ بانزر جلاس صارت عندنا.",
+  "أنا طلبتها من المصباح الأزرق، وخلصت من اللفة كلها.",
+  "ثلاث أسباب. [pause] واحد: الاسم اللي كنت تدور عليه، بانزر جلاس. اثنين: كل شي في متجر واحد، بدون لفة. [excited] وثلاثة، وهذا أقواها: تمارا موجودة، تقسّط وتمشي.",
+  "كم يكلفك؟ السعر قدامك في صفحة المنتج، شوفه وقرر على راحتك.",
+  "تطلب بخطوة وحدة، والتوصيل لين بابك. [calm] من المصباح الأزرق.",
+  "ثلاث أسباب",
+  "كم يكلفك؟",
+  "اطلب بخطوة"
  ],
  "recent_recipes": [
-  {
-   "hook": "confession",
-   "body": "dayinlife",
-   "cta": "gift",
-   "tone": "عملي ومباشر",
-   "voice_of": "صديق يوصي صديقه",
-   "twist": "خلّ الهوك على الشاشة مختلف عن اللي يقوله المعلّق، وكل واحد يكمّل الثاني",
-   "segment": ""
-  },
   {
    "hook": "proof",
    "body": "asmr",
@@ -125,30 +116,18 @@
    "voice_of": "راوي قصة",
    "twist": "كلّم المشاهد باسم فئته (يا الطلاب / يا اللي تحب القيمنق...) حسب المنتج",
    "segment": "رياضي"
+  },
+  {
+   "hook": "oldnew",
+   "body": "three",
+   "cta": "easy",
+   "tone": "عملي ومباشر",
+   "voice_of": "عميل جرّبه",
+   "twist": "",
+   "segment": ""
   }
  ],
  "recent_parts": [
-  "tr-burn",
-  "tr-curtain",
-  "tr-shutter",
-  "sc-hook-big",
-  "tx-pop",
-  "pr-jelly",
-  "sc-hero-podium",
-  "tx-pop",
-  "pr-float",
-  "sc-specs-stack",
-  "tx-pop",
-  "pr-rise",
-  "sc-price-neon",
-  "tx-rise",
-  "pr-rise",
-  "sc-cta-button",
-  "tx-wave",
-  "pr-flip",
-  "bg-checker",
-  "tr-chevron",
-  "tr-iris",
   "tr-split",
   "tr-curtain",
   "sc-hook-reveal",
@@ -187,21 +166,44 @@
   "pr-push",
   "sc-cta-cine",
   "tx-blur",
-  "pr-tilt"
+  "pr-tilt",
+  "bg-palette-split",
+  "ov-grain",
+  "tr-tiles",
+  "tr-curtain",
+  "tr-iris",
+  "tr-split",
+  "sc-hook-split",
+  "tx-slide-l",
+  "pr-steam",
+  "sc-hero-type",
+  "tx-slide-l",
+  "pr-popspin",
+  "sc-specs-chips",
+  "tx-rise",
+  "pr-flip",
+  "sc-price-slash",
+  "tx-fade",
+  "pr-swing",
+  "sc-cta-button",
+  "tx-slide-l",
+  "pr-spin3d"
  ],
  "recent_ads": [
-  "ad-sale-flash",
   "ad-modern-kids",
   "ad-modern-social",
   "ad-food-juice",
   "ad-tech-studio",
-  "ad-cine-gold"
+  "ad-cine-gold",
+  "ad-food-paper"
  ],
  "recent_collections": [
   "col-electric-lime",
-  "col-royal-gold"
+  "col-royal-gold",
+  "col-mono-light"
  ],
  "recent_fontsets": [
-  "fs-kids"
+  "fs-kids",
+  "fs-fun"
  ]
 }

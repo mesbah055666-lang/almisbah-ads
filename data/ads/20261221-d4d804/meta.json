@@ -1,0 +1,219 @@
+{
+ "id": "20261221-d4d804",
+ "created": "2026-12-21T14:06:42Z",
+ "status": "ready",
+ "source": "url",
+ "product": {
+  "id": "url-30279790",
+  "name": "panzerglass.com",
+  "url": "https://www.google.com/imgres?imgurl=https://panzerglass.com/cdn/shop/files/PG36232_05.jpg?v%3D1788864844&tbnid=6nOU9vKxewL2NM&vet=1&imgrefurl=https://panzerglass.com/products/panzerglass%25C2%25AE-screen-protector-iphone-2026-pro-max-17-pro-max-ultra-wide-fit-w-fastfit-in-a-box?srsltid%3DAY6E962Im5RT-vaQZ4s8jcUpXX_tEY-_FJ3U6PCtdIM5uT7EQPEl5S8G&docid=t5Fa9z3lBZfUFM&w=2048&h=2048&source=sh/x/im/m1/2&kgs=3650a775e2407550&shem=epsd1,nisbtsa2,nisbtsal,rimspwouoe&utm_source=epsd1,nisbtsa2,nisbtsal,rimspwouoe,sh/x/im/m1/2",
+  "price": null,
+  "regular_price": null,
+  "currency": "SAR",
+  "images": [
+   "https://panzerglass.com/cdn/shop/files/PG36232_05.jpg?v=1788864844"
+  ],
+  "description": "",
+  "specs": [],
+  "quantity": null,
+  "unlimited": false,
+  "status": "sale",
+  "categories": [],
+  "brand": null
+ },
+ "note": "",
+ "updated": "2026-12-21T14:09:55Z",
+ "script": {
+  "hook": [
+   "زمان تلف؟",
+   "الحين خطوة"
+  ],
+  "words": [
+   "حماية",
+   "شاشة",
+   "جوال",
+   "زجاج",
+   "تابلت",
+   "يومك",
+   "جيبك",
+   "مكتبك",
+   "سيارتك",
+   "هديتك"
+  ],
+  "title": "PanzerGlass",
+  "subtitle": "متوفر الحين عندنا",
+  "specs": [
+   {
+    "value": "جديد",
+    "label": "أصلي"
+   },
+   {
+    "value": "✓",
+    "label": "متوفر الآن"
+   }
+  ],
+  "labels": {
+   "specs_title": "ثلاث أسباب",
+   "price_title": "كم يكلفك؟",
+   "price_note": "بالريال السعودي",
+   "installment": "قسّطها مع تمارا",
+   "limited": "",
+   "cta": "اطلب بخطوة"
+  },
+  "end": [
+   "خطوة وحدة",
+   "وتوصلك لين بابك"
+  ],
+  "vo": {
+   "hook": "زمان تلف على المحلات عشان تلقى الماركة اللي تبيها. [pause] الحين؟ بانزر جلاس صارت عندنا.",
+   "hero": "أنا طلبتها من المصباح الأزرق، وخلصت من اللفة كلها.",
+   "specs": "ثلاث أسباب. [pause] واحد: الاسم اللي كنت تدور عليه، بانزر جلاس. اثنين: كل شي في متجر واحد، بدون لفة. [excited] وثلاثة، وهذا أقواها: تمارا موجودة، تقسّط وتمشي.",
+   "price": "كم يكلفك؟ السعر قدامك في صفحة المنتج، شوفه وقرر على راحتك.",
+   "cta": "تطلب بخطوة وحدة، والتوصيل لين بابك. [calm] من المصباح الأزرق."
+  },
+  "caption": "بانزر جلاس صارت عندنا في المصباح الأزرق. اطلب بخطوة وقسّط مع تمارا 💙 #المصباح_الأزرق #بانزر_جلاس",
+  "template": "impact",
+  "music": "Modern upbeat instrumental for a tech accessories ad, clean electronic pop with punchy claps, light synth plucks and a steady bouncy bassline, around 110 BPM, confident and practical mood, bright and polished, short rising build into a clear final hit",
+  "angle": "زمان والحين + ثلاث أسباب",
+  "tone": "عملي ومباشر",
+  "recipe": {
+   "hook": "oldnew",
+   "body": "three",
+   "cta": "easy",
+   "tone": "عملي ومباشر",
+   "voice_of": "عميل جرّبه",
+   "twist": "",
+   "segment": ""
+  }
+ },
+ "caption": "بانزر جلاس صارت عندنا في المصباح الأزرق. اطلب بخطوة وقسّط مع تمارا 💙 #المصباح_الأزرق #بانزر_جلاس",
+ "total": 40.93,
+ "voice": "eleven",
+ "music_used": "ai",
+ "sfx": 11,
+ "sfx_pack": "soft",
+ "recipe": {
+  "hook": "oldnew",
+  "body": "three",
+  "cta": "easy",
+  "tone": "عملي ومباشر",
+  "voice_of": "عميل جرّبه",
+  "twist": "",
+  "segment": ""
+ },
+ "scenes": {
+  "hook": [
+   0.0,
+   9.211
+  ],
+  "hero": [
+   9.211,
+   3.667
+  ],
+  "specs": [
+   12.879,
+   16.464
+  ],
+  "price": [
+   29.343,
+   6.092
+  ],
+  "cta": [
+   35.435,
+   4.895
+  ]
+ },
+ "template": "compose",
+ "seed": 664748,
+ "composition": {
+  "base": "ad-food-paper",
+  "base_name": "ورق المطبخ",
+  "mode": "mix",
+  "industry": "electronics",
+  "scenes": {
+   "hook": {
+    "scene": "sc-hook-split",
+    "text_fx": "tx-slide-l",
+    "product_fx": "pr-steam"
+   },
+   "hero": {
+    "scene": "sc-hero-type",
+    "text_fx": "tx-slide-l",
+    "product_fx": "pr-popspin"
+   },
+   "specs": {
+    "scene": "sc-specs-chips",
+    "text_fx": "tx-rise",
+    "product_fx": "pr-flip"
+   },
+   "price": {
+    "scene": "sc-price-slash",
+    "text_fx": "tx-fade",
+    "product_fx": "pr-swing"
+   },
+   "cta": {
+    "scene": "sc-cta-button",
+    "text_fx": "tx-slide-l",
+    "product_fx": "pr-spin3d"
+   }
+  },
+  "bg": "bg-palette-split",
+  "frame": null,
+  "overlays": [
+   "ov-grain"
+  ],
+  "transitions": [
+   "tr-tiles",
+   "tr-curtain",
+   "tr-iris",
+   "tr-split"
+  ],
+  "fonts": {
+   "head": "font-marhey",
+   "body": "font-tajawal"
+  },
+  "palette": {
+   "acc": "#111111",
+   "acc2": "#3a86ff",
+   "head": "#111111",
+   "card": "#ffffff",
+   "card_ink": "#080808",
+   "tx": [
+    "#111111",
+    "#3a86ff"
+   ],
+   "fixed": true,
+   "bg": "#d4e4ff",
+   "bg2": "#9cc2ff"
+  },
+  "sounds": [
+   "snd-pack-soft",
+   "snd-pluck",
+   "snd-sizzle"
+  ],
+  "music": "lofi",
+  "collection": "col-mono-light",
+  "collection_name": "استوديو أبيض",
+  "fontset": "fs-fun",
+  "fontset_name": "مرح"
+ },
+ "compose_why": "mix: ورق المطبخ",
+ "pace": "fixed",
+ "speech_speed": 1.35,
+ "logo": "logo-classic",
+ "speaker": {
+  "provider": "ElevenLabs",
+  "id": "JIAxGmc1VaVSBIoJ66Ck",
+  "name": "JIAxGmc1VaVSBIoJ66Ck"
+ },
+ "version": 1,
+ "approved": false,
+ "cost": 0.02956,
+ "warnings": [],
+ "log": [
+  {
+   "t": "2026-12-21T14:09:55Z",
+   "msg": "الإعلان جاهز"
+  }
+ ]
+}
