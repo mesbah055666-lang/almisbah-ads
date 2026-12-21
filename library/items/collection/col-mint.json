@@ -1,0 +1,40 @@
+{
+ "id": "col-mint",
+ "type": "collection",
+ "name": "نعناع",
+ "name_en": "Mint",
+ "colors": {
+  "acc": "#0fa47a",
+  "acc2": "#b8ffde",
+  "head": "#0fa47a",
+  "ink": "#074a37",
+  "bg": "#effff8",
+  "bg2": "#dcffee",
+  "card": "#ffffff",
+  "card_ink": "#08523d",
+  "tx": [
+   "#0fa47a",
+   "#b8ffde"
+  ]
+ },
+ "fonts": {
+  "head": "font-readex-pro",
+  "body": "font-readex-pro"
+ },
+ "backgrounds": [
+  "bg-grid",
+  "bg-mesh",
+  "bg-shift",
+  "bg-waves"
+ ],
+ "overlays": [
+  "ov-bubbles"
+ ],
+ "tags": [
+  "منعش"
+ ],
+ "author": "المصباح",
+ "bg_mode": "palette",
+ "desc": "",
+ "updated": "2026-12-21"
+}
