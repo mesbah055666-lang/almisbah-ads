@@ -1,0 +1,31 @@
+{
+ "id": "mi-nt",
+ "type": "collection",
+ "name": "mint",
+ "name_en": "",
+ "tags": [],
+ "colors": {
+  "acc": "#8bccb9",
+  "acc2": "#c4ffe6",
+  "head": "#8bccb9",
+  "ink": "#c4ffe6",
+  "bg": "#293865",
+  "bg2": "#843054",
+  "card": "#c4ffe6",
+  "card_ink": "#293865",
+  "tx": [
+   "#8bccb9",
+   "#c4ffe6"
+  ]
+ },
+ "bg_mode": "palette",
+ "fonts": {
+  "head": "font-tajawal",
+  "body": "font-tajawal"
+ },
+ "backgrounds": [],
+ "overlays": [],
+ "desc": "",
+ "author": "studio",
+ "updated": "2026-12-21"
+}
