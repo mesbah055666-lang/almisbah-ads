@@ -1,0 +1,154 @@
+{
+ "id": "20261221-a8606d",
+ "created": "2026-12-21T10:56:29Z",
+ "status": "ready",
+ "source": "url",
+ "product": {
+  "id": "1791702356",
+  "name": "INFINIX SMART20 4+128GB 4G TITANIUM",
+  "url": "https://bluem.co/ar/dbNRDDr",
+  "price": 680.0,
+  "regular_price": null,
+  "currency": "SAR",
+  "images": [
+   "https://cdn.salla.sa/dPNRyP/5d35e643-ea88-4ec7-ac1c-2584161eee09-500x500-jyj3M2MfxxI7P4jmgd0b3NEjAtu1rRNtNkNoir2f.webp",
+   "https://cdn.salla.sa/dPNRyP/5f9bc0ef-9c2b-4d01-ab2e-401e9149361d-1000x1000-jyj3M2MfxxI7P4jmgd0b3NEjAtu1rRNtNkNoir2f.webp",
+   "https://cdn.salla.sa/dPNRyP/dc5ddff9-e68e-42d2-888a-fe6d717d6715-799.33481152993x1000-1Zmd1yRWGJDJXdUeG3CJmphye7caCODQlBvslqJh.png",
+   "https://cdn.files.salla.network/products/1303026490/6bd00dde-5eb3-4bbb-a085-98079a810c56-original.webp",
+   "https://cdn.salla.sa/dPNRyP/GUK9dSyzrPXB54HA1tpPTHKQV4CkVH8AcsO90t05.png",
+   "https://cdn.salla.sa/dPNRyP/GUK9dSyzrPXB54HA1tpPTHKQV4CkVH8AcsO90t05.png"
+  ],
+  "description": "متجر المصباح الأزرق",
+  "quantity": null,
+  "unlimited": false,
+  "status": "sale",
+  "categories": [],
+  "brand": null
+ },
+ "note": "",
+ "updated": "2026-12-21T11:01:11Z",
+ "script": {
+  "hook": [
+   "تحسب لازم",
+   "تدفع كثير؟"
+  ],
+  "words": [
+   "واتساب",
+   "سناب",
+   "مكالمات",
+   "يوتيوب",
+   "خرائط",
+   "صور",
+   "فيديوهات",
+   "تصفح",
+   "تطبيقات",
+   "ألعاب خفيفة"
+  ],
+  "title": "INFINIX SMART20",
+  "subtitle": "جوال 4G تيتانيوم",
+  "specs": [
+   {
+    "value": "4GB",
+    "label": "رام"
+   },
+   {
+    "value": "128GB",
+    "label": "تخزين"
+   },
+   {
+    "value": "4G",
+    "label": "شبكة"
+   },
+   {
+    "value": "Titanium",
+    "label": "اللون"
+   }
+  ],
+  "labels": {
+   "specs_title": "اللي تحصله",
+   "price_title": "كم تتوقع؟",
+   "price_note": "بالريال السعودي",
+   "installment": "تقسيط متاح مع تمارا",
+   "limited": "",
+   "cta": "اطلب جوالك"
+  },
+  "end": [
+   "شوفه بنفسك",
+   "وقرر أنت"
+  ],
+  "vo": {
+   "hook": "تحسب إن الجوال اللي فيه تخزين كبير لازم يكلفك كثير؟ [calm] مو دايم.",
+   "hero": "إنفينكس سمارت عشرين، بلون تيتانيوم. [confident] عندك ثلاث أسباب تغيّر نظرتك.",
+   "specs": "الأول: أربعة جيجا رام. والثاني: مئة وثمانية وعشرين جيجا تخزين، مساحة لصورك وتطبيقاتك. [pause]",
+   "price": "والثالث، وهو الأقوى: كل هذا بستمية وثمانين ريال بس. وإذا تفضّل التقسيط، تمارا موجودة.",
+   "cta": "شوفه بنفسك، وخلّ التجربة تقنعك. من متجر المصباح الأزرق."
+  },
+  "caption": "جوال بتخزين كبير وسعر هادي: ستمية وثمانين ريال، والتقسيط متاح مع تمارا 💙 #إنفينكس #جوالات #السعودية",
+  "template": "impact",
+  "music": "Modern upbeat electronic pop instrumental, confident and calm like a tech news broadcast intro, clean synth plucks, soft punchy kick, light claps, subtle bass, 105 BPM, bright and trustworthy mood, builds gently toward the end with a short satisfying resolve",
+  "angle": "افتراض غلط + ثلاث أسباب",
+  "tone": "واثق وهادئ",
+  "recipe": {
+   "hook": "assumption",
+   "body": "three",
+   "cta": "curiosity",
+   "tone": "واثق وهادئ",
+   "voice_of": "مذيع واثق",
+   "twist": "",
+   "segment": ""
+  }
+ },
+ "caption": "جوال بتخزين كبير وسعر هادي: ستمية وثمانين ريال، والتقسيط متاح مع تمارا 💙 #إنفينكس #جوالات #السعودية",
+ "total": 35.77,
+ "voice": "eleven",
+ "music_used": "ai",
+ "sfx": 31,
+ "sfx_pack": "cinematic",
+ "recipe": {
+  "hook": "assumption",
+  "body": "three",
+  "cta": "curiosity",
+  "tone": "واثق وهادئ",
+  "voice_of": "مذيع واثق",
+  "twist": "",
+  "segment": ""
+ },
+ "scenes": {
+  "hook": [
+   0.0,
+   5.843
+  ],
+  "hero": [
+   5.843,
+   6.162
+  ],
+  "specs": [
+   12.005,
+   7.396
+  ],
+  "price": [
+   19.401,
+   10.548
+  ],
+  "cta": [
+   29.949,
+   5.224
+  ]
+ },
+ "template": "impact",
+ "seed": 64632,
+ "composition": {
+  "legacy": "impact"
+ },
+ "compose_why": "من القوالب الأصلية",
+ "version": 1,
+ "approved": false,
+ "cost": 0.0297,
+ "warnings": [],
+ "log": [
+  {
+   "t": "2026-12-21T11:01:11Z",
+   "msg": "الإعلان جاهز"
+  }
+ ]
+}

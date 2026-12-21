@@ -89,5 +89,12 @@
   "title": "فحص الخدمات: 1 مشكلة",
   "body": "ElevenLabs: الاشتراك: HTTP 401: {\"detail\":{\"type\":\"authentication_error\",\"code\":\"unauthorized\",\"message\":\"The AP",
   "hash": ""
+ },
+ {
+  "id": "20261221110122771595",
+  "t": "2026-12-21T11:01:22Z",
+  "title": "صار خطأ في المصباح إعلانات",
+  "body": "add_url: Command '['git', 'push', '-f', 'origin', 'HEAD:refs/heads/media']' returned non-zero exit status 1.",
+  "hash": ""
  }
 ]
