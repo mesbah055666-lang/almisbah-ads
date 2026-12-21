@@ -10,16 +10,6 @@
   "impact"
  ],
  "recent_lines": [
-  "تسوّق الآن",
-  "تبي شي يستاهل؟",
-  "المتجر بانتظارك",
-  "وصلنا شي حلو.",
-  "تعرّف على BRAVE TAB T4 LITE.",
-  "سعره 530 ريال، ويستاهل.",
-  "لا تفوّته، موجود في متجر المصباح الأزرق.",
-  "وش فيه؟",
-  "والسعر؟",
-  "اطلبه الآن",
   "تحسب لازم تدفع كثير؟",
   "شوفه بنفسك وقرر أنت",
   "تحسب إن الجوال اللي فيه تخزين كبير لازم يكلفك كثير؟ [calm] مو دايم.",
@@ -49,18 +39,19 @@
   "تطلبه بخطوة وحدة، ويوصلك لين بابك. من متجر المصباح الأزرق.",
   "الأول والثاني",
   "الأحلى بالأخير",
-  "اطلب بخطوة"
+  "اطلب بخطوة",
+  "العروض كلها وحدة؟ أو لا؟",
+  "المصباح الأزرق يحبكم جداً",
+  "[excited] الكل متفق: العروض كلها نفس بعض. أو لا؟",
+  "أنا صاحب المتجر، وجايكم بخبر جديد. تشتري منتج واحد بس. وش يصير؟ [pause] شوف الشاشة.",
+  "ثلاثة منتجات تنضاف لك، كأنك فتحت صندوق مكافآت. والعرض معاك قبل الخصم الهندليزي، وبعده.",
+  "[excited] والمفاجأة؟ اشتري منتج، واربح ثلاثة منتجات.",
+  "[whispers] ادخل المتجر وشوف وش ينتظرك. المصباح الأزرق، يحبكم جداً.",
+  "وش يصير؟",
+  "الخبر الأحلى",
+  "تسوّق الحين"
  ],
  "recent_recipes": [
-  {
-   "hook": "question",
-   "body": "story",
-   "cta": "urgency",
-   "tone": "حماسي وسريع",
-   "voice_of": "صديق يوصي صديقه",
-   "twist": "خلّ أول جملة تبدأ من نص الموقف بدون مقدمة",
-   "segment": "رياضي"
-  },
   {
    "hook": "oldnew",
    "body": "beforeafter",
@@ -123,29 +114,18 @@
    "voice_of": "عميل جرّبه",
    "twist": "ابدأ بالنتيجة النهائية وارجع للبداية",
    "segment": "محب للفخامة"
+  },
+  {
+   "hook": "declare",
+   "body": "cascade",
+   "cta": "curiosity",
+   "tone": "حماسي وسريع",
+   "voice_of": "صاحب المتجر",
+   "twist": "استخدم سؤال في النص الصوتي وجوابه على الشاشة",
+   "segment": "محب ألعاب"
   }
  ],
  "recent_parts": [
-  "tr-flash",
-  "tr-halftone",
-  "tr-tiles",
-  "sc-hook-question",
-  "tx-elastic",
-  "pr-jelly",
-  "sc-hero-circle",
-  "tx-elastic",
-  "pr-drop",
-  "sc-specs-chips",
-  "tx-underline",
-  "pr-jelly",
-  "sc-price-burst",
-  "tx-elastic",
-  "pr-jelly",
-  "sc-cta-mini",
-  "tx-wave",
-  "pr-spin3d",
-  "bg-shift",
-  "fr-stories",
   "tr-diag",
   "tr-zoomblur",
   "tr-ink",
@@ -185,12 +165,36 @@
   "pr-rise",
   "sc-cta-button",
   "tx-wave",
-  "pr-flip"
+  "pr-flip",
+  "bg-checker",
+  "tr-chevron",
+  "tr-iris",
+  "tr-split",
+  "tr-curtain",
+  "sc-hook-reveal",
+  "tx-zoom-out",
+  "pr-spin3d",
+  "sc-hero-closeup",
+  "tx-zoom-out",
+  "pr-lift",
+  "sc-specs-bento",
+  "tx-zoom-out",
+  "pr-lift",
+  "sc-price-message",
+  "tx-zoom-out",
+  "pr-lift",
+  "sc-cta-card",
+  "tx-zoom-out",
+  "pr-lift"
  ],
  "recent_ads": [
   "ad-sale-flash",
   "ad-modern-kids",
   "ad-modern-social",
-  "ad-food-juice"
+  "ad-food-juice",
+  "ad-tech-studio"
+ ],
+ "recent_collections": [
+  "col-electric-lime"
  ]
 }

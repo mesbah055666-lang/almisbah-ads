@@ -1,0 +1,198 @@
+{
+ "id": "20261221-4aabdb",
+ "created": "2026-12-21T12:30:16Z",
+ "status": "ready",
+ "source": "text",
+ "product": {
+  "id": "text-5b81bcfb",
+  "kind": "text",
+  "name": "خبر جديد",
+  "description": "خبر جديد\nاشتري منتج\nواربح ثلاثة منتجات قبل وبعد الخصم الهندليزي\nمتجر المصباح الأزرق .. يحبكم جدا",
+  "price": null,
+  "images": [
+   "/home/runner/work/almisbah-ads/almisbah-ads/library/assets/logos/misbah-color.png"
+  ],
+  "url": "bluem.co",
+  "categories": []
+ },
+ "note": "",
+ "updated": "2026-12-21T12:33:06Z",
+ "script": {
+  "hook": [
+   "العروض كلها وحدة؟",
+   "أو *لا*؟"
+  ],
+  "words": [
+   "خبر جديد",
+   "اشتري",
+   "منتج واحد",
+   "اربح",
+   "ثلاثة منتجات",
+   "قبل الخصم",
+   "بعد الخصم",
+   "الهندليزي",
+   "المصباح الأزرق",
+   "تسوّق"
+  ],
+  "title": "عرض المصباح الأزرق",
+  "subtitle": "اشتري واربح",
+  "specs": [
+   {
+    "value": "منتج واحد",
+    "label": "تشتري"
+   },
+   {
+    "value": "ثلاثة منتجات",
+    "label": "تربح"
+   },
+   {
+    "value": "قبل وبعد",
+    "label": "الهندليزي"
+   }
+  ],
+  "labels": {
+   "specs_title": "وش يصير؟",
+   "price_title": "الخبر الأحلى",
+   "price_note": "قبل وبعد الخصم الهندليزي",
+   "installment": "",
+   "limited": "",
+   "cta": "تسوّق الحين"
+  },
+  "highlight": "اشتري منتج واربح ثلاثة",
+  "end": [
+   "المصباح الأزرق",
+   "يحبكم *جداً*"
+  ],
+  "vo": {
+   "hook": "[excited] الكل متفق: العروض كلها نفس بعض. أو لا؟",
+   "hero": "أنا صاحب المتجر، وجايكم بخبر جديد. تشتري منتج واحد بس. وش يصير؟ [pause] شوف الشاشة.",
+   "specs": "ثلاثة منتجات تنضاف لك، كأنك فتحت صندوق مكافآت. والعرض معاك قبل الخصم الهندليزي، وبعده.",
+   "price": "[excited] والمفاجأة؟ اشتري منتج، واربح ثلاثة منتجات.",
+   "cta": "[whispers] ادخل المتجر وشوف وش ينتظرك. المصباح الأزرق، يحبكم جداً."
+  },
+  "caption": "اشتري منتج واربح ثلاثة منتجات، قبل وبعد الخصم الهندليزي 💙 #المصباح_الأزرق #عروض #السعودية",
+  "template": "sale",
+  "music": "Upbeat energetic electronic pop instrumental with punchy synth stabs, bouncy bass, crisp claps and a playful game-reward chime accents, fast tempo around 128 BPM, exciting and celebratory mood",
+  "angle": "تقرير ثم شك + شلال المزايا",
+  "tone": "حماسي وسريع",
+  "recipe": {
+   "hook": "declare",
+   "body": "cascade",
+   "cta": "curiosity",
+   "tone": "حماسي وسريع",
+   "voice_of": "صاحب المتجر",
+   "twist": "استخدم سؤال في النص الصوتي وجوابه على الشاشة",
+   "segment": "محب ألعاب"
+  }
+ },
+ "caption": "اشتري منتج واربح ثلاثة منتجات، قبل وبعد الخصم الهندليزي 💙 #المصباح_الأزرق #عروض #السعودية",
+ "total": 32.94,
+ "voice": "eleven",
+ "music_used": "ai",
+ "sfx": 12,
+ "sfx_pack": "soft",
+ "recipe": {
+  "hook": "declare",
+  "body": "cascade",
+  "cta": "curiosity",
+  "tone": "حماسي وسريع",
+  "voice_of": "صاحب المتجر",
+  "twist": "استخدم سؤال في النص الصوتي وجوابه على الشاشة",
+  "segment": "محب ألعاب"
+ },
+ "scenes": {
+  "hook": [
+   0.0,
+   4.052
+  ],
+  "hero": [
+   4.052,
+   8.345
+  ],
+  "specs": [
+   12.397,
+   9.719
+  ],
+  "price": [
+   22.116,
+   4.859
+  ],
+  "cta": [
+   26.975,
+   5.368
+  ]
+ },
+ "template": "compose",
+ "seed": 77434,
+ "composition": {
+  "base": "ad-tech-studio",
+  "base_name": "استوديو أبيض",
+  "mode": "mix",
+  "industry": "electronics",
+  "scenes": {
+   "hook": {
+    "scene": "sc-hook-reveal",
+    "text_fx": "tx-zoom-out",
+    "product_fx": "pr-spin3d"
+   },
+   "hero": {
+    "scene": "sc-hero-closeup",
+    "text_fx": "tx-zoom-out",
+    "product_fx": "pr-lift"
+   },
+   "specs": {
+    "scene": "sc-specs-bento",
+    "text_fx": "tx-zoom-out",
+    "product_fx": "pr-lift"
+   },
+   "price": {
+    "scene": "sc-price-message",
+    "text_fx": "tx-zoom-out",
+    "product_fx": "pr-lift"
+   },
+   "cta": {
+    "scene": "sc-cta-card",
+    "text_fx": "tx-zoom-out",
+    "product_fx": "pr-lift"
+   }
+  },
+  "bg": "bg-checker",
+  "frame": null,
+  "overlays": [],
+  "transitions": [
+   "tr-chevron",
+   "tr-iris",
+   "tr-split",
+   "tr-curtain"
+  ],
+  "fonts": {
+   "head": "font-changa",
+   "body": "font-tajawal"
+  },
+  "palette": {
+   "acc": "#111111",
+   "acc2": "#c6ff00"
+  },
+  "sounds": [
+   "snd-pack-soft",
+   "snd-glass",
+   "snd-pack-punchy"
+  ],
+  "music": "lofi",
+  "collection": "col-electric-lime",
+  "collection_name": "ليموني كهربائي"
+ },
+ "compose_why": "mix: استوديو أبيض",
+ "pace": "fast",
+ "logo": "logo-classic",
+ "version": 1,
+ "approved": false,
+ "cost": 0.03879,
+ "warnings": [],
+ "log": [
+  {
+   "t": "2026-12-21T12:33:06Z",
+   "msg": "الإعلان جاهز"
+  }
+ ]
+}
