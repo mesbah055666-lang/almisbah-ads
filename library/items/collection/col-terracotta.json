@@ -1,0 +1,39 @@
+{
+ "id": "col-terracotta",
+ "type": "collection",
+ "name": "طين",
+ "name_en": "Terracotta",
+ "colors": {
+  "acc": "#c65d3b",
+  "acc2": "#f2cc8f",
+  "head": "#f2cc8f",
+  "ink": "#ffffff",
+  "bg": "#31170f",
+  "bg2": "#9e4a2f",
+  "card": "#ffffff",
+  "card_ink": "#813c26",
+  "tx": [
+   "#c65d3b",
+   "#f2cc8f"
+  ]
+ },
+ "fonts": {
+  "head": "font-rakkas",
+  "body": "font-almarai"
+ },
+ "backgrounds": [
+  "bg-paper",
+  "bg-shift",
+  "bg-warm"
+ ],
+ "overlays": [
+  "ov-grain"
+ ],
+ "tags": [
+  "تراثي"
+ ],
+ "author": "المصباح",
+ "bg_mode": "palette",
+ "desc": "",
+ "updated": "2026-12-21"
+}
