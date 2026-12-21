@@ -18,9 +18,11 @@ def choose(s, rng):
     pace = s.get('pace') or 'auto'
     if pace not in PACES: pace = rng.choices(['fast', 'medium', 'slow'], weights=[45, 40, 15])[0]
     lo, hi = PACES[pace]['speed']
-    return {'eleven': rng.choice(pool('eleven_voice_id', 'eleven_voice_ids') or ['']),
-            'lahajati': rng.choice(pool('lahajati_voice_id', 'lahajati_voice_ids') or ['']),
-            'edge': rng.choice(s.get('edge_voices') or ['ar-SA-HamedNeural']),
+    rotate = bool(s.get('voice_rotate'))           # off: always your default voice. on: a different one of your list each ad
+    one = lambda k, many: (s.get(k) or '').strip() or (pool(k, many) or [''])[0]
+    return {'eleven': rng.choice(pool('eleven_voice_id', 'eleven_voice_ids') or ['']) if rotate else one('eleven_voice_id', 'eleven_voice_ids'),
+            'lahajati': rng.choice(pool('lahajati_voice_id', 'lahajati_voice_ids') or ['']) if rotate else one('lahajati_voice_id', 'lahajati_voice_ids'),
+            'edge': rng.choice(s.get('edge_voices') or ['ar-SA-HamedNeural']) if rotate else (s.get('edge_voice') or 'ar-SA-HamedNeural'),
             'stability': rng.uniform(.3, .55), 'style': rng.uniform(.3, .7), 'speed': rng.uniform(lo, hi), 'pace': pace}
 
 

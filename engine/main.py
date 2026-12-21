@@ -165,6 +165,26 @@ def enrich(p):
     return p
 
 
+def voices(*_):
+    """Names and sample clips of your ElevenLabs voices, for choosing the default in the app (data/voices.json)."""
+    import requests
+    s = store.settings(); key = os.environ.get('ELEVEN_API_KEY', '').strip()
+    ids = [x for x in dict.fromkeys([s.get('eleven_voice_id')] + list(s.get('eleven_voice_ids') or [])) if x]
+    out = []
+    for vid in ids:
+        row = {'id': vid, 'name': vid}
+        try:
+            r = requests.get(f'https://api.elevenlabs.io/v1/voices/{vid}', headers={'xi-api-key': key}, timeout=30)
+            if r.ok:
+                j = r.json(); lab = j.get('labels') or {}
+                row.update(name=j.get('name') or vid, gender=lab.get('gender'), accent=lab.get('accent'), age=lab.get('age'), preview=j.get('preview_url'))
+            else: row['error'] = f'HTTP {r.status_code}'
+        except Exception as e: row['error'] = str(e)[:120]
+        out.append(row)
+    store.save(os.path.join(store.DATA, 'voices.json'), {'time': store.now_iso(), 'voices': out})
+    notify('تم تحديث قائمة الأصوات', '، '.join(v['name'] for v in out)[:300], tags='microphone')
+
+
 def warnings_of(s):
     """Plain-Arabic notes when a paid service was skipped, so the owner sees why (e.g. the free voice was used)."""
     from engine import writer, voice
@@ -374,7 +394,7 @@ def push_test(*_):
     notify('إشعار تجريبي ✓', 'الإشعارات تعمل على جهازك، وستصلك هنا تنبيهات الإعلانات الجاهزة وعمليات النشر.')
 
 
-ACTIONS = {'add_text': add_text, 'diag': diag, 'lib_index': lib_index, 'remix': remix, 'oauth': oauth, 'push_setup': push_setup, 'push_test': push_test, 'sync': lambda i, a: sync(), 'make_product': make_product, 'add_url': add_url, 'make': lambda i, a: make(i, a), 'redo': lambda i, a: redo(i, a),
+ACTIONS = {'voices': voices, 'add_text': add_text, 'diag': diag, 'lib_index': lib_index, 'remix': remix, 'oauth': oauth, 'push_setup': push_setup, 'push_test': push_test, 'sync': lambda i, a: sync(), 'make_product': make_product, 'add_url': add_url, 'make': lambda i, a: make(i, a), 'redo': lambda i, a: redo(i, a),
            'prepare': prepare, 'publish': publish, 'remind': remind, 'expire': expire}
 
 
