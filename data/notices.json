@@ -180,5 +180,12 @@
   "title": "تم ربط سلة ✓",
   "body": "اكتمل الربط. اضغط «تحديث من سلة» في صفحة المنتجات.",
   "hash": ""
+ },
+ {
+  "id": "20261221155141637661",
+  "t": "2026-12-21T15:51:41Z",
+  "title": "حدث خطأ في المصباح إعلانات",
+  "body": "sync: 401 Client Error: Unauthorized for url: https://api.salla.dev/admin/v2/categories?page=1&per_page=60",
+  "hash": ""
  }
 ]
