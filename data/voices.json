@@ -1,0 +1,35 @@
+{
+ "time": "2026-12-21T13:29:32Z",
+ "voices": [
+  {
+   "id": "JIAxGmc1VaVSBIoJ66Ck",
+   "name": "JIAxGmc1VaVSBIoJ66Ck",
+   "error": "HTTP 401",
+   "sample": "data/voices/JIAxGmc1VaVSBIoJ66Ck.mp3"
+  },
+  {
+   "id": "qIEmD8sfi4dghtzs0qfd",
+   "name": "qIEmD8sfi4dghtzs0qfd",
+   "error": "HTTP 401",
+   "sample": "data/voices/qIEmD8sfi4dghtzs0qfd.mp3"
+  },
+  {
+   "id": "DOgkJZvyheHnj1tX3CoK",
+   "name": "DOgkJZvyheHnj1tX3CoK",
+   "error": "HTTP 401",
+   "sample": "data/voices/DOgkJZvyheHnj1tX3CoK.mp3"
+  },
+  {
+   "id": "LYrMhu3Gk4GkcHRl2Eoa",
+   "name": "LYrMhu3Gk4GkcHRl2Eoa",
+   "error": "HTTP 401",
+   "sample": "data/voices/LYrMhu3Gk4GkcHRl2Eoa.mp3"
+  },
+  {
+   "id": "5HAezIQAaoSgJypcI0NP",
+   "name": "5HAezIQAaoSgJypcI0NP",
+   "error": "HTTP 401",
+   "sample": "data/voices/5HAezIQAaoSgJypcI0NP.mp3"
+  }
+ ]
+}
