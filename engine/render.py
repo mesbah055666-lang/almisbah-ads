@@ -1,5 +1,5 @@
 """Builds the vertical 1080x1920 video: product pictures + the animated template, timed to the voice-over."""
-import asyncio, base64, io, os, subprocess, tempfile
+import asyncio, base64, io, os, subprocess, tempfile, time
 import requests
 from engine import voice, sfx
 
@@ -125,8 +125,11 @@ def make_music(choice, scenes, total, work, s, prompt='', seed=1, style=None):
                     f'. Instrumental background for a {int(total)}-second product ad: strong start, build-up around second '
                     f"{scenes['price'][0]:.0f}, big hit at second {scenes['price'][0] + 1.1:.0f}, clean ending.",
                     'music_length_ms': int(max(10, total + 1) * 1000), 'force_instrumental': True}
-            r = requests.post('https://api.elevenlabs.io/v1/music?output_format=mp3_44100_128', json=body, timeout=300,
-                              headers={'xi-api-key': key, 'Content-Type': 'application/json'})
+            for attempt in range(4):                    # ElevenLabs is sometimes busy (429 / 5xx): wait and try again
+                r = requests.post('https://api.elevenlabs.io/v1/music?output_format=mp3_44100_128', json=body, timeout=300,
+                                  headers={'xi-api-key': key, 'Content-Type': 'application/json'})
+                if r.status_code in (429, 500, 502, 503) and attempt < 3: time.sleep(15 * (attempt + 1)); continue
+                break
             r.raise_for_status()
             out = os.path.join(work, 'music_ai.mp3'); open(out, 'wb').write(r.content)
             if voice.duration(out) > 3: return out, 'ai'
