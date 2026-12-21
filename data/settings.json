@@ -19,7 +19,9 @@
  "if_no_review": "skip",
  "snap_post": "spotlight",
  "spotlight_locale": "ar_SA",
- "categories": [],
+ "categories": [
+  "1094969790"
+ ],
  "order": "rotate",
  "repeat_after_days": 30,
  "skip_out_of_stock": true,
