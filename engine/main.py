@@ -154,6 +154,7 @@ def diag(*_):
         try:
             r = requests.get('https://api.elevenlabs.io/v1/user/subscription', headers=h, timeout=30)
             if r.ok: j = r.json(); add('ElevenLabs: الاشتراك', True, f"الخطة: {j.get('tier')} · المستخدم {j.get('character_count')} من {j.get('character_limit')} رصيد")
+            elif 'user_read' in r.text: add('ElevenLabs: الاشتراك', True, 'المفتاح لا يملك صلاحية قراءة الحساب، وهذا لا يؤثر على الصوت أو الموسيقى ✓')
             else: add('ElevenLabs: الاشتراك', False, f'HTTP {r.status_code}: {r.text[:300]}')
         except Exception as e: add('ElevenLabs: الاشتراك', False, str(e)[:300])
         for vid in (s.get('eleven_voice_ids') or [s.get('eleven_voice_id')])[:5]:
