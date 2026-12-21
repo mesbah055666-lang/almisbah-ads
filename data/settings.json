@@ -78,8 +78,7 @@
  "pace": "auto",
  "collections": [],
  "collections_off": [
-  "col-forest",
-  "col-mint"
+  "col-forest"
  ],
  "speech_speed": 1.35,
  "pace_vary": false,
