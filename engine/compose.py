@@ -160,6 +160,7 @@ def decide(product, script, s, st, pin=None, force=()):
     rec = _from_ad(base) if mode != 'free' else {'base': None, 'scenes': {r: {} for r in ROLES}}
     if mode == 'whole' and not force:
         _collection(rec, s, st, rng)
+        _fontset(rec, s, st, rng)
         if text_ad: _text_price(rec, rng, ind, tags, recent)
         return rec, None, why or f"قالب كامل: {base.get('name')}"
 
@@ -238,8 +239,9 @@ def decide(product, script, s, st, pin=None, force=()):
         elif k == 'overlay': rec['overlays'] = [fid] + rec['overlays'][:1]
         elif k == 'transition': rec['transitions'] = [fid] * 4
         elif k == 'sound': rec['sounds'] = [fid] + rec['sounds']
-        elif k == 'font': rec['fonts']['head'] = fid
+        elif k == 'font': rec['fonts']['head'] = fid; rec['font_forced'] = True
     _collection(rec, s, st, rng)
+    _fontset(rec, s, st, rng)
     if text_ad: _text_price(rec, rng, ind, tags, recent)
     _fit_light(rec, rng, ind, tags, recent)
     rec['industry'] = ind; rec['mode'] = mode
@@ -320,6 +322,19 @@ def _collection(rec, s, st, rng):
     ovs = [o for o in (c.get('overlays') or []) if library.get(o)]
     if ovs and rng.random() < .6: rec['overlays'] = [rng.choice(ovs)]
     rec['collection'] = c['id']
+
+
+def _fontset(rec, s, st, rng):
+    """A font set: a heading font and a text font chosen to go together. One enabled set per video, rotating."""
+    if s.get('fontsets_use') is False or rec.get('font_forced'): return
+    off = set(s.get('fontsets_off') or []) | set(s.get('lib_disabled') or [])
+    ok = lambda f: f and library.get(f) and library.get(f).get('type') == 'font'
+    on = [c for c in library.of('fontset') if c['id'] not in off and ok((c.get('fonts') or {}).get('head')) and ok((c.get('fonts') or {}).get('body'))]
+    if not on: return
+    recent = st.get('recent_fontsets', [])[-max(1, len(on) // 2):]
+    c = rng.choice([x for x in on if x['id'] not in recent] or on)
+    rec['fonts'] = {'head': c['fonts']['head'], 'body': c['fonts']['body']}
+    rec['fontset'] = c['id']
 
 
 def pick_logo(s, light_bg, rng):
@@ -420,7 +435,7 @@ def summary(rec, legacy=None):
             'scenes': {r: {k: v for k, v in (rec['scenes'].get(r) or {}).items()} for r in ROLES},
             'bg': rec.get('bg'), 'frame': rec.get('frame'), 'overlays': rec.get('overlays'), 'transitions': rec.get('transitions'),
             'fonts': rec.get('fonts'), 'palette': rec.get('palette'), 'sounds': rec.get('sounds'), 'music': rec.get('music'),
-            'collection': rec.get('collection'), 'collection_name': name(rec.get('collection'))}
+            'collection': rec.get('collection'), 'collection_name': name(rec.get('collection')), 'fontset': rec.get('fontset'), 'fontset_name': name(rec.get('fontset'))}
 
 
 def parts_of(rec):

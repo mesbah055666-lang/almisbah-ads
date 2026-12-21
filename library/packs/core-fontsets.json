@@ -1,0 +1,215 @@
+{
+ "format": "misbah-pack",
+ "name": "مجموعات الخطوط",
+ "items": [
+  {
+   "id": "fs-modern",
+   "type": "fontset",
+   "name": "عصري نظيف",
+   "name_en": "Modern",
+   "fonts": {
+    "head": "font-readex-pro",
+    "body": "font-tajawal"
+   },
+   "tags": [
+    "عصري",
+    "نظيف"
+   ],
+   "desc": "خط للعناوين وخط للنصوص يتناسقان معاً"
+  },
+  {
+   "id": "fs-tech",
+   "type": "fontset",
+   "name": "تقني",
+   "name_en": "Tech",
+   "fonts": {
+    "head": "font-changa",
+    "body": "font-noto-kufi-arabic"
+   },
+   "tags": [
+    "تقني",
+    "إلكترونيات"
+   ],
+   "desc": "خط للعناوين وخط للنصوص يتناسقان معاً"
+  },
+  {
+   "id": "fs-sale",
+   "type": "fontset",
+   "name": "تخفيضات جريئة",
+   "name_en": "Bold sale",
+   "fonts": {
+    "head": "font-lalezar",
+    "body": "font-cairo"
+   },
+   "tags": [
+    "جريء",
+    "تخفيضات"
+   ],
+   "desc": "خط للعناوين وخط للنصوص يتناسقان معاً"
+  },
+  {
+   "id": "fs-luxury",
+   "type": "fontset",
+   "name": "فخم",
+   "name_en": "Luxury",
+   "fonts": {
+    "head": "font-el-messiri",
+    "body": "font-almarai"
+   },
+   "tags": [
+    "فخم",
+    "عطور"
+   ],
+   "desc": "خط للعناوين وخط للنصوص يتناسقان معاً"
+  },
+  {
+   "id": "fs-heritage",
+   "type": "fontset",
+   "name": "تراثي",
+   "name_en": "Heritage",
+   "fonts": {
+    "head": "font-reem-kufi",
+    "body": "font-tajawal"
+   },
+   "tags": [
+    "تراثي",
+    "علامة تجارية"
+   ],
+   "desc": "خط للعناوين وخط للنصوص يتناسقان معاً"
+  },
+  {
+   "id": "fs-classic",
+   "type": "fontset",
+   "name": "كلاسيكي",
+   "name_en": "Classic",
+   "fonts": {
+    "head": "font-amiri",
+    "body": "font-almarai"
+   },
+   "tags": [
+    "كلاسيكي",
+    "فخم"
+   ],
+   "desc": "خط للعناوين وخط للنصوص يتناسقان معاً"
+  },
+  {
+   "id": "fs-food",
+   "type": "fontset",
+   "name": "مطاعم",
+   "name_en": "Food",
+   "fonts": {
+    "head": "font-rakkas",
+    "body": "font-cairo"
+   },
+   "tags": [
+    "مطاعم",
+    "أغذية"
+   ],
+   "desc": "خط للعناوين وخط للنصوص يتناسقان معاً"
+  },
+  {
+   "id": "fs-fun",
+   "type": "fontset",
+   "name": "مرح",
+   "name_en": "Fun",
+   "fonts": {
+    "head": "font-marhey",
+    "body": "font-tajawal"
+   },
+   "tags": [
+    "مرح"
+   ],
+   "desc": "خط للعناوين وخط للنصوص يتناسقان معاً"
+  },
+  {
+   "id": "fs-kids",
+   "type": "fontset",
+   "name": "أطفال",
+   "name_en": "Kids",
+   "fonts": {
+    "head": "font-lemonada",
+    "body": "font-baloo-bhaijaan-2"
+   },
+   "tags": [
+    "أطفال",
+    "مرح"
+   ],
+   "desc": "خط للعناوين وخط للنصوص يتناسقان معاً"
+  },
+  {
+   "id": "fs-calligraphy",
+   "type": "fontset",
+   "name": "خط عربي",
+   "name_en": "Calligraphy",
+   "fonts": {
+    "head": "font-aref-ruqaa",
+    "body": "font-el-messiri"
+   },
+   "tags": [
+    "خط عربي",
+    "فخم"
+   ],
+   "desc": "خط للعناوين وخط للنصوص يتناسقان معاً"
+  },
+  {
+   "id": "fs-sport",
+   "type": "fontset",
+   "name": "رياضي",
+   "name_en": "Sport",
+   "fonts": {
+    "head": "font-changa",
+    "body": "font-mada"
+   },
+   "tags": [
+    "رياضي",
+    "جريء"
+   ],
+   "desc": "خط للعناوين وخط للنصوص يتناسقان معاً"
+  },
+  {
+   "id": "fs-brand",
+   "type": "fontset",
+   "name": "علامة تجارية",
+   "name_en": "Brand",
+   "fonts": {
+    "head": "font-almarai",
+    "body": "font-almarai"
+   },
+   "tags": [
+    "علامة تجارية",
+    "نظيف"
+   ],
+   "desc": "خط للعناوين وخط للنصوص يتناسقان معاً"
+  },
+  {
+   "id": "fs-clean",
+   "type": "fontset",
+   "name": "بسيط",
+   "name_en": "Clean",
+   "fonts": {
+    "head": "font-cairo",
+    "body": "font-readex-pro"
+   },
+   "tags": [
+    "نظيف",
+    "عام"
+   ],
+   "desc": "خط للعناوين وخط للنصوص يتناسقان معاً"
+  },
+  {
+   "id": "fs-playful",
+   "type": "fontset",
+   "name": "لعوب",
+   "name_en": "Playful",
+   "fonts": {
+    "head": "font-baloo-bhaijaan-2",
+    "body": "font-mada"
+   },
+   "tags": [
+    "مرح",
+    "تخفيضات"
+   ],
+   "desc": "خط للعناوين وخط للنصوص يتناسقان معاً"
+  }
+ ]
+}

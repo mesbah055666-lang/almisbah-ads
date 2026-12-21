@@ -140,6 +140,7 @@ def make(aid, note=''):
     if rec:
         st['recent_parts'] = (st.get('recent_parts', []) + compose.parts_of(rec))[-60:]
         if rec.get('base'): st['recent_ads'] = (st.get('recent_ads', []) + [rec['base']])[-6:]
+        if rec.get('fontset'): st['recent_fontsets'] = (st.get('recent_fontsets', []) + [rec['fontset']])[-10:]
         if rec.get('collection'): st['recent_collections'] = (st.get('recent_collections', []) + [rec['collection']])[-10:]
     if tpl: st['recent_templates'] = (st.get('recent_templates', []) + [tpl])[-6:]
     store.save_state(st)
