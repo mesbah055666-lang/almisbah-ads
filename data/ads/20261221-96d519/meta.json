@@ -1,0 +1,236 @@
+{
+ "id": "20261221-96d519",
+ "created": "2026-12-21T17:07:29Z",
+ "status": "ready",
+ "source": "picked",
+ "product": {
+  "id": "3836132",
+  "name": "اسبيكر ANKER SOUNDCORE NANO",
+  "url": "https://bluem.co/ar/BplGPdl",
+  "price": 71.0,
+  "regular_price": null,
+  "currency": "SAR",
+  "images": [
+   "https://cdn.salla.sa/dPNRyP/e8e5875d-dc69-49a6-8c4f-de0d74fac9ba-500x473-Yb0sxk8asX5CINumxAsUESZ9EI7VtOHZK9a5JdLA.png",
+   "https://cdn.salla.sa/dPNRyP/68e8ff8f-de6e-4b1c-b578-3cc6945253ac-1000x946-Yb0sxk8asX5CINumxAsUESZ9EI7VtOHZK9a5JdLA.png"
+  ],
+  "description": "جاهز",
+  "quantity": 1,
+  "unlimited": false,
+  "status": "sale",
+  "categories": [
+   "1094969790"
+  ],
+  "brand": "ANKER",
+  "subtitle": "",
+  "promotion": "",
+  "options": [],
+  "weight": 1,
+  "sku": "848061048629-1",
+  "specs": [],
+  "last_ad": null,
+  "ads": 0
+ },
+ "note": "",
+ "updated": "2026-12-21T17:10:34Z",
+ "script": {
+  "hook": [
+   "*٣ .. ٢ .. ١*",
+   "افتح الصندوق"
+  ],
+  "words": [
+   "موسيقى",
+   "بودكاست",
+   "رحلات",
+   "كشتة",
+   "مجلس",
+   "مكتب",
+   "قهوة الصباح",
+   "سفرة"
+  ],
+  "title": "ANKER Soundcore Nano",
+  "subtitle": "سبيكر من أنكر",
+  "specs": [
+   {
+    "value": "ANKER",
+    "label": "ماركة"
+   },
+   {
+    "value": "Nano",
+    "label": "سلسلة ساوند كور"
+   },
+   {
+    "value": "جاهز",
+    "label": "حالته"
+   },
+   {
+    "value": "تمارا",
+    "label": "تقسيط"
+   }
+  ],
+  "labels": {
+   "specs_title": "داخل الصندوق",
+   "price_title": "الأحلى في الآخر",
+   "price_note": "ريال سعودي",
+   "installment": "قسّطه مع تمارا",
+   "limited": "الكمية قليلة",
+   "cta": "اطلب الآن"
+  },
+  "end": [
+   "اطلبه من المصباح الأزرق",
+   "*اسمعه بنفسك*"
+  ],
+  "vo": {
+   "hook": "[whispers] ثلاثة... اثنين... واحد. [pause] افتح الصندوق، وأحلى شي في الآخر.",
+   "hero": "ثلاثة: الصندوق بين يدك. [pause] اثنين: سبيكر من أنكر، ساوند كور نانو.",
+   "specs": "ماركة أنكر. سلسلة نانو. وجاهز.",
+   "price": "[excited] وواحد، اللي وعدتك فيه: واحد وسبعين ريال بس. وتمارا موجودة، تقسّط على راحتك. والكمية قليلة.",
+   "cta": "[calm] اطلبه من المصباح الأزرق. [pause] اسمعه بنفسك."
+  },
+  "caption": "ANKER Soundcore Nano بواحد وسبعين ريال، وتقدر تقسّطه مع تمارا. الكمية قليلة. #سبيكر #انكر #المصباح_الأزرق",
+  "template": "neon",
+  "music": "Sleek modern instrumental, deep minimal electronic with a soft bass pulse, a countdown-style ticking build in the first seconds, then a smooth premium drop with warm synth pads and crisp light percussion, upscale and confident, mid tempo around 100 BPM, no vocals",
+  "angle": "عد تنازلي + فتح الصندوق",
+  "tone": "فخم وقليل الكلام",
+  "recipe": {
+   "hook": "countdown",
+   "body": "unbox",
+   "cta": "direct",
+   "tone": "فخم وقليل الكلام",
+   "voice_of": "عميل جرّبه",
+   "twist": "اختم بجملة قصيرة جداً من كلمتين",
+   "segment": ""
+  }
+ },
+ "caption": "ANKER Soundcore Nano بواحد وسبعين ريال، وتقدر تقسّطه مع تمارا. الكمية قليلة. #سبيكر #انكر #المصباح_الأزرق",
+ "total": 37.37,
+ "voice": "eleven",
+ "music_used": "ai",
+ "sfx": 13,
+ "sfx_pack": "cinematic",
+ "recipe": {
+  "hook": "countdown",
+  "body": "unbox",
+  "cta": "direct",
+  "tone": "فخم وقليل الكلام",
+  "voice_of": "عميل جرّبه",
+  "twist": "اختم بجملة قصيرة جداً من كلمتين",
+  "segment": ""
+ },
+ "scenes": {
+  "hook": [
+   0.0,
+   9.773
+  ],
+  "hero": [
+   9.773,
+   9.816
+  ],
+  "specs": [
+   19.589,
+   3.283
+  ],
+  "price": [
+   22.872,
+   9.351
+  ],
+  "cta": [
+   32.223,
+   4.55
+  ]
+ },
+ "template": "compose",
+ "seed": 206426,
+ "composition": {
+  "base": "ad-tech-dark",
+  "base_name": "أسود فاخر",
+  "mode": "mix",
+  "industry": "electronics",
+  "scenes": {
+   "hook": {
+    "scene": "sc-hook-cine",
+    "text_fx": "tx-blur",
+    "product_fx": "pr-rise"
+   },
+   "hero": {
+    "scene": "sc-hero-podium",
+    "text_fx": "tx-blur",
+    "product_fx": "pr-tilt"
+   },
+   "specs": {
+    "scene": "sc-specs-one",
+    "text_fx": "tx-blur",
+    "product_fx": "pr-push"
+   },
+   "price": {
+    "scene": "sc-price-plaque",
+    "text_fx": "tx-blur",
+    "product_fx": "pr-drop"
+   },
+   "cta": {
+    "scene": "sc-cta-cine",
+    "text_fx": "tx-blur",
+    "product_fx": "pr-wipe"
+   }
+  },
+  "bg": "bg-palette-grid",
+  "frame": "fr-letterbox",
+  "overlays": [
+   "ov-dust",
+   "ov-sweep"
+  ],
+  "transitions": [
+   "tr-shutter",
+   "tr-burn",
+   "tr-flare",
+   "tr-ink"
+  ],
+  "fonts": {
+   "head": "font-reem-kufi",
+   "body": "font-tajawal"
+  },
+  "palette": {
+   "acc": "#ff6f61",
+   "acc2": "#ffe0d6",
+   "head": "#99433a",
+   "card": "#ffffff",
+   "card_ink": "#803830",
+   "tx": [
+    "#ff6f61",
+    "#ffe0d6"
+   ],
+   "fixed": true,
+   "bg": "#fff8f6",
+   "bg2": "#fff0ea"
+  },
+  "sounds": [
+   "snd-pack-cinematic",
+   "snd-boom",
+   "snd-pluck"
+  ],
+  "music": "trap",
+  "collection": "col-coral",
+  "collection_name": "مرجاني",
+  "fontset": "fs-heritage",
+  "fontset_name": "تراثي"
+ },
+ "compose_why": "mix: أسود فاخر",
+ "pace": "fixed",
+ "speech_speed": 1.35,
+ "logo": "logo-classic",
+ "speaker": {
+  "provider": "ElevenLabs",
+  "id": "JIAxGmc1VaVSBIoJ66Ck",
+  "name": "JIAxGmc1VaVSBIoJ66Ck"
+ },
+ "version": 1,
+ "approved": false,
+ "cost": 0.03609,
+ "warnings": [],
+ "log": [
+  {
+   "t": "2026-12-21T17:10:34Z",
+   "msg": "الإعلان جاهز"
+  }
+ ]
+}
