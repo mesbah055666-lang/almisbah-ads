@@ -1,0 +1,29 @@
+{
+ "id": "col-pastel",
+ "type": "collection",
+ "name": "باستيل",
+ "name_en": "Pastel",
+ "colors": {
+  "acc": "#2200ff",
+  "acc2": "#ff006f"
+ },
+ "fonts": {
+  "head": "font-lemonada",
+  "body": "font-almarai"
+ },
+ "backgrounds": [
+  "bg-checker",
+  "bg-dots",
+  "bg-mesh"
+ ],
+ "overlays": [
+  "ov-bubbles",
+  "ov-stars"
+ ],
+ "tags": [
+  "ناعم"
+ ],
+ "author": "المصباح",
+ "desc": "",
+ "updated": "2026-12-21"
+}
