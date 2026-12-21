@@ -57,7 +57,7 @@ def add_text(_id, arg):
     from engine import library
     imgs = [d['image'].strip()] if (d.get('image') or '').strip().startswith('http') else []
     if not imgs:                                   # no picture: the store's logo stands in for the product
-        lg = library.get('logo-color') or next(iter(library.of('logo')), None)
+        lg = library.get('logo-classic') or next(iter(library.of('logo')), None)
         imgs = [os.path.join(store.ROOT, lg['file']) if lg else os.path.join(store.ROOT, 'engine', 'template', 'logo.png')]
     first = text.split('\n')[0].strip()
     p = {'id': 'text-' + hashlib.sha1(text.encode()).hexdigest()[:8], 'kind': 'text', 'name': first[:60], 'description': text, 'price': None,
