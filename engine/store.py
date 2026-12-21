@@ -178,6 +178,14 @@ def media_commit(keep=30):
     dirs = sorted([d for d in os.listdir(MEDIA) if not d.startswith('.')])
     for d in dirs[:-keep]:
         shutil.rmtree(os.path.join(MEDIA, d), ignore_errors=True)
+    for root, _, files in os.walk(MEDIA):                 # GitHub refuses files over 100 MB: shrink any big video first
+        for f in files:
+            fp = os.path.join(root, f)
+            if f.endswith('.mp4') and os.path.getsize(fp) > 90 * 1024 * 1024:
+                tmp = fp + '.small.mp4'
+                subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', fp, '-c:v', 'libx264', '-preset', 'veryfast', '-b:v', '6M', '-maxrate', '7M', '-bufsize', '14M',
+                                '-c:a', 'copy', '-movflags', '+faststart', tmp], check=False)
+                if os.path.exists(tmp) and os.path.getsize(tmp) > 0: os.replace(tmp, fp)
     _git('checkout', '--orphan', 'media-new', cwd=MEDIA, check=False)
     _git('add', '-A', '.', cwd=MEDIA)
     _git('-c', 'user.name=misbah-bot', '-c', 'user.email=bot@users.noreply.github.com', 'commit', '-q', '-m', 'media', '--allow-empty', cwd=MEDIA)

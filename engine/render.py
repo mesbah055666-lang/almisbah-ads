@@ -172,7 +172,7 @@ async def _film(ad, total, out_video, stills=None, template='impact'):
                 await pg.screenshot(path=out_video.replace('.mp4', f'_{i}.jpg'), type='jpeg', quality=88)
             await b.close(); return events
         enc = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', str(FPS), '-c:v', 'mjpeg', '-i', '-',
-                                '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', out_video], stdin=subprocess.PIPE)
+                                '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-maxrate', '9M', '-bufsize', '18M', '-pix_fmt', 'yuv420p', out_video], stdin=subprocess.PIPE)
         for i in range(frames):
             await pg.evaluate(f'new Promise(r=>{{render({i / FPS});requestAnimationFrame(()=>requestAnimationFrame(r))}})')
             enc.stdin.write(await pg.screenshot(type='jpeg', quality=90))
