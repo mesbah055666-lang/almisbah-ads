@@ -105,6 +105,12 @@
       if (pal.acc) r.setProperty('--acc', pal.acc); if (pal.acc2) r.setProperty('--acc2', pal.acc2);
       r.setProperty('--ink', pal.ink || (plan.bg && plan.bg.ink) || '#ffffff'); r.setProperty('--bg', pal.bg || '#07043a'); r.setProperty('--bg2', pal.bg2 || pal.acc || '#3120ff');
       [['head', '--head'], ['card', '--card'], ['card_ink', '--card-ink']].forEach(([k, v]) => { if (pal[k]) r.setProperty(v, pal[k]); });   // a colour collection may set these too
+      if (pal.bg && pal.acc2) {   // text drawn in the secondary colour must stay readable on a collection background
+        const lum = c => { const v = [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16) / 255).map(x => x <= .03928 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4); return .2126 * v[0] + .7152 * v[1] + .0722 * v[2]; };
+        const con = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05); };
+        const ok = c => /^#[0-9a-f]{6}$/i.test(c || '') && con(c, pal.bg) >= 2.6 && (!pal.bg2 || con(c, pal.bg2) >= 2);
+        r.setProperty('--hi', [pal.acc2, pal.head, pal.acc].find(ok) || (lum(pal.bg) > .4 ? '#111111' : '#ffffff'));
+      }
       const fonts = plan.fonts || {};
       css += fontCss(fonts.head, 'FH') + '\n' + fontCss(fonts.body, 'FB');
       r.setProperty('--fh', fonts.head ? `FH, C` : 'C'); r.setProperty('--fb', fonts.body ? `FB, C` : 'C');
