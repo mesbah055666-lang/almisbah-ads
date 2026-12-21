@@ -123,7 +123,7 @@ def make(aid, note=''):
     store.save_state(st)
     store.media_commit()
     if s.get('mode') != 'auto':
-        notify('إعلان جاهز للمراجعة', f"{m['product']['name'][:60]}\nراجعه ووافق عليه قبل موعد النشر.", click=link(aid), tags='eyes',
+        notify('إعلان جاهز للمراجعة', f"{m['product']['name'][:60]}\nيرجى مراجعته والموافقة عليه قبل موعد النشر.", click=link(aid), tags='eyes',
                actions=[('افتح الإعلان', link(aid))] if APP else None)
     return aid
 
@@ -224,7 +224,7 @@ def lib_index(*_):
     bad = library.check()
     if bad: print('\n'.join(bad))
     subprocess.run(['git', 'add', 'library/index.json'], cwd=library.ROOT)
-    notify('تحدّث فهرس المكتبة', f"{len(library.load())} عنصر" + (f" — {len(bad)} ملاحظة" if bad else ''), tags='books')
+    notify('تم تحديث فهرس المكتبة', f"{len(library.load())} عنصر" + (f" — {len(bad)} ملاحظة" if bad else ''), tags='books')
 
 
 def choose_template(s, m, script):
@@ -261,7 +261,7 @@ def remix(aid, track=''):
     m = store.meta(aid); m.update(music=track or 'none', music_used=used, version=m.get('version', 0) + 1)
     if m.get('status') == 'failed' and m.get('failed_action') == 'remix': m['status'] = 'ready'
     store.save_meta(aid, m); store.media_commit()
-    notify('تغيّرت الموسيقى ✓', m['product']['name'][:60], click=link(aid), tags='musical_note')
+    notify('تم تغيير الموسيقى ✓', m['product']['name'][:60], click=link(aid), tags='musical_note')
 
 
 def redo(aid, note=''):
@@ -284,7 +284,7 @@ def prepare(key, _arg=''):
     if not aid:
         p = pick_product(s, st)
         if not p:
-            notify('ما فيه منتجات للإعلان', 'كل المنتجات في التصنيفات المختارة انعلن عنها مؤخراً أو نفدت. أضف تصنيف أو رابط منتج.', tags='warning', priority='high')
+            notify('لا توجد منتجات متاحة للإعلان', 'جميع منتجات التصنيفات المختارة أُعلن عنها مؤخراً أو نفدت. أضف تصنيف أو رابط منتج.', tags='warning', priority='high')
             st['slots'][key] = 'none'; store.save_state(st); return
         aid = new_ad(p, 'catalog')
     m = store.meta(aid); m['slot'] = key; store.save_meta(aid, m)
@@ -307,13 +307,13 @@ def publish(aid, key=''):
     st = store.state(); st['history'][m['product']['id']] = store.now_iso(); store.save_state(st)
     kind = {'spotlight': 'سبوتلايت', 'story': 'القصة', 'both': 'سبوتلايت والقصة'}[s.get('snap_post', 'spotlight')]
     extra = '\nسبوتلايت يمر بمراجعة سناب قبل ما يظهر للناس.' if 'spotlight_id' in res else ''
-    notify('انتشر الإعلان على سناب ✓', f"{m['product']['name'][:60]}\nفي {kind}.{extra}", click=link(aid), tags='white_check_mark')
+    notify('تم نشر الإعلان على سناب شات ✓', f"{m['product']['name'][:60]}\nفي {kind}.{extra}", click=link(aid), tags='white_check_mark')
 
 
 def remind(aid, key):
     st = store.state(); st.setdefault('reminded', {})[key] = store.now_iso(); store.save_state(st)
     m = store.meta(aid)
-    notify('موعد النشر وصل ⏰', f"إعلان {m['product']['name'][:50]} ينتظر موافقتك. وافق خلال ٣ ساعات وينشر على طول.",
+    notify('حان موعد النشر ⏰', f"إعلان {m['product']['name'][:50]} بانتظار موافقتك، ويُنشر فور الموافقة خلال ٣ ساعات.",
            click=link(aid), tags='alarm_clock', priority='high', actions=[('راجع ووافق', link(aid))] if APP else None)
 
 
@@ -323,7 +323,7 @@ def expire(aid, key):
     q = store.queue()
     if aid not in q['items']: q['items'].insert(0, aid)   # first in line for the next slot, ready to go
     m['status'] = 'ready'; m.pop('slot', None); store.save_meta(aid, m); store.save_queue(q)
-    notify('فات موعد الإعلان', 'ما انوافق عليه، رجع لأول القائمة للموعد الجاي.', tags='hourglass')
+    notify('فات موعد الإعلان', 'لم تتم الموافقة عليه، وأُعيد إلى مقدمة القائمة للموعد القادم.', tags='hourglass')
 
 
 def oauth(provider, arg):
@@ -344,11 +344,11 @@ def oauth(provider, arg):
     if not tok.get('refresh_token'): raise RuntimeError(f'{ar} ما أعطى refresh token. تأكد إن صلاحية offline_access مفعلة')
     vault.put(name, secret, tok['refresh_token'])
     st2 = store.state(); st2.setdefault('connected', {})[provider] = store.now_iso(); store.save_state(st2)
-    notify(f'انربط {ar} ✓', 'الربط جاهز.' + (' اضغط «حدّث من سلة» في صفحة المنتجات.' if provider == 'salla' else ''), tags='link')
+    notify(f'تم ربط {ar} ✓', 'اكتمل الربط.' + (' اضغط «تحديث من سلة» في صفحة المنتجات.' if provider == 'salla' else ''), tags='link')
 
 
 def push_test(*_):
-    notify('تجربة الإشعارات ✓', 'الإشعارات شغّالة على جوالك. بيوصلك هنا كل إعلان جاهز وكل نشر.')
+    notify('إشعار تجريبي ✓', 'الإشعارات تعمل على جهازك، وستصلك هنا تنبيهات الإعلانات الجاهزة وعمليات النشر.')
 
 
 ACTIONS = {'diag': diag, 'lib_index': lib_index, 'remix': remix, 'oauth': oauth, 'push_setup': push_setup, 'push_test': push_test, 'sync': lambda i, a: sync(), 'make_product': make_product, 'add_url': add_url, 'make': lambda i, a: make(i, a), 'redo': lambda i, a: redo(i, a),
@@ -369,7 +369,7 @@ def main():
             m = store.meta(aid)
             m.update(status='failed', error=msg, failed_action=action, retries=m.get('retries', 0) + (1 if action == 'publish' else 0))
             store.save_meta(aid, m)
-        notify('صار خطأ في المصباح إعلانات', f'{action}: {msg}', click=link(aid) if aid else None, tags='x', priority='high')
+        notify('حدث خطأ في المصباح إعلانات', f'{action}: {msg}', click=link(aid) if aid else None, tags='x', priority='high')
         sys.exit(1)
 
 
