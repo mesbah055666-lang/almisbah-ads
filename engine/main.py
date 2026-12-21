@@ -398,6 +398,9 @@ def oauth(provider, arg):
     if not tok.get('refresh_token'): raise RuntimeError(f'{ar} ما أعطى refresh token. تأكد إن صلاحية offline_access مفعلة')
     vault.put(name, secret, tok['refresh_token'])
     st2 = store.state(); st2.setdefault('connected', {})[provider] = store.now_iso(); store.save_state(st2)
+    if provider == 'salla':   # bring in categories and products right away
+        try: sync(); notify('تم ربط سلة ✓', 'اكتمل الربط وجُلبت تصنيفاتك ومنتجاتك. اختر التصنيفات من صفحة المنتجات.', tags='link'); return
+        except Exception as e: print('first sync failed:', e)
     notify(f'تم ربط {ar} ✓', 'اكتمل الربط.' + (' اضغط «تحديث من سلة» في صفحة المنتجات.' if provider == 'salla' else ''), tags='link')
 
 
