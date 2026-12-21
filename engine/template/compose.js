@@ -104,6 +104,7 @@
       const r = document.documentElement.style;
       if (pal.acc) r.setProperty('--acc', pal.acc); if (pal.acc2) r.setProperty('--acc2', pal.acc2);
       r.setProperty('--ink', pal.ink || (plan.bg && plan.bg.ink) || '#ffffff'); r.setProperty('--bg', pal.bg || '#07043a'); r.setProperty('--bg2', pal.bg2 || pal.acc || '#3120ff');
+      [['head', '--head'], ['card', '--card'], ['card_ink', '--card-ink']].forEach(([k, v]) => { if (pal[k]) r.setProperty(v, pal[k]); });   // a colour collection may set these too
       const fonts = plan.fonts || {};
       css += fontCss(fonts.head, 'FH') + '\n' + fontCss(fonts.body, 'FB');
       r.setProperty('--fh', fonts.head ? `FH, C` : 'C'); r.setProperty('--fb', fonts.body ? `FB, C` : 'C');
@@ -136,7 +137,8 @@
       (plan.transitions || []).slice(0, 4).forEach((part, i) => {
         if (!part) { flashAt(sc(cuts[i]).s); return; }
         addCss(part);
-        const c = sc(cuts[i]).s, col = pick(['var(--acc)', 'var(--acc)', 'var(--acc2)', '#fff', 'color-mix(in srgb,var(--acc) 60%,#000)']);
+        const txc = (plan.palette || {}).tx || [];
+        const c = sc(cuts[i]).s, col = txc.length ? txc[i % txc.length] : pick(['var(--acc)', 'var(--acc)', 'var(--acc2)', '#fff', 'color-mix(in srgb,var(--acc) 60%,#000)']);
         let f = null;
         if (part.legacy && typeof TX !== 'undefined' && TX[part.legacy]) f = TX[part.legacy](c, col);
         else f = run(part, 'transition', api(null, tx, part, P0(part), {}), c, col);

@@ -76,5 +76,6 @@
  "industry": "auto",
  "ai_compose": true,
  "pace": "auto",
- "collections": []
+ "collections": [],
+ "collections_off": []
 }

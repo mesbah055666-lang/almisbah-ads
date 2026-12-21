@@ -10,7 +10,17 @@
    "name_en": "Misbah Blue",
    "colors": {
     "acc": "#3120ff",
-    "acc2": "#4fe3ff"
+    "acc2": "#4fe3ff",
+    "bg": "#1b128c",
+    "bg2": "#271acc",
+    "ink": "#ffffff",
+    "head": "#4fe3ff",
+    "card": "#ffffff",
+    "card_ink": "#2015a6",
+    "tx": [
+     "#3120ff",
+     "#4fe3ff"
+    ]
    },
    "fonts": {
     "head": "font-tajawal",
@@ -30,7 +40,8 @@
    "tags": [
     "الهوية"
    ],
-   "author": "المصباح"
+   "author": "المصباح",
+   "bg_mode": "both"
   },
   {
    "id": "col-misbah-rainbow",
@@ -39,7 +50,17 @@
    "name_en": "Logo Rainbow",
    "colors": {
     "acc": "#2433c8",
-    "acc2": "#ffb400"
+    "acc2": "#ffb400",
+    "bg": "#141c6e",
+    "bg2": "#1d29a0",
+    "ink": "#ffffff",
+    "head": "#ffb400",
+    "card": "#ffffff",
+    "card_ink": "#172182",
+    "tx": [
+     "#2433c8",
+     "#ffb400"
+    ]
    },
    "fonts": {
     "head": "font-lemonada",
@@ -59,7 +80,8 @@
     "الهوية",
     "مرح"
    ],
-   "author": "المصباح"
+   "author": "المصباح",
+   "bg_mode": "both"
   },
   {
    "id": "col-sunset",
@@ -68,7 +90,17 @@
    "name_en": "Sunset",
    "colors": {
     "acc": "#ff4e50",
-    "acc2": "#f9d423"
+    "acc2": "#f9d423",
+    "bg": "#3f1314",
+    "bg2": "#cc3e40",
+    "ink": "#ffffff",
+    "head": "#f9d423",
+    "card": "#ffffff",
+    "card_ink": "#a63334",
+    "tx": [
+     "#ff4e50",
+     "#f9d423"
+    ]
    },
    "fonts": {
     "head": "font-changa",
@@ -86,7 +118,8 @@
    "tags": [
     "دافئ"
    ],
-   "author": "المصباح"
+   "author": "المصباح",
+   "bg_mode": "both"
   },
   {
    "id": "col-mint",
@@ -95,7 +128,17 @@
    "name_en": "Mint",
    "colors": {
     "acc": "#0fa47a",
-    "acc2": "#b8ffde"
+    "acc2": "#b8ffde",
+    "bg": "#effff8",
+    "bg2": "#dcffee",
+    "ink": "#074a37",
+    "head": "#0fa47a",
+    "card": "#ffffff",
+    "card_ink": "#08523d",
+    "tx": [
+     "#0fa47a",
+     "#b8ffde"
+    ]
    },
    "fonts": {
     "head": "font-readex-pro",
@@ -113,7 +156,8 @@
    "tags": [
     "منعش"
    ],
-   "author": "المصباح"
+   "author": "المصباح",
+   "bg_mode": "both"
   },
   {
    "id": "col-royal-gold",
@@ -122,7 +166,17 @@
    "name_en": "Royal Gold",
    "colors": {
     "acc": "#1b1b2f",
-    "acc2": "#e0b04a"
+    "acc2": "#e0b04a",
+    "bg": "#0f0f1a",
+    "bg2": "#363648",
+    "ink": "#ffffff",
+    "head": "#e0b04a",
+    "card": "#ffffff",
+    "card_ink": "#111111",
+    "tx": [
+     "#1b1b2f",
+     "#e0b04a"
+    ]
    },
    "fonts": {
     "head": "font-el-messiri",
@@ -141,7 +195,8 @@
    "tags": [
     "فخم"
    ],
-   "author": "المصباح"
+   "author": "المصباح",
+   "bg_mode": "both"
   },
   {
    "id": "col-coral",
@@ -150,7 +205,17 @@
    "name_en": "Coral",
    "colors": {
     "acc": "#ff6f61",
-    "acc2": "#ffe0d6"
+    "acc2": "#ffe0d6",
+    "bg": "#fff8f6",
+    "bg2": "#fff0ea",
+    "ink": "#73322c",
+    "head": "#99433a",
+    "card": "#ffffff",
+    "card_ink": "#803830",
+    "tx": [
+     "#ff6f61",
+     "#ffe0d6"
+    ]
    },
    "fonts": {
     "head": "font-baloo-bhaijaan-2",
@@ -167,7 +232,8 @@
    "tags": [
     "مرح"
    ],
-   "author": "المصباح"
+   "author": "المصباح",
+   "bg_mode": "both"
   },
   {
    "id": "col-neon-night",
@@ -176,7 +242,17 @@
    "name_en": "Neon Night",
    "colors": {
     "acc": "#7b2cff",
-    "acc2": "#22f0ff"
+    "acc2": "#22f0ff",
+    "bg": "#44188c",
+    "bg2": "#6223cc",
+    "ink": "#ffffff",
+    "head": "#22f0ff",
+    "card": "#ffffff",
+    "card_ink": "#501da6",
+    "tx": [
+     "#7b2cff",
+     "#22f0ff"
+    ]
    },
    "fonts": {
     "head": "font-changa",
@@ -195,7 +271,8 @@
    "tags": [
     "نيون"
    ],
-   "author": "المصباح"
+   "author": "المصباح",
+   "bg_mode": "both"
   },
   {
    "id": "col-desert",
@@ -204,7 +281,17 @@
    "name_en": "Desert Sand",
    "colors": {
     "acc": "#b5651d",
-    "acc2": "#ffd8a8"
+    "acc2": "#ffd8a8",
+    "bg": "#2d1907",
+    "bg2": "#915117",
+    "ink": "#ffffff",
+    "head": "#ffd8a8",
+    "card": "#ffffff",
+    "card_ink": "#764213",
+    "tx": [
+     "#b5651d",
+     "#ffd8a8"
+    ]
    },
    "fonts": {
     "head": "font-reem-kufi",
@@ -222,7 +309,8 @@
    "tags": [
     "تراثي"
    ],
-   "author": "المصباح"
+   "author": "المصباح",
+   "bg_mode": "both"
   },
   {
    "id": "col-ocean",
@@ -231,7 +319,17 @@
    "name_en": "Ocean",
    "colors": {
     "acc": "#0077b6",
-    "acc2": "#90e0ef"
+    "acc2": "#90e0ef",
+    "bg": "#001e2d",
+    "bg2": "#005f92",
+    "ink": "#ffffff",
+    "head": "#90e0ef",
+    "card": "#ffffff",
+    "card_ink": "#004d76",
+    "tx": [
+     "#0077b6",
+     "#90e0ef"
+    ]
    },
    "fonts": {
     "head": "font-mada",
@@ -249,7 +347,8 @@
    "tags": [
     "منعش"
    ],
-   "author": "المصباح"
+   "author": "المصباح",
+   "bg_mode": "both"
   },
   {
    "id": "col-berry",
@@ -258,7 +357,17 @@
    "name_en": "Berry",
    "colors": {
     "acc": "#9d174d",
-    "acc2": "#f9a8d4"
+    "acc2": "#f9a8d4",
+    "bg": "#560d2a",
+    "bg2": "#7e123e",
+    "ink": "#ffffff",
+    "head": "#f9a8d4",
+    "card": "#ffffff",
+    "card_ink": "#660f32",
+    "tx": [
+     "#9d174d",
+     "#f9a8d4"
+    ]
    },
    "fonts": {
     "head": "font-marhey",
@@ -275,7 +384,8 @@
    "tags": [
     "مرح"
    ],
-   "author": "المصباح"
+   "author": "المصباح",
+   "bg_mode": "both"
   },
   {
    "id": "col-forest",
@@ -284,7 +394,17 @@
    "name_en": "Forest",
    "colors": {
     "acc": "#1b4332",
-    "acc2": "#95d5b2"
+    "acc2": "#95d5b2",
+    "bg": "#0f251c",
+    "bg2": "#163628",
+    "ink": "#ffffff",
+    "head": "#95d5b2",
+    "card": "#ffffff",
+    "card_ink": "#122c20",
+    "tx": [
+     "#1b4332",
+     "#95d5b2"
+    ]
    },
    "fonts": {
     "head": "font-almarai",
@@ -302,7 +422,8 @@
    "tags": [
     "طبيعي"
    ],
-   "author": "المصباح"
+   "author": "المصباح",
+   "bg_mode": "both"
   },
   {
    "id": "col-mono",
@@ -311,7 +432,17 @@
    "name_en": "Monochrome",
    "colors": {
     "acc": "#111111",
-    "acc2": "#ffffff"
+    "acc2": "#ffffff",
+    "bg": "#090909",
+    "bg2": "#2e2e2e",
+    "ink": "#ffffff",
+    "head": "#ffffff",
+    "card": "#ffffff",
+    "card_ink": "#111111",
+    "tx": [
+     "#111111",
+     "#ffffff"
+    ]
    },
    "fonts": {
     "head": "font-mada",
@@ -329,7 +460,8 @@
    "tags": [
     "بسيط"
    ],
-   "author": "المصباح"
+   "author": "المصباح",
+   "bg_mode": "both"
   },
   {
    "id": "col-mono-light",
@@ -338,7 +470,17 @@
    "name_en": "White Studio",
    "colors": {
     "acc": "#111111",
-    "acc2": "#3a86ff"
+    "acc2": "#3a86ff",
+    "bg": "#d4e4ff",
+    "bg2": "#9cc2ff",
+    "ink": "#080808",
+    "head": "#111111",
+    "card": "#ffffff",
+    "card_ink": "#080808",
+    "tx": [
+     "#111111",
+     "#3a86ff"
+    ]
    },
    "fonts": {
     "head": "font-readex-pro",
@@ -351,7 +493,8 @@
    "tags": [
     "نظيف"
    ],
-   "author": "المصباح"
+   "author": "المصباح",
+   "bg_mode": "both"
   },
   {
    "id": "col-pastel",
@@ -360,7 +503,17 @@
    "name_en": "Pastel",
    "colors": {
     "acc": "#8e7dff",
-    "acc2": "#ffd6e8"
+    "acc2": "#ffd6e8",
+    "bg": "#fff6fa",
+    "bg2": "#ffeaf4",
+    "ink": "#403873",
+    "head": "#8e7dff",
+    "card": "#ffffff",
+    "card_ink": "#473e80",
+    "tx": [
+     "#8e7dff",
+     "#ffd6e8"
+    ]
    },
    "fonts": {
     "head": "font-lemonada",
@@ -378,7 +531,8 @@
    "tags": [
     "ناعم"
    ],
-   "author": "المصباح"
+   "author": "المصباح",
+   "bg_mode": "both"
   },
   {
    "id": "col-saudi-green",
@@ -387,7 +541,17 @@
    "name_en": "National Green",
    "colors": {
     "acc": "#006c35",
-    "acc2": "#ffffff"
+    "acc2": "#ffffff",
+    "bg": "#003b1d",
+    "bg2": "#00562a",
+    "ink": "#ffffff",
+    "head": "#ffffff",
+    "card": "#ffffff",
+    "card_ink": "#004622",
+    "tx": [
+     "#006c35",
+     "#ffffff"
+    ]
    },
    "fonts": {
     "head": "font-reem-kufi",
@@ -406,7 +570,8 @@
    "tags": [
     "مناسبات"
    ],
-   "author": "المصباح"
+   "author": "المصباح",
+   "bg_mode": "both"
   },
   {
    "id": "col-ramadan",
@@ -415,7 +580,17 @@
    "name_en": "Ramadan",
    "colors": {
     "acc": "#2b1055",
-    "acc2": "#f5c518"
+    "acc2": "#f5c518",
+    "bg": "#18092f",
+    "bg2": "#442d69",
+    "ink": "#ffffff",
+    "head": "#f5c518",
+    "card": "#ffffff",
+    "card_ink": "#111111",
+    "tx": [
+     "#2b1055",
+     "#f5c518"
+    ]
    },
    "fonts": {
     "head": "font-el-messiri",
@@ -433,7 +608,8 @@
    "tags": [
     "مناسبات"
    ],
-   "author": "المصباح"
+   "author": "المصباح",
+   "bg_mode": "both"
   },
   {
    "id": "col-coffee",
@@ -442,7 +618,17 @@
    "name_en": "Coffee",
    "colors": {
     "acc": "#6f4e37",
-    "acc2": "#e9c46a"
+    "acc2": "#e9c46a",
+    "bg": "#3d2b1e",
+    "bg2": "#593e2c",
+    "ink": "#ffffff",
+    "head": "#e9c46a",
+    "card": "#ffffff",
+    "card_ink": "#483324",
+    "tx": [
+     "#6f4e37",
+     "#e9c46a"
+    ]
    },
    "fonts": {
     "head": "font-amiri",
@@ -460,7 +646,8 @@
    "tags": [
     "دافئ"
    ],
-   "author": "المصباح"
+   "author": "المصباح",
+   "bg_mode": "both"
   },
   {
    "id": "col-rose-gold",
@@ -469,7 +656,17 @@
    "name_en": "Rose Gold",
    "colors": {
     "acc": "#b76e79",
-    "acc2": "#f7d6c4"
+    "acc2": "#f7d6c4",
+    "bg": "#2d1b1e",
+    "bg2": "#925861",
+    "ink": "#ffffff",
+    "head": "#f7d6c4",
+    "card": "#ffffff",
+    "card_ink": "#77484f",
+    "tx": [
+     "#b76e79",
+     "#f7d6c4"
+    ]
    },
    "fonts": {
     "head": "font-el-messiri",
@@ -487,7 +684,8 @@
    "tags": [
     "فخم"
    ],
-   "author": "المصباح"
+   "author": "المصباح",
+   "bg_mode": "both"
   },
   {
    "id": "col-electric-lime",
@@ -496,7 +694,17 @@
    "name_en": "Electric Lime",
    "colors": {
     "acc": "#111111",
-    "acc2": "#c6ff00"
+    "acc2": "#c6ff00",
+    "bg": "#090909",
+    "bg2": "#2e2e2e",
+    "ink": "#ffffff",
+    "head": "#c6ff00",
+    "card": "#ffffff",
+    "card_ink": "#111111",
+    "tx": [
+     "#111111",
+     "#c6ff00"
+    ]
    },
    "fonts": {
     "head": "font-changa",
@@ -513,7 +721,8 @@
    "tags": [
     "جريء"
    ],
-   "author": "المصباح"
+   "author": "المصباح",
+   "bg_mode": "both"
   },
   {
    "id": "col-sky",
@@ -522,7 +731,17 @@
    "name_en": "Sky",
    "colors": {
     "acc": "#0d6efd",
-    "acc2": "#ffd166"
+    "acc2": "#ffd166",
+    "bg": "#fff5dd",
+    "bg2": "#ffe8b2",
+    "ink": "#063172",
+    "head": "#0d6efd",
+    "card": "#ffffff",
+    "card_ink": "#06377e",
+    "tx": [
+     "#0d6efd",
+     "#ffd166"
+    ]
    },
    "fonts": {
     "head": "font-almarai",
@@ -537,7 +756,8 @@
    "tags": [
     "منعش"
    ],
-   "author": "المصباح"
+   "author": "المصباح",
+   "bg_mode": "both"
   },
   {
    "id": "col-cherry",
@@ -546,7 +766,17 @@
    "name_en": "Cherry",
    "colors": {
     "acc": "#c1121f",
-    "acc2": "#ffd6d6"
+    "acc2": "#ffd6d6",
+    "bg": "#6a0a11",
+    "bg2": "#9a0e19",
+    "ink": "#ffffff",
+    "head": "#ffd6d6",
+    "card": "#ffffff",
+    "card_ink": "#7d0c14",
+    "tx": [
+     "#c1121f",
+     "#ffd6d6"
+    ]
    },
    "fonts": {
     "head": "font-lalezar",
@@ -564,7 +794,8 @@
    "tags": [
     "تخفيضات"
    ],
-   "author": "المصباح"
+   "author": "المصباح",
+   "bg_mode": "both"
   },
   {
    "id": "col-lavender",
@@ -573,7 +804,17 @@
    "name_en": "Lavender",
    "colors": {
     "acc": "#5a189a",
-    "acc2": "#e0aaff"
+    "acc2": "#e0aaff",
+    "bg": "#320d55",
+    "bg2": "#48137b",
+    "ink": "#ffffff",
+    "head": "#e0aaff",
+    "card": "#ffffff",
+    "card_ink": "#3a1064",
+    "tx": [
+     "#5a189a",
+     "#e0aaff"
+    ]
    },
    "fonts": {
     "head": "font-tajawal",
@@ -590,7 +831,8 @@
    "tags": [
     "ناعم"
    ],
-   "author": "المصباح"
+   "author": "المصباح",
+   "bg_mode": "both"
   },
   {
    "id": "col-terracotta",
@@ -599,7 +841,17 @@
    "name_en": "Terracotta",
    "colors": {
     "acc": "#c65d3b",
-    "acc2": "#f2cc8f"
+    "acc2": "#f2cc8f",
+    "bg": "#31170f",
+    "bg2": "#9e4a2f",
+    "ink": "#ffffff",
+    "head": "#f2cc8f",
+    "card": "#ffffff",
+    "card_ink": "#813c26",
+    "tx": [
+     "#c65d3b",
+     "#f2cc8f"
+    ]
    },
    "fonts": {
     "head": "font-rakkas",
@@ -616,7 +868,8 @@
    "tags": [
     "تراثي"
    ],
-   "author": "المصباح"
+   "author": "المصباح",
+   "bg_mode": "both"
   },
   {
    "id": "col-midnight",
@@ -625,7 +878,17 @@
    "name_en": "Midnight",
    "colors": {
     "acc": "#0b132b",
-    "acc2": "#5bc0be"
+    "acc2": "#5bc0be",
+    "bg": "#060a18",
+    "bg2": "#282f44",
+    "ink": "#ffffff",
+    "head": "#5bc0be",
+    "card": "#ffffff",
+    "card_ink": "#111111",
+    "tx": [
+     "#0b132b",
+     "#5bc0be"
+    ]
    },
    "fonts": {
     "head": "font-noto-kufi-arabic",
@@ -644,7 +907,8 @@
    "tags": [
     "تقني"
    ],
-   "author": "المصباح"
+   "author": "المصباح",
+   "bg_mode": "both"
   }
  ]
 }

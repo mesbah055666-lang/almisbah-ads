@@ -17,7 +17,7 @@
     "تخفيضات"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst h=el('div','a big h'); h.style.top=(P.top||600)+'px';\nconst r=text(h,A.hook,{at:s+.2}); fit(h,150,92,11);\nr.times.forEach((t0,i)=>{shake(t0+.12,i===r.times.length-1?24:10);sfx(t0+.08,i===r.times.length-1?'hit':'hit_soft',.7);});\nimpact(r.end,540,(P.top||600)+120,16);\nconst pb=el('div','a'); Object.assign(pb.style,{left:'220px',top:'1150px',width:'640px',height:'640px'}); product(pb,{at:s+d*.4});",
-   "css": ".X .h{color:var(--ink);font-family:var(--fh);text-shadow:0 10px 40px rgba(0,0,0,.35)}",
+   "css": ".X .h{color:var(--head,var(--ink));font-family:var(--fh);text-shadow:0 10px 40px rgba(0,0,0,.35)}",
    "author": "المصباح",
    "name_en": "Big Words"
   },
@@ -35,7 +35,7 @@
     "عطور"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst pb=el('div','a'); Object.assign(pb.style,{left:'140px',top:'560px',width:'800px',height:'900px'});\nconst pr=product(pb,{at:s+.1,dur:1.2});\nconst lt=el('div','a sp'); const h=el('div','a big h'); h.style.top='260px'; text(h,A.hook,{at:s+d*.35}); fit(h,120,80,12);\nsfx(s+.05,'riser',.5);\non(t=>{const k=eio(p(t,s,d*.7)); pr.img.style.filter=`brightness(${.05+.95*k}) drop-shadow(0 50px 60px rgba(0,0,0,.6))`; lt.style.opacity=k; lt.style.transform=`scale(${.6+.5*k})`;});",
-   "css": ".X .h{color:var(--ink);font-family:var(--fh)}\n.X .sp{left:40px;top:500px;width:1000px;height:1000px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--acc2) 45%,transparent),transparent 65%)}",
+   "css": ".X .h{color:var(--head,var(--ink));font-family:var(--fh)}\n.X .sp{left:40px;top:500px;width:1000px;height:1000px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--acc2) 45%,transparent),transparent 65%)}",
    "author": "المصباح",
    "name_en": "Reveal from Darkness"
   },
@@ -52,7 +52,7 @@
     "تعليمي"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst q=el('div','a qm','؟'); const h=el('div','a big h'); h.style.top='980px';\ntext(h,A.hook,{at:s+.45}); fit(h,130,84,11);\nsfx(s+.1,'pop',.8); shake(s+.15,14);\non((t,lt)=>{const k=back(p(t,s+.05,.5)); q.style.transform=`translateX(-50%) scale(${k}) rotate(${Math.sin(lt*2)*10}deg)`; q.style.opacity=cl(k);});",
-   "css": ".X .qm{left:540px;top:180px;font-size:720px;line-height:1;font-weight:900;color:var(--acc2);font-family:var(--fh);text-shadow:0 30px 80px rgba(0,0,0,.35)}\n.X .h{color:var(--ink);font-family:var(--fh)}",
+   "css": ".X .qm{left:540px;top:180px;font-size:720px;line-height:1;font-weight:900;color:var(--acc2);font-family:var(--fh);text-shadow:0 30px 80px rgba(0,0,0,.35)}\n.X .h{color:var(--head,var(--ink));font-family:var(--fh)}",
    "author": "المصباح",
    "name_en": "Question Mark"
   },
@@ -69,7 +69,7 @@
     "رياضي"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst n=el('div','a num'); const h=el('div','a big h'); h.style.top='760px';\nconst step=Math.min(.32,(d-1.2)/3); const t0=s+.05;\n[3,2,1].forEach((v,i)=>{sfx(t0+i*step,'tick',.9);});\nconst r=text(h,A.hook,{at:t0+step*3}); fit(h,140,90,11); shake(r.times[0]+.1,22); sfx(r.times[0],'hit',.8);\non(t=>{const i=Math.floor((t-t0)/step); if(t<t0||i>2){n.style.opacity=0;return;} const k=(t-t0-i*step)/step; n.textContent=3-i; n.style.opacity=1-k*.6; n.style.transform=`translate(-50%,-50%) scale(${1.6-k*.7})`;});",
-   "css": ".X .num{left:540px;top:960px;font-size:640px;font-weight:900;line-height:1;color:var(--acc2);font-family:var(--fh)}\n.X .h{color:var(--ink);font-family:var(--fh)}",
+   "css": ".X .num{left:540px;top:960px;font-size:640px;font-weight:900;line-height:1;color:var(--acc2);font-family:var(--fh)}\n.X .h{color:var(--head,var(--ink));font-family:var(--fh)}",
    "author": "المصباح",
    "name_en": "Countdown"
   },
@@ -122,7 +122,7 @@
     "حماسي"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst rs=[];for(let i=0;i<7;i++){const r=el('div','a ring2');rs.push(r);}\nconst h=el('div','a big h'); h.style.top='760px'; text(h,A.hook,{at:s+.25,fx:P.fx}); fit(h,140,88,11);\nsfx(s,'riser',.6); flash(s+.2,.12);\non((t,lt)=>rs.forEach((r,i)=>{const k=((lt*.5+i/7)%1); r.style.transform=`translate(-50%,-50%) scale(${.05+k*k*3})`; r.style.opacity=(1-k)*.8;}));",
-   "css": ".X .ring2{left:540px;top:960px;width:900px;height:900px;border-radius:50%;border:14px solid var(--acc2)}\n.X .h{color:var(--ink);font-family:var(--fh);text-shadow:0 0 40px rgba(0,0,0,.6)}",
+   "css": ".X .ring2{left:540px;top:960px;width:900px;height:900px;border-radius:50%;border:14px solid var(--acc2)}\n.X .h{color:var(--head,var(--ink));font-family:var(--fh);text-shadow:0 0 40px rgba(0,0,0,.6)}",
    "author": "المصباح",
    "name_en": "Zoom Tunnel"
   },
@@ -140,7 +140,7 @@
     "تخفيضات"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst pb=el('div','a'); Object.assign(pb.style,{left:'100px',top:'780px',width:'880px',height:'980px'}); product(pb,{at:s+.1});\nconst st=el('div','a stk'); const h=el('div','big h',null,st); text(h,A.hook,{at:s+.5,split:'block'}); fit(h,104,68,12);\non(t=>{const k=back(p(t,s+.35,.4)); st.style.transform=`rotate(${-6+(1-k)*-30}deg) scale(${k})`;}); sfx(s+.38,'pop',.9); shake(s+.5,12);",
-   "css": ".X .stk{left:70px;top:250px;width:940px;padding:50px 30px;border-radius:44px;background:#fff;box-shadow:0 30px 70px rgba(0,0,0,.3);border:8px dashed var(--acc)}\n.X .h{position:relative;width:auto;padding:0;color:#111;font-family:var(--fh)}",
+   "css": ".X .stk{left:70px;top:250px;width:940px;padding:50px 30px;border-radius:44px;background:var(--card,#fff);box-shadow:0 30px 70px rgba(0,0,0,.3);border:8px dashed var(--acc)}\n.X .h{position:relative;width:auto;padding:0;color:var(--card-ink,#111);font-family:var(--fh)}",
    "author": "المصباح",
    "name_en": "Tilted Sticker"
   },
@@ -175,7 +175,7 @@
     "عقارات"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst l1=el('div','a ln'),l2=el('div','a ln'); l1.style.top='840px'; l2.style.top='1120px';\nconst h=el('div','a big h'); h.style.top='900px'; text(h,A.hook,{at:s+.4,fx:P.fx,split:'lines'}); fit(h,100,70,14);\nsfx(s+.1,'riser',.5);\non(t=>{const k=eio(p(t,s+.1,.9)); [l1,l2].forEach(l=>l.style.transform=`scaleX(${k})`);});",
-   "css": ".X .ln{left:140px;width:800px;height:3px;background:linear-gradient(90deg,transparent,var(--acc2),transparent)}\n.X .h{color:var(--ink);font-family:var(--fh);font-weight:700;letter-spacing:2px}",
+   "css": ".X .ln{left:140px;width:800px;height:3px;background:linear-gradient(90deg,transparent,var(--acc2),transparent)}\n.X .h{color:var(--head,var(--ink));font-family:var(--fh);font-weight:700;letter-spacing:2px}",
    "author": "المصباح",
    "name_en": "Cinematic Title"
   },
@@ -192,7 +192,7 @@
     "عام"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst bub=el('div','a bub'); const h=el('div','big h',null,bub); text(h,A.hook,{at:s+.35,split:'block'}); fit(h,92,62,14);\nconst pb=el('div','a'); Object.assign(pb.style,{left:'120px',top:'860px',width:'840px',height:'900px'}); product(pb,{at:s+.15});\non(t=>{const k=back(p(t,s+.2,.4)); bub.style.transform=`scale(${k})`; bub.style.opacity=cl(k*2);}); sfx(s+.25,'pop',.8);",
-   "css": ".X .bub{left:90px;top:300px;width:900px;padding:50px 40px;border-radius:60px 60px 60px 8px;background:#fff;box-shadow:0 30px 70px rgba(0,0,0,.25);transform-origin:10% 100%}\n.X .h{position:relative;width:auto;padding:0;color:#111;font-family:var(--fh)}",
+   "css": ".X .bub{left:90px;top:300px;width:900px;padding:50px 40px;border-radius:60px 60px 60px 8px;background:var(--card,#fff);box-shadow:0 30px 70px rgba(0,0,0,.25);transform-origin:10% 100%}\n.X .h{position:relative;width:auto;padding:0;color:var(--card-ink,#111);font-family:var(--fh)}",
    "author": "المصباح",
    "name_en": "Speech Bubble"
   },
@@ -208,7 +208,7 @@
     "إلكترونيات"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst pb=el('div','a'); Object.assign(pb.style,{left:'110px',top:'380px',width:'860px',height:'1000px'}); product(pb,{at:s+.05});\nconst n=el('div','a big nm'); n.style.top='1420px'; const r=text(n,A.title,{at:s+.45}); fit(n,96,46,14);\nconst sb=el('div','a big sb'); sb.style.top='1600px'; text(sb,A.subtitle||'',{at:r.end,split:'block'});",
-   "css": ".X .nm{color:var(--ink);font-family:var(--fh);direction:ltr}\n.X .sb{color:var(--acc2);font-size:54px;font-weight:800}",
+   "css": ".X .nm{color:var(--head,var(--ink));font-family:var(--fh);direction:ltr}\n.X .sb{color:var(--acc2);font-size:54px;font-weight:800}",
    "author": "المصباح",
    "name_en": "Centered Product"
   },
@@ -226,7 +226,7 @@
     "أزياء"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst pb=el('div','a'); Object.assign(pb.style,{left:'-60px',top:'420px',width:'720px',height:'1100px'}); product(pb,{at:s+.05,params:{side:-1}});\nconst col=el('div','a cl'); const n=el('div','nm',null,col); text(n,A.title,{at:s+.4,split:'lines'});\nconst sb=el('div','sb',null,col); text(sb,A.subtitle||'',{at:s+.8,split:'block'});\nconst bar=el('div','a br'); on(t=>bar.style.transform=`scaleY(${eo(p(t,s+.3,.6))})`);",
-   "css": ".X .cl{right:60px;top:560px;width:440px;text-align:right}\n.X .nm{font-size:84px;font-weight:900;line-height:1.1;color:var(--ink);font-family:var(--fh)}\n.X .sb{margin-top:30px;font-size:48px;font-weight:700;color:var(--acc2)}\n.X .br{right:30px;top:560px;width:10px;height:600px;background:var(--acc2);transform-origin:top;border-radius:5px}",
+   "css": ".X .cl{right:60px;top:560px;width:440px;text-align:right}\n.X .nm{font-size:84px;font-weight:900;line-height:1.1;color:var(--head,var(--ink));font-family:var(--fh)}\n.X .sb{margin-top:30px;font-size:48px;font-weight:700;color:var(--acc2)}\n.X .br{right:30px;top:560px;width:10px;height:600px;background:var(--acc2);transform-origin:top;border-radius:5px}",
    "author": "المصباح",
    "name_en": "Side Product"
   },
@@ -244,7 +244,7 @@
     "علامة تجارية"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst sp=el('div','a spot'); const pod=el('div','a pod'); const pb=el('div','a'); Object.assign(pb.style,{left:'190px',top:'560px',width:'700px',height:'860px'}); product(pb,{at:s+.25});\nconst n=el('div','a big nm'); n.style.top='250px'; text(n,A.title,{at:s+.5}); fit(n,90,46,14);\nconst sb=el('div','a big sb'); sb.style.top='1640px'; text(sb,A.subtitle||'',{at:s+.9,split:'block'});\non(t=>{const k=eo(p(t,s,.6)); pod.style.transform=`translateX(-50%) scale(${k})`; sp.style.opacity=k;});",
-   "css": ".X .spot{left:90px;top:120px;width:900px;height:1500px;background:linear-gradient(180deg,rgba(255,255,255,.22),transparent 80%);clip-path:polygon(40% 0,60% 0,100% 100%,0 100%)}\n.X .pod{left:540px;top:1380px;width:760px;height:160px;border-radius:50%;background:linear-gradient(180deg,color-mix(in srgb,var(--acc2) 40%,#fff),color-mix(in srgb,var(--acc) 60%,#000));box-shadow:0 30px 60px rgba(0,0,0,.4)}\n.X .nm{color:var(--ink);font-family:var(--fh);direction:ltr}\n.X .sb{color:var(--acc2);font-size:52px;font-weight:800}",
+   "css": ".X .spot{left:90px;top:120px;width:900px;height:1500px;background:linear-gradient(180deg,rgba(255,255,255,.22),transparent 80%);clip-path:polygon(40% 0,60% 0,100% 100%,0 100%)}\n.X .pod{left:540px;top:1380px;width:760px;height:160px;border-radius:50%;background:linear-gradient(180deg,color-mix(in srgb,var(--acc2) 40%,#fff),color-mix(in srgb,var(--acc) 60%,#000));box-shadow:0 30px 60px rgba(0,0,0,.4)}\n.X .nm{color:var(--head,var(--ink));font-family:var(--fh);direction:ltr}\n.X .sb{color:var(--acc2);font-size:52px;font-weight:800}",
    "author": "المصباح",
    "name_en": "Podium"
   },
@@ -262,7 +262,7 @@
     "عام"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst n=Math.min(3,A.imgs.length); const cards=[];\nfor(let i=0;i<3;i++){const c=el('div','a crd'); product(c,{img:i%n,at:s+.1+i*.12,shadow:false}); cards.push(c);} sfx(s+.1,'whoosh',.6);\nconst t1=el('div','a big nm'); t1.style.top='1500px'; text(t1,A.title,{at:s+.6}); fit(t1,88,60,14);\nconst sb=el('div','a big sb'); sb.style.top='1680px'; text(sb,A.subtitle||'',{at:s+.9,split:'block'});\non((t,lt)=>cards.forEach((c,i)=>{const k=back(p(t,s+.1+i*.12,.5)),a=(i-1)*14*k; c.style.transform=`rotate(${a+Math.sin(lt+i)*1.5}deg) translateX(${(i-1)*190*k}px)`; c.style.zIndex=i===1?3:1;}));",
-   "css": ".X .crd{left:290px;top:430px;width:500px;height:820px;border-radius:40px;background:#fff;padding:40px;box-shadow:0 30px 70px rgba(0,0,0,.35);transform-origin:50% 120%}\n.X .nm{color:var(--ink);font-family:var(--fh);direction:ltr}\n.X .sb{color:var(--acc2);font-size:52px;font-weight:800}",
+   "css": ".X .crd{left:290px;top:430px;width:500px;height:820px;border-radius:40px;background:var(--card,#fff);padding:40px;box-shadow:0 30px 70px rgba(0,0,0,.35);transform-origin:50% 120%}\n.X .nm{color:var(--head,var(--ink));font-family:var(--fh);direction:ltr}\n.X .sb{color:var(--acc2);font-size:52px;font-weight:800}",
    "author": "المصباح",
    "name_en": "Card Fan"
   },
@@ -280,7 +280,7 @@
     "علامة تجارية"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst bg=el('div','a bgt'); bg.textContent=(A.title.split(' ')[0]||'').toUpperCase(); const L=bg.textContent.length; bg.style.fontSize=Math.min(420,2000/Math.max(L,3))+'px';\nconst pb=el('div','a'); Object.assign(pb.style,{left:'140px',top:'470px',width:'800px',height:'1000px'}); product(pb,{at:s+.3});\nconst n=el('div','a big nm'); n.style.top='1520px'; text(n,A.title,{at:s+.6}); fit(n,80,46,16);\nconst sb=el('div','a big sb'); sb.style.top='1690px'; text(sb,A.subtitle||'',{at:s+.9,split:'block'});\non((t,lt)=>{const k=eo(p(t,s,.7)); bg.style.opacity=k*.9; bg.style.transform=`translate(-50%,-50%) scale(${1.25-.25*k}) translateX(${lt*-14}px)`;});",
-   "css": ".X .bgt{left:540px;top:900px;font-weight:900;color:var(--acc2);white-space:nowrap;direction:ltr;font-family:var(--fh);letter-spacing:-6px;line-height:1}\n.X .nm{color:var(--ink);font-family:var(--fh);direction:ltr}\n.X .sb{color:var(--ink);opacity:.8;font-size:50px;font-weight:700}",
+   "css": ".X .bgt{left:540px;top:900px;font-weight:900;color:var(--acc2);white-space:nowrap;direction:ltr;font-family:var(--fh);letter-spacing:-6px;line-height:1}\n.X .nm{color:var(--head,var(--ink));font-family:var(--fh);direction:ltr}\n.X .sb{color:var(--ink);opacity:.8;font-size:50px;font-weight:700}",
    "author": "المصباح",
    "name_en": "Title Behind Product"
   },
@@ -298,7 +298,7 @@
     "عام"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst c=el('div','a cir'); const rg=el('div','a rg'); const pb=el('div','a'); Object.assign(pb.style,{left:'170px',top:'420px',width:'740px',height:'800px'}); product(pb,{at:s+.25});\nconst n=el('div','a big nm'); n.style.top='1400px'; text(n,A.title,{at:s+.55}); fit(n,90,46,14);\nconst sb=el('div','a big sb'); sb.style.top='1580px'; text(sb,A.subtitle||'',{at:s+.85,split:'block'});\non((t,lt)=>{const k=back(p(t,s,.5)); c.style.transform=`translate(-50%,-50%) scale(${k})`; rg.style.transform=`translate(-50%,-50%) rotate(${lt*30}deg) scale(${k})`;});",
-   "css": ".X .cir{left:540px;top:820px;width:820px;height:820px;border-radius:50%;background:color-mix(in srgb,var(--acc2) 70%,#fff)}\n.X .rg{left:540px;top:820px;width:960px;height:960px;border-radius:50%;border:6px dashed color-mix(in srgb,var(--ink) 50%,transparent)}\n.X .nm{color:var(--ink);font-family:var(--fh);direction:ltr}\n.X .sb{color:var(--acc2);font-size:52px;font-weight:800;filter:brightness(1.2)}",
+   "css": ".X .cir{left:540px;top:820px;width:820px;height:820px;border-radius:50%;background:color-mix(in srgb,var(--acc2) 70%,#fff)}\n.X .rg{left:540px;top:820px;width:960px;height:960px;border-radius:50%;border:6px dashed color-mix(in srgb,var(--ink) 50%,transparent)}\n.X .nm{color:var(--head,var(--ink));font-family:var(--fh);direction:ltr}\n.X .sb{color:var(--acc2);font-size:52px;font-weight:800;filter:brightness(1.2)}",
    "author": "المصباح",
    "name_en": "Circle & Ring"
   },
@@ -315,7 +315,7 @@
     "علامة تجارية"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst cd=el('div','a cd'); const pb=el('div','a',null,cd); Object.assign(pb.style,{left:'60px',top:'60px',width:'720px',height:'760px'}); product(pb,{at:s+.3,shadow:false});\nconst tg=el('div','a tg',null,cd); const n=el('div','nm',null,tg); text(n,A.title,{at:s+.55,split:'block'});\nconst sb=el('div','a big sb'); sb.style.top='1620px'; text(sb,A.subtitle||'',{at:s+.85,split:'block'});\non((t,lt)=>{const k=eo(p(t,s,.6)); cd.style.transform=`perspective(1600px) rotateY(${(1-k)*-50+Math.sin(lt*.9)*6}deg) rotateX(${Math.cos(lt*.8)*4}deg) translateY(${(1-k)*300}px)`; cd.style.opacity=k;});",
-   "css": ".X .cd{left:120px;top:330px;width:840px;height:1160px;border-radius:60px;background:linear-gradient(160deg,#fff,#e8ecf6);box-shadow:0 50px 120px rgba(0,0,0,.45)}\n.X .tg{left:40px;right:40px;bottom:50px;padding:24px;border-radius:30px;background:var(--acc);text-align:center}\n.X .nm{font-size:68px;font-weight:900;color:#fff;direction:ltr;font-family:var(--fh)}\n.X .sb{color:var(--ink);font-size:52px;font-weight:800}",
+   "css": ".X .cd{left:120px;top:330px;width:840px;height:1160px;border-radius:60px;background:var(--card,linear-gradient(160deg,#fff,#e8ecf6));box-shadow:0 50px 120px rgba(0,0,0,.45)}\n.X .tg{left:40px;right:40px;bottom:50px;padding:24px;border-radius:30px;background:var(--acc);text-align:center}\n.X .nm{font-size:68px;font-weight:900;color:#fff;direction:ltr;font-family:var(--fh)}\n.X .sb{color:var(--ink);font-size:52px;font-weight:800}",
    "author": "المصباح",
    "name_en": "Tilted Card"
   },
@@ -350,7 +350,7 @@
     "دافئ"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst pl=el('div','a plate'); const pb=el('div','a'); Object.assign(pb.style,{left:'200px',top:'560px',width:'680px',height:'700px'}); product(pb,{at:s+.25});\nconst st=[];for(let i=0;i<4;i++){const d=el('div','a stm');d.style.left=(330+i*110)+'px';st.push(d);}\nconst n=el('div','a big nm'); n.style.top='230px'; text(n,A.title,{at:s+.5}); fit(n,92,46,14);\nconst sb=el('div','a big sb'); sb.style.top='1560px'; text(sb,A.subtitle||'',{at:s+.85,split:'block'});\non((t,lt)=>{const k=back(p(t,s,.5)); pl.style.transform=`translateX(-50%) scale(${k}) rotate(${lt*6}deg)`; st.forEach((d,i)=>{const q=(lt*.35+i/4)%1; d.style.transform=`translate(${Math.sin(lt*2+i)*30}px,${-q*420}px) scale(${.5+q})`; d.style.opacity=Math.sin(q*Math.PI)*.8*cl(lt);});});",
-   "css": ".X .plate{left:540px;top:500px;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,#fff 52%,#f0ece6 53%,#fff 62%,#e8e2da 70%,#faf8f5 71%);box-shadow:0 40px 90px rgba(0,0,0,.35)}\n.X .stm{top:560px;width:140px;height:360px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.55),transparent);filter:blur(16px)}\n.X .nm{color:var(--ink);font-family:var(--fh)}\n.X .sb{color:var(--ink);opacity:.85;font-size:52px;font-weight:800}",
+   "css": ".X .plate{left:540px;top:500px;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,#fff 52%,#f0ece6 53%,#fff 62%,#e8e2da 70%,#faf8f5 71%);box-shadow:0 40px 90px rgba(0,0,0,.35)}\n.X .stm{top:560px;width:140px;height:360px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.55),transparent);filter:blur(16px)}\n.X .nm{color:var(--head,var(--ink));font-family:var(--fh)}\n.X .sb{color:var(--ink);opacity:.85;font-size:52px;font-weight:800}",
    "author": "المصباح",
    "name_en": "Plate with Steam"
   },
@@ -367,7 +367,7 @@
     "أثاث"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst fr=el('div','a frm'); const pb=el('div','a',null,fr); Object.assign(pb.style,{inset:'30px'}); product(pb,{at:s+.3,shadow:false});\nconst dims=el('div','a dims'); dims.innerHTML='<svg width=\"1080\" height=\"1500\"><path class=\"d1\" d=\"M90 1300 H990 M90 1280 V1320 M990 1280 V1320\" /><path class=\"d1\" d=\"M1010 330 V1240 M990 330 H1030 M990 1240 H1030\"/></svg>';\nconst n=el('div','a big nm'); n.style.top='1390px'; text(n,A.title,{at:s+.6}); fit(n,84,46,16);\nconst sb=el('div','a big sb'); sb.style.top='1560px'; text(sb,A.subtitle||'',{at:s+.9,split:'block'});\nconst ps=dims.querySelectorAll('path'); ps.forEach(x=>{x.style.strokeDasharray=2000;});\non(t=>{const k=eio(p(t,s+.2,.9)); ps.forEach(x=>x.style.strokeDashoffset=2000*(1-k)); fr.style.clipPath=`inset(0 0 ${(1-eio(p(t,s,.6)))*100}% 0)`;});",
-   "css": ".X .frm{left:90px;top:330px;width:900px;height:910px;border:4px solid color-mix(in srgb,var(--ink) 70%,transparent);border-radius:12px;background:rgba(255,255,255,.06)}\n.X .dims{left:0;top:0}.X .d1{fill:none;stroke:var(--acc2);stroke-width:4}\n.X .nm{color:var(--ink);font-family:var(--fh)}\n.X .sb{color:var(--acc2);font-size:50px;font-weight:800}",
+   "css": ".X .frm{left:90px;top:330px;width:900px;height:910px;border:4px solid color-mix(in srgb,var(--ink) 70%,transparent);border-radius:12px;background:rgba(255,255,255,.06)}\n.X .dims{left:0;top:0}.X .d1{fill:none;stroke:var(--acc2);stroke-width:4}\n.X .nm{color:var(--head,var(--ink));font-family:var(--fh)}\n.X .sb{color:var(--acc2);font-size:50px;font-weight:800}",
    "author": "المصباح",
    "name_en": "Dimensioned Frame"
   },
@@ -385,7 +385,7 @@
     "سينمائي"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst lg=el('div','a lgc','<img src=\"logo.png\">'); const n=el('div','a big nm'); n.style.top='1180px'; text(n,A.title,{at:s+.7}); fit(n,84,46,16);\nconst pb=el('div','a'); Object.assign(pb.style,{left:'290px',top:'1360px',width:'500px',height:'480px'}); product(pb,{at:s+.9});\non(t=>{const k=back(p(t,s+.1,.6)); lg.style.transform=`translateX(-50%) scale(${k})`; lg.style.opacity=cl(k*2);}); sfx(s+.15,'shimmer',.7);",
-   "css": ".X .lgc{left:540px;top:430px;width:600px;height:600px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 18px color-mix(in srgb,var(--acc2) 40%,transparent),0 40px 100px rgba(0,0,0,.45)}\n.X .lgc img{max-width:72%;max-height:60%}\n.X .nm{color:var(--ink);font-family:var(--fh);direction:ltr}",
+   "css": ".X .lgc{left:540px;top:430px;width:600px;height:600px;border-radius:50%;background:var(--card,#fff);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 18px color-mix(in srgb,var(--acc2) 40%,transparent),0 40px 100px rgba(0,0,0,.45)}\n.X .lgc img{max-width:72%;max-height:60%}\n.X .nm{color:var(--head,var(--ink));font-family:var(--fh);direction:ltr}",
    "author": "المصباح",
    "name_en": "Logo Reveal"
   },
@@ -402,7 +402,7 @@
     "حماسي"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst tt=el('div','a big tt'); tt.style.top='250px'; text(tt,lab('specs_title','كل اللي تحتاجه'),{at:s+.1});\nconst sp=A.specs.slice(0,4), top=sp.length<=2?640:520;\nconst pos=sp.length===3?[[560,top],[50,top],[305,top+210]]:[[560,top],[50,top],[560,top+210],[50,top+210]];\nsp.forEach((x,i)=>{const c=el('div','a chip ch',`<b>${esc(x.value)}</b><span>${esc(x.label)}</span>`); c.style.left=pos[i][0]+'px'; c.style.top=pos[i][1]+'px'; if(String(x.value).length>6)c.querySelector('b').style.fontSize='50px';\n const t0=s+.5+i*Math.min(.4,(d-1.4)/sp.length); impact(t0+.18,pos[i][0]+235,pos[i][1]+75,10); shake(t0+.18,10); sfx(t0+.14,'pop',.9);\n on(t=>{const k=back(p(t,t0,.4)); S(c,cl(k*2),`scale(${k})`);});});\nconst pb=el('div','a'); Object.assign(pb.style,{left:'60px',top:sp.length<=2?'1000px':'1160px',width:'960px',height:'700px'}); product(pb,{at:s+.2});",
-   "css": ".X .tt{color:var(--ink);font-family:var(--fh);font-size:96px}\n.X .ch{height:150px;width:470px;border-radius:40px;background:linear-gradient(160deg,rgba(255,255,255,.18),rgba(255,255,255,.05));border:3px solid color-mix(in srgb,var(--acc2) 65%,transparent);backdrop-filter:blur(6px);color:var(--ink)}\n.X .ch b{font-size:64px;font-weight:900;line-height:1}.X .ch span{font-size:38px;font-weight:700;opacity:.8}",
+   "css": ".X .tt{color:var(--head,var(--ink));font-family:var(--fh);font-size:96px}\n.X .ch{height:150px;width:470px;border-radius:40px;background:linear-gradient(160deg,rgba(255,255,255,.18),rgba(255,255,255,.05));border:3px solid color-mix(in srgb,var(--acc2) 65%,transparent);backdrop-filter:blur(6px);color:var(--ink)}\n.X .ch b{font-size:64px;font-weight:900;line-height:1}.X .ch span{font-size:38px;font-weight:700;opacity:.8}",
    "author": "المصباح",
    "name_en": "Spec Chips"
   },
@@ -420,7 +420,7 @@
     "عقارات"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst tt=el('div','a big tt'); tt.style.top='250px'; text(tt,lab('specs_title','المميزات'),{at:s+.1});\nconst sp=A.specs.slice(0,4); const gap=Math.min(230,900/Math.max(sp.length,1));\nsp.forEach((x,i)=>{const r=el('div','a row'); r.style.top=(520+i*gap)+'px'; r.innerHTML=`<i>${iconFor(x.label+' '+x.value)||icon('ic-check-circle')}</i><div><b>${esc(x.value)}</b><span>${esc(x.label)}</span></div>`;\n const t0=s+.45+i*Math.min(.35,(d-1.3)/sp.length); sfx(t0,'tick',.8); on(t=>{const k=eo(p(t,t0,.45)); S(r,k,`translateX(${(1-k)*300}px)`);});});\nconst pb=el('div','a'); Object.assign(pb.style,{left:'180px',top:'1380px',width:'720px',height:'480px'}); product(pb,{at:s+.3});",
-   "css": ".X .tt{color:var(--ink);font-family:var(--fh);font-size:92px}\n.X .row{right:90px;left:90px;height:180px;display:flex;align-items:center;gap:36px;padding:0 40px;border-radius:36px;background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.15);color:var(--ink)}\n.X .row i{flex:none;width:110px;height:110px;border-radius:30px;background:var(--acc2);color:#000;display:flex;align-items:center;justify-content:center;padding:16px}\n.X .row i svg{width:100%;height:100%}\n.X .row b{display:block;font-size:58px;font-weight:900;direction:ltr;text-align:right}.X .row span{font-size:38px;font-weight:700;opacity:.8}",
+   "css": ".X .tt{color:var(--head,var(--ink));font-family:var(--fh);font-size:92px}\n.X .row{right:90px;left:90px;height:180px;display:flex;align-items:center;gap:36px;padding:0 40px;border-radius:36px;background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.15);color:var(--ink)}\n.X .row i{flex:none;width:110px;height:110px;border-radius:30px;background:var(--acc2);color:#000;display:flex;align-items:center;justify-content:center;padding:16px}\n.X .row i svg{width:100%;height:100%}\n.X .row b{display:block;font-size:58px;font-weight:900;direction:ltr;text-align:right}.X .row span{font-size:38px;font-weight:700;opacity:.8}",
    "author": "المصباح",
    "name_en": "Icon List"
   },
@@ -437,7 +437,7 @@
     "فخم"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst pb=el('div','a'); Object.assign(pb.style,{left:'250px',top:'560px',width:'580px',height:'820px'}); product(pb,{at:s+.05});\nconst tt=el('div','a big tt'); tt.style.top='240px'; text(tt,lab('specs_title','من قريب'),{at:s+.1});\nconst sp=A.specs.slice(0,4); const P4=[[60,560,'r'],[640,760,'l'],[60,1180,'r'],[640,1380,'l']];\nsp.forEach((x,i)=>{const [lx,ly,side]=P4[i]; const c=el('div','a co',`<b>${esc(x.value)}</b><span>${esc(x.label)}</span>`); Object.assign(c.style,{left:lx+'px',top:ly+'px'});\n const ln=el('div','a lnk'); Object.assign(ln.style,{left:(side==='r'?lx+380:lx-90)+'px',top:(ly+70)+'px'}); const dot=el('div','a dt'); Object.assign(dot.style,{left:(side==='r'?lx+470:lx-110)+'px',top:(ly+60)+'px'});\n const t0=s+.5+i*Math.min(.38,(d-1.3)/sp.length); sfx(t0,'pop',.7);\n on(t=>{const k=eo(p(t,t0,.4)); S(c,k,`translateY(${(1-k)*40}px)`); ln.style.transform=`scaleX(${k})`; dot.style.transform=`scale(${back(p(t,t0-.1,.3))})`;});});",
-   "css": ".X .tt{color:var(--ink);font-family:var(--fh);font-size:92px}\n.X .co{width:380px;padding:20px 26px;border-radius:26px;background:rgba(0,0,0,.35);border:2px solid var(--acc2);color:#fff;text-align:center}\n.X .co b{display:block;font-size:50px;font-weight:900;direction:ltr}.X .co span{font-size:34px;font-weight:700;opacity:.85}\n.X .lnk{width:90px;height:4px;background:var(--acc2);transform-origin:right}\n.X .dt{width:24px;height:24px;border-radius:50%;background:var(--acc2);box-shadow:0 0 20px var(--acc2)}",
+   "css": ".X .tt{color:var(--head,var(--ink));font-family:var(--fh);font-size:92px}\n.X .co{width:380px;padding:20px 26px;border-radius:26px;background:rgba(0,0,0,.35);border:2px solid var(--acc2);color:#fff;text-align:center}\n.X .co b{display:block;font-size:50px;font-weight:900;direction:ltr}.X .co span{font-size:34px;font-weight:700;opacity:.85}\n.X .lnk{width:90px;height:4px;background:var(--acc2);transform-origin:right}\n.X .dt{width:24px;height:24px;border-radius:50%;background:var(--acc2);box-shadow:0 0 20px var(--acc2)}",
    "author": "المصباح",
    "name_en": "Callout Lines"
   },
@@ -455,7 +455,7 @@
     "جريء"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst sp=A.specs.slice(0,4); const n=Math.max(1,sp.length); const seg=(d-.2)/n;\nconst tt=el('div','a big tt'); tt.style.top='240px'; text(tt,lab('specs_title','شوف'),{at:s+.05,split:'block'});\nconst items=sp.map((x,i)=>{const b=el('div','a one',`<b>${esc(x.value)}</b><span>${esc(x.label)}</span>`); const ic=iconFor(x.label+' '+x.value); if(ic){const j=el('div','ic',ic,b); b.prepend(j);} const t0=s+.1+i*seg; sfx(t0,'hit_soft',.8); shake(t0+.05,10); return [b,t0];});\nconst pb=el('div','a'); Object.assign(pb.style,{left:'240px',top:'1280px',width:'600px',height:'560px'}); product(pb,{at:s+.15});\non(t=>items.forEach(([b,t0])=>{const k=back(p(t,t0,.35)),x=p(t,t0+seg-.2,.2); b.style.opacity=t>=t0&&t<t0+seg?1:0; b.style.transform=`translate(-50%,-50%) scale(${k*(1-x*.3)})`;}));",
-   "css": ".X .tt{color:var(--ink);font-family:var(--fh);font-size:90px}\n.X .one{left:540px;top:820px;width:960px;text-align:center;color:var(--ink)}\n.X .one .ic{width:170px;height:170px;margin:0 auto 20px;color:var(--acc2)}.X .one .ic svg{width:100%;height:100%}\n.X .one b{display:block;font-size:180px;font-weight:900;line-height:1;direction:ltr;color:var(--acc2);font-family:var(--fh)}\n.X .one span{display:block;font-size:64px;font-weight:800;margin-top:20px}",
+   "css": ".X .tt{color:var(--head,var(--ink));font-family:var(--fh);font-size:90px}\n.X .one{left:540px;top:820px;width:960px;text-align:center;color:var(--ink)}\n.X .one .ic{width:170px;height:170px;margin:0 auto 20px;color:var(--acc2)}.X .one .ic svg{width:100%;height:100%}\n.X .one b{display:block;font-size:180px;font-weight:900;line-height:1;direction:ltr;color:var(--acc2);font-family:var(--fh)}\n.X .one span{display:block;font-size:64px;font-weight:800;margin-top:20px}",
    "author": "المصباح",
    "name_en": "One by One"
   },
@@ -473,7 +473,7 @@
     "عام"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst tt=el('div','a big tt'); tt.style.top='240px'; text(tt,lab('specs_title','ليش تختاره؟'),{at:s+.1});\nconst sp=A.specs.slice(0,4); const cols=['var(--acc)','var(--acc2)','#fff','color-mix(in srgb,var(--acc) 50%,#000)'];\nsp.forEach((x,i)=>{const c=el('div','a stc',`<b>${esc(x.value)}</b><span>${esc(x.label)}</span>`); c.style.top=(470+i*190)+'px'; c.style.background=cols[i%4]; c.style.color=i%4===2||i%4===1?'#111':'#fff'; c.style.zIndex=10-i;\n const t0=s+.4+i*Math.min(.35,(d-1.3)/sp.length); sfx(t0,'whoosh',.5); on(t=>{const k=back(p(t,t0,.45)); c.style.transform=`translateY(${(1-k)*1200}px) rotate(${(i%2?2:-2)*(1)}deg)`;});});\nconst pb=el('div','a'); Object.assign(pb.style,{left:'260px',top:'1320px',width:'560px',height:'540px'}); product(pb,{at:s+.2});",
-   "css": ".X .tt{color:var(--ink);font-family:var(--fh);font-size:90px}\n.X .stc{left:110px;width:860px;height:170px;border-radius:40px;display:flex;align-items:center;justify-content:space-between;padding:0 50px;box-shadow:0 20px 50px rgba(0,0,0,.3)}\n.X .stc b{font-size:62px;font-weight:900;direction:ltr}.X .stc span{font-size:42px;font-weight:800}",
+   "css": ".X .tt{color:var(--head,var(--ink));font-family:var(--fh);font-size:90px}\n.X .stc{left:110px;width:860px;height:170px;border-radius:40px;display:flex;align-items:center;justify-content:space-between;padding:0 50px;box-shadow:0 20px 50px rgba(0,0,0,.3)}\n.X .stc b{font-size:62px;font-weight:900;direction:ltr}.X .stc span{font-size:42px;font-weight:800}",
    "author": "المصباح",
    "name_en": "Stacking Cards"
   },
@@ -490,7 +490,7 @@
     "إلكترونيات"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst tt=el('div','a big tt'); tt.style.top='240px'; text(tt,lab('specs_title','الأداء'),{at:s+.1});\nconst sp=A.specs.slice(0,4);\nsp.forEach((x,i)=>{const r=el('div','a bar'); r.style.top=(500+i*200)+'px'; r.innerHTML=`<div class=\"lb\"><span>${esc(x.label)}</span><b>${esc(x.value)}</b></div><div class=\"tr\"><div class=\"fl\"></div></div>`; const fl=r.querySelector('.fl'); const w=.62+rnd(i+A.seed%97)*.36;\n const t0=s+.4+i*Math.min(.3,(d-1.4)/sp.length); sfx(t0,'riser',.25); on(t=>{const k=eo(p(t,t0,.7)); r.style.opacity=cl(k*3); fl.style.transform=`scaleX(${k*w})`;});});\nconst pb=el('div','a'); Object.assign(pb.style,{left:'260px',top:'1330px',width:'560px',height:'520px'}); product(pb,{at:s+.2});",
-   "css": ".X .tt{color:var(--ink);font-family:var(--fh);font-size:90px}\n.X .bar{left:100px;width:880px;color:var(--ink)}\n.X .lb{display:flex;justify-content:space-between;font-size:44px;font-weight:800;margin-bottom:16px}.X .lb b{direction:ltr;color:var(--acc2)}\n.X .tr{height:34px;border-radius:17px;background:rgba(255,255,255,.14);overflow:hidden}.X .fl{height:100%;background:linear-gradient(270deg,var(--acc2),var(--acc));transform-origin:right;border-radius:17px}",
+   "css": ".X .tt{color:var(--head,var(--ink));font-family:var(--fh);font-size:90px}\n.X .bar{left:100px;width:880px;color:var(--ink)}\n.X .lb{display:flex;justify-content:space-between;font-size:44px;font-weight:800;margin-bottom:16px}.X .lb b{direction:ltr;color:var(--acc2)}\n.X .tr{height:34px;border-radius:17px;background:rgba(255,255,255,.14);overflow:hidden}.X .fl{height:100%;background:linear-gradient(270deg,var(--acc2),var(--acc));transform-origin:right;border-radius:17px}",
    "author": "المصباح",
    "name_en": "Filling Bars"
   },
@@ -507,7 +507,7 @@
     "إلكترونيات"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst sp=A.specs.slice(0,4); const G=[[60,300,600,560],[680,300,340,560],[60,880,340,420],[420,880,600,420]];\nconst pi=sp.length>=4?1:0; let k=0;\nG.forEach((g,i)=>{const c=el('div','a bt'); Object.assign(c.style,{left:g[0]+'px',top:g[1]+'px',width:g[2]+'px',height:g[3]+'px'}); const t0=s+.15+i*.12;\n if(i===pi){product(c,{at:t0,shadow:false}); c.classList.add('pi');} else {const x=sp[k++]; if(x){c.innerHTML=`<i>${iconFor(x.label+' '+x.value)}</i><b>${esc(x.value)}</b><span>${esc(x.label)}</span>`;} else {c.innerHTML=`<b class=\"tl\">${esc(lab('specs_title','كل اللي تحتاجه'))}</b>`;}}\n sfx(t0,'pop',.6); on(t=>{const q=back(p(t,t0,.4)); S(c,cl(q*2),`scale(${q})`);});});\nconst n=el('div','a big nm'); n.style.top='1420px'; text(n,A.title,{at:s+.7}); fit(n,80,46,16);",
-   "css": ".X .bt{border-radius:44px;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.18);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:var(--ink);padding:30px;text-align:center}\n.X .bt.pi{background:color-mix(in srgb,var(--acc2) 30%,transparent)}\n.X .bt i{width:90px;height:90px;color:var(--acc2)}.X .bt i svg{width:100%;height:100%}\n.X .bt b{font-size:60px;font-weight:900;direction:ltr}.X .bt span{font-size:36px;font-weight:700;opacity:.8}.X .bt b.tl{direction:rtl;font-size:58px}\n.X .nm{color:var(--ink);font-family:var(--fh);direction:ltr}",
+   "css": ".X .bt{border-radius:44px;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.18);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:var(--ink);padding:30px;text-align:center}\n.X .bt.pi{background:color-mix(in srgb,var(--acc2) 30%,transparent)}\n.X .bt i{width:90px;height:90px;color:var(--acc2)}.X .bt i svg{width:100%;height:100%}\n.X .bt b{font-size:60px;font-weight:900;direction:ltr}.X .bt span{font-size:36px;font-weight:700;opacity:.8}.X .bt b.tl{direction:rtl;font-size:58px}\n.X .nm{color:var(--head,var(--ink));font-family:var(--fh);direction:ltr}",
    "author": "المصباح",
    "name_en": "Bento Grid"
   },
@@ -525,7 +525,7 @@
     "صحي"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst pb=el('div','a'); Object.assign(pb.style,{left:'200px',top:'640px',width:'680px',height:'760px'}); product(pb,{at:s+.05});\nconst tt=el('div','a big tt'); tt.style.top='240px'; text(tt,lab('specs_title','فيه كل شي'),{at:s+.1});\nconst sp=A.specs.slice(0,4); const P4=[[60,520],[700,640],[80,1360],[680,1480]];\nsp.forEach((x,i)=>{const b=el('div','a bb',`<b>${esc(x.value)}</b><span>${esc(x.label)}</span>`); Object.assign(b.style,{left:P4[i][0]+'px',top:P4[i][1]+'px'}); const t0=s+.45+i*Math.min(.35,(d-1.3)/sp.length); sfx(t0,'pop',.8);\n on((t,lt)=>{const k=back(p(t,t0,.45)); b.style.transform=`scale(${k}) translateY(${Math.sin(lt*2+i)*14}px)`;});});",
-   "css": ".X .tt{color:var(--ink);font-family:var(--fh);font-size:92px}\n.X .bb{width:320px;height:320px;border-radius:50%;background:#fff;color:#222;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 20px 50px rgba(0,0,0,.25);border:10px solid var(--acc2);text-align:center;padding:20px}\n.X .bb b{font-size:58px;font-weight:900;direction:ltr;line-height:1.05}.X .bb span{font-size:34px;font-weight:800}",
+   "css": ".X .tt{color:var(--head,var(--ink));font-family:var(--fh);font-size:92px}\n.X .bb{width:320px;height:320px;border-radius:50%;background:var(--card,#fff);color:var(--card-ink,#222);display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 20px 50px rgba(0,0,0,.25);border:10px solid var(--acc2);text-align:center;padding:20px}\n.X .bb b{font-size:58px;font-weight:900;direction:ltr;line-height:1.05}.X .bb span{font-size:34px;font-weight:800}",
    "author": "المصباح",
    "name_en": "Floating Bubbles"
   },
@@ -541,7 +541,7 @@
     "إلكترونيات"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst pt=el('div','a big pt'); pt.style.top='300px'; text(pt,lab('price_title','والسعر؟'),{at:s+.1});\nconst c=el('div','a pc',`<div class=\"pl\">${esc(lab('price_note','شامل الضريبة'))}</div><div class=\"pv\"><b></b> <span>ر.س</span></div><div class=\"old\">${A.old_price?esc(A.old_price)+' ر.س':''}</div><div class=\"tm\">${esc(lab('installment',''))}</div>`);\nconst b=c.querySelector('b'); const t0=s+.6; impact(t0+.55,540,900,22); shake(t0+.55,24); sfx(t0+.1,'riser',.4); sfx(t0+.55,'ding',.9);\non(t=>{const k=back(p(t,s+.4,.5)); c.style.transform=`scale(${k}) rotate(${(1-k)*-8}deg)`; c.style.opacity=cl(k*2); b.textContent=price(t,t0,.9);});\nconst pb=el('div','a'); Object.assign(pb.style,{left:'290px',top:'1300px',width:'500px',height:'520px'}); product(pb,{at:s+.2});",
-   "css": ".X .pt{color:var(--ink);font-family:var(--fh);font-size:110px}\n.X .pc{left:90px;top:580px;width:900px;height:600px;border-radius:60px;background:linear-gradient(170deg,#fff,#e8ecff);color:#1a1060;box-shadow:0 40px 100px rgba(0,0,0,.5);text-align:center;padding-top:40px}\n.X .pl{font-size:50px;font-weight:800;color:#5b52a8}.X .pv{font-size:240px;font-weight:900;line-height:1.05;color:var(--acc);font-family:var(--fh)}.X .pv span{font-size:90px;color:#1a1060}\n.X .old{font-size:56px;font-weight:800;color:#8a86a8;text-decoration:line-through;text-decoration-color:#ff3355;text-decoration-thickness:6px}.X .tm{font-size:46px;font-weight:900;color:#ff6a1a}",
+   "css": ".X .pt{color:var(--head,var(--ink));font-family:var(--fh);font-size:110px}\n.X .pc{left:90px;top:580px;width:900px;height:600px;border-radius:60px;background:var(--card,linear-gradient(170deg,#fff,#e8ecff));color:var(--card-ink,#1a1060);box-shadow:0 40px 100px rgba(0,0,0,.5);text-align:center;padding-top:40px}\n.X .pl{font-size:50px;font-weight:800;color:#5b52a8}.X .pv{font-size:240px;font-weight:900;line-height:1.05;color:var(--acc);font-family:var(--fh)}.X .pv span{font-size:90px;color:var(--card-ink,#1a1060)}\n.X .old{font-size:56px;font-weight:800;color:#8a86a8;text-decoration:line-through;text-decoration-color:#ff3355;text-decoration-thickness:6px}.X .tm{font-size:46px;font-weight:900;color:#ff6a1a}",
    "author": "المصباح",
    "name_en": "Price Card"
   },
@@ -558,7 +558,7 @@
     "مرح"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst pt=el('div','a big pt'); pt.style.top='260px'; text(pt,lab('price_title','بس بـ'),{at:s+.1});\nconst bs=el('div','a bst',icon('gr-burst')); const v=el('div','a bv','<b></b><span>ر.س</span>'); const b=v.querySelector('b');\nconst old=el('div','a big old'); old.style.top='1250px'; old.textContent=A.old_price?('بدل '+A.old_price+' ر.س'):lab('price_note','شامل الضريبة');\nconst t0=s+.45; sfx(t0,'hit',.9); shake(t0+.05,26); impact(t0+.05,540,860,20);\non((t,lt)=>{const k=back(p(t,t0-.1,.45)); bs.style.transform=`translate(-50%,-50%) rotate(${lt*25}deg) scale(${k})`; v.style.transform=`translate(-50%,-50%) scale(${k})`; b.textContent=price(t,t0,.7); old.style.opacity=eo(p(t,t0+.4,.4));});\nconst pb=el('div','a'); Object.assign(pb.style,{left:'260px',top:'1380px',width:'560px',height:'480px'}); product(pb,{at:s+.25});",
-   "css": ".X .pt{color:var(--ink);font-family:var(--fh);font-size:110px}\n.X .bst{left:540px;top:860px;width:900px;height:900px;color:#ff2d55}.X .bst svg{width:100%;height:100%;filter:drop-shadow(0 30px 50px rgba(0,0,0,.35))}\n.X .bv{left:540px;top:860px;text-align:center;color:#fff;white-space:nowrap}.X .bv b{display:block;font-size:230px;font-weight:900;line-height:1;font-family:var(--fh)}.X .bv span{font-size:80px;font-weight:900}\n.X .old{color:var(--ink);font-size:60px;font-weight:800}",
+   "css": ".X .pt{color:var(--head,var(--ink));font-family:var(--fh);font-size:110px}\n.X .bst{left:540px;top:860px;width:900px;height:900px;color:#ff2d55}.X .bst svg{width:100%;height:100%;filter:drop-shadow(0 30px 50px rgba(0,0,0,.35))}\n.X .bv{left:540px;top:860px;text-align:center;color:#fff;white-space:nowrap}.X .bv b{display:block;font-size:230px;font-weight:900;line-height:1;font-family:var(--fh)}.X .bv span{font-size:80px;font-weight:900}\n.X .old{color:var(--ink);font-size:60px;font-weight:800}",
    "author": "المصباح",
    "name_en": "Price Burst"
   },
@@ -575,7 +575,7 @@
     "عصري"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst pt=el('div','a big pt'); pt.style.top='280px'; text(pt,lab('price_title','السعر الجديد'),{at:s+.1});\nconst has=!!A.old_price; const o=el('div','a big ol',has?esc(A.old_price)+' ر.س':''); o.style.top='560px'; const ln=el('div','a sl');\nconst nv=el('div','a big nv','<b></b> <span>ر.س</span>'); nv.style.top=has?'760px':'640px'; const b=nv.querySelector('b');\nconst t1=s+(has?.9:.4); if(has){sfx(s+.6,'whoosh',.7);} sfx(t1,'hit',.9); shake(t1+.05,24);\nconst nt=el('div','a big nt'); nt.style.top='1060px'; nt.textContent=lab('installment','')||lab('price_note','شامل الضريبة');\non(t=>{o.style.opacity=has?eo(p(t,s+.2,.3)):0; ln.style.opacity=has?1:0; ln.style.transform=`rotate(-8deg) scaleX(${eo(p(t,s+.6,.25))})`; const k=eo(p(t,t1,.3)); nv.style.opacity=cl(k*2); nv.style.transform=`scale(${2.2-1.2*k})`; b.textContent=A.price_text; nt.style.opacity=eo(p(t,t1+.4,.4));});\nconst pb=el('div','a'); Object.assign(pb.style,{left:'240px',top:'1260px',width:'600px',height:'600px'}); product(pb,{at:s+.25});",
-   "css": ".X .pt{color:var(--ink);font-family:var(--fh);font-size:100px}\n.X .ol{color:var(--ink);opacity:.7;font-size:110px;direction:ltr}.X .sl{left:280px;top:640px;width:520px;height:16px;background:#ff2d55;border-radius:8px;transform-origin:right}\n.X .nv{color:var(--acc2);font-size:250px;line-height:1;font-family:var(--fh);text-shadow:0 20px 60px rgba(0,0,0,.4)}.X .nv span{font-size:90px;color:var(--ink)}\n.X .nt{color:var(--ink);font-size:56px;font-weight:800}",
+   "css": ".X .pt{color:var(--head,var(--ink));font-family:var(--fh);font-size:100px}\n.X .ol{color:var(--ink);opacity:.7;font-size:110px;direction:ltr}.X .sl{left:280px;top:640px;width:520px;height:16px;background:#ff2d55;border-radius:8px;transform-origin:right}\n.X .nv{color:var(--acc2);font-size:250px;line-height:1;font-family:var(--fh);text-shadow:0 20px 60px rgba(0,0,0,.4)}.X .nv span{font-size:90px;color:var(--ink)}\n.X .nt{color:var(--ink);font-size:56px;font-weight:800}",
    "author": "المصباح",
    "name_en": "Strike-through Price"
   },
@@ -593,7 +593,7 @@
     "أغذية"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst str=el('div','a str'); const tg=el('div','a tag',`<div class=\"hole\"></div><div class=\"v\"><b></b><span>ر.س</span></div><div class=\"nt\">${esc(lab('price_note','شامل الضريبة'))}</div>`); const b=tg.querySelector('b');\nconst pt=el('div','a big pt'); pt.style.top='1240px'; text(pt,lab('price_title','بسعر حلو'),{at:s+.5});\nconst t0=s+.2; sfx(t0+.3,'ding',.8);\non((t,lt)=>{const k=eo(p(t,t0,.5)); const a=Math.sin(lt*3)*Math.exp(-lt*.8)*16; tg.style.transform=`translateY(${-(1-k)*900}px) rotate(${a}deg)`; str.style.transform=`translateY(${-(1-k)*900}px) rotate(${a}deg)`; b.textContent=price(t,t0+.3,.8);});\nconst pb=el('div','a'); Object.assign(pb.style,{left:'240px',top:'1400px',width:'600px',height:'460px'}); product(pb,{at:s+.4});",
-   "css": ".X .str{left:538px;top:0;width:4px;height:330px;background:color-mix(in srgb,var(--ink) 70%,transparent);transform-origin:50% 0}\n.X .tag{left:240px;top:320px;width:600px;height:820px;background:#fff;color:#1c1c1c;clip-path:polygon(50% 0,100% 14%,100% 100%,0 100%,0 14%);transform-origin:50% 0;text-align:center;padding-top:190px;border-radius:0 0 40px 40px}\n.X .hole{position:absolute;left:265px;top:50px;width:70px;height:70px;border-radius:50%;background:var(--bg);box-shadow:inset 0 4px 10px rgba(0,0,0,.4)}\n.X .v b{display:block;font-size:210px;font-weight:900;line-height:1;color:var(--acc);font-family:var(--fh)}.X .v span{font-size:70px;font-weight:900}.X .nt{font-size:40px;font-weight:800;margin-top:30px;opacity:.7}\n.X .pt{color:var(--ink);font-family:var(--fh);font-size:90px}",
+   "css": ".X .str{left:538px;top:0;width:4px;height:330px;background:color-mix(in srgb,var(--ink) 70%,transparent);transform-origin:50% 0}\n.X .tag{left:240px;top:320px;width:600px;height:820px;background:var(--card,#fff);color:var(--card-ink,#1c1c1c);clip-path:polygon(50% 0,100% 14%,100% 100%,0 100%,0 14%);transform-origin:50% 0;text-align:center;padding-top:190px;border-radius:0 0 40px 40px}\n.X .hole{position:absolute;left:265px;top:50px;width:70px;height:70px;border-radius:50%;background:var(--bg);box-shadow:inset 0 4px 10px rgba(0,0,0,.4)}\n.X .v b{display:block;font-size:210px;font-weight:900;line-height:1;color:var(--acc);font-family:var(--fh)}.X .v span{font-size:70px;font-weight:900}.X .nt{font-size:40px;font-weight:800;margin-top:30px;opacity:.7}\n.X .pt{color:var(--head,var(--ink));font-family:var(--fh);font-size:90px}",
    "author": "المصباح",
    "name_en": "Hanging Tag"
   },
@@ -611,7 +611,7 @@
     "إلكترونيات"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst pt=el('div','a big pt'); pt.style.top='300px'; text(pt,lab('price_title','السعر'),{at:s+.1,fx:P.fx});\nconst bx=el('div','a nbx','<b></b><span>ر.س</span>'); const b=bx.querySelector('b'); const nt=el('div','a big nt'); nt.style.top='1180px'; nt.textContent=A.old_price?('بدل '+A.old_price):lab('price_note','شامل الضريبة');\nconst t0=s+.4; sfx(t0,'shimmer',.8);\non(t=>{const q=p(t,t0,.6); const fl=q<1?(rnd(Math.floor(t*20))>.4?1:.2):1; bx.style.opacity=(q>0?fl:0); b.textContent=price(t,t0,.6); nt.style.opacity=eo(p(t,t0+.5,.4));});\nconst pb=el('div','a'); Object.assign(pb.style,{left:'260px',top:'1330px',width:'560px',height:'520px'}); product(pb,{at:s+.25});",
-   "css": ".X .pt{color:var(--ink);font-family:var(--fh);font-size:100px}\n.X .nbx{left:110px;top:560px;width:860px;height:520px;border-radius:50px;border:8px solid var(--acc2);box-shadow:0 0 40px var(--acc2),inset 0 0 40px color-mix(in srgb,var(--acc2) 50%,transparent);display:flex;align-items:center;justify-content:center;gap:24px;color:#fff;text-shadow:0 0 30px var(--acc2)}\n.X .nbx b{font-size:250px;font-weight:900;font-family:var(--fh)}.X .nbx span{font-size:90px;font-weight:900}\n.X .nt{color:var(--ink);font-size:54px;font-weight:800}",
+   "css": ".X .pt{color:var(--head,var(--ink));font-family:var(--fh);font-size:100px}\n.X .nbx{left:110px;top:560px;width:860px;height:520px;border-radius:50px;border:8px solid var(--acc2);box-shadow:0 0 40px var(--acc2),inset 0 0 40px color-mix(in srgb,var(--acc2) 50%,transparent);display:flex;align-items:center;justify-content:center;gap:24px;color:#fff;text-shadow:0 0 30px var(--acc2)}\n.X .nbx b{font-size:250px;font-weight:900;font-family:var(--fh)}.X .nbx span{font-size:90px;font-weight:900}\n.X .nt{color:var(--ink);font-size:54px;font-weight:800}",
    "dark_only": true,
    "author": "المصباح",
    "name_en": "Neon Price"
@@ -630,7 +630,7 @@
     "مرح"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst rc=el('div','a rc'); const rows=[[A.title.slice(0,22),A.price_text]]; if(A.old_price) rows.push([lab('price_note','قبل'),A.old_price]);\nrc.innerHTML=`<div class=\"hd\">${esc(A.brand)}</div><div class=\"dl\"></div>`+rows.map(r=>`<div class=\"ri\"><span>${esc(r[0])}</span><b>${esc(r[1])}</b></div>`).join('')+`<div class=\"dl\"></div><div class=\"tot\"><span>${esc(lab('price_title','المجموع'))}</span><b></b></div><div class=\"ft\">${esc(lab('installment','')||'شكراً لك')}</div>`;\nconst b=rc.querySelector('.tot b'); const t0=s+.2; sfx(t0,'tick',.6); sfx(t0+.15,'tick',.6); sfx(t0+.3,'tick',.6); sfx(t0+.9,'ding',.9);\non(t=>{const k=eo(p(t,t0,.9)); rc.style.clipPath=`inset(0 0 ${(1-k)*100}% 0)`; rc.style.transform=`translateY(${(1-k)*-120}px)`; b.textContent=price(t,t0+.6,.6)+' ر.س';});\nconst pb=el('div','a'); Object.assign(pb.style,{left:'300px',top:'1380px',width:'480px',height:'480px'}); product(pb,{at:s+.6});",
-   "css": ".X .rc{left:160px;top:260px;width:760px;padding:50px 50px 70px;background:#fffdf7;color:#222;font-weight:800;box-shadow:0 30px 70px rgba(0,0,0,.35);border-radius:10px;-webkit-mask:radial-gradient(18px at 50% 100%,transparent 98%,#000) 0 0/50px 100% repeat-x}\n.X .hd{text-align:center;font-size:56px;font-weight:900}.X .dl{border-top:5px dashed #bbb;margin:30px 0}\n.X .ri,.X .tot{display:flex;justify-content:space-between;font-size:44px;margin:14px 0}.X .ri b,.X .tot b{direction:ltr}\n.X .tot{font-size:64px;color:var(--acc);font-weight:900}.X .ft{text-align:center;font-size:38px;margin-top:24px;opacity:.7}",
+   "css": ".X .rc{left:160px;top:260px;width:760px;padding:50px 50px 70px;background:#fffdf7;color:var(--card-ink,#222);font-weight:800;box-shadow:0 30px 70px rgba(0,0,0,.35);border-radius:10px;-webkit-mask:radial-gradient(18px at 50% 100%,transparent 98%,#000) 0 0/50px 100% repeat-x}\n.X .hd{text-align:center;font-size:56px;font-weight:900}.X .dl{border-top:5px dashed #bbb;margin:30px 0}\n.X .ri,.X .tot{display:flex;justify-content:space-between;font-size:44px;margin:14px 0}.X .ri b,.X .tot b{direction:ltr}\n.X .tot{font-size:64px;color:var(--acc);font-weight:900}.X .ft{text-align:center;font-size:38px;margin-top:24px;opacity:.7}",
    "author": "المصباح",
    "name_en": "Receipt"
   },
@@ -682,7 +682,7 @@
     "حماسي"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst et=el('div','a big et'); et.style.top='260px'; text(et,A.end,{at:s+.1}); fit(et,110,72,12);\nconst pb=el('div','a'); Object.assign(pb.style,{left:'240px',top:'640px',width:'600px',height:'640px'}); product(pb,{at:s+.2});\nif(A.limited&&lab('limited','')){const l=el('div','a lim',`<span>${esc(lab('limited',''))}</span>`); on(t=>l.style.opacity=eo(p(t,s+.6,.3)));}\nconst bt=el('div','a btn',`<i></i><em>${esc(A.cta)}</em>`); const st=el('div','a big st',`${esc(A.brand)}<small>${esc(A.url)}</small>`);\nconst t0=s+.7; impact(t0+.3,540,1530,14); sfx(t0+.3,'hit',.8); shake(t0+.32,14);\non((t,lt)=>{const k=back(p(t,t0,.45)),pu=1+Math.max(0,Math.sin(lt*6))**6*.05; bt.style.transform=`scale(${k*pu})`; bt.firstChild.style.transform=`translateX(${-200+((lt*500)%1200)}px) rotate(20deg)`; st.style.opacity=eo(p(t,t0+.4,.4));});",
-   "css": ".X .et{color:var(--ink);font-family:var(--fh)}\n.X .lim{left:0;width:1080px;top:1310px;text-align:center}.X .lim span{display:inline-block;background:#ff3355;color:#fff;border-radius:24px;padding:6px 40px;font-size:50px;font-weight:900}\n.X .btn{left:120px;top:1440px;width:840px;height:180px;border-radius:100px;background:linear-gradient(180deg,color-mix(in srgb,var(--acc) 80%,#fff),var(--acc));box-shadow:0 0 0 6px rgba(255,255,255,.2),0 25px 60px color-mix(in srgb,var(--acc) 70%,transparent);font-size:84px;font-weight:900;color:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden}\n.X .btn i{position:absolute;top:-50px;left:0;width:120px;height:300px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.6),transparent)}.X .btn em{font-style:normal;position:relative}\n.X .st{top:1660px;font-size:56px;color:var(--ink)}.X .st small{display:block;font-size:42px;font-weight:700;opacity:.8;direction:ltr}",
+   "css": ".X .et{color:var(--head,var(--ink));font-family:var(--fh)}\n.X .lim{left:0;width:1080px;top:1310px;text-align:center}.X .lim span{display:inline-block;background:#ff3355;color:#fff;border-radius:24px;padding:6px 40px;font-size:50px;font-weight:900}\n.X .btn{left:120px;top:1440px;width:840px;height:180px;border-radius:100px;background:linear-gradient(180deg,color-mix(in srgb,var(--acc) 80%,#fff),var(--acc));box-shadow:0 0 0 6px rgba(255,255,255,.2),0 25px 60px color-mix(in srgb,var(--acc) 70%,transparent);font-size:84px;font-weight:900;color:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden}\n.X .btn i{position:absolute;top:-50px;left:0;width:120px;height:300px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.6),transparent)}.X .btn em{font-style:normal;position:relative}\n.X .st{top:1660px;font-size:56px;color:var(--ink)}.X .st small{display:block;font-size:42px;font-weight:700;opacity:.8;direction:ltr}",
    "author": "المصباح",
    "name_en": "Pulsing Button"
   },
@@ -699,7 +699,7 @@
     "مرح"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst et=el('div','a big et'); et.style.top='280px'; text(et,A.end,{at:s+.1}); fit(et,110,72,12);\nconst pb=el('div','a'); Object.assign(pb.style,{left:'240px',top:'620px',width:'600px',height:'620px'}); product(pb,{at:s+.2});\nconst ch=[0,1,2].map(i=>el('div','a chv'));\nconst lb=el('div','a big lb'); lb.style.top='1600px'; lb.textContent=A.cta; const st=el('div','a big st'); st.style.top='1730px'; st.textContent=A.url;\nsfx(s+.7,'whoosh',.6);\non((t,lt)=>{ch.forEach((c,i)=>{const q=(lt*1.2+i/3)%1; c.style.transform=`translateY(${-q*120}px) rotate(45deg)`; c.style.opacity=Math.sin(q*Math.PI)*cl((t-s-.6)*3);}); const k=back(p(t,s+.6,.4)); lb.style.transform=`scale(${k})`; st.style.opacity=eo(p(t,s+.9,.4));});",
-   "css": ".X .et{color:var(--ink);font-family:var(--fh)}\n.X .chv{left:490px;top:1440px;width:100px;height:100px;border-top:18px solid var(--acc2);border-left:18px solid var(--acc2);border-radius:8px}\n.X .lb{color:var(--ink);font-size:96px;font-family:var(--fh)}.X .st{color:var(--ink);opacity:.8;font-size:46px;direction:ltr}",
+   "css": ".X .et{color:var(--head,var(--ink));font-family:var(--fh)}\n.X .chv{left:490px;top:1440px;width:100px;height:100px;border-top:18px solid var(--acc2);border-left:18px solid var(--acc2);border-radius:8px}\n.X .lb{color:var(--ink);font-size:96px;font-family:var(--fh)}.X .st{color:var(--ink);opacity:.8;font-size:46px;direction:ltr}",
    "author": "المصباح",
    "name_en": "Swipe-up Arrows"
   },
@@ -716,7 +716,7 @@
     "عام"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst cd=el('div','a cd',`<div class=\"lg\"><img src=\"logo.png\"></div><div class=\"bn\">${esc(A.brand)}</div><div class=\"u\">${esc(A.url)}</div><div class=\"b2\">${esc(A.cta)}</div>`);\nconst et=el('div','a big et'); et.style.top='250px'; text(et,A.end,{at:s+.1}); fit(et,100,66,14);\nconst pb=el('div','a'); Object.assign(pb.style,{left:'290px',top:'560px',width:'500px',height:'520px'}); product(pb,{at:s+.15});\nconst t0=s+.5; sfx(t0,'whoosh',.6); sfx(t0+.4,'ding',.7);\non(t=>{const k=eo(p(t,t0,.5)); cd.style.transform=`translateY(${(1-k)*900}px)`;});",
-   "css": ".X .et{color:var(--ink);font-family:var(--fh)}\n.X .cd{left:110px;top:1100px;width:860px;height:720px;border-radius:60px;background:#fff;color:#151515;text-align:center;padding-top:50px;box-shadow:0 40px 100px rgba(0,0,0,.45)}\n.X .lg{width:200px;height:160px;margin:0 auto;display:flex;align-items:center;justify-content:center}.X .lg img{max-width:100%;max-height:100%}\n.X .bn{font-size:66px;font-weight:900;margin-top:20px}.X .u{font-size:44px;font-weight:700;direction:ltr;opacity:.7}\n.X .b2{margin:40px auto 0;width:620px;height:140px;border-radius:70px;background:var(--acc);color:#fff;font-size:66px;font-weight:900;display:flex;align-items:center;justify-content:center}",
+   "css": ".X .et{color:var(--head,var(--ink));font-family:var(--fh)}\n.X .cd{left:110px;top:1100px;width:860px;height:720px;border-radius:60px;background:var(--card,#fff);color:var(--card-ink,#151515);text-align:center;padding-top:50px;box-shadow:0 40px 100px rgba(0,0,0,.45)}\n.X .lg{width:200px;height:160px;margin:0 auto;display:flex;align-items:center;justify-content:center}.X .lg img{max-width:100%;max-height:100%}\n.X .bn{font-size:66px;font-weight:900;margin-top:20px}.X .u{font-size:44px;font-weight:700;direction:ltr;opacity:.7}\n.X .b2{margin:40px auto 0;width:620px;height:140px;border-radius:70px;background:var(--acc);color:#fff;font-size:66px;font-weight:900;display:flex;align-items:center;justify-content:center}",
    "author": "المصباح",
    "name_en": "Store Card"
   },
@@ -734,7 +734,7 @@
     "تخفيضات"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst et=el('div','a big et'); et.style.top='250px'; text(et,A.end,{at:s+.1}); fit(et,104,70,13);\nconst pb=el('div','a'); Object.assign(pb.style,{left:'240px',top:'560px',width:'600px',height:'600px'}); product(pb,{at:s+.15});\nconst rd=el('div','a rd'); const tr=el('div','a trk',icon('ic-truck')); const nt=el('div','a big nt'); nt.style.top='1450px'; nt.textContent=lab('delivery','')||A.url;\nconst bt=el('div','a btn',esc(A.cta)); const t0=s+.4; sfx(t0,'whoosh',.8); sfx(t0+1.0,'ding',.7);\non((t,lt)=>{const k=eio(p(t,t0,1.1)); tr.style.transform=`translateX(${-1300+k*1150}px) translateY(${Math.abs(Math.sin(lt*14))*-6}px)`; rd.style.backgroundPosition=`${lt*-400}px 0`; nt.style.opacity=eo(p(t,t0+.8,.4)); bt.style.transform=`scale(${back(p(t,t0+.9,.4))})`;});",
-   "css": ".X .et{color:var(--ink);font-family:var(--fh)}\n.X .rd{left:0;top:1380px;width:1080px;height:12px;background:repeating-linear-gradient(90deg,var(--ink) 0 60px,transparent 60px 110px);opacity:.5}\n.X .trk{left:540px;top:1180px;width:220px;height:220px;color:var(--acc2)}.X .trk svg{width:100%;height:100%;transform:scaleX(-1)}\n.X .nt{color:var(--ink);font-size:52px;font-weight:800;direction:ltr}\n.X .btn{left:160px;top:1600px;width:760px;height:170px;border-radius:90px;background:var(--acc);color:#fff;font-size:80px;font-weight:900;display:flex;align-items:center;justify-content:center;box-shadow:0 25px 60px rgba(0,0,0,.35)}",
+   "css": ".X .et{color:var(--head,var(--ink));font-family:var(--fh)}\n.X .rd{left:0;top:1380px;width:1080px;height:12px;background:repeating-linear-gradient(90deg,var(--ink) 0 60px,transparent 60px 110px);opacity:.5}\n.X .trk{left:540px;top:1180px;width:220px;height:220px;color:var(--acc2)}.X .trk svg{width:100%;height:100%;transform:scaleX(-1)}\n.X .nt{color:var(--ink);font-size:52px;font-weight:800;direction:ltr}\n.X .btn{left:160px;top:1600px;width:760px;height:170px;border-radius:90px;background:var(--acc);color:#fff;font-size:80px;font-weight:900;display:flex;align-items:center;justify-content:center;box-shadow:0 25px 60px rgba(0,0,0,.35)}",
    "author": "المصباح",
    "name_en": "Delivery Truck"
   },
@@ -753,7 +753,7 @@
     "عطور"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst pb=el('div','a'); Object.assign(pb.style,{left:'190px',top:'420px',width:'700px',height:'800px'}); const pr=product(pb,{at:s+.05,dur:1.2});\nconst et=el('div','a big et'); et.style.top='1280px'; text(et,A.end,{at:s+.5,split:'lines',fx:P.fx}); fit(et,84,60,16);\nconst bn=el('div','a big bn'); bn.style.top='1600px'; bn.textContent=A.brand; const u=el('div','a big u'); u.style.top='1700px'; u.textContent=A.url+' · '+A.cta;\nsfx(s+.1,'riser',.4); sfx(s+.9,'hit_soft',.6);\non(t=>{const k=eio(p(t,s+.9,.9)); bn.style.opacity=k; bn.style.letterSpacing=(1-k)*30+4+'px'; u.style.opacity=eio(p(t,s+1.3,.6));});",
-   "css": ".X .et{color:var(--ink);font-family:var(--fh);font-weight:700}\n.X .bn{color:var(--acc2);font-size:66px;font-weight:800}.X .u{color:var(--ink);opacity:.75;font-size:40px;font-weight:700}",
+   "css": ".X .et{color:var(--head,var(--ink));font-family:var(--fh);font-weight:700}\n.X .bn{color:var(--acc2);font-size:66px;font-weight:800}.X .u{color:var(--ink);opacity:.75;font-size:40px;font-weight:700}",
    "author": "المصباح",
    "name_en": "Cinematic Ending"
   },
@@ -771,7 +771,7 @@
     "عام"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst bg=el('div','a blob'); const pb=el('div','a'); Object.assign(pb.style,{left:'300px',top:'300px',width:'480px',height:'560px'}); product(pb,{at:s+.1});\nconst et=el('div','a big et'); et.style.top='940px'; text(et,A.end,{at:s+.35}); fit(et,104,70,13);\nconst bt=el('div','a pill',esc(A.cta)); const st=el('div','a big st'); st.style.top='1700px'; st.innerHTML=`${esc(A.brand)} · <span dir=\"ltr\">${esc(A.url)}</span>`;\nconst t0=s+.8; sfx(t0,'pop',.9);\non((t,lt)=>{bg.style.transform=`translate(-50%,-50%) rotate(${lt*20}deg) scale(${back(p(t,s,.5))})`; const k=back(p(t,t0,.4)); bt.style.transform=`translateX(-50%) scale(${k}) rotate(${Math.sin(lt*5)*3}deg)`; st.style.opacity=eo(p(t,t0+.3,.4));});",
-   "css": ".X .blob{left:540px;top:580px;width:700px;height:700px;background:var(--acc2);border-radius:42% 58% 63% 37%/41% 44% 56% 59%;opacity:.9}\n.X .et{color:var(--ink);font-family:var(--fh)}\n.X .pill{left:540px;top:1430px;padding:34px 90px;border-radius:100px;background:var(--ink);color:var(--acc);font-size:78px;font-weight:900;white-space:nowrap}\n.X .st{color:var(--ink);font-size:46px;font-weight:800}",
+   "css": ".X .blob{left:540px;top:580px;width:700px;height:700px;background:var(--acc2);border-radius:42% 58% 63% 37%/41% 44% 56% 59%;opacity:.9}\n.X .et{color:var(--head,var(--ink));font-family:var(--fh)}\n.X .pill{left:540px;top:1430px;padding:34px 90px;border-radius:100px;background:var(--ink);color:var(--acc);font-size:78px;font-weight:900;white-space:nowrap}\n.X .st{color:var(--ink);font-size:46px;font-weight:800}",
    "author": "المصباح",
    "name_en": "Mini Product & Pill"
   },
@@ -788,7 +788,7 @@
     "مطاعم"
    ],
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst tk=el('div','a tk',`<div class=\"l\"><b>${esc(A.cta)}</b><span dir=\"ltr\">${esc(A.url)}</span></div><div class=\"r\">${icon('ic-shopping-cart')}</div>`);\nconst et=el('div','a big et'); et.style.top='260px'; text(et,A.end,{at:s+.1}); fit(et,104,70,13);\nconst pb=el('div','a'); Object.assign(pb.style,{left:'240px',top:'580px',width:'600px',height:'620px'}); product(pb,{at:s+.15});\nconst t0=s+.55; sfx(t0,'whoosh',.7); sfx(t0+.35,'hit_soft',.8); shake(t0+.37,12);\non((t,lt)=>{const k=back(p(t,t0,.45)); tk.style.transform=`rotate(${-4+(1-k)*30}deg) translateY(${(1-k)*800}px)`;});",
-   "css": ".X .et{color:var(--ink);font-family:var(--fh)}\n.X .tk{left:110px;top:1300px;width:860px;height:300px;display:flex;border-radius:30px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.4)}\n.X .tk .l{flex:1;background:#fff;color:#111;display:flex;flex-direction:column;align-items:center;justify-content:center;border-left:8px dashed var(--acc)}\n.X .tk .l b{font-size:80px;font-weight:900}.X .tk .l span{font-size:40px;font-weight:700;opacity:.7}\n.X .tk .r{width:260px;background:var(--acc);color:#fff;padding:70px}.X .tk .r svg{width:100%;height:100%}",
+   "css": ".X .et{color:var(--head,var(--ink));font-family:var(--fh)}\n.X .tk{left:110px;top:1300px;width:860px;height:300px;display:flex;border-radius:30px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.4)}\n.X .tk .l{flex:1;background:var(--card,#fff);color:var(--card-ink,#111);display:flex;flex-direction:column;align-items:center;justify-content:center;border-left:8px dashed var(--acc)}\n.X .tk .l b{font-size:80px;font-weight:900}.X .tk .l span{font-size:40px;font-weight:700;opacity:.7}\n.X .tk .r{width:260px;background:var(--acc);color:#fff;padding:70px}.X .tk .r svg{width:100%;height:100%}",
    "author": "المصباح",
    "name_en": "Offer Ticket"
   },
@@ -808,7 +808,7 @@
    "author": "المصباح",
    "desc": "بديل مشهد السعر في الإعلانات النصية: يعرض أهم عبارة بخط كبير",
    "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst pt=el('div','a big pt'); pt.style.top='300px'; text(pt,lab('price_title',''),{at:s+.1});\nconst bx=el('div','a box'); const h=el('div','big h',null,bx); const r=text(h,(A.highlight||A.title||'').split('\\n'),{at:s+.35,split:'lines'}); fit(h,150,70,9);\nsfx(s+.35,'hit',.8); shake(s+.45,18); impact(r.end,540,900,18);\non(t=>{const k=back(p(t,s+.25,.45)); bx.style.transform=`scale(${k}) rotate(${(1-k)*-6}deg)`; bx.style.opacity=cl(k*2);});\nconst pb=el('div','a'); Object.assign(pb.style,{left:'330px',top:'1380px',width:'420px',height:'420px'}); product(pb,{at:s+.5});",
-   "css": ".X .pt{color:var(--ink);font-family:var(--fh);font-size:84px}\n.X .box{left:70px;top:560px;width:940px;padding:70px 30px;border-radius:56px;background:linear-gradient(160deg,var(--acc),color-mix(in srgb,var(--acc) 55%,#000));box-shadow:0 40px 100px rgba(0,0,0,.45);border:6px solid var(--acc2)}\n.X .h{position:relative;width:auto;padding:0;color:#fff;font-family:var(--fh)}"
+   "css": ".X .pt{color:var(--head,var(--ink));font-family:var(--fh);font-size:84px}\n.X .box{left:70px;top:560px;width:940px;padding:70px 30px;border-radius:56px;background:linear-gradient(160deg,var(--acc),color-mix(in srgb,var(--acc) 55%,#000));box-shadow:0 40px 100px rgba(0,0,0,.45);border:6px solid var(--acc2)}\n.X .h{position:relative;width:auto;padding:0;color:#fff;font-family:var(--fh)}"
   }
  ]
 }

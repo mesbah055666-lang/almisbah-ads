@@ -482,6 +482,76 @@
    "css": "",
    "author": "المصباح",
    "name_en": "Soft"
+  },
+  {
+   "id": "bg-palette",
+   "type": "background",
+   "name": "تدرّج ألوان المجموعة",
+   "name_en": "Collection Gradient",
+   "tags": [
+    "عام",
+    "المجموعة"
+   ],
+   "code": "const {el,root}=api; root.style.background='linear-gradient(170deg,var(--bg),var(--bg2))';\nconst g=el('div','a');Object.assign(g.style,{width:'1300px',height:'1300px',left:'-110px',top:'300px',borderRadius:'50%',background:'radial-gradient(circle,color-mix(in srgb,var(--acc2) 30%,transparent),transparent 65%)'});\nreturn t=>g.style.transform=`translate(${Math.sin(t*.3)*80}px,${Math.cos(t*.25)*120}px)`;",
+   "css": "",
+   "palette": true,
+   "author": "المصباح"
+  },
+  {
+   "id": "bg-palette-grid",
+   "type": "background",
+   "name": "شبكة بألوان المجموعة",
+   "name_en": "Collection Grid",
+   "tags": [
+    "تقني",
+    "المجموعة"
+   ],
+   "code": "const {el,root}=api; root.style.background='linear-gradient(180deg,var(--bg),var(--bg2))';\nconst g=el('div','a');Object.assign(g.style,{inset:'-200px',opacity:.5,backgroundImage:'linear-gradient(color-mix(in srgb,var(--acc2) 25%,transparent) 2px,transparent 2px),linear-gradient(90deg,color-mix(in srgb,var(--acc2) 25%,transparent) 2px,transparent 2px)',backgroundSize:'110px 110px'});\nreturn t=>g.style.transform=`translate(${(t*26)%110}px,${(t*40)%110}px)`;",
+   "css": "",
+   "palette": true,
+   "author": "المصباح"
+  },
+  {
+   "id": "bg-palette-dots",
+   "type": "background",
+   "name": "نقاط بألوان المجموعة",
+   "name_en": "Collection Dots",
+   "tags": [
+    "مرح",
+    "المجموعة"
+   ],
+   "code": "const {el,root}=api; root.style.background='var(--bg)';\nconst g=el('div','a');Object.assign(g.style,{inset:'-100px',backgroundImage:'radial-gradient(color-mix(in srgb,var(--acc) 45%,transparent) 20%,transparent 22%)',backgroundSize:'60px 60px',maskImage:'linear-gradient(160deg,#000,transparent 75%)',webkitMaskImage:'linear-gradient(160deg,#000,transparent 75%)'});\nconst b=el('div','a');Object.assign(b.style,{left:'-300px',top:'1100px',width:'1700px',height:'1500px',borderRadius:'50%',background:'var(--bg2)',opacity:.7});\nreturn t=>{g.style.transform=`translate(${(t*14)%60}px,0)`;b.style.transform=`translateY(${Math.sin(t*.4)*40}px)`;};",
+   "css": "",
+   "palette": true,
+   "author": "المصباح"
+  },
+  {
+   "id": "bg-palette-waves",
+   "type": "background",
+   "name": "أمواج بألوان المجموعة",
+   "name_en": "Collection Waves",
+   "tags": [
+    "ناعم",
+    "المجموعة"
+   ],
+   "code": "const {el,root}=api; root.style.background='linear-gradient(180deg,var(--bg),var(--bg2))';\nconst ws=[0,1,2].map(i=>{const d=el('div','a');d.innerHTML=`<svg width=\"2400\" height=\"600\" viewBox=\"0 0 2400 600\"><path d=\"M0 300 Q 300 ${160+i*40} 600 300 T 1200 300 T 1800 300 T 2400 300 V600 H0Z\" fill=\"currentColor\"/></svg>`;Object.assign(d.style,{left:0,top:1150+i*160+'px',color:i%2?'var(--acc)':'var(--acc2)',opacity:.18+i*.08});return d;});\nreturn t=>ws.forEach((d,i)=>d.style.transform=`translateX(${-((t*(50+i*35))%1200)}px)`);",
+   "css": "",
+   "palette": true,
+   "author": "المصباح"
+  },
+  {
+   "id": "bg-palette-split",
+   "type": "background",
+   "name": "قطري بألوان المجموعة",
+   "name_en": "Collection Split",
+   "tags": [
+    "عصري",
+    "المجموعة"
+   ],
+   "code": "const {el,root}=api; root.style.background='var(--bg)';\nconst d=el('div','a');Object.assign(d.style,{left:'-600px',top:'950px',width:'2400px',height:'2000px',background:'var(--bg2)',transformOrigin:'50% 0'});\nconst l=el('div','a');Object.assign(l.style,{left:'-600px',top:'930px',width:'2400px',height:'18px',background:'var(--acc)',transformOrigin:'50% 0'});\nreturn t=>{const r=-11+Math.sin(t*.5)*2;d.style.transform=l.style.transform=`rotate(${r}deg)`;};",
+   "css": "",
+   "palette": true,
+   "author": "المصباح"
   }
  ]
 }

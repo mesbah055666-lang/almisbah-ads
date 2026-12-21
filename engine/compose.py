@@ -252,25 +252,69 @@ def _text_price(rec, rng, ind, tags, recent):
     if it: rec['scenes']['price']['scene'] = it['id']
 
 
+def _hex(c):
+    c = str(c or '').lstrip('#')
+    return tuple(int(c[k:k + 2], 16) for k in (0, 2, 4)) if len(c) == 6 else None
+
+
+def _lum(c):
+    rgb = _hex(c)
+    if not rgb: return .5
+    f = lambda v: (v / 255) / 12.92 if v / 255 <= .03928 else ((v / 255 + .055) / 1.055) ** 2.4
+    r, g, b = (f(v) for v in rgb); return .2126 * r + .7152 * g + .0722 * b
+
+
+def _contrast(a, b):
+    la, lb = sorted([_lum(a), _lum(b)], reverse=True); return (la + .05) / (lb + .05)
+
+
+def _mix(a, b, k):
+    x, y = _hex(a), _hex(b)
+    if not x or not y: return a
+    return '#' + ''.join(f'{round(x[i] + (y[i] - x[i]) * k):02x}' for i in range(3))
+
+
 def _collection(rec, s, st, rng):
-    """Colour collections chosen in the studio: the design stays, its colours / fonts / backgrounds come from one collection."""
+    """Colour collections from the studio: the design stays, its colours (text, headings, backgrounds, cards, transitions…),
+    fonts and backgrounds come from one collection. Unreadable combinations are corrected automatically."""
     mode = s.get('palette_mode') or 'collection'
     if mode not in ('collection', 'mix'): return
-    on = [c for c in (s.get('collections') or []) if (library.get(c) or {}).get('type') == 'collection']
-    if not on: on = [c['id'] for c in library.of('collection') if c['id'] not in (s.get('lib_disabled') or [])]   # none picked = all of them
+    off = set(s.get('collections_off') or []) | set(s.get('lib_disabled') or [])
+    on = [c['id'] for c in library.of('collection') if c['id'] not in off]
+    pick = [c for c in (s.get('collections') or []) if c in on]
+    if pick: on = pick
     if not on: return
     if mode == 'mix' and rng.random() < .35: return          # 'mix': now and then keep the template's own colours
     recent = st.get('recent_collections', [])[-max(1, len(on) // 2):]
     c = library.get(rng.choice([x for x in on if x not in recent] or on))
     col = c.get('colors') or {}
-    rec['palette'] = {k: col[k] for k in ('acc', 'acc2') if col.get(k)} or rec.get('palette')
+    pal = {k: col[k] for k in ('acc', 'acc2', 'head', 'card', 'card_ink') if col.get(k)}
+    if col.get('tx'): pal['tx'] = [x for x in col['tx'] if x][:3]
     f = c.get('fonts') or {}
     rec['fonts'] = {**(rec.get('fonts') or {}), **{k: v for k, v in f.items() if v and library.get(v)}}
-    bgs = [b for b in (c.get('backgrounds') or []) if library.get(b)]
-    if bgs: rec['bg'] = rng.choice(bgs)
+    bg_mode = c.get('bg_mode') or ('both' if col.get('bg') else 'library')
+    own = [x['id'] for x in library.of('background') if x.get('palette')] if col.get('bg') and bg_mode in ('palette', 'both') else []
+    lib = [b for b in (c.get('backgrounds') or []) if library.get(b)] if bg_mode in ('library', 'both') else []
+    if own or lib:
+        rec['bg'] = rng.choice(own + lib)
+    if rec.get('bg') in own:                                   # the collection's own background colours
+        bg = col['bg']; bg2 = col.get('bg2') or _mix(bg, col.get('acc') or bg, .35)
+        pal.update(bg=bg, bg2=bg2)
+        light = _lum(_mix(bg, bg2, .5)) > .4
+        auto_ink = '#16161d' if light else '#ffffff'
+        ink = col.get('ink') if col.get('ink') and _contrast(col['ink'], _mix(bg, bg2, .5)) >= 3 else auto_ink
+        rec['ink'] = ink; rec['light'] = light
+        if pal.get('head') and _contrast(pal['head'], _mix(bg, bg2, .5)) < 2.5: pal.pop('head')
+    else:
+        rec.pop('ink', None); rec.pop('light', None)
+        bgi = library.get(rec.get('bg') or '') or {}
+        if pal.get('head'):                                   # heading colour must read on the library background too
+            base = '#f4f4f8' if bgi.get('ink') else '#101018'
+            if _contrast(pal['head'], base) < 2.5: pal.pop('head')
+    if pal.get('card') and pal.get('card_ink') and _contrast(pal['card'], pal['card_ink']) < 3.5: pal.pop('card_ink')
+    rec['palette'] = pal
     ovs = [o for o in (c.get('overlays') or []) if library.get(o)]
     if ovs and rng.random() < .6: rec['overlays'] = [rng.choice(ovs)]
-    if col.get('ink'): rec['ink'] = col['ink']
     rec['collection'] = c['id']
 
 
@@ -297,7 +341,7 @@ def pick_logo(s, light_bg, rng):
 def _fit_light(rec, rng, ind, tags, recent):
     """Some parts glow (neon) and only work on a dark background: swap them out when the background is light."""
     bg = library.get(rec.get('bg') or '') or {}
-    if not bg.get('ink'): return
+    if not bg.get('ink') and not rec.get('light'): return
     darks = {x['id'] for x in library.load().values() if x.get('dark_only')}
     for role in ROLES:
         cur = rec['scenes'][role]
@@ -343,7 +387,7 @@ def resolve(rec, s, root_prefix='../../'):
     elif mode == 'store' or (mode == 'mix' and rng.random() < .35):
         pal.update(acc=s.get('accent') or '#3120ff', acc2=s.get('accent2') or '#4fe3ff')
     pal['ink'] = (plan['bg'] or {}).get('ink') or rec.get('ink') or '#ffffff'      # text colour follows the background
-    plan['light_bg'] = bool((plan['bg'] or {}).get('ink'))
+    plan['light_bg'] = bool((plan['bg'] or {}).get('ink')) or bool(rec.get('light'))
     plan['palette'] = pal
     # icons + graphics travel with the plan (small svg strings)
     assets, keys = {}, []
