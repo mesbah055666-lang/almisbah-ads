@@ -1,0 +1,31 @@
+{
+ "id": "ki-ds",
+ "type": "collection",
+ "name": "kids",
+ "name_en": "",
+ "tags": [],
+ "colors": {
+  "acc": "#f8fcac",
+  "acc2": "#b7dabb",
+  "head": "#f8fcac",
+  "ink": "#f8fcac",
+  "bg": "#4a1414",
+  "bg2": "#c94e4e",
+  "card": "#f8fcac",
+  "card_ink": "#4a1414",
+  "tx": [
+   "#f8fcac",
+   "#b7dabb"
+  ]
+ },
+ "bg_mode": "palette",
+ "fonts": {
+  "head": "font-tajawal",
+  "body": "font-tajawal"
+ },
+ "backgrounds": [],
+ "overlays": [],
+ "desc": "",
+ "author": "studio",
+ "updated": "2026-12-21"
+}
