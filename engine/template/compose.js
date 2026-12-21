@@ -71,7 +71,7 @@
     else {
       units = words(lines, node); units.forEach(u => u.classList.add('tu'));
       const txt = lines.join(' '), lat = (txt.match(/[A-Za-z0-9]/g) || []).length, ar = (txt.match(/[\u0600-\u06FF]/g) || []).length;
-      if (lat > ar) node.style.direction = 'ltr';
+      node.style.direction = lat > ar ? 'ltr' : 'rtl';      // word order follows the language, whatever the scene's css says
     }
     const at = o.at ?? (k.s + 0.12), st = o.stagger ?? P.stagger ?? 0.07, dur = o.dur ?? P.dur ?? 0.5;
     const out = o.out ?? (k.e - 0.28);

@@ -89,6 +89,12 @@ def write(product, settings, note='', recent=None, rng=None, recent_recipes=()):
 def _claude(product, settings, note, recent, rng, recipe):
     facts = {k: product.get(k) for k in ('name', 'subtitle', 'promotion', 'price', 'regular_price', 'currency', 'description', 'quantity', 'brand', 'options', 'weight') if product.get(k)}
     if product.get('specs'): facts['specs_found'] = product['specs']
+    if product.get('kind') == 'text':
+        facts = {'message': product.get('description'), 'store': settings.get('brand')}
+        note = (note + '\n' if note else '') + ('هذا إعلان نصّي للمتجر وليس لمنتج محدد: حوّل رسالة التاجر (message) إلى إعلان قوي. '
+            'لا تذكر سعراً أو خصماً غير مكتوب فيها. title = عنوان الرسالة المختصر، specs = أهم 2-4 نقاط من الرسالة (value قصيرة وlabel كلمة)، '
+            'وأضف حقل "highlight": أهم عبارة في الرسالة بخط كبير (1-4 كلمات، ويمكن أن تكون رقماً مثل نسبة خصم مذكورة)، وlabels.price_title سطر يمهّد لها. '
+            'vo.price يقول العبارة الأهم.')
     h, b, c = recipe['_h'], recipe['_b'], recipe['_c']
     extra = [f"وصفة هذا الإعلان (اختيرت عشوائياً عشان ما يتشابه مع اللي قبله):",
              f"- الافتتاحية: {h['name']} — {h['how']}",
@@ -215,6 +221,23 @@ def simple(product, settings, rng=None, recent=()):
                'price': c(BANK['vo_price']).format(p=p) if p else 'وسعره يرضيك.', 'cta': c(BANK['vo_cta']).format(b=settings.get('brand', 'متجرنا'))},
         'caption': f"{product.get('name', '')[:70]} بـ {p} ريال {' '.join(settings.get('hashtags') or [])}".strip(),
         'music': '', 'template': None, 'angle': 'بنك العبارات', 'tone': '',
+    } if product.get('kind') != 'text' else _simple_text(product, settings, c, cta)
+
+
+def _simple_text(product, settings, c, cta):
+    """Fallback for an ad made from the owner's own words: the words themselves, split into title, points and the key line."""
+    lines = [l.strip(' -•*') for l in (product.get('description') or '').split('\n') if l.strip(' -•*')]
+    first = lines[0] if lines else product.get('name', '')
+    rest = lines[1:5]
+    nums = re.findall(r'\d+\s*[%٪]|\d+', ' '.join(lines))
+    key = nums[0] if nums else ' '.join(first.split()[:4])
+    return {
+        'hook': [' '.join(first.split()[:3]), ' '.join(first.split()[3:6])] if len(first.split()) > 3 else [first], 'words': first.split()[:8],
+        'title': first[:40], 'subtitle': (rest[0] if rest else '')[:40], 'specs': [{'value': x[:30], 'label': ''} for x in rest[:4]] or [{'value': first[:30], 'label': ''}],
+        'labels': {'specs_title': c(BANK['specs_title']), 'price_title': '', 'price_note': '', 'installment': '', 'limited': '', 'cta': cta},
+        'highlight': key, 'end': c(BANK['end']),
+        'vo': {'hook': first, 'hero': rest[0] if rest else '', 'specs': '، '.join(rest[1:3]), 'price': key, 'cta': c(BANK['vo_cta']).format(b=settings.get('brand', 'متجرنا'))},
+        'caption': f"{first[:100]} {' '.join(settings.get('hashtags') or [])}".strip(), 'music': '', 'template': None, 'angle': 'نص التاجر', 'tone': '',
     }
 
 

@@ -46,6 +46,27 @@ def add_url(_id, url):
     return aid
 
 
+def add_text(_id, arg):
+    """An ad from your own words (an offer, an announcement, a message to customers) — no product needed.
+    arg: JSON {"text": "...", "image": "optional picture link"} or just the text."""
+    import hashlib
+    try: d = json.loads(arg) if (arg or '').strip().startswith('{') else {'text': arg}
+    except Exception: d = {'text': arg}
+    text = (d.get('text') or '').strip()
+    if len(text) < 3: raise RuntimeError('نص الإعلان قصير جداً')
+    from engine import library
+    imgs = [d['image'].strip()] if (d.get('image') or '').strip().startswith('http') else []
+    if not imgs:                                   # no picture: the store's logo stands in for the product
+        lg = library.get('logo-color') or next(iter(library.of('logo')), None)
+        imgs = [os.path.join(store.ROOT, lg['file']) if lg else os.path.join(store.ROOT, 'engine', 'template', 'logo.png')]
+    first = text.split('\n')[0].strip()
+    p = {'id': 'text-' + hashlib.sha1(text.encode()).hexdigest()[:8], 'kind': 'text', 'name': first[:60], 'description': text, 'price': None,
+         'images': imgs, 'url': store.settings().get('store_url') or '', 'categories': []}
+    aid = new_ad(p, 'text', d.get('note', '')); q = store.queue(); q['items'].insert(0, aid); store.save_queue(q)
+    make(aid)
+    return aid
+
+
 def make_product(pid, note=''):
     """You picked a product in the app: make its ad now and put it first in line."""
     c = store.catalog(); p = c['products'].get(str(pid))
@@ -130,6 +151,7 @@ def make(aid, note=''):
 
 def enrich(p):
     """Fresh full details from Salla (description, options, specs) when the store is connected; the saved copy otherwise."""
+    if p.get('kind') == 'text': return p
     try:
         if str(p.get('id', '')).isdigit() and (os.environ.get('SALLA_REFRESH_TOKEN') or os.path.exists(os.path.join(store.DATA, 'vault.json'))):
             from engine import salla
@@ -351,13 +373,13 @@ def push_test(*_):
     notify('إشعار تجريبي ✓', 'الإشعارات تعمل على جهازك، وستصلك هنا تنبيهات الإعلانات الجاهزة وعمليات النشر.')
 
 
-ACTIONS = {'diag': diag, 'lib_index': lib_index, 'remix': remix, 'oauth': oauth, 'push_setup': push_setup, 'push_test': push_test, 'sync': lambda i, a: sync(), 'make_product': make_product, 'add_url': add_url, 'make': lambda i, a: make(i, a), 'redo': lambda i, a: redo(i, a),
+ACTIONS = {'add_text': add_text, 'diag': diag, 'lib_index': lib_index, 'remix': remix, 'oauth': oauth, 'push_setup': push_setup, 'push_test': push_test, 'sync': lambda i, a: sync(), 'make_product': make_product, 'add_url': add_url, 'make': lambda i, a: make(i, a), 'redo': lambda i, a: redo(i, a),
            'prepare': prepare, 'publish': publish, 'remind': remind, 'expire': expire}
 
 
 def main():
     action, aid, arg = (sys.argv[1:] + ['', '', ''])[:3]
-    if action in ('make', 'redo', 'prepare', 'add_url', 'make_product', 'publish', 'remix', 'sync'): progress.start()
+    if action in ('make', 'redo', 'prepare', 'add_url', 'add_text', 'make_product', 'publish', 'remix', 'sync'): progress.start()
     try:
         ACTIONS[action](aid, arg)
         progress.stop(False)

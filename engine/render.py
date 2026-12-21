@@ -347,7 +347,7 @@ def build(product, script, s, out_mp4, stills=None, work=None, music=None, templ
     ad = {
         'scenes': scenes, 'hook': script['hook'], 'words': script.get('words') or [], 'title': script['title'], 'subtitle': script.get('subtitle', ''),
         'specs': script['specs'], 'end': script['end'], 'imgs': [data_url(x) for x in imgs], 'seed': seed,
-        'price_value': price or 0, 'price_text': f'{price:g}' if price else '', 'old_price': f"{product['regular_price']:g}" if product.get('regular_price') else '',
+        'highlight': script.get('highlight') or '', 'price_value': price or 0, 'price_text': f'{price:g}' if price else '', 'old_price': f"{product['regular_price']:g}" if product.get('regular_price') else '',
         'tamara': bool(s.get('tamara')), 'limited': (qty is not None and not product.get('unlimited') and qty <= 3),
         'labels': script.get('labels') or {}, 'cta': (script.get('labels') or {}).get('cta') or s.get('cta') or 'اطلبه الآن', 'brand': s.get('brand', ''), 'url': s.get('store_url', ''),
         'logo': s.get('show_logo', True), 'transitions': s.get('transitions', True), 'accent': s.get('accent') or '#3120ff', 'accent2': s.get('accent2') or '#4fe3ff',

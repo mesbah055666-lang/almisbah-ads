@@ -71,8 +71,9 @@ def _weighted(rng, items, scores):
     return items[-1]
 
 
-def _pick(rng, kind, ind, tags, recent, role=None, exclude=(), allowed=None):
-    pool = [x for x in library.of(kind) if x['id'] not in exclude and (role is None or role in (x.get('roles') or [role]))]
+def _pick(rng, kind, ind, tags, recent, role=None, exclude=(), allowed=None, text_ad=False):
+    pool = [x for x in library.of(kind) if x['id'] not in exclude and (role is None or role in (x.get('roles') or [role]))
+            and (kind != 'scene' or bool(x.get('text_only')) == (text_ad and role == 'price'))]
     if allowed is not None: pool = [x for x in pool if x['id'] in allowed] or pool
     if not pool: return None
     return _weighted(rng, pool, [_score(x, ind, tags, recent) for x in pool])
@@ -122,6 +123,8 @@ def _ok(iid, kind, role=None):
 def decide(product, script, s, st, pin=None, force=()):
     """-> (recipe dict of ids, legacy template name or None, why). A recipe is like an ad template, but finished."""
     rng = random.Random()
+    text_ad = product.get('kind') == 'text'
+    if text_ad and pin in LEGACY: pin = None
     ind = detect_industry(product, s)
     tags = _tags_for(product, script, ind)
     recent = set(st.get('recent_parts', [])[-40:]) | set(st.get('recent_ads', [])[-3:])
@@ -137,7 +140,7 @@ def decide(product, script, s, st, pin=None, force=()):
         if a and a.get('type') == 'ad':
             if a.get('legacy'): return None, a['legacy'], 'اخترته أنت'
             return _from_ad(a), None, 'اخترته أنت'
-    if mode == 'legacy':
+    if mode == 'legacy' and not text_ad:
         allowed = [t for t in (s.get('templates') or LEGACY) if t in LEGACY] or LEGACY
         fresh = [t for t in allowed if t not in st.get('recent_templates', [])[-2:]] or allowed
         return None, rng.choice(fresh), 'القوالب الأصلية'
@@ -146,7 +149,7 @@ def decide(product, script, s, st, pin=None, force=()):
     modern = [a for a in ads if not a.get('legacy')]
     if not modern: return None, rng.choice(LEGACY), 'المكتبة فاضية'
     # the six originals still come up now and then (settings.legacy_share, default 10%)
-    if legacy_ok and rng.random() < float(s.get('legacy_share', .1)) and not force:
+    if legacy_ok and not text_ad and rng.random() < float(s.get('legacy_share', .1)) and not force:
         a = _weighted(rng, legacy_ok, [_score(x, ind, tags, recent) for x in legacy_ok]); return None, a['legacy'], 'من القوالب الأصلية'
 
     ai = ai_pick(product, script, ind, tags, rng, recent, s) if mode != 'whole' else None
@@ -157,6 +160,7 @@ def decide(product, script, s, st, pin=None, force=()):
     rec = _from_ad(base) if mode != 'free' else {'base': None, 'scenes': {r: {} for r in ROLES}}
     if mode == 'whole' and not force:
         _collection(rec, s, st, rng)
+        if text_ad: _text_price(rec, rng, ind, tags, recent)
         return rec, None, why or f"قالب كامل: {base.get('name')}"
 
     rate = float(s.get('mix_rate', .45)) if mode == 'mix' else 1.0
@@ -236,9 +240,16 @@ def decide(product, script, s, st, pin=None, force=()):
         elif k == 'sound': rec['sounds'] = [fid] + rec['sounds']
         elif k == 'font': rec['fonts']['head'] = fid
     _collection(rec, s, st, rng)
+    if text_ad: _text_price(rec, rng, ind, tags, recent)
     _fit_light(rec, rng, ind, tags, recent)
     rec['industry'] = ind; rec['mode'] = mode
     return rec, None, why or (f"{mode}: {base.get('name', '')}" if base else mode)
+
+
+def _text_price(rec, rng, ind, tags, recent):
+    """A text ad has no price: its price scene becomes a big key-message scene."""
+    it = _pick(rng, 'scene', ind, tags, recent, role='price', text_ad=True)
+    if it: rec['scenes']['price']['scene'] = it['id']
 
 
 def _collection(rec, s, st, rng):

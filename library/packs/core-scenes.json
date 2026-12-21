@@ -791,6 +791,24 @@
    "css": ".X .et{color:var(--ink);font-family:var(--fh)}\n.X .tk{left:110px;top:1300px;width:860px;height:300px;display:flex;border-radius:30px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.4)}\n.X .tk .l{flex:1;background:#fff;color:#111;display:flex;flex-direction:column;align-items:center;justify-content:center;border-left:8px dashed var(--acc)}\n.X .tk .l b{font-size:80px;font-weight:900}.X .tk .l span{font-size:40px;font-weight:700;opacity:.7}\n.X .tk .r{width:260px;background:var(--acc);color:#fff;padding:70px}.X .tk .r svg{width:100%;height:100%}",
    "author": "المصباح",
    "name_en": "Offer Ticket"
+  },
+  {
+   "id": "sc-price-message",
+   "type": "scene",
+   "name": "العبارة الأهم",
+   "name_en": "Key Message",
+   "roles": [
+    "price"
+   ],
+   "tags": [
+    "عام",
+    "نص"
+   ],
+   "text_only": true,
+   "author": "المصباح",
+   "desc": "بديل مشهد السعر في الإعلانات النصية: يعرض أهم عبارة بخط كبير",
+   "code": "const {A,el,text,product,s,e,d,at,sfx,shake,impact,flash,on,price,lab,P,icon,iconFor,fit,font}=api;\n\nconst pt=el('div','a big pt'); pt.style.top='300px'; text(pt,lab('price_title',''),{at:s+.1});\nconst bx=el('div','a box'); const h=el('div','big h',null,bx); const r=text(h,(A.highlight||A.title||'').split('\\n'),{at:s+.35,split:'lines'}); fit(h,150,70,9);\nsfx(s+.35,'hit',.8); shake(s+.45,18); impact(r.end,540,900,18);\non(t=>{const k=back(p(t,s+.25,.45)); bx.style.transform=`scale(${k}) rotate(${(1-k)*-6}deg)`; bx.style.opacity=cl(k*2);});\nconst pb=el('div','a'); Object.assign(pb.style,{left:'330px',top:'1380px',width:'420px',height:'420px'}); product(pb,{at:s+.5});",
+   "css": ".X .pt{color:var(--ink);font-family:var(--fh);font-size:84px}\n.X .box{left:70px;top:560px;width:940px;padding:70px 30px;border-radius:56px;background:linear-gradient(160deg,var(--acc),color-mix(in srgb,var(--acc) 55%,#000));box-shadow:0 40px 100px rgba(0,0,0,.45);border:6px solid var(--acc2)}\n.X .h{position:relative;width:auto;padding:0;color:#fff;font-family:var(--fh)}"
   }
  ]
 }
