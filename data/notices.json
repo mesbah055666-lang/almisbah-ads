@@ -1,12 +1,5 @@
 [
  {
-  "id": "20261220152651423260",
-  "t": "2026-12-20T15:26:51Z",
-  "title": "تجربة الإشعارات ✓",
-  "body": "الإشعارات شغّالة على جوالك. بيوصلك هنا كل إعلان جاهز وكل نشر.",
-  "hash": ""
- },
- {
   "id": "20261220155618896845",
   "t": "2026-12-20T15:56:18Z",
   "title": "إعلان جاهز للمراجعة",
@@ -207,6 +200,13 @@
   "t": "2026-12-21T16:29:42Z",
   "title": "حدث خطأ في المصباح إعلانات",
   "body": "sync: سلة رفضت الطلب /categories (HTTP 401): {\"status\":401,\"success\":false,\"error\":{\"code\":\"Unauthorized\",\"message\":\"Your IP address (3.42.157.139) isn't in the current App's IP whitelist!\"}}",
+  "hash": ""
+ },
+ {
+  "id": "20261221163342366283",
+  "t": "2026-12-21T16:33:42Z",
+  "title": "حدث خطأ في المصباح إعلانات",
+  "body": "sync: سلة رفضت الطلب /categories (HTTP 401): {\"status\":401,\"success\":false,\"error\":{\"code\":\"Unauthorized\",\"message\":\"Your IP address (3.42.157.111) isn't in the current App's IP whitelist!\"}}",
   "hash": ""
  }
 ]
