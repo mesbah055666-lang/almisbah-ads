@@ -75,5 +75,6 @@
  "legacy_share": 0.1,
  "industry": "auto",
  "ai_compose": true,
- "pace": "auto"
+ "pace": "auto",
+ "collections": []
 }
