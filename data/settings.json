@@ -26,7 +26,7 @@
  "llm_provider": "claude",
  "claude_model": "claude-sonnet-5-5",
  "voice_provider": "elevenlabs",
- "eleven_voice_id": "qIEmD8sfi4dghtzs0qfd",
+ "eleven_voice_id": "JIAxGmc1VaVSBIoJ66Ck",
  "eleven_model": "eleven_v3",
  "lahajati_voice_id": "",
  "lahajati_dialect_id": "",
@@ -49,7 +49,7 @@
  "sfx_level": "normal",
  "music_mode": "ai",
  "eleven_voice_ids": [
-  "qIEmD8sfi4dghtzs0qfd"
+  "JIAxGmc1VaVSBIoJ66Ck"
  ],
  "lahajati_voice_ids": [],
  "sfx_pack": "random",
