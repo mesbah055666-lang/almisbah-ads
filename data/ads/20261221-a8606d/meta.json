@@ -26,129 +26,189 @@
   "brand": null
  },
  "note": "",
- "updated": "2026-12-21T11:01:11Z",
+ "updated": "2026-12-21T11:08:28Z",
  "script": {
   "hook": [
-   "تحسب لازم",
-   "تدفع كثير؟"
+   "زمان: تمسح صورك",
+   "الحين: *128GB*"
   ],
   "words": [
-   "واتساب",
-   "سناب",
-   "مكالمات",
-   "يوتيوب",
-   "خرائط",
    "صور",
    "فيديوهات",
-   "تصفح",
+   "سناب",
+   "واتساب",
    "تطبيقات",
-   "ألعاب خفيفة"
+   "مكالمات",
+   "تصفح",
+   "ألعاب",
+   "موسيقى",
+   "خرائط"
   ],
-  "title": "INFINIX SMART20",
-  "subtitle": "جوال 4G تيتانيوم",
+  "title": "INFINIX SMART 20",
+  "subtitle": "تيتانيوم 4G",
   "specs": [
-   {
-    "value": "4GB",
-    "label": "رام"
-   },
    {
     "value": "128GB",
     "label": "تخزين"
+   },
+   {
+    "value": "4GB",
+    "label": "رام"
    },
    {
     "value": "4G",
     "label": "شبكة"
    },
    {
-    "value": "Titanium",
+    "value": "تيتانيوم",
     "label": "اللون"
    }
   ],
   "labels": {
-   "specs_title": "اللي تحصله",
-   "price_title": "كم تتوقع؟",
+   "specs_title": "اللي يفرّح فيه",
+   "price_title": "سعر الفرحة",
    "price_note": "بالريال السعودي",
-   "installment": "تقسيط متاح مع تمارا",
+   "installment": "وتقدر تقسّطها مع تمارا",
    "limited": "",
-   "cta": "اطلب جوالك"
+   "cta": "اطلب هديتك"
   },
   "end": [
-   "شوفه بنفسك",
-   "وقرر أنت"
+   "فاجئ أحد *تحبه*",
+   "هديتك جاهزة"
   ],
   "vo": {
-   "hook": "تحسب إن الجوال اللي فيه تخزين كبير لازم يكلفك كثير؟ [calm] مو دايم.",
-   "hero": "إنفينكس سمارت عشرين، بلون تيتانيوم. [confident] عندك ثلاث أسباب تغيّر نظرتك.",
-   "specs": "الأول: أربعة جيجا رام. والثاني: مئة وثمانية وعشرين جيجا تخزين، مساحة لصورك وتطبيقاتك. [pause]",
-   "price": "والثالث، وهو الأقوى: كل هذا بستمية وثمانين ريال بس. وإذا تفضّل التقسيط، تمارا موجودة.",
-   "cta": "شوفه بنفسك، وخلّ التجربة تقنعك. من متجر المصباح الأزرق."
+   "hook": "[laughs] زمان كنت أمسح صوري عشان أصوّر غيرها. الحين؟ مئة وثمانية وعشرين جيجا.",
+   "hero": "جرّبت إنفينكس سمارت عشرين بلون تيتانيوم، وقلت: هذي هدية. لو عندك أحد قريب منك يشتكي دايم إن المساحة امتلت، هذا جوّاله الجديد.",
+   "specs": "رام أربعة جيجا، وتخزين مئة وثمانية وعشرين، وشبكة فور جي. يعني صوره وتطبيقاته كلها لها مكان.",
+   "price": "السعر ستمية وثمانين ريال، وإذا تحب تقسّط، تمارا معاك.",
+   "cta": "[whispers] فاجئ أحد تحبه، من متجر المصباح الأزرق. هديتك جاهزة."
   },
-  "caption": "جوال بتخزين كبير وسعر هادي: ستمية وثمانين ريال، والتقسيط متاح مع تمارا 💙 #إنفينكس #جوالات #السعودية",
+  "caption": "فاجئ أحد تحبه بإنفينكس سمارت 20 🎁 680 ريال وتقسيط مع تمارا #هدية #انفينكس #المصباح_الأزرق",
   "template": "impact",
-  "music": "Modern upbeat electronic pop instrumental, confident and calm like a tech news broadcast intro, clean synth plucks, soft punchy kick, light claps, subtle bass, 105 BPM, bright and trustworthy mood, builds gently toward the end with a short satisfying resolve",
-  "angle": "افتراض غلط + ثلاث أسباب",
-  "tone": "واثق وهادئ",
+  "music": "Upbeat modern pop-electronic instrumental, youthful and warm, around 110 BPM, plucky synth arpeggios, soft claps, light bouncy bassline, sparkling bell accents for a gift-surprise feeling, clean and cheerful, no vocals",
+  "angle": "زمان والحين + هدية",
+  "tone": "شبابي",
   "recipe": {
-   "hook": "assumption",
-   "body": "three",
-   "cta": "curiosity",
-   "tone": "واثق وهادئ",
-   "voice_of": "مذيع واثق",
-   "twist": "",
+   "hook": "oldnew",
+   "body": "gift",
+   "cta": "gift",
+   "tone": "شبابي",
+   "voice_of": "عميل جرّبه",
+   "twist": "اختم بجملة قصيرة جداً من كلمتين",
    "segment": ""
   }
  },
- "caption": "جوال بتخزين كبير وسعر هادي: ستمية وثمانين ريال، والتقسيط متاح مع تمارا 💙 #إنفينكس #جوالات #السعودية",
- "total": 35.77,
+ "caption": "فاجئ أحد تحبه بإنفينكس سمارت 20 🎁 680 ريال وتقسيط مع تمارا #هدية #انفينكس #المصباح_الأزرق",
+ "total": 39.46,
  "voice": "eleven",
- "music_used": "ai",
- "sfx": 31,
- "sfx_pack": "cinematic",
+ "music_used": "beat: house 121bpm",
+ "sfx": 20,
+ "sfx_pack": "punchy",
  "recipe": {
-  "hook": "assumption",
-  "body": "three",
-  "cta": "curiosity",
-  "tone": "واثق وهادئ",
-  "voice_of": "مذيع واثق",
-  "twist": "",
+  "hook": "oldnew",
+  "body": "gift",
+  "cta": "gift",
+  "tone": "شبابي",
+  "voice_of": "عميل جرّبه",
+  "twist": "اختم بجملة قصيرة جداً من كلمتين",
   "segment": ""
  },
  "scenes": {
   "hook": [
    0.0,
-   5.843
+   7.39
   ],
   "hero": [
-   5.843,
-   6.162
+   7.39,
+   10.816
   ],
   "specs": [
-   12.005,
-   7.396
+   18.206,
+   7.555
   ],
   "price": [
-   19.401,
-   10.548
+   25.76,
+   4.804
   ],
   "cta": [
-   29.949,
-   5.224
+   30.564,
+   8.3
   ]
  },
- "template": "impact",
- "seed": 64632,
+ "template": "compose",
+ "seed": 131347,
  "composition": {
-  "legacy": "impact"
+  "base": "ad-modern-social",
+  "base_name": "ستوري سوشال",
+  "mode": "mix",
+  "industry": "electronics",
+  "scenes": {
+   "hook": {
+    "scene": "sc-hook-big",
+    "text_fx": "tx-cinema",
+    "product_fx": "pr-tilt"
+   },
+   "hero": {
+    "scene": "sc-hero-side",
+    "text_fx": "tx-slide-r",
+    "product_fx": "pr-slide"
+   },
+   "specs": {
+    "scene": "sc-specs-stack",
+    "text_fx": "tx-glitch",
+    "product_fx": "pr-float"
+   },
+   "price": {
+    "scene": "sc-price-slash",
+    "text_fx": "tx-skew",
+    "product_fx": "pr-dolly"
+   },
+   "cta": {
+    "scene": "sc-cta-delivery",
+    "text_fx": "tx-pop",
+    "product_fx": "pr-float"
+   }
+  },
+  "bg": "bg-shift",
+  "frame": "fr-stories",
+  "overlays": [],
+  "transitions": [
+   "tr-diag",
+   "tr-zoomblur",
+   "tr-ink",
+   "tr-iris"
+  ],
+  "fonts": {
+   "head": "font-tajawal",
+   "body": "font-tajawal"
+  },
+  "palette": {
+   "acc": "#111111",
+   "acc2": "#00f5d4"
+  },
+  "sounds": [
+   "snd-pack-punchy",
+   "snd-swish",
+   "snd-blip"
+  ],
+  "music": "house"
  },
- "compose_why": "من القوالب الأصلية",
- "version": 1,
+ "compose_why": "mix: ستوري سوشال",
+ "version": 2,
  "approved": false,
- "cost": 0.0297,
- "warnings": [],
+ "cost": 0.03316,
+ "warnings": [
+  "لم تُولَّد الموسيقى بالذكاء الاصطناعي، واستُخدم الإيقاع المجاني. السبب: ElevenLabs music: HTTP 429: {'type': 'rate_limit_error', 'code': 'system_busy', 'message': 'The system is experiencing heavy traffic. Please try again.', 'status': 'system_busy', 'request_id': '926279bc59902273e8da9e51624258a1', 'docs_url': 'https://elevenlabs.io/docs/eleven-api/resources/errors#rate-limiting-and-concurrency'}"
+ ],
  "log": [
   {
    "t": "2026-12-21T11:01:11Z",
    "msg": "الإعلان جاهز"
+  },
+  {
+   "t": "2026-12-21T11:08:28Z",
+   "msg": "الإعلان جاهز"
   }
- ]
+ ],
+ "template_pick": null
 }
