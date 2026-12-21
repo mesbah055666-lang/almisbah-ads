@@ -1,0 +1,157 @@
+{
+ "id": "20261221-2b4aef",
+ "created": "2026-12-21T12:43:26Z",
+ "status": "ready",
+ "source": "url",
+ "product": {
+  "id": "1905665545",
+  "name": "MONITOR DELL 24INCH P2422H",
+  "url": "https://bluem.co/ar/Wzojabr",
+  "price": 497.0,
+  "regular_price": null,
+  "currency": "SAR",
+  "images": [
+   "https://cdn.salla.sa/dPNRyP/4529562c-e972-412b-b00b-b7c1b50a4fb7-500x500-VQ6WkW2CwBaij18PAVxixKTgQt4uIMe14klLMWeh.png",
+   "https://cdn.salla.sa/dPNRyP/a7026986-e9be-4d7c-9dbe-265c6b03ef4c-1000x1000-VQ6WkW2CwBaij18PAVxixKTgQt4uIMe14klLMWeh.png",
+   "https://cdn.salla.sa/dPNRyP/5b675fe4-837b-4d6d-827a-6a5fc9ed9c3a-981.01265822785x1000-B0QgGSncayRWOjjg3sNi4yogjwPpJpIx28OFoSqV.png",
+   "https://cdn.salla.sa/dPNRyP/GUK9dSyzrPXB54HA1tpPTHKQV4CkVH8AcsO90t05.png",
+   "https://cdn.salla.sa/dPNRyP/GUK9dSyzrPXB54HA1tpPTHKQV4CkVH8AcsO90t05.png",
+   "https://cdn.salla.sa/dPNRyP/GUK9dSyzrPXB54HA1tpPTHKQV4CkVH8AcsO90t05.png"
+  ],
+  "description": "شاشة ديل 27 بوصة فائقة النحافة بدقة 4K UHD (Dell Ultrathin Monitor) تجربة بصرية مذهلة: تأتي الشاشة بمقاس 27 بوصة مدعومة بلوحة IPS المتطورة، لتمنحك زوايا رؤية فائقة الاتساع وألواناً حيوية وواقعية للغاية (Vivid Color)، مما يجعلها الخيار المثالي لمصممي الجرافيك، صناع المحتوى، ومحبي مشاهدة الأفلام الطبيعية بدقة 4K UHD العالية.\n تصميم عصري ونحيف جداً: تتميز الشاشة بإطار شبه معدوم (Ultra-thin Bezel) من ثلاث جهات، مما يعزز من مساحة الرؤية الفعلية ويمنح مكتبك مظهراً سينمائياً وعصرياً يسهل دمجها في بيئات العمل متعددة الشاشات.\n قاعدة متينة وأنيقة: ترتكز الشاشة على حامل معدني متين ومصقول باللون الفضي (Silver) يحمل شعار العلامة التجارية العريقة \" DELL \"، وتوفر القاعدة تصميماً مدمجاً ومسطحاً يسمح باستغلال مساحة المكتب بفاعلية لوضع لوحة المفاتيح أو الملحقات الأخرى.\n إنتاجية وراحة بصرية: الشاشة مثالية لفترات العمل الطويلة بفضل دقتها العالية التي تمنع إجهاد العين، وتعرض النصوص والرسوم البيانية بوضوح متناهٍ يعزز من إنتاجيتك اليومية سواء في المكتب أو المنزل.\n اقرأ المزيد",
+  "specs": [],
+  "quantity": null,
+  "unlimited": false,
+  "status": "sale",
+  "categories": [],
+  "brand": null
+ },
+ "note": "",
+ "updated": "2026-12-21T12:46:47Z",
+ "script": {
+  "hook": [
+   "إطار شبه معدوم",
+   "من ثلاث جهات"
+  ],
+  "words": [
+   "تصميم جرافيك",
+   "صناعة محتوى",
+   "أفلام",
+   "شغل مكتبي",
+   "البيت",
+   "شاشات متعددة",
+   "نصوص واضحة",
+   "رسوم بيانية",
+   "ساعات طويلة",
+   "ألوان حيّة"
+  ],
+  "title": "Dell P2422H",
+  "subtitle": "شاشة IPS نحيفة",
+  "specs": [
+   {
+    "value": "IPS",
+    "label": "لوحة متطورة"
+   },
+   {
+    "value": "3 جهات",
+    "label": "إطار شبه معدوم"
+   },
+   {
+    "value": "Vivid",
+    "label": "ألوان حيّة"
+   },
+   {
+    "value": "Silver",
+    "label": "حامل معدني"
+   }
+  ],
+  "labels": {
+   "specs_title": "وش يميزها",
+   "price_title": "وسعرها؟",
+   "price_note": "ريال سعودي",
+   "installment": "قسّطها مع تمارا",
+   "limited": "",
+   "cta": "اطلبها الحين"
+  },
+  "end": [
+   "شوفها بنفسك",
+   "عينك تشكرك"
+  ],
+  "vo": {
+   "hook": "[excited] إطار شبه معدوم، من ثلاث جهات. [pause] هذا مو تصميم عادي.",
+   "hero": "يقولون الشاشة المكتبية شكلها ممل؟ غلط. هذي ديل بلوحة IPS، وتخلي مكتبك يبان سينمائي.",
+   "specs": "زوايا رؤية واسعة، وألوان حيّة. وحامل معدني فضي، وقاعدته مسطحة، تبقي مكان للكيبورد.",
+   "price": "وسعرها؟ أربعمية وسبعة وتسعين ريال. وإذا تفضّل التقسيط، تمارا موجودة.",
+   "cta": "من المصباح الأزرق. شوفها بنفسك وتعرف ليش تلفت. [calm] عينك تشكرك."
+  },
+  "caption": "شاشة ديل IPS بإطار شبه معدوم وحامل معدني فضي. مكتبك يستاهل 🔥 #شاشة_ديل #مكتبك #المصباح_الأزرق",
+  "template": "impact",
+  "music": "Modern upbeat electronic instrumental, punchy synth bass, crisp claps and light hi-hats, clean tech vibe with a catchy short riff, confident youthful energy, around 112 BPM, builds slightly at the price reveal and ends on a sharp single hit",
+  "angle": "الدليل أول + صح ولا غلط",
+  "tone": "شبابي",
+  "recipe": {
+   "hook": "proof",
+   "body": "myth",
+   "cta": "curiosity",
+   "tone": "شبابي",
+   "voice_of": "صديق يوصي صديقه",
+   "twist": "اختم بجملة قصيرة جداً من كلمتين",
+   "segment": ""
+  }
+ },
+ "caption": "شاشة ديل IPS بإطار شبه معدوم وحامل معدني فضي. مكتبك يستاهل 🔥 #شاشة_ديل #مكتبك #المصباح_الأزرق",
+ "total": 39.22,
+ "voice": "eleven",
+ "music_used": "ai",
+ "sfx": 20,
+ "sfx_pack": "soft",
+ "recipe": {
+  "hook": "proof",
+  "body": "myth",
+  "cta": "curiosity",
+  "tone": "شبابي",
+  "voice_of": "صديق يوصي صديقه",
+  "twist": "اختم بجملة قصيرة جداً من كلمتين",
+  "segment": ""
+ },
+ "scenes": {
+  "hook": [
+   0.0,
+   6.672
+  ],
+  "hero": [
+   6.672,
+   8.328
+  ],
+  "specs": [
+   15.001,
+   8.895
+  ],
+  "price": [
+   23.895,
+   6.83
+  ],
+  "cta": [
+   30.725,
+   7.893
+  ]
+ },
+ "template": "studio",
+ "seed": 900319,
+ "composition": {
+  "legacy": "studio"
+ },
+ "compose_why": "من القوالب الأصلية",
+ "pace": "medium",
+ "logo": "logo-classic",
+ "version": 1,
+ "approved": false,
+ "cost": 0.03439,
+ "warnings": [],
+ "log": [
+  {
+   "t": "2026-12-21T12:46:47Z",
+   "msg": "الإعلان جاهز"
+  }
+ ]
+}
