@@ -1,0 +1,167 @@
+{
+ "id": "20261222-875e72",
+ "created": "2026-12-22T14:04:49Z",
+ "status": "ready",
+ "source": "picked",
+ "product": {
+  "id": "80430292",
+  "name": "خلاط كهربائي DLC ستانلس ستيل مع مطحنة سعة 1.5 لتر بقوة 300 واط",
+  "url": "https://bluem.co/ar/dbKRPXA",
+  "price": 107.0,
+  "regular_price": null,
+  "currency": "SAR",
+  "images": [
+   "https://cdn.salla.sa/dPNRyP/f09ef9a8-bace-40c3-8986-049417ed74a7-500x500-g67hVgvarZOH46QiIetdhePTRzw5kozW5StWItC2.png",
+   "https://cdn.salla.sa/dPNRyP/27463fb8-f440-4220-80d8-0fb6c22ef653-1000x1000-g67hVgvarZOH46QiIetdhePTRzw5kozW5StWItC2.png"
+  ],
+  "description": "خلاط كهربائي أبيض من لوازم 50040 مصمم لخلط العصائر والمأكولات بسرعة وسهولة.\n يتضمن ملحقة مطحنة صغيرة مثالية لطحن التوابل والقهوة بفعالية.\n يتميز بسعة واسعة في الوعاء الرئيسي لاستيعاب كميات كبيرة من المكونات.\n يدعم إعدادات متعددة للتحكم في سرعة الخلط حسب الحاجة.\n تصميم عملي ومدمج يسهل تنظيفه واستخدامه في المطبخ اليومي.",
+  "quantity": 2,
+  "unlimited": false,
+  "status": "sale",
+  "categories": [
+   "1094969790",
+   "674837276"
+  ],
+  "brand": null,
+  "subtitle": "",
+  "promotion": "",
+  "options": [],
+  "weight": 1,
+  "sku": "6285697025220-1",
+  "specs": [],
+  "last_ad": null,
+  "ads": 0
+ },
+ "note": "",
+ "updated": "2026-12-22T14:07:21Z",
+ "script": {
+  "hook": [
+   "وش أهدي",
+   "لبيت جديد؟"
+  ],
+  "words": [
+   "عصائر",
+   "أكل",
+   "توابل",
+   "قهوة",
+   "خلط",
+   "طحن",
+   "سرعات",
+   "مطبخ يومي"
+  ],
+  "title": "خلاط DLC 1.5 لتر",
+  "subtitle": "مع مطحنة صغيرة",
+  "specs": [
+   {
+    "value": "1.5L",
+    "label": "سعة الوعاء"
+   },
+   {
+    "value": "300W",
+    "label": "قوة"
+   },
+   {
+    "value": "ستانلس",
+    "label": "ستيل"
+   },
+   {
+    "value": "مطحنة",
+    "label": "توابل وقهوة"
+   }
+  ],
+  "labels": {
+   "specs_title": "وش فيه؟",
+   "price_title": "سعره",
+   "price_note": "بالريال السعودي",
+   "installment": "قسّطه مع تمارا",
+   "limited": "باقي قطعتين",
+   "cta": "تسوّق"
+  },
+  "end": [
+   "هدية تنفع كل يوم",
+   "المصباح الأزرق"
+  ],
+  "vo": {
+   "hook": "[excited] وش أهدي لبيت جديد؟ اسمع، عندي لك الجواب!",
+   "hero": "خلاط ستانلس ستيل، ومعاه مطحنة صغيرة. عصير الصبح، وتوابل وقهوة بعدها، وكله بجهاز واحد. صدقني، اللي بتهديه بيستخدمه كل يوم.",
+   "specs": "وعاء واسع، لتر ونص. قوة ثلاثمية واط. وسرعات تتحكم فيها على كيفك. [pause] وتنظيفه سهل.",
+   "price": "[excited] بمية وسبعة ريال بس. وإذا تبي تقسّط، تمارا معك. والكمية قليلة، باقي قطعتين.",
+   "cta": "[calm] فرّح أخوك، أمك، أو صاحبك. تسوّق من المصباح الأزرق."
+  },
+  "caption": "هدية بيت جديد؟ خلاط ستانلس ١٫٥ لتر مع مطحنة بـ١٠٧ ريال، وتمارا تقسّطها 🎁 #هدية #مطبخ #السعودية",
+  "template": "impact",
+  "music": "Upbeat energetic instrumental pop-funk, bright plucked guitar, punchy claps, light synth stabs and a bouncy bassline, around 120 BPM, cheerful gift-giving mood, fast and playful, clean modern commercial feel",
+  "angle": "سؤال يفتح فضول + هدية",
+  "tone": "حماسي وسريع",
+  "recipe": {
+   "hook": "question",
+   "body": "gift",
+   "cta": "direct",
+   "tone": "حماسي وسريع",
+   "voice_of": "صديق يوصي صديقه",
+   "twist": "",
+   "segment": ""
+  }
+ },
+ "caption": "هدية بيت جديد؟ خلاط ستانلس ١٫٥ لتر مع مطحنة بـ١٠٧ ريال، وتمارا تقسّطها 🎁 #هدية #مطبخ #السعودية",
+ "total": 33.4,
+ "voice": "eleven",
+ "music_used": "ai",
+ "sfx": 23,
+ "sfx_pack": "soft",
+ "recipe": {
+  "hook": "question",
+  "body": "gift",
+  "cta": "direct",
+  "tone": "حماسي وسريع",
+  "voice_of": "صديق يوصي صديقه",
+  "twist": "",
+  "segment": ""
+ },
+ "scenes": {
+  "hook": [
+   0.0,
+   3.331
+  ],
+  "hero": [
+   3.331,
+   10.135
+  ],
+  "specs": [
+   13.466,
+   9.327
+  ],
+  "price": [
+   22.793,
+   5.91
+  ],
+  "cta": [
+   28.703,
+   4.097
+  ]
+ },
+ "template": "sale",
+ "seed": 498511,
+ "composition": {
+  "legacy": "sale"
+ },
+ "compose_why": "من القوالب الأصلية",
+ "pace": "fixed",
+ "speech_speed": 1.35,
+ "logo": "logo-classic",
+ "speaker": {
+  "provider": "ElevenLabs",
+  "id": "JIAxGmc1VaVSBIoJ66Ck",
+  "name": "JIAxGmc1VaVSBIoJ66Ck"
+ },
+ "version": 1,
+ "approved": false,
+ "cost": 0.02986,
+ "warnings": [],
+ "log": [
+  {
+   "t": "2026-12-22T14:07:21Z",
+   "msg": "الإعلان جاهز"
+  }
+ ]
+}
