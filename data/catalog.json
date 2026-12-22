@@ -1321,9 +1321,9 @@
     "https://cdn.files.salla.network/products/1303026490/d44093b7-ea62-4c6d-8352-33d644783765-original.webp"
    ],
    "description": "سماعة رأس لاسلكية من جي بي ال بتصميم مريح ومناسب للاستخدام اليومي.\n تعمل بتقنية البلوتوث لتوفير اتصال سلس بجهازك المفضل دون أسلاك.\n مجهزة بميكروفون مدمج لاستقبال المكالمات بوضوح أثناء الاستماع للموسيقى.\n تدعم تشغيل الموسيقى لمدة تصل إلى 57 ساعة متواصلة على شحنة واحدة.\n تتميز بإلغاء الضوضاء النشط لتوفير تجربة صوتية نقية خالية من التشويش.\n تصميمها الأسود الأنيق يناسب جميع الأذواق ويوفر راحة في الاستخدام الطويل.",
-   "quantity": 1,
+   "quantity": 0,
    "unlimited": false,
-   "status": "sale",
+   "status": "out",
    "categories": [
     "1094969790",
     "595917911"
@@ -1601,7 +1601,7 @@
     "https://cdn.files.salla.network/products/1303026490/c568cf07-57d7-492d-ac63-cca5181a4369-original.webp"
    ],
    "description": "",
-   "quantity": 4,
+   "quantity": 3,
    "unlimited": false,
    "status": "sale",
    "categories": [
@@ -2659,7 +2659,7 @@
     "https://cdn.salla.sa/dPNRyP/545e8a20-e22e-4540-8235-84acdabc15e2-1000x998.57954545455-JILIVPWOLG1eP5yeABRjnoDaDhQSFgEwooa03fYO.jpg"
    ],
    "description": "",
-   "quantity": 3,
+   "quantity": 2,
    "unlimited": false,
    "status": "sale",
    "categories": [
@@ -9496,14 +9496,17 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/702796c2-5c9e-4a09-b0a4-8df8b071a64f-500x499-XwHePTZoKeGv9w2pl8m7aZS1zOTjYoHMkBcNCCZr.png",
+    "https://cdn.files.salla.network/products/1303026490/48e7529b-b809-482c-9c41-3292f0eccaeb-thumbnail.webp",
+    "https://cdn.files.salla.network/products/1303026490/48e7529b-b809-482c-9c41-3292f0eccaeb-standard.jpeg",
     "https://cdn.salla.sa/dPNRyP/4fe22929-f1d0-417d-88c4-e95800e1eb43-1000x998-XwHePTZoKeGv9w2pl8m7aZS1zOTjYoHMkBcNCCZr.png"
    ],
    "description": "كوب عصير قابل للشحن من LC، مخصص لتجهيز العصائر في أي مكان.\n يتميز بتصميم أنيق وشكل زجالي شفاف يعرض محتوياته بوضوح.\n يحتوي على غطاء خاص يسهل حمل المشروب ويمنع التسرب أثناء التنقل.\n نموذج DLC-39051 يوفر حلاً عملياً للاستمتاع بالعصائر الطبيعية أينما ذهبت.",
-   "quantity": 1,
+   "quantity": 5,
    "unlimited": false,
    "status": "sale",
    "categories": [
+    "176702571",
+    "560790282",
     "1094969790",
     "674837276"
    ],
@@ -17884,9 +17887,9 @@
     "https://cdn.salla.sa/dPNRyP/b1692cd7-c33f-4a1c-aedc-b032606654bb-993x1000-TEBOjrNIGT9fKFtcaIaYEl3OWR9W2CrqhtxnKyRB.png"
    ],
    "description": "جاهز",
-   "quantity": 0,
+   "quantity": 2,
    "unlimited": false,
-   "status": "out",
+   "status": "sale",
    "categories": [
     "1094969790"
    ],
@@ -18108,7 +18111,7 @@
     "https://cdn.salla.sa/dPNRyP/827c7691-db59-4d99-abc0-2d1dc3735b9f-1000x1000-5Bd7wRH7yemA21VnavHuaqm8jdoz3zszBjec7Rjw.jpg"
    ],
    "description": "محول طاقة أسود بتصميم مضغوط يناسب الأجهزة الصغيرة مثل الراوترات.\n يتضمن كابل أسود ملفوف ومقبس كهربائي ثلاثي الأضلاع للمطابقة مع المنافذ القياسية.\n مناسب للاستخدام المنزلي أو المكاتب لتغذية الأجهزة الإلكترونية التي تتطلب نفس المواصفات.",
-   "quantity": 6,
+   "quantity": 5,
    "unlimited": false,
    "status": "sale",
    "categories": [
@@ -26743,9 +26746,9 @@
     "https://cdn.salla.sa/dPNRyP/f68f9abf-bd0b-4afd-b67c-248c0c025528-1000x1000-1hWUpTcCS03kdh0rB4HVh1OsdIIndOzQlWmnrSdf.jpg"
    ],
    "description": "جاهز",
-   "quantity": 0,
+   "quantity": 4,
    "unlimited": false,
-   "status": "out",
+   "status": "sale",
    "categories": [
     "1094969790"
    ],
@@ -34913,7 +34916,7 @@
     "https://cdn.salla.sa/dPNRyP/e6a2673a-58ac-4efb-a1df-69a6762a3531-955x1000-OIl2CqyWtGt2Qbv77ey4Rv8q2MbcV96be3HvbgtY.png"
    ],
    "description": "جاهز",
-   "quantity": 3,
+   "quantity": 2,
    "unlimited": false,
    "status": "sale",
    "categories": [
@@ -43686,15 +43689,19 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/ff8ecc5d-008d-4883-9750-bdc00730a657-500x483-jcHvKK2HKbJ5TfQCG8TQNuaCv9UTQrVe6WqJYjz7.png",
+    "https://cdn.files.salla.network/products/1303026490/6877e841-b886-4a50-b379-215600608e82-thumbnail.webp",
+    "https://cdn.files.salla.network/products/1303026490/6877e841-b886-4a50-b379-215600608e82-standard.jpeg",
     "https://cdn.salla.sa/dPNRyP/67819bab-48b9-46ee-94c7-e9c29cbfea03-1000x966-jcHvKK2HKbJ5TfQCG8TQNuaCv9UTQrVe6WqJYjz7.png"
    ],
    "description": "جاهز",
-   "quantity": 0,
+   "quantity": 2,
    "unlimited": false,
-   "status": "out",
+   "status": "sale",
    "categories": [
-    "1094969790"
+    "560790282",
+    "561405035",
+    "1094969790",
+    "674837276"
    ],
    "brand": null,
    "subtitle": "",
@@ -44483,34 +44490,6 @@
    "last_ad": null,
    "ads": 0
   },
-  "1311430837": {
-   "id": "1311430837",
-   "name": "دفايه مربع DLC5830*",
-   "url": "https://bluem.co/ar/PDZWqXg",
-   "price": 108.0,
-   "regular_price": null,
-   "currency": "SAR",
-   "images": [
-    "https://cdn.salla.sa/dPNRyP/bdbff92c-b78c-473a-8e9e-beb73c3a0eb8-488.5x500-9xLzUDY3eVxlQ2U8WhoSjJMvXi2jlp2ieNL4VpwQ.png",
-    "https://cdn.salla.sa/dPNRyP/283de6e0-5e58-4799-947c-d45c87c8cd83-977x1000-9xLzUDY3eVxlQ2U8WhoSjJMvXi2jlp2ieNL4VpwQ.png"
-   ],
-   "description": "جاهز",
-   "quantity": 0,
-   "unlimited": false,
-   "status": "out",
-   "categories": [
-    "1094969790"
-   ],
-   "brand": "DLC",
-   "subtitle": "",
-   "promotion": "",
-   "options": [],
-   "weight": 1,
-   "sku": "442015758307-1",
-   "specs": [],
-   "last_ad": null,
-   "ads": 0
-  },
   "576756395": {
    "id": "576756395",
    "name": "دفايه 800 وات DLC R5827*",
@@ -44550,8 +44529,8 @@
    "images": [
     "https://cdn.salla.sa/dPNRyP/9156d86a-4cdd-47ff-a6a7-f1eb374d4c38-500x500-uUID9cosLUY0ogzjNrqHw3QQyWHLq5DTBUgzgqC4.jpg",
     "https://cdn.salla.sa/dPNRyP/e56b0ccf-e93d-4346-be4e-54bd4e9884d1-1000x1000-uUID9cosLUY0ogzjNrqHw3QQyWHLq5DTBUgzgqC4.jpg",
-    "https://cdn.salla.sa/dPNRyP/c2adf7bd-3773-418b-887c-f2da60a74245-1000x1000-GLwlEReycxnsw8jQ8fNW5UPWgT1j1DXnh5TQibJH.jpg",
     "https://cdn.salla.sa/dPNRyP/6d0c738c-0bcc-4c68-b4dd-851662d74df9-1000x1000-fT1ZOKsEFclZvK0fyKiYZUl1wsZjEw1ClMTHYLEh.jpg",
+    "https://cdn.salla.sa/dPNRyP/c2adf7bd-3773-418b-887c-f2da60a74245-1000x1000-GLwlEReycxnsw8jQ8fNW5UPWgT1j1DXnh5TQibJH.jpg",
     "https://cdn.salla.sa/dPNRyP/d2334c47-ff90-4130-a432-aa3d1ca191b6-910.63829787234x1000-O8Q7PhETqUXeeWRRjEAKJKxMDVPIb5WtGVoIdGgx.jpg",
     "https://cdn.salla.sa/dPNRyP/c94567a5-e39a-4c91-9c71-daad9024b0a0-1000x998.11142587347-ZGInGnjNAJg0Q1j08NwLJMtjCr91OOotHHDCxs7L.png"
    ],
@@ -44659,5 +44638,5 @@
    "ads": 0
   }
  },
- "synced": "2026-12-21T17:04:38Z"
+ "synced": "2026-12-22T14:03:41Z"
 }
