@@ -1,12 +1,5 @@
 [
  {
-  "id": "20261220161301851008",
-  "t": "2026-12-20T16:13:01Z",
-  "title": "إعلان جاهز للمراجعة",
-  "body": "LENOVO TAB TB305FU 8IN WIFI4+128GB GRAY\nراجعه ووافق عليه قبل موعد النشر.",
-  "hash": "#ad/20261220-589c76"
- },
- {
   "id": "20261220161942796144",
   "t": "2026-12-20T16:19:42Z",
   "title": "إعلان جاهز للمراجعة",
@@ -208,5 +201,12 @@
   "title": "فحص الخدمات: كل شيء يعمل ✓",
   "body": "Claude: يعمل ✓ (claude-sonnet-5-5)\nElevenLabs: الاشتراك: المفتاح لا يملك صلاحية قراءة الحساب، وهذا لا يؤثر على الصوت أو الموسيقى ✓\nElevenLabs: الصوت JIAxGmc1VaVSBIoJ66Ck: يعمل ✓\nElevenLabs: الصوت qIEmD8sfi4dghtzs0qfd: يعمل ✓\nElevenLabs: الصوت DOgkJZvyheHnj1tX3CoK: يعمل ✓\nElevenLabs: الصوت LYrMhu3Gk4GkcHRl2Eoa: يعمل ✓\nElevenLabs: الصوت 5HAezIQAaoSgJypcI0NP: يعمل ✓\nElevenLabs: الموسيقى: تعمل ✓\nسلة: ",
   "hash": ""
+ },
+ {
+  "id": "20261222025650140145",
+  "t": "2026-12-22T02:56:50Z",
+  "title": "حان موعد النشر ⏰",
+  "body": "إعلان خبر جديد بانتظار موافقتك، ويُنشر فور الموافقة خلال ٣ ساعات.",
+  "hash": "#ad/20261221-4aabdb"
  }
 ]
