@@ -149,3 +149,19 @@ class CatalogueTests(unittest.TestCase):
         self.assertGreater(w/h,1.8)
         self.assertGreater(a[h//2,3*w//4,3],240)
         self.assertLess(a[h//2,int(w*.46),3],15)
+
+    def test_pasted_text(self):
+        from engine import writer
+        path = os.path.join(store.DATA,'features','1.json')
+        note = '• الشاشة: AMOLED\n١. الذاكرة: ٤ جيجابايت\nشحن سريع'
+        store.save(path,dict(text=note))
+        product = catalogue.with_features(self.p)
+        script = writer.write(product,{'llm_provider':'none'})
+        self.assertEqual(script['specs'][0],dict(label='الشاشة',value='AMOLED'))
+        self.assertEqual(script['specs'][1]['label'],'الذاكرة')
+        self.assertIn('شحن سريع',script['vo']['specs'])
+        manual=[dict(label='الشاشة',value='OLED')]
+        store.save(path,dict(text=note,specs=manual))
+        product = catalogue.with_features(self.p)
+        self.assertEqual(product['feature_text'],note)
+        self.assertEqual(writer.write(product,{'llm_provider':'none'})['specs'],manual)

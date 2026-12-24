@@ -95,6 +95,8 @@ def write(product, settings, note='', recent=None, rng=None, recent_recipes=()):
 
 def _claude(product, settings, note, recent, rng, recipe):
     facts = {k: product.get(k) for k in ('name', 'subtitle', 'promotion', 'price', 'regular_price', 'currency', 'description', 'quantity', 'brand', 'options', 'weight') if product.get(k)}
+    if product.get('feature_text'):
+        facts['ميزات من التاجر لاستخدامها في الإعلان، والخانات اليدوية لها الأولوية'] = product['feature_text']
     if product.get('manual_specs'):
         facts['مواصفات يدوية معتمدة لها الأولوية عند التعارض، اذكرها في التعليق الصوتي'] = product['manual_specs']
     if product.get('specs'): facts['specs_found'] = product['specs']
@@ -209,6 +211,18 @@ BANK = {
 }
 
 
+def pasted_specs(text):
+    out = []
+    for line in re.split(r'[\n;؛•]+', text or ''):
+        line = re.sub(r'^(?:[-*✓✔]|\d+[.)-])\s*', '', line.strip()).strip()
+        if not line: continue
+        pair = re.split(r'\s*[:：=]\s*|\s+[-–—]\s+', line, maxsplit=1)
+        label, value = pair if len(pair) == 2 else ('', line)
+        if value and len(label) <= 18 and len(value) <= 28:
+            out.append(dict(label=label, value=value))
+    return out[:4]
+
+
 def simple(product, settings, rng=None, recent=()):
     rng = rng or random.Random()
     used = set(recent or ())
@@ -219,7 +233,12 @@ def simple(product, settings, rng=None, recent=()):
     price = product.get('price'); p = f"{price:g}" if price else ''
     t = _title(product.get('name', ''))
     found = [x for x in (product.get('specs') or []) if x.get('value') and len(x['value']) <= 22]
-    specs = product.get('manual_specs') or (found[:4] if len(found) >= 2 else None) or _specs_from_name(product.get('name', '')) or [{'value': 'جديد', 'label': 'أصلي'}, {'value': '✓', 'label': 'متوفر الآن'}]
+    text = product.get('feature_text') or ''
+    provided = product.get('manual_specs') or pasted_specs(text)
+    narration = '، '.join((x['label']+' '+x['value']).strip() for x in provided)
+    if text and not narration:
+        narration = next((x.strip() for x in re.split(r'[.،؛!?؟\n]',text) if 0 < len(x.strip()) <= 170), '')
+    specs = provided or (found[:4] if len(found) >= 2 else None) or _specs_from_name(product.get('name', '')) or [{'value': 'جديد', 'label': 'أصلي'}, {'value': '✓', 'label': 'متوفر الآن'}]
     words = ['جديد', 'أصلي', 'متوفر', 'توصيل', 'عروض', 'جودة', 'ضمان المتجر', 'هدية', 'يومي', 'عملي']
     rng.shuffle(words)
     cta = settings.get('cta') if settings.get('cta') and settings.get('cta') not in ('اطلبه الآن',) else c(BANK['cta'])
@@ -228,7 +247,7 @@ def simple(product, settings, rng=None, recent=()):
         'labels': {'specs_title': c(BANK['specs_title']), 'price_title': c(BANK['price_title']), 'price_note': c(BANK['price_note']),
                    'installment': c(BANK['installment']) if tamara_ok(product, settings) else '', 'limited': c(BANK['limited']) if _limited(product) else '', 'cta': cta},
         'end': c(BANK['end']),
-        'vo': {'hook': c(BANK['vo_hook']), 'hero': c(BANK['vo_hero']).format(t=t), 'specs': '، '.join((x['label']+' '+x['value']).strip() for x in product.get('manual_specs', [])) or c(BANK['vo_specs']),
+        'vo': {'hook': c(BANK['vo_hook']), 'hero': c(BANK['vo_hero']).format(t=t), 'specs': narration or c(BANK['vo_specs']),
                'price': c(BANK['vo_price']).format(p=p) if p else 'وسعره يرضيك.', 'cta': c(BANK['vo_cta']).format(b=settings.get('brand', 'متجرنا'))},
         'caption': f"{product.get('name', '')[:70]} بـ {p} ريال {' '.join(settings.get('hashtags') or [])}".strip(),
         'music': '', 'template': None, 'angle': 'بنك العبارات', 'tone': '',

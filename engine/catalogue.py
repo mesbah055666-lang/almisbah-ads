@@ -36,7 +36,7 @@ def checked(p, catalog):
     full = {**p, **{k: v for k, v in live.items() if v not in (None, '', [], {})}}
     for k in ('quantity', 'unlimited', 'status', 'price', 'regular_price'):
         full[k] = live.get(k)
-    for field in ('manual_specs', 'store_specs'):
+    for field in ('manual_specs', 'store_specs', 'feature_text'):
         full.pop(field, None)
     full['specs'] = live.get('specs') or p.get('store_specs', p.get('specs', []))
     full['checked'] = store.now_iso()
@@ -121,4 +121,5 @@ def with_features(product):
     base = product.get('store_specs', product.get('specs') or [])
     labels = {s['label'].casefold() for s in manual if s['label']}
     merged = manual + [s for s in base if (s.get('label') or '').casefold() not in labels and s not in manual]
-    return dict(product, specs=merged, store_specs=base, manual_specs=manual)
+    text = str(prefs.get('text') or '').strip()[:4000]
+    return dict(product, specs=merged, store_specs=base, manual_specs=manual, feature_text=text)
