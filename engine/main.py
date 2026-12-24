@@ -30,6 +30,7 @@ def sync(target='', _arg=''):
         keep[p['id']] = p
 
     if scope == 'product':
+        progress.phase('products',0,1)
         try:
             p = salla.product(key)
             if p['id'] != key: raise ValueError('رقم المنتج غير مطابق')
@@ -377,6 +378,7 @@ def revoice(aid, arg=''):
     pick['speed'] = m.get('speech_speed') or pick['speed']
     total = float(m['total'])
     with tempfile.TemporaryDirectory() as work:
+        progress.phase('voice')
         clips = {}
         for key in render.ORDER:
             if not lines.get(key): continue
@@ -395,6 +397,7 @@ def revoice(aid, arg=''):
                 path = fitted
             clips[key] = path
         if not clips: raise RuntimeError('لا يوجد تعليق صوتي')
+        progress.phase('mix')
         vo = render.voice_track(m['scenes'], clips, total, os.path.join(work, 'vo.wav'))
         audio = render.final_mix(vo, fx, music, total, os.path.join(work, 'mix.m4a'), float(m.get('mix_volume', s.get('music_volume', .22))))
         subprocess.run(['ffmpeg','-y','-loglevel','error','-i',vo,'-c:a','aac','-b:a','192k',os.path.join(folder,'vo.m4a')], check=True)

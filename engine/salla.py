@@ -64,7 +64,10 @@ def _pages(path, **params):
         j = _get(path, page=page, per_page=60, **params)
         for x in j.get('data') or []: yield x
         pg = (j.get('pagination') or {})
-        if not pg or page >= int(pg.get('totalPages') or pg.get('total_pages') or 1): break
+        total = int(pg.get('totalPages') or pg.get('total_pages') or 1)
+        from engine import progress
+        progress.phase('categories' if path == '/categories' else 'products', page, total)
+        if page >= total: break
         page += 1
 
 
