@@ -7,7 +7,7 @@
   "id": "80430292",
   "name": "خلاط كهربائي DLC ستانلس ستيل مع مطحنة سعة 1.5 لتر بقوة 300 واط",
   "url": "https://bluem.co/ar/dbKRPXA",
-  "price": 107.0,
+  "price": 107,
   "regular_price": null,
   "currency": "SAR",
   "images": [
@@ -120,7 +120,7 @@
  },
  "scenes": {
   "hook": [
-   0.0,
+   0,
    3.331
   ],
   "hero": [
@@ -163,5 +163,6 @@
    "t": "2026-12-22T14:07:21Z",
    "msg": "الإعلان جاهز"
   }
- ]
+ ],
+ "deleted": true
 }
