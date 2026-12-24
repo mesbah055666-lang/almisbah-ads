@@ -88,56 +88,6 @@ def _refine(rgb, a):
     return rgb, a
 
 
-def _split(a):
-    """Boxes of separate products in one photo (front + back, or two colours): 2–4 pieces of similar size."""
-    import cv2, numpy as np
-    solid = cv2.morphologyEx((a > 100).astype(np.uint8), cv2.MORPH_CLOSE, np.ones((15, 15), np.uint8))
-    n, lab, st, _ = cv2.connectedComponentsWithStats(solid, 8)
-    parts = sorted([st[k] for k in range(1, n)], key=lambda r: -r[cv2.CC_STAT_AREA])
-    if len(parts) < 2: return _split_columns(a)
-    big = parts[0][cv2.CC_STAT_AREA]
-    same = [p for p in parts if p[cv2.CC_STAT_AREA] >= big * .3][:4]
-    if len(same) < 2: return _split_columns(a)
-    def box(p): x, y, w, h = p[:4]; return x, y, x + w, y + h
-    bs = [box(p) for p in same]
-    for i in range(len(bs)):                    # pieces that overlap a lot are one product with a gap, not two
-        for j in range(i + 1, len(bs)):
-            ix = max(0, min(bs[i][2], bs[j][2]) - max(bs[i][0], bs[j][0])); iy = max(0, min(bs[i][3], bs[j][3]) - max(bs[i][1], bs[j][1]))
-            if ix * iy > .25 * min((bs[i][2] - bs[i][0]) * (bs[i][3] - bs[i][1]), (bs[j][2] - bs[j][0]) * (bs[j][3] - bs[j][1])): return None
-    return sorted(bs, key=lambda b: (b[0], b[1]))
-
-
-def _split_columns(a):
-    """Copies standing side by side and almost touching (front + back of a phone): a near-empty column between two
-    similar-width blocks."""
-    import numpy as np
-    solid = a > 128
-    ys, xs = np.where(solid)
-    if not len(xs): return None
-    y0, y1, x0, x1 = ys.min(), ys.max() + 1, xs.min(), xs.max() + 1
-    prof = solid[y0:y1, x0:x1].sum(axis=0).astype(float)
-    if prof.max() <= 0: return None
-    low = prof < prof.max() * .06
-    w = x1 - x0; cuts = []
-    i = int(w * .2)
-    while i < int(w * .8):
-        if low[i]:
-            j = i
-            while j < w and low[j]: j += 1
-            cuts.append((i + j) // 2); i = j
-        i += 1
-    if not cuts: return None
-    edges = [0] + cuts + [w]
-    segs = [(edges[k], edges[k + 1]) for k in range(len(edges) - 1)]
-    mass = [prof[s0:s1].sum() for s0, s1 in segs]
-    if min(mass) < max(mass) * .35 or len(segs) > 4: return None
-    out = []
-    for s0, s1 in segs:
-        cols = solid[y0:y1, x0 + s0:x0 + s1]; rr = np.where(cols.any(axis=1))[0]
-        out.append((x0 + s0, y0 + rr.min(), x0 + s1, y0 + rr.max() + 1))
-    return out
-
-
 def _save_piece(rgb, a, out):
     import cv2, numpy as np
     ys, xs = np.where(a > 8)
@@ -153,9 +103,7 @@ def _save_piece(rgb, a, out):
 
 
 def cutout(src, out):
-    """Product photo -> transparent PNG(s). Uses the IS-Net model when it can (clean edges on any background), the classic
-    white/black-studio method otherwise. A photo showing the product more than once is split, one picture per copy.
-    Returns a list of paths."""
+    """Keep all views together. Never segment a rectangular product a second time."""
     import cv2, numpy as np
     im = cv2.imread(src, cv2.IMREAD_UNCHANGED)
     if im is None: raise RuntimeError('تعذّرت قراءة صورة المنتج')
@@ -167,28 +115,34 @@ def cutout(src, out):
         a = None
         try:
             a = _ai_mask(rgb)
-            # a filled rectangle = the model found a framed picture (a card or bars around the photo): look inside it again
-            for _ in range(2):
-                ys, xs = np.where(a > 128)
-                if not len(xs): break
-                y0, y1, x0, x1 = ys.min(), ys.max() + 1, xs.min(), xs.max() + 1
-                fill = (a[y0:y1, x0:x1] > 128).mean(); area = (y1 - y0) * (x1 - x0) / a.size
-                if fill < .9 or area > .97 or area < .05: break
-                inner = _ai_mask(np.ascontiguousarray(rgb[y0:y1, x0:x1]))
-                if (inner > 128).mean() > .9: break
-                a = np.zeros_like(a); a[y0:y1, x0:x1] = inner
         except Exception as e: print('AI cutout unavailable, using the classic one:', e); a = None
         if a is not None and not (0.02 < (a > 128).mean() < 0.97): a = None     # model found nothing sensible
         if a is None: a = _classic_mask(rgb)
         if a is None: a = np.full(rgb.shape[:2], 255, np.uint8)                   # busy photo: keep it as a card
-    rgb, a = _refine(rgb, a)
-    boxes = _split(a)
-    if not boxes: return [_save_piece(rgb, a, out)]
-    outs = []
-    for k, (x0, y0, x1, y1) in enumerate(boxes):
-        m = np.zeros_like(a); m[y0:y1, x0:x1] = a[y0:y1, x0:x1]
-        outs.append(_save_piece(rgb, m, out.replace('.png', f'_{k}.png')))
-    return outs
+        # Reject masks that discard substantial contrasting foreground on studio backgrounds.
+        border = np.concatenate((rgb[0], rgb[-1], rgb[:, 0], rgb[:, -1]))
+        bg = np.median(border, axis=0)
+        if np.percentile(np.abs(border - bg), 90) < 14:
+            contrast = np.max(np.abs(rgb - bg), axis=2) > 45
+            if (contrast & (a < 64)).sum() > contrast.sum() * .08:
+                a[:] = 255
+        rgb, a = _refine(rgb, a)
+    return [_save_piece(rgb, a, out)]
+
+
+def prepared_images(product, work):
+    from engine.catalogue import artwork
+    from PIL import Image
+    frames = artwork(product.get('id')).get('frames') or []
+    paths = []
+    for i, frame in enumerate(frames[:4]):
+        raw = base64.b64decode(frame['image'].split(',', 1)[1], validate=True)
+        with Image.open(io.BytesIO(raw)) as im:
+            if max(im.size) > 1600: raise ValueError('الصورة كبيرة جداً')
+            path = os.path.join(work, f'prepared{i}.png')
+            im.convert('RGBA').save(path)
+            paths.append(path)
+    return paths
 
 
 def data_url(path):
@@ -284,6 +238,14 @@ def make_music(choice, scenes, total, work, s, prompt='', seed=1, style=None):
     return (choice, os.path.basename(choice)) if os.path.exists(choice) else (None, None)
 
 
+def save_music(source, folder, total):
+    path = os.path.join(folder, 'music.m4a')
+    if not source:
+        if os.path.isfile(path): os.remove(path)
+        return
+    subprocess.run(['ffmpeg','-y','-loglevel','error','-stream_loop','-1','-i',source,'-t',str(total),'-c:a','aac','-b:a','192k',path], check=True)
+
+
 def remux(video_with_any_audio, audio, out):
     tmp = out + '.part.mp4'
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', video_with_any_audio, '-i', audio, '-map', '0:v', '-map', '1:a',
@@ -332,8 +294,8 @@ def build(product, script, s, out_mp4, stills=None, work=None, music=None, templ
     work = work or tempfile.mkdtemp(); os.makedirs(work, exist_ok=True)
     from engine import progress
     progress.phase('images')
-    imgs = []
-    for i, url in enumerate(product.get('images') or []):
+    imgs = prepared_images(product, work)
+    for i, url in enumerate([] if imgs else product.get('images') or []):
         try:
             raw = fetch_image(url, os.path.join(work, f'raw{i}.png')) if url.startswith('http') else url
             imgs.extend(cutout(raw, os.path.join(work, f'img{i}.png')))
@@ -382,6 +344,7 @@ def build(product, script, s, out_mp4, stills=None, work=None, music=None, templ
     music_file, music_used = make_music(music, scenes, total, work, s, script.get('music', ''), seed=seed, style=(plan or {}).get('music'))
     progress.phase('mix')
     final_mix(vo, fx, music_file, total, audio, float(s.get('music_volume', 0.22)))
+    save_music(music_file, stems, total)
     remux(silent, audio, out_mp4)
     fxinfo = getattr(_film, 'fx', {})
     for w in (vo, fx):                                   # keep small copies so the music can be changed later without redrawing

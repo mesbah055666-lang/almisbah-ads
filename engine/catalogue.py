@@ -1,0 +1,105 @@
+"""Eligibility is local. Only candidates about to enter production get a live lookup."""
+import datetime as dt
+import os
+from engine import store, salla
+
+
+def branches(rows, selected):
+    ids = set(map(str, selected))
+    while True:
+        more = {x['id'] for x in rows if x.get('parent') in ids} - ids
+        if not more:
+            return ids
+        ids.update(more)
+
+
+def available(p):
+    return p.get('status') == 'sale' and (p.get('unlimited') or (salla._amount(p.get('quantity')) or 0) > 0)
+
+
+def artwork(pid):
+    if str(pid).isdigit():
+        return store.load(os.path.join(store.DATA, 'art', f'{pid}.json')) or {}
+    return {}
+
+
+def checked(p, catalog):
+    pid = str(p['id'])
+    if not pid.isdigit():
+        return None
+    try:
+        live = salla.product(pid)
+    except salla.Missing:
+        live = dict(p, status='deleted', quantity=0, unlimited=False)
+    if live['id'] != pid:
+        raise ValueError('معرّف منتج سلة لا يطابق الطلب')
+    full = {**p, **{k: v for k, v in live.items() if v not in (None, '', [], {})}}
+    for k in ('quantity', 'unlimited', 'status', 'price', 'regular_price'):
+        full[k] = live.get(k)
+    full['checked'] = store.now_iso()
+    if pid in catalog['products']:
+        catalog['products'][pid] = full
+        store.save_catalog(catalog)
+    if available(full) and (full.get('images') or artwork(pid).get('frames')):
+        return full
+
+
+def candidates(s, c):
+    cats = branches(c['categories'], s.get('categories') or [])
+    now = dt.datetime.utcnow()
+    days = int(s.get('repeat_after_days', 30))
+    pending = store.load(os.path.join(store.DATA, 'selection.json'), {}).get('ids', [])
+    done = set()
+    for pid in pending:
+        p = c['products'].get(pid)
+        if p and pid not in done:
+            done.add(pid)
+            yield p
+    pool = []
+    for pid, p in c['products'].items():
+        if pid in done or not cats.intersection(p.get('categories') or []):
+            continue
+        if not p.get('images') and not artwork(pid).get('frames'):
+            continue
+        last = max(p.get('last_ad') or '', p.get('last_made') or '')
+        if last and (now - dt.datetime.fromisoformat(last.rstrip('Z'))).days < days:
+            continue
+        pool.append(p)
+    if s.get('order') == 'random':
+        import random
+        random.shuffle(pool)
+    else:
+        pool.sort(key=lambda p: (max(p.get('last_ad') or '', p.get('last_made') or ''), p.get('ads', 0)))
+    for p in pool:
+        yield p
+
+
+def pick(s, exclude=()):
+    c = store.catalog()
+    attempts = 0
+    for p in candidates(s, c):
+        if p['id'] in exclude:
+            continue
+        # A recent negative lookup can only postpone a product, never authorize an ad.
+        if not available(p) and p.get('checked'):
+            if dt.datetime.utcnow() - dt.datetime.fromisoformat(p['checked'].rstrip('Z')) < dt.timedelta(hours=24):
+                continue
+        if attempts >= 12:
+            break
+        attempts += 1
+        valid = checked(p, c)
+        if valid:
+            return valid
+    return None
+
+
+def made(pid):
+    c = store.catalog()
+    if pid in c['products']:
+        c['products'][pid]['last_made'] = store.now_iso()
+        store.save_catalog(c)
+    path = os.path.join(store.DATA, 'selection.json')
+    selection = store.load(path, {})
+    if pid in selection.get('ids', []):
+        selection['ids'].remove(pid)
+        store.save(path, selection)

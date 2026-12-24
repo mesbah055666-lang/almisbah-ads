@@ -2,11 +2,10 @@
 Actions: sync | add_url | make | redo | prepare | publish | remind | expire | test"""
 import datetime, json, os, random, subprocess, sys, traceback
 from zoneinfo import ZoneInfo
-from engine import store, progress
+from engine import store, progress, catalogue
 from engine.notify import notify, push_setup
 
 APP = os.environ.get('APP_URL', '').rstrip('/')
-OK_STOCK = ('sale',)
 
 
 def link(aid): return f'{APP}/#ad/{aid}'
@@ -15,15 +14,16 @@ def link(aid): return f'{APP}/#ad/{aid}'
 # ---------------------------------------------------------------- products
 def sync(_id='', _arg=''):
     from engine import salla
-    s = store.settings(); c = store.catalog()
+    c = store.catalog()
     c['categories'] = salla.categories()
     keep = {}
-    for cid in s.get('categories') or []:
-        for p in salla.products_in(cid):
-            old = c['products'].get(p['id']) or {}
-            p['last_ad'] = old.get('last_ad'); p['ads'] = old.get('ads', 0); p.setdefault('categories', [])
-            if cid not in p['categories']: p['categories'].append(cid)
-            keep[p['id']] = p
+    for raw in salla._pages('/products'):
+        p = salla.normalize(raw)
+        old = c['products'].get(p['id']) or {}
+        for field in ('last_ad', 'ads', 'last_made'):
+            if field in old: p[field] = old[field]
+        p['checked'] = store.now_iso()
+        keep[p['id']] = p
     c['products'] = keep; c['synced'] = store.now_iso()
     store.save_catalog(c)
     print(f"synced {len(c['categories'])} categories, {len(keep)} products")
@@ -41,8 +41,9 @@ def add_url(_id, url):
     if not url.startswith('http'): raise RuntimeError('الرابط غير صحيح')
     p = salla.from_url(url)
     if not p.get('images'): raise RuntimeError('ما لقيت صور المنتج في الصفحة')
-    aid = new_ad(p, 'url'); q = store.queue(); q['items'].append(aid); store.save_queue(q)
+    aid = new_ad(p, 'url')
     make(aid)
+    q = store.queue(); q['items'].append(aid); store.save_queue(q)
     return aid
 
 
@@ -69,33 +70,16 @@ def add_text(_id, arg):
 
 def make_product(pid, note=''):
     """You picked a product in the app: make its ad now and put it first in line."""
-    c = store.catalog(); p = c['products'].get(str(pid))
+    c = store.catalog()
+    p = catalogue.checked(c['products'].get(str(pid), {'id': str(pid)}), c)
     if not p:
-        from engine import salla
-        p = salla.product(pid)
+        raise RuntimeError('المنتج غير متاح للإعلان أو لا توجد صورة')
     tmp = {}; note = parse_pins(tmp, note)
     aid = new_ad(p, 'picked', note); q = store.queue()
-    if tmp: m = store.meta(aid); m.update(tmp); store.save_meta(aid, m); q['items'].insert(0, aid); store.save_queue(q)
-    make(aid)
+    if tmp: m = store.meta(aid); m.update(tmp); store.save_meta(aid, m)
+    make(aid, verified=p)
+    q['items'].insert(0, aid); store.save_queue(q)
     return aid
-
-
-def pick_product(s, st):
-    c = store.catalog()
-    now = datetime.datetime.utcnow()
-    days = int(s.get('repeat_after_days', 30))
-    cats = set(s.get('categories') or [])
-    cand = []
-    for p in c['products'].values():
-        if cats and not cats.intersection(p.get('categories') or []): continue
-        if s.get('skip_out_of_stock', True) and (p.get('status') not in OK_STOCK or (not p.get('unlimited') and p.get('quantity') == 0)): continue
-        if not p.get('images'): continue
-        last = p.get('last_ad')
-        if last and (now - datetime.datetime.fromisoformat(last.rstrip('Z'))).days < days: continue
-        cand.append(p)
-    if not cand: return None
-    if s.get('order') == 'random': return random.choice(cand)
-    return sorted(cand, key=lambda p: (p.get('last_ad') or '', p.get('ads', 0)))[0]
 
 
 def mark_used(pid):
@@ -106,7 +90,7 @@ def mark_used(pid):
 
 
 # ---------------------------------------------------------------- making the ad
-def make(aid, note=''):
+def make(aid, note='', verified=None):
     from engine import writer, render, compose
     from engine import voice as voice_mod
     s = store.settings(); m = store.meta(aid)
@@ -115,7 +99,7 @@ def make(aid, note=''):
     try:
         st = store.state(); rng = random.Random()
         progress.phase('product')
-        m['product'] = enrich(m['product']); store.save_meta(aid, m)
+        m['product'] = verified or enrich(m['product']); store.save_meta(aid, m)
         progress.phase('script')
         script = writer.write(m['product'], s, m.get('note', ''), recent=st.get('recent_lines', []), rng=rng, recent_recipes=st.get('recent_recipes', []))
         out = store.media_path(aid, 'ad.mp4')
@@ -129,7 +113,7 @@ def make(aid, note=''):
         raise
     m = store.meta(aid)
     m.update(script=script, caption=script.get('caption', '')[:160], total=info['total'], voice=info.get('voice'),
-             music_used=info.get('music'), sfx=info.get('sfx', 0), sfx_pack=info.get('sfx_pack'), recipe=script.get('recipe'), scenes=info.get('scenes'), template=tpl or 'compose', seed=seed,
+             music_used=info.get('music'), music_stem=True, mix_volume=s.get('music_volume', .22), sfx=info.get('sfx', 0), sfx_pack=info.get('sfx_pack'), recipe=script.get('recipe'), scenes=info.get('scenes'), template=tpl or 'compose', seed=seed,
              composition=compose.summary(rec, tpl) if (rec or tpl) else None, compose_why=why, pace=render.LAST_PACE, speech_speed=round(render.LAST_VOICE.get('speed', 1), 2), logo=render.LAST_LOGO[0], speaker=voice_mod.voice_label(s, render.LAST_VOICE, info.get('voice')),
              version=m.get('version', 0) + 1, status='approved' if s.get('mode') == 'auto' else 'ready',
              approved=s.get('mode') == 'auto', cost=round(writer.USAGE['cost'], 5), warnings=warnings_of(s))
@@ -145,6 +129,7 @@ def make(aid, note=''):
     if tpl: st['recent_templates'] = (st.get('recent_templates', []) + [tpl])[-6:]
     store.save_state(st)
     store.media_commit()
+    catalogue.made(m['product']['id'])
     if s.get('mode') != 'auto':
         notify('إعلان جاهز للمراجعة', f"{m['product']['name'][:60]}\nيرجى مراجعته والموافقة عليه قبل موعد النشر.", click=link(aid), tags='eyes',
                actions=[('افتح الإعلان', link(aid))] if APP else None)
@@ -152,18 +137,15 @@ def make(aid, note=''):
 
 
 def enrich(p):
-    """Fresh full details from Salla (description, options, specs) when the store is connected; the saved copy otherwise."""
     if p.get('kind') == 'text': return p
-    try:
-        if str(p.get('id', '')).isdigit() and (os.environ.get('SALLA_REFRESH_TOKEN') or os.path.exists(os.path.join(store.DATA, 'vault.json'))):
-            from engine import salla
-            full = salla.product(p['id'])
-            if full.get('name'): return {**p, **{k: v for k, v in full.items() if v not in (None, '', [], {})}}
-    except Exception as e: print('Salla details skipped:', e)
-    if not p.get('specs') and p.get('description'):
+    if str(p.get('id')).isdigit():
+        full = catalogue.checked(p, store.catalog())
+        if full: return full
+    elif p.get('url'):
         from engine import salla
-        p = {**p, 'specs': salla.extract_specs(p['description'])}
-    return p
+        full = salla.from_url(p['url'])
+        if catalogue.available(full): return full
+    raise RuntimeError('المنتج نافد أو تعذّر تأكيد المخزون')
 
 
 def voices(*_):
@@ -253,6 +235,7 @@ def diag(*_):
                 add('سلة: المتجر', True, f"{m.get('name') or '?'} · {m.get('domain') or m.get('username') or ''} · الصلاحيات: {d.get('context', {}).get('scope') or (r.json() or {}).get('scope') or 'غير معروفة'}")
             else: add('سلة: المتجر', False, f'HTTP {r.status_code}: {r.text[:300]}')
             for path, ar in (('/categories', 'التصنيفات'), ('/products', 'المنتجات')):
+                salla.charge()
                 r = requests.get(salla.API + path, params={'per_page': 1}, headers={'Authorization': 'Bearer ' + t, 'Accept': 'application/json'}, timeout=30)
                 add(f'سلة: {ar}', r.ok, 'تُقرأ ✓' if r.ok else f'HTTP {r.status_code}: {r.text[:300]}')
         except Exception as e: add('سلة: الدخول', False, str(e)[:300])
@@ -324,11 +307,73 @@ def remix(aid, track=''):
     music_file, used = render.make_music(choice, scenes, float(m.get('total') or 15), work, s, (m.get('script') or {}).get('music', ''), seed=random.randint(1, 10**6))
     audio = os.path.join(d, 'mix.m4a')
     render.final_mix(vo, fx if s.get('sfx', True) else None, music_file, float(m.get('total') or 15), audio, float(s.get('music_volume', 0.22)))
+    render.save_music(music_file, d, float(m['total']))
     render.remux(video, audio, video); os.remove(audio)
-    m = store.meta(aid); m.update(music=track or 'none', music_used=used, version=m.get('version', 0) + 1)
+    m = store.meta(aid); m.update(music=track or 'none', music_used=used, music_stem=True, mix_volume=s.get('music_volume', .22), version=m.get('version', 0) + 1)
     if m.get('status') == 'failed' and m.get('failed_action') == 'remix': m['status'] = 'ready'
     store.save_meta(aid, m); store.media_commit()
     notify('تم تغيير الموسيقى ✓', m['product']['name'][:60], click=link(aid), tags='musical_note')
+
+
+def revoice(aid, arg=''):
+    """Replace narration on the existing timeline, without touching the video stream."""
+    import tempfile
+    from engine import render, voice
+    m, s = store.meta(aid), store.settings()
+    if m.get('status') not in ('ready', 'approved') or not m.get('scenes'):
+        raise RuntimeError('الإعلان غير جاهز لتعديل الصوت')
+    data = json.loads(arg or '{}')
+    if data.get('version') != m.get('version'):
+        raise RuntimeError('تغيّرت النسخة، افتح الإعلان مجددًا')
+    lines = dict(m['script']['vo'])
+    for key, value in data.get('lines', {}).items():
+        if key not in render.ORDER or not value.strip() or len(value) > 1000:
+            raise ValueError('راجع نص التعليق')
+        lines[key] = value.strip()
+    video = store.media_path(aid, 'ad.mp4')
+    folder = os.path.dirname(video)
+    fx, music = [os.path.join(folder, k + '.m4a') for k in ('fx', 'music')]
+    if not os.path.exists(video) or not os.path.exists(fx):
+        raise RuntimeError('ملفات الفيديو أو المؤثرات غير متوفرة')
+    if m.get('music_used') and not os.path.isfile(music) and not data.get('allowSilentMusic'):
+        raise RuntimeError('لا يتوفر مسار موسيقى منفصل لهذا الإعلان')
+    rng = random.Random(m['seed'])
+    pick = voice.choose(s, rng)
+    provider = m.get('voice')
+    if provider:
+        s['voice_provider'] = 'elevenlabs' if provider == 'eleven' else provider
+        pick[provider] = (m.get('speaker') or {}).get('id') or pick.get(provider)
+    pick['speed'] = m.get('speech_speed') or pick['speed']
+    total = float(m['total'])
+    with tempfile.TemporaryDirectory() as work:
+        clips = {}
+        for key in render.ORDER:
+            if not lines.get(key): continue
+            path = os.path.join(work, key + '.mp3')
+            used = voice.speak(lines[key], path, s, voice.line_voice(pick, rng))
+            if not used or (provider and used != provider):
+                raise RuntimeError('تعذر استخدام نفس المعلق. تم الاحتفاظ بالتسجيل السابق')
+            start, length = m['scenes'][key]
+            room = min(length, total-start) - (.25 if key == 'hook' else .12) - .05
+            duration = voice.duration(path)
+            if room <= 0 or duration > room * 1.35:
+                raise RuntimeError('اختصر نص هذا المشهد ليتوافق مع مدته: ' + lines[key][:50])
+            if duration > room:
+                fitted = path + '.wav'
+                subprocess.run(['ffmpeg','-loglevel','error','-i',path,'-af',f'atempo={duration/room:.5f}',fitted], check=True)
+                path = fitted
+            clips[key] = path
+        if not clips: raise RuntimeError('لا يوجد تعليق صوتي')
+        vo = render.voice_track(m['scenes'], clips, total, os.path.join(work, 'vo.wav'))
+        audio = render.final_mix(vo, fx, music, total, os.path.join(work, 'mix.m4a'), float(m.get('mix_volume', s.get('music_volume', .22))))
+        subprocess.run(['ffmpeg','-y','-loglevel','error','-i',vo,'-c:a','aac','-b:a','192k',os.path.join(folder,'vo.m4a')], check=True)
+        render.remux(video, audio, video)
+    store.media_commit()
+    m['script']['vo'] = lines
+    if not os.path.exists(music): m['music_used'] = None
+    m.update(version=m.get('version',0)+1, approved=False, status='ready', voice=used, speaker=voice.voice_label(s,pick,used))
+    store.save_meta(aid,m)
+    notify('تم تحديث التعليق الصوتي', m['product']['name'][:60], click=link(aid), tags='microphone')
 
 
 def redo(aid, note=''):
@@ -343,13 +388,24 @@ def redo(aid, note=''):
 def prepare(key, _arg=''):
     s, st = store.settings(), store.state()
     if st['slots'].get(key): return
-    q = store.queue(); aid = None
+    q = store.queue(); aid = verified = None
+    skipped = set()
     while q['items'] and not aid:                     # links you pasted / products you picked go first
         cand = q['items'].pop(0); m = store.meta(cand)
-        if m and not m.get('deleted') and m.get('status') in ('new', 'ready', 'approved', 'failed'): aid = cand
+        if not m or m.get('deleted'): continue
+        if m.get('status') in ('ready', 'approved'):
+            aid = cand
+        elif m.get('status') in ('new', 'failed'):
+            p = m['product']
+            if str(p['id']).isdigit():
+                verified = catalogue.checked(p, store.catalog())
+                if not verified:
+                    skipped.add(p['id'])
+                    continue
+            aid = cand
     store.save_queue(q)
     if not aid:
-        p = pick_product(s, st)
+        p = verified = catalogue.pick(s, skipped)
         if not p:
             notify('لا توجد منتجات متاحة للإعلان', 'جميع منتجات التصنيفات المختارة أُعلن عنها مؤخراً أو نفدت. أضف تصنيف أو رابط منتج.', tags='warning', priority='high')
             st['slots'][key] = 'none'; store.save_state(st); return
@@ -357,7 +413,7 @@ def prepare(key, _arg=''):
     m = store.meta(aid); m['slot'] = key; store.save_meta(aid, m)
     st['slots'][key] = aid; store.save_state(st)
     if m.get('status') not in ('ready', 'approved'):
-        make(aid)
+        make(aid, verified=verified)
 
 
 def publish(aid, key=''):
@@ -421,13 +477,13 @@ def push_test(*_):
     notify('إشعار تجريبي ✓', 'الإشعارات تعمل على جهازك، وستصلك هنا تنبيهات الإعلانات الجاهزة وعمليات النشر.')
 
 
-ACTIONS = {'voices': voices, 'add_text': add_text, 'diag': diag, 'lib_index': lib_index, 'remix': remix, 'oauth': oauth, 'push_setup': push_setup, 'push_test': push_test, 'sync': lambda i, a: sync(), 'make_product': make_product, 'add_url': add_url, 'make': lambda i, a: make(i, a), 'redo': lambda i, a: redo(i, a),
+ACTIONS = {'revoice': revoice, 'voices': voices, 'add_text': add_text, 'diag': diag, 'lib_index': lib_index, 'remix': remix, 'oauth': oauth, 'push_setup': push_setup, 'push_test': push_test, 'sync': lambda i, a: sync(), 'make_product': make_product, 'add_url': add_url, 'make': lambda i, a: make(i, a), 'redo': lambda i, a: redo(i, a),
            'prepare': prepare, 'publish': publish, 'remind': remind, 'expire': expire}
 
 
 def main():
     action, aid, arg = (sys.argv[1:] + ['', '', ''])[:3]
-    if action in ('make', 'redo', 'prepare', 'add_url', 'add_text', 'make_product', 'publish', 'remix', 'sync'): progress.start()
+    if action in ('revoice', 'make', 'redo', 'prepare', 'add_url', 'add_text', 'make_product', 'publish', 'remix', 'sync'): progress.start()
     try:
         ACTIONS[action](aid, arg)
         progress.stop(False)
@@ -435,7 +491,7 @@ def main():
         progress.stop(True)
         traceback.print_exc()
         msg = str(e)[:400]
-        if aid and store.meta(aid):
+        if action != 'revoice' and aid and store.meta(aid):
             m = store.meta(aid)
             m.update(status='failed', error=msg, failed_action=action, retries=m.get('retries', 0) + (1 if action == 'publish' else 0))
             store.save_meta(aid, m)

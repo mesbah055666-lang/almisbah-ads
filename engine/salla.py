@@ -30,9 +30,27 @@ def _token():
     raise RuntimeError('سلة غير مربوطة: اربطها من الإعدادات في التطبيق (أو أضف SALLA_ACCESS_TOKEN في أسرار GitHub)')
 
 
+class Missing(RuntimeError):
+    pass
+
+
+def charge():
+    from engine import store
+    path = os.path.join(store.DATA, 'salla-usage.json')
+    month = time.strftime('%Y-%m', time.gmtime())
+    usage = store.load(path, {})
+    count = usage.get('count', 0) if usage.get('month') == month else 0
+    if count >= 10000:
+        raise RuntimeError('اكتمل حد طلبات سلة لهذا الشهر')
+    store.save(path, dict(month=month, count=count + 1))
+
+
 def _get(path, **params):
     for attempt in range(4):
-        r = requests.get(API + path, params=params, timeout=40, headers={'Authorization': 'Bearer ' + _token(), 'Accept': 'application/json'})
+        token = _token()
+        charge()
+        r = requests.get(API + path, params=params, timeout=40, headers={'Authorization': 'Bearer ' + token, 'Accept': 'application/json'})
+        if r.status_code == 404: raise Missing(path)
         if r.status_code == 429: time.sleep(10 * (attempt + 1)); continue
         if r.status_code == 401 and attempt == 0: _tok.clear(); continue
         if not r.ok: raise RuntimeError(f'سلة رفضت الطلب {path} (HTTP {r.status_code}): {r.text[:250]}')
@@ -51,13 +69,17 @@ def _pages(path, **params):
 
 
 def categories():
-    out = []
+    rows = {}
     def walk(items, parent=None):
         for c in items:
-            out.append({'id': str(c['id']), 'name': c.get('name', ''), 'parent': parent})
-            walk(c.get('items') or c.get('sub_categories') or [], str(c['id']))
-    walk(list(_pages('/categories')))
-    return out
+            cid = str(c['id'])
+            raw = c.get('parent_id')
+            ancestor = parent or (str(raw) if raw and str(raw) != '0' else None)
+            rows[cid] = dict(id=cid, name=c.get('name', ''), parent=ancestor or rows.get(cid, {}).get('parent'))
+            for key in ('items', 'sub_categories', 'children'):
+                walk(c.get(key) or [], cid)
+    walk(_pages('/categories', **{'with': 'items'}))
+    return list(rows.values())
 
 
 def _amount(v):
@@ -102,6 +124,7 @@ def extract_specs(text_or_html, extra=None):
 def normalize(p):
     imgs = [i.get('url') for i in (p.get('images') or []) if i.get('url') and (i.get('type') in (None, 'image'))]
     if p.get('main_image') and p['main_image'] not in imgs: imgs.insert(0, p['main_image'])
+    imgs = list(dict.fromkeys(u for u in imgs if u.replace('-thumbnail.', '-standard.') == u or u.replace('-thumbnail.', '-standard.') not in imgs))
     price = _amount(p.get('taxed_price')) or _amount(p.get('price'))
     opts = [{'name': (o.get('name') or '').strip(), 'values': [(v.get('name') or '').strip() for v in (o.get('values') or []) if isinstance(v, dict) and v.get('name')]}
             for o in (p.get('options') or []) if isinstance(o, dict)]
@@ -110,8 +133,8 @@ def normalize(p):
         'id': str(p['id']), 'name': (p.get('name') or '').strip(), 'url': (p.get('urls') or {}).get('customer') or p.get('url', ''),
         'price': price, 'regular_price': regular if (sale and regular and regular > (sale or 0)) else None,
         'currency': ((p.get('price') or {}).get('currency') if isinstance(p.get('price'), dict) else None) or 'SAR',
-        'images': imgs[:6], 'description': clean_text(p.get('description')), 'quantity': p.get('quantity'),
-        'unlimited': bool(p.get('unlimited_quantity')), 'status': p.get('status', 'sale'),
+        'images': imgs, 'description': clean_text(p.get('description')), 'quantity': p.get('quantity'),
+        'unlimited': p.get('unlimited_quantity') in (True, 1, '1', 'true'), 'status': p.get('status', 'unknown'),
         'categories': [str(c.get('id')) for c in (p.get('categories') or [])],
         'brand': ((p.get('brand') or {}) or {}).get('name') if isinstance(p.get('brand'), dict) else None,
         'subtitle': (p.get('subtitle') or '').strip(), 'promotion': ((p.get('promotion') or {}).get('title') if isinstance(p.get('promotion'), dict) else '') or '',

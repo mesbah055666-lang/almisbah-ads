@@ -8,8 +8,9 @@
 #glow{width:1200px;height:1200px;left:-60px;top:380px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.35),transparent 65%)}
 .stk{font-weight:900;line-height:.95;text-align:center;width:1080px;left:0;color:#fff;-webkit-text-stroke:0;text-shadow:0 12px 0 rgba(0,0,0,.25)}
 .stk .c{color:var(--y)}
-#h1{top:520px;font-size:230px}
-#h2{top:820px;font-size:150px}
+#h1,#h2{white-space:nowrap;line-height:1.45}
+#h1{top:480px;font-size:205px}
+#h2{top:850px;font-size:150px}
 #badge{left:690px;top:330px;width:300px;height:300px;z-index:5}
 #badge svg{width:100%;height:100%}
 #badge b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:62px;font-weight:900;color:var(--acc);text-align:center;line-height:1}
@@ -57,10 +58,16 @@
 function starPts(n, r1, r2) { let s = []; for (let i = 0; i < n * 2; i++) { const r = i % 2 ? r2 : r1, a = Math.PI * i / n - Math.PI / 2; s.push((50 + r * Math.cos(a)).toFixed(2) + ',' + (50 + r * Math.sin(a)).toFixed(2)); } return s.join(' '); }
 let h1w, h2w, tagEls = [], tagT = [], confs = [], img2, spin;
 window.T = {
- setup(ad) {
+ async setup(ad) {
   const H = sc('hook'), E = sc('hero'), Sp = sc('specs'), Q = sc('price'), Cc = sc('cta');
   spin = pick([1, -1]);
   h1w = words([ad.hook[0]], $('h1')); h2w = words([ad.hook[1]], $('h2'));
+  await document.fonts.load('900 205px C', ad.hook.join(' '));
+  for (const id of ['h1','h2']) {
+    const box = $(id);
+    const width = [...box.children].reduce((sum, w) => sum + w.offsetWidth + 24, 0);
+    if (width > 930) box.style.fontSize = Math.floor(parseFloat(getComputedStyle(box).fontSize) * (930-24*box.children.length) / (width-24*box.children.length)) + 'px';
+  }
   [...h1w, ...h2w].forEach((w, i) => { const t0 = H.s + .2 + i * Math.min(.45, (H.d - .7) / (h1w.length + h2w.length)); w.dataset.t = t0; sfx(t0, 'hit', .8); shakeAt(t0 + .05, 22); });
   $('pi').src = ad.imgs[0]; img2 = ad.imgs[1] || ad.imgs[0];
   $('bstar').setAttribute('points', starPts(14, 48, 40)); $('btxt').innerHTML = ad.old_price ? 'خصم<br>' + Math.round(100 - 100 * ad.price_value / parseFloat(ad.old_price)) + '%' : pick(['عرض<br>خاص', 'جديد', 'لا<br>يفوتك']);
@@ -80,7 +87,7 @@ window.T = {
   const H = sc('hook'), E = sc('hero'), Sp = sc('specs'), Q = sc('price'), Cc = sc('cta');
   $('rays').style.transform = `rotate(${t * 14 * spin}deg)`;
   const hOn = t < E.s;
-  [...h1w, ...h2w].forEach(w => { const e = p(t, +w.dataset.t, .16); S(w, hOn ? cl(e * 4) : 0, `scale(${e < 1 ? 3.2 - 2.2 * ei(e) : 1}) rotate(${(1 - e) * -12}deg)`); });
+  [...h1w, ...h2w].forEach(w => { const e = p(t, +w.dataset.t, .16); S(w, hOn ? cl(e * 4) : 0, `scale(${e < 1 ? 0.8 + 0.2 * ei(e) : 1}) rotate(${(1 - e) * -3}deg)`); });
   const swap = t >= Sp.s && t < Cc.s; const src = swap ? img2 : A.imgs[0]; if ($('pi').src !== src) $('pi').src = src;
   const pin = p(t, E.s, .45), spinE = eo(pin), toSide = eio(p(t, Sp.s, .45)), hide = t >= Q.s && t < Cc.s, end = eio(p(t, Cc.s, .55));
   let rot = (1 - spinE) * 360 * spin, s = (.2 + .8 * spinE) * (1 - .38 * toSide * (1 - end)) * (1 - .12 * end);
