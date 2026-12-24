@@ -76,3 +76,24 @@ class CatalogueTests(unittest.TestCase):
         self.assertEqual(result['3'],untouched)
         self.assertEqual(result['2']['categories'],[])
         self.assertEqual(result['1']['categories'],['20'])
+
+    def test_revoice_preserves_video(self):
+        import subprocess, json
+        from engine import voice
+        folder = store.DATA
+        video = os.path.join(folder,'ad.mp4')
+        def ff(*args):
+            return subprocess.check_output(['ffmpeg','-loglevel','error','-y',*args])
+        ff('-f','lavfi','-i','color=black:size=32x32:duration=2','-c:v','libx264',video)
+        ff('-f','lavfi','-i','anullsrc','-t','2',os.path.join(folder,'fx.m4a'))
+        def frames():
+            return ff('-i',video,'-map','0:v','-c:v','copy','-f','h264','-')
+        original = frames()
+        m = dict(seed=1,product=self.p,version=1,status='ready',scenes={'hook':[0,2]},total=2,voice='edge',script={'vo':{'hook':'قديم'}})
+        def silent_fixture(text,path,*args):
+            ff('-f','lavfi','-i','anullsrc','-t','1',path)
+            return 'edge'
+        with patch.object(store,'media_path',return_value=video), patch.object(store,'meta',return_value=m), patch.object(store,'media_commit'), patch.object(store,'save_meta'), patch.object(main,'notify'), patch.object(voice,'speak',side_effect=silent_fixture):
+            main.revoice('fixture',json.dumps(dict(version=1,lines={'hook':'جديد'})))
+        self.assertEqual(frames(),original)
+        self.assertEqual(m['script']['vo']['hook'],'جديد')
