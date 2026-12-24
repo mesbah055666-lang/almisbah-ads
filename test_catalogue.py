@@ -97,3 +97,10 @@ class CatalogueTests(unittest.TestCase):
             main.revoice('fixture',json.dumps(dict(version=1,lines={'hook':'جديد'})))
         self.assertEqual(frames(),original)
         self.assertEqual(m['script']['vo']['hook'],'جديد')
+
+    def test_external_image_and_duplicate_sizes(self):
+        p = salla.normalize({'id':1,'main_image':'https://host/a-500x500-one.jpg','images':[{'url':'https://host/b-1000x1000-one.jpg'}]})
+        self.assertEqual(p['images'],['https://host/b-1000x1000-one.jpg'])
+        store.save(os.path.join(store.DATA,'art','1.json'),dict(frames=[dict(image='sample')]))
+        with patch.object(salla,'product',return_value=dict(self.p,images=[])):
+            self.assertIsNotNone(catalogue.checked(dict(self.p,images=[]),store.catalog()))

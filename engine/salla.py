@@ -128,6 +128,8 @@ def normalize(p):
     imgs = [i.get('url') for i in (p.get('images') or []) if i.get('url') and (i.get('type') in (None, 'image'))]
     if p.get('main_image') and p['main_image'] not in imgs: imgs.insert(0, p['main_image'])
     imgs = list(dict.fromkeys(u for u in imgs if u.replace('-thumbnail.', '-standard.') == u or u.replace('-thumbnail.', '-standard.') not in imgs))
+    large = {u.split('-1000x1000-', 1)[1] for u in imgs if '-1000x1000-' in u}
+    imgs = [u for u in imgs if '-500x500-' not in u or u.split('-500x500-', 1)[1] not in large]
     price = _amount(p.get('taxed_price')) or _amount(p.get('price'))
     opts = [{'name': (o.get('name') or '').strip(), 'values': [(v.get('name') or '').strip() for v in (o.get('values') or []) if isinstance(v, dict) and v.get('name')]}
             for o in (p.get('options') or []) if isinstance(o, dict)]
