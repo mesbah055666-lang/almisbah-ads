@@ -91,7 +91,10 @@ def catalog():
     c.setdefault('categories', []); c.setdefault('products', {}); return c
 
 
-def save_catalog(c): save(_p('catalog.json'), c)
+def save_catalog(c):
+    from engine import mobile
+    save(_p('catalog.json'), c)
+    mobile.build(c)
 
 
 def state():

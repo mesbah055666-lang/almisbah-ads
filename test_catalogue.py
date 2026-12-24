@@ -104,3 +104,48 @@ class CatalogueTests(unittest.TestCase):
         store.save(os.path.join(store.DATA,'art','1.json'),dict(frames=[dict(image='sample')]))
         with patch.object(salla,'product',return_value=dict(self.p,images=[])):
             self.assertIsNotNone(catalogue.checked(dict(self.p,images=[]),store.catalog()))
+
+    def test_features_survive_sync_and_can_be_removed(self):
+        from engine import writer
+        path = os.path.join(store.DATA,'features','1.json')
+        specs = [dict(label='التخزين',value='128GB')]
+        store.save(path,dict(specs=specs))
+        with patch.object(salla,'product',return_value=dict(self.p,specs=[])):
+            main.sync('product-1')
+            live = catalogue.checked(self.p,store.catalog())
+        enriched = catalogue.with_features(live)
+        script = writer.write(enriched,{'llm_provider':'none'})
+        self.assertEqual(script['specs'],specs)
+        self.assertIn('128GB',script['vo']['specs'])
+        self.assertNotIn('manual_specs',store.catalog()['products']['1'])
+        store.save(path,dict(specs=[]))
+        self.assertEqual(catalogue.with_features(enriched)['specs'],[])
+
+    def test_mobile_data(self):
+        import gzip,json
+        from engine import mobile
+        self.assertEqual(mobile.photos(['https://x/a-366.6x500-same.jpg','https://x/b-733.3x1000-same.jpg',
+            'https://cdn.files.salla.network/other.webp']),['https://cdn.files.salla.network/other.webp','https://x/b-733.3x1000-same.jpg'])
+        def read(name):
+            with gzip.open(os.path.join(store.DATA,'mobile',name+'.gz')) as f:
+                return json.load(f)
+        self.assertEqual(read('list')['rows'][0][0],'1')
+        self.assertEqual(read('1')['1']['images'],self.p['images'])
+
+    def test_ai_keeps_second_view(self):
+        import numpy as np,cv2
+        src=os.path.join(store.DATA,'studio.png')
+        im=np.full((200,320,3),255,np.uint8)
+        im[30:170,20:140]=[200,20,20]
+        im[30:170,160:300]=[20,20,200]
+        im[60:140,200:260]=255
+        cv2.imwrite(src,im)
+        mask=np.zeros(im.shape[:2],np.uint8)
+        mask[30:170,20:140]=255
+        with patch.object(render,'_ai_mask',return_value=mask):
+            out=render.cutout(src,src+'.out.png')[0]
+        a=cv2.imread(out,cv2.IMREAD_UNCHANGED)
+        h,w=a.shape[:2]
+        self.assertGreater(w/h,1.8)
+        self.assertGreater(a[h//2,3*w//4,3],240)
+        self.assertLess(a[h//2,int(w*.46),3],15)

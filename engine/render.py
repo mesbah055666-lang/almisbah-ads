@@ -125,7 +125,13 @@ def cutout(src, out):
         if np.percentile(np.abs(border - bg), 90) < 14:
             contrast = np.max(np.abs(rgb - bg), axis=2) > 45
             if (contrast & (a < 64)).sum() > contrast.sum() * .08:
-                a[:] = 255
+                # Keep both views when IS-Net only retained one. Use the border
+                # colour, never an internal white screen, as the flood seed.
+                near = (np.max(np.abs(rgb - bg), axis=2) < 20).astype(np.uint8)
+                _, labels = cv2.connectedComponents(near, connectivity=4)
+                touched = np.unique(np.concatenate((labels[0], labels[-1], labels[:,0], labels[:,-1])))
+                studio = np.isin(labels, touched[touched != 0])
+                a = np.where(studio, 0, 255).astype(np.uint8) if .04 < studio.mean() < .97 else np.full_like(a, 255)
         rgb, a = _refine(rgb, a)
     return [_save_piece(rgb, a, out)]
 
@@ -295,7 +301,11 @@ def build(product, script, s, out_mp4, stills=None, work=None, music=None, templ
     from engine import progress
     progress.phase('images')
     imgs = prepared_images(product, work)
-    for i, url in enumerate([] if imgs else product.get('images') or []):
+    from engine.mobile import photos
+    sources = product.get('images') or []
+    if str(product.get('id')).isdigit():
+        sources = photos(sources) or sources
+    for i, url in enumerate([] if imgs else sources):
         try:
             raw = fetch_image(url, os.path.join(work, f'raw{i}.png')) if url.startswith('http') else url
             imgs.extend(cutout(raw, os.path.join(work, f'img{i}.png')))

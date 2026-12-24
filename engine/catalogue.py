@@ -36,6 +36,9 @@ def checked(p, catalog):
     full = {**p, **{k: v for k, v in live.items() if v not in (None, '', [], {})}}
     for k in ('quantity', 'unlimited', 'status', 'price', 'regular_price'):
         full[k] = live.get(k)
+    for field in ('manual_specs', 'store_specs'):
+        full.pop(field, None)
+    full['specs'] = live.get('specs') or p.get('store_specs', p.get('specs', []))
     full['checked'] = store.now_iso()
     if pid in catalog['products']:
         catalog['products'][pid] = full
@@ -103,3 +106,19 @@ def made(pid):
     if pid in selection.get('ids', []):
         selection['ids'].remove(pid)
         store.save(path, selection)
+
+
+def with_features(product):
+    pid = str(product.get('id'))
+    if not pid.isdigit(): return product
+    prefs = store.load(os.path.join(store.DATA, 'features', pid + '.json'), {}) or {}
+    manual = []
+    for item in prefs.get('specs', [])[:4]:
+        label = str(item.get('label') or '').strip()[:18]
+        value = str(item.get('value') or '').strip()[:28]
+        if value: manual.append(dict(label=label, value=value))
+    # Always use the unmodified catalog fields as the base, even after a redo.
+    base = product.get('store_specs', product.get('specs') or [])
+    labels = {s['label'].casefold() for s in manual if s['label']}
+    merged = manual + [s for s in base if (s.get('label') or '').casefold() not in labels and s not in manual]
+    return dict(product, specs=merged, store_specs=base, manual_specs=manual)

@@ -131,9 +131,11 @@ def make(aid, note='', verified=None):
     try:
         st = store.state(); rng = random.Random()
         progress.phase('product')
-        m['product'] = verified or enrich(m['product']); store.save_meta(aid, m)
+        m['product'] = catalogue.with_features(verified or enrich(m['product'])); store.save_meta(aid, m)
         progress.phase('script')
         script = writer.write(m['product'], s, m.get('note', ''), recent=st.get('recent_lines', []), rng=rng, recent_recipes=st.get('recent_recipes', []))
+        if m['product'].get('manual_specs'):
+            script['specs'] = m['product']['manual_specs']
         out = store.media_path(aid, 'ad.mp4')
         music = store.pick_music(s, m.get('music'))
         progress.phase('compose')
