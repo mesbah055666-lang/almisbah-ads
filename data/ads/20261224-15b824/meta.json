@@ -1,0 +1,234 @@
+{
+ "id": "20261224-15b824",
+ "created": "2026-12-24T11:58:43Z",
+ "status": "ready",
+ "source": "picked",
+ "product": {
+  "id": "71166598",
+  "name": "دقيق فينة ابيض 10 كيلو",
+  "url": "https://bluem.co/ar/dbaqEKl",
+  "price": 10.0,
+  "regular_price": null,
+  "currency": "SAR",
+  "images": [
+   "https://cdn.salla.sa/dPNRyP/df841c0c-9ec5-40bd-94b2-c09198709b1f-499.30362116992x500-i70lmg3l7lPkgd1OLyRuXsTxyRUsv1sCh43w4jqG.png",
+   "https://cdn.salla.sa/dPNRyP/1d4fb7c5-809d-4e1a-8c60-3885ae04ce31-998.60724233983x1000-i70lmg3l7lPkgd1OLyRuXsTxyRUsv1sCh43w4jqG.png"
+  ],
+  "description": "",
+  "quantity": 5,
+  "unlimited": false,
+  "status": "sale",
+  "categories": [
+   "1151509939",
+   "1933437829"
+  ],
+  "brand": "فينة",
+  "subtitle": "",
+  "promotion": "",
+  "options": [],
+  "weight": 0.1,
+  "sku": "6287019070550",
+  "specs": [],
+  "checked": "2026-12-24T11:58:42Z"
+ },
+ "note": "",
+ "updated": "2026-12-24T12:01:15Z",
+ "script": {
+  "hook": [
+   "*العجين* جاهز",
+   "والدقيق خلص؟"
+  ],
+  "words": [
+   "خبز",
+   "عجين",
+   "كعك",
+   "فطائر",
+   "معجنات",
+   "بان كيك",
+   "حلويات",
+   "بيتزا",
+   "سمبوسة",
+   "وصفات البيت"
+  ],
+  "title": "دقيق فينة أبيض",
+  "subtitle": "كيس *١٠ كيلو* للمطبخ",
+  "specs": [
+   {
+    "value": "10kg",
+    "label": "الوزن"
+   },
+   {
+    "value": "فينة",
+    "label": "الماركة"
+   },
+   {
+    "value": "أبيض",
+    "label": "نوع الدقيق"
+   }
+  ],
+  "labels": {
+   "specs_title": "وش داخل الكيس",
+   "price_title": "والسعر؟",
+   "price_note": "للكيس الواحد",
+   "installment": "",
+   "limited": "",
+   "cta": "اطلب كيسك"
+  },
+  "end": [
+   "دقيق فينة *١٠ كيلو*",
+   "بعشرة ريال بس"
+  ],
+  "vo": {
+   "hook": "[excited] تخيل إنك وسط العجين، ومديت إيدك للدقيق... والكيس فاضي!",
+   "hero": "جرّبت أخلّي المطبخ مليان من البداية. عشر كيلو دقيق أبيض، كيس واحد وتنسى مشوار الدقيق.",
+   "specs": "ماركة فينة، دقيق أبيض، وعشر كيلو كاملة. خبز، فطائر، حلا، كل شي عليه.",
+   "price": "[excited] وهذا كله بعشرة ريال بس!",
+   "cta": "[calm] اطلب كيسك من المصباح الأزرق، والعجين عليك."
+  },
+  "caption": "دقيق فينة الأبيض ١٠ كيلو بعشرة ريال بس 🌾 من متجر المصباح الأزرق #دقيق_فينة #مطبخ #المصباح_الأزرق",
+  "template": "magazine",
+  "music": "Upbeat cheerful kitchen-vibe instrumental, light acoustic guitar plucks, claps and finger snaps, playful ukulele, warm bouncy bass, fast energetic tempo around 120 BPM, feel-good and fresh",
+  "angle": "منظورك + شلال المزايا",
+  "tone": "حماسي وسريع",
+  "recipe": {
+   "hook": "pov",
+   "body": "cascade",
+   "cta": "direct",
+   "tone": "حماسي وسريع",
+   "voice_of": "عميل جرّبه",
+   "twist": "",
+   "segment": ""
+  }
+ },
+ "caption": "دقيق فينة الأبيض ١٠ كيلو بعشرة ريال بس 🌾 من متجر المصباح الأزرق #دقيق_فينة #مطبخ #المصباح_الأزرق",
+ "total": 24.66,
+ "voice": "eleven",
+ "music_used": "ai",
+ "music_stem": true,
+ "mix_volume": 0.13,
+ "sfx": 12,
+ "sfx_pack": "punchy",
+ "recipe": {
+  "hook": "pov",
+  "body": "cascade",
+  "cta": "direct",
+  "tone": "حماسي وسريع",
+  "voice_of": "عميل جرّبه",
+  "twist": "",
+  "segment": ""
+ },
+ "scenes": {
+  "hook": [
+   0.0,
+   5.038
+  ],
+  "hero": [
+   5.038,
+   6.823
+  ],
+  "specs": [
+   11.861,
+   5.929
+  ],
+  "price": [
+   17.79,
+   2.694
+  ],
+  "cta": [
+   20.484,
+   3.571
+  ]
+ },
+ "template": "compose",
+ "seed": 881868,
+ "composition": {
+  "base": "ad-brand-bold",
+  "base_name": "هوية جريئة",
+  "mode": "mix",
+  "industry": "electronics",
+  "scenes": {
+   "hook": {
+    "scene": "sc-hook-wall",
+    "text_fx": "tx-rise",
+    "product_fx": "pr-slide"
+   },
+   "hero": {
+    "scene": "sc-hero-side",
+    "text_fx": "tx-rise",
+    "product_fx": "pr-zoomblur"
+   },
+   "specs": {
+    "scene": "sc-specs-one",
+    "text_fx": "tx-rise",
+    "product_fx": "pr-push"
+   },
+   "price": {
+    "scene": "sc-price-card",
+    "text_fx": "tx-swing",
+    "product_fx": "pr-pulse"
+   },
+   "cta": {
+    "scene": "sc-cta-button",
+    "text_fx": "tx-kinetic",
+    "product_fx": "pr-spin3d"
+   }
+  },
+  "bg": "bg-palette-dots",
+  "frame": null,
+  "overlays": [
+   "ov-bubbles"
+  ],
+  "transitions": [
+   "tr-slices",
+   "tr-flash",
+   "tr-flare",
+   "tr-zoomblur"
+  ],
+  "fonts": {
+   "head": "font-amiri",
+   "body": "font-almarai"
+  },
+  "palette": {
+   "acc": "#0fa47a",
+   "acc2": "#b8ffde",
+   "head": "#0fa47a",
+   "card": "#ffffff",
+   "card_ink": "#08523d",
+   "tx": [
+    "#0fa47a",
+    "#b8ffde"
+   ],
+   "fixed": true,
+   "bg": "#effff8",
+   "bg2": "#dcffee"
+  },
+  "sounds": [
+   "snd-pack-punchy",
+   "snd-thud"
+  ],
+  "music": "house",
+  "collection": "col-mint",
+  "collection_name": "نعناع",
+  "fontset": "fs-classic",
+  "fontset_name": "كلاسيكي"
+ },
+ "compose_why": "mix: هوية جريئة",
+ "pace": "fixed",
+ "speech_speed": 1.35,
+ "logo": "logo-classic",
+ "speaker": {
+  "provider": "ElevenLabs",
+  "id": "JIAxGmc1VaVSBIoJ66Ck",
+  "name": "JIAxGmc1VaVSBIoJ66Ck"
+ },
+ "version": 1,
+ "approved": false,
+ "cost": 0.02613,
+ "warnings": [],
+ "log": [
+  {
+   "t": "2026-12-24T12:01:15Z",
+   "msg": "الإعلان جاهز"
+  }
+ ]
+}

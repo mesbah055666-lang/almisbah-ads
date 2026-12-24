@@ -12,16 +12,6 @@
   "sale"
  ],
  "recent_lines": [
-  "زمان تلف؟ الحين خطوة",
-  "خطوة وحدة وتوصلك لين بابك",
-  "زمان تلف على المحلات عشان تلقى الماركة اللي تبيها. [pause] الحين؟ بانزر جلاس صارت عندنا.",
-  "أنا طلبتها من المصباح الأزرق، وخلصت من اللفة كلها.",
-  "ثلاث أسباب. [pause] واحد: الاسم اللي كنت تدور عليه، بانزر جلاس. اثنين: كل شي في متجر واحد، بدون لفة. [excited] وثلاثة، وهذا أقواها: تمارا موجودة، تقسّط وتمشي.",
-  "كم يكلفك؟ السعر قدامك في صفحة المنتج، شوفه وقرر على راحتك.",
-  "تطلب بخطوة وحدة، والتوصيل لين بابك. [calm] من المصباح الأزرق.",
-  "ثلاث أسباب",
-  "كم يكلفك؟",
-  "اطلب بخطوة",
   "كان ٥٨ صار ١٩",
   "من ٥٨ إلى ١٩ المصباح الأزرق",
   "كان بثمانية وخمسين ريال. [pause] واليوم؟ تسعة عشر.",
@@ -51,18 +41,19 @@
   "[calm] فرّح أخوك، أمك، أو صاحبك. تسوّق من المصباح الأزرق.",
   "وش فيه؟",
   "سعره",
-  "تسوّق"
+  "تسوّق",
+  "العجين جاهز والدقيق خلص؟",
+  "دقيق فينة ١٠ كيلو بعشرة ريال بس",
+  "[excited] تخيل إنك وسط العجين، ومديت إيدك للدقيق... والكيس فاضي!",
+  "جرّبت أخلّي المطبخ مليان من البداية. عشر كيلو دقيق أبيض، كيس واحد وتنسى مشوار الدقيق.",
+  "ماركة فينة، دقيق أبيض، وعشر كيلو كاملة. خبز، فطائر، حلا، كل شي عليه.",
+  "[excited] وهذا كله بعشرة ريال بس!",
+  "[calm] اطلب كيسك من المصباح الأزرق، والعجين عليك.",
+  "وش داخل الكيس",
+  "والسعر؟",
+  "اطلب كيسك"
  ],
  "recent_recipes": [
-  {
-   "hook": "countdown",
-   "body": "challenge",
-   "cta": "easy",
-   "tone": "عملي ومباشر",
-   "voice_of": "عميل جرّبه",
-   "twist": "ابدأ بالنتيجة النهائية وارجع للبداية",
-   "segment": "محب للفخامة"
-  },
   {
    "hook": "declare",
    "body": "cascade",
@@ -125,30 +116,18 @@
    "voice_of": "صديق يوصي صديقه",
    "twist": "",
    "segment": ""
+  },
+  {
+   "hook": "pov",
+   "body": "cascade",
+   "cta": "direct",
+   "tone": "حماسي وسريع",
+   "voice_of": "عميل جرّبه",
+   "twist": "",
+   "segment": ""
   }
  ],
  "recent_parts": [
-  "sc-hook-split",
-  "tx-slide-l",
-  "pr-steam",
-  "sc-hero-type",
-  "tx-slide-l",
-  "pr-popspin",
-  "sc-specs-chips",
-  "tx-rise",
-  "pr-flip",
-  "sc-price-slash",
-  "tx-fade",
-  "pr-swing",
-  "sc-cta-button",
-  "tx-slide-l",
-  "pr-spin3d",
-  "bg-palette-dots",
-  "fr-stories",
-  "ov-stars",
-  "tr-slices",
-  "tr-doors",
-  "tr-iris",
   "tr-stack",
   "sc-hook-reveal",
   "tx-rise",
@@ -187,28 +166,51 @@
   "pr-drop",
   "sc-cta-cine",
   "tx-blur",
-  "pr-wipe"
+  "pr-wipe",
+  "bg-palette-dots",
+  "ov-bubbles",
+  "tr-slices",
+  "tr-flash",
+  "tr-flare",
+  "tr-zoomblur",
+  "sc-hook-wall",
+  "tx-rise",
+  "pr-slide",
+  "sc-hero-side",
+  "tx-rise",
+  "pr-zoomblur",
+  "sc-specs-one",
+  "tx-rise",
+  "pr-push",
+  "sc-price-card",
+  "tx-swing",
+  "pr-pulse",
+  "sc-cta-button",
+  "tx-kinetic",
+  "pr-spin3d"
  ],
  "recent_ads": [
-  "ad-food-juice",
   "ad-tech-studio",
   "ad-cine-gold",
   "ad-food-paper",
   "ad-estate-modern",
-  "ad-tech-dark"
+  "ad-tech-dark",
+  "ad-brand-bold"
  ],
  "recent_collections": [
   "col-electric-lime",
   "col-royal-gold",
   "col-mono-light",
   "col-misbah-rainbow",
-  "col-coral"
+  "col-coral",
+  "col-mint"
  ],
  "recent_fontsets": [
   "fs-kids",
   "fs-fun",
   "fs-calligraphy",
-  "fs-heritage"
+  "fs-heritage",
+  "fs-classic"
  ],
  "connected": {
   "salla": "2026-12-21T16:57:29Z"
