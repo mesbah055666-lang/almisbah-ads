@@ -455,13 +455,24 @@ def prepare(key, _arg=''):
 def publish(aid, key=''):
     from engine import snap
     s = store.settings(); m = store.meta(aid)
-    if m.get('status') == 'published': return
+    if m.get('deleted') or m.get('published') or m.get('status') in ('published','publishing'): return
+    if m.get('status') not in ('ready','approved') and not (m.get('status')=='failed' and m.get('failed_action')=='publish'): return
+    if key:
+        # An Android check and cron may have both queued work before the first finished.
+        from engine import tick
+        now = datetime.datetime.now(ZoneInfo(s.get('timezone','Asia/Riyadh')))
+        slot = dict(tick.slots(s,now)).get(key)
+        if not slot or not tick.can_publish(m,s,store.state(),key,slot,now): return
     video = store.media_path(aid, 'ad.mp4')
     if not os.path.exists(video): raise RuntimeError('ملف الفيديو مفقود، أعد صنع الإعلان')
     m['status'] = 'publishing'; store.save_meta(aid, m)
     progress.phase('publish')
     res = snap.publish(video, m.get('caption') or m['product']['name'], s)
     m = store.meta(aid); m.update(status='published', snap=res, published=store.now_iso()); store.save_meta(aid, m)
+    q = store.queue()
+    if aid in q['items']:
+        q['items'] = [i for i in q['items'] if i != aid]
+        store.save_queue(q)
     mark_used(m['product']['id'])
     st = store.state(); st['history'][m['product']['id']] = store.now_iso(); store.save_state(st)
     kind = {'spotlight': 'سبوتلايت', 'story': 'القصة', 'both': 'سبوتلايت والقصة'}[s.get('snap_post', 'spotlight')]
@@ -470,14 +481,20 @@ def publish(aid, key=''):
 
 
 def remind(aid, key):
-    st = store.state(); st.setdefault('reminded', {})[key] = store.now_iso(); store.save_state(st)
-    m = store.meta(aid)
+    st = store.state(); m = store.meta(aid)
+    if m.get('deleted') or m.get('published') or key in st.get('reminded',{}): return
+    st.setdefault('reminded', {})[key] = store.now_iso(); store.save_state(st)
+    if not (st.get('connected') or {}).get('snap'):
+        notify('سناب غير مربوط', 'الإعلان جاهز. اربط سناب من الإعدادات ثم افتح الإعلان للنشر اليدوي.', click=link(aid), tags='alarm_clock')
+        return
     notify('حان موعد النشر ⏰', f"إعلان {m['product']['name'][:50]} بانتظار موافقتك، ويُنشر فور الموافقة خلال ٣ ساعات.",
            click=link(aid), tags='alarm_clock', priority='high', actions=[('راجع ووافق', link(aid))] if APP else None)
 
 
 def expire(aid, key):
-    st = store.state(); st['slots'][key] = 'missed'; store.save_state(st)   # this time is over
+    st = store.state()
+    if st['slots'].get(key) != aid or store.meta(aid).get('published'): return
+    st['slots'][key] = 'missed'; store.save_state(st)   # this time is over
     m = store.meta(aid)
     q = store.queue()
     if aid not in q['items']: q['items'].insert(0, aid)   # first in line for the next slot, ready to go
@@ -502,7 +519,17 @@ def oauth(provider, arg):
     tok = r.json()
     if not tok.get('refresh_token'): raise RuntimeError(f'{ar} ما أعطى refresh token. تأكد إن صلاحية offline_access مفعلة')
     vault.put(name, secret, tok['refresh_token'])
-    st2 = store.state(); st2.setdefault('connected', {})[provider] = store.now_iso(); store.save_state(st2)
+    st2 = store.state()
+    if provider == 'snap' and not (st2.get('connected') or {}).get('snap'):
+        path = os.path.join(store.DATA, 'settings.json')
+        config = store.load(path, {})
+        if config.pop('auto_on_snap_link', True):
+            config['mode'] = 'auto'
+        else:
+            config.update(mode='approve', if_no_review='skip')
+        store.save(path,config)
+    st2.setdefault('connected', {})[provider] = store.now_iso()
+    store.save_state(st2)
     if provider == 'salla':   # bring in categories and products right away
         try: sync(); notify('تم ربط سلة ✓', 'اكتمل الربط وجُلبت تصنيفاتك ومنتجاتك. اختر التصنيفات من صفحة المنتجات.', tags='link'); return
         except Exception as e: print('first sync failed:', e)
@@ -527,6 +554,9 @@ def main():
         progress.stop(True)
         traceback.print_exc()
         msg = str(e)[:400]
+        if action == 'publish' and store.meta(aid).get('published'):
+            notify('تم إرسال الإعلان إلى سناب', 'تعذر تحديث بعض بيانات المتابعة. لا تُعد الإرسال.', click=link(aid), tags='warning')
+            sys.exit(1)
         if action != 'revoice' and aid and store.meta(aid):
             m = store.meta(aid)
             m.update(status='failed', error=msg, failed_action=action, retries=m.get('retries', 0) + (1 if action == 'publish' else 0))

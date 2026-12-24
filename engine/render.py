@@ -139,7 +139,14 @@ def cutout(src, out):
 def prepared_images(product, work):
     from engine.catalogue import artwork
     from PIL import Image
-    frames = artwork(product.get('id')).get('frames') or []
+    prefs = artwork(product.get('id'))
+    excluded = set(prefs.get('excluded') or [])
+    frames = [f for f in prefs.get('frames') or [] if (f.get('src') or f.get('image')) not in excluded]
+    if prefs.get('automatic'):
+        import random
+        random.shuffle(frames)
+    if not frames and (excluded or prefs.get('automatic')):
+        raise ValueError('لا توجد صور معتمدة لهذا المنتج. راجع خيارات الصور.')
     paths = []
     for i, frame in enumerate(frames[:4]):
         raw = base64.b64decode(frame['image'].split(',', 1)[1], validate=True)

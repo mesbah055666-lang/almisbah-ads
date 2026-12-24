@@ -13,6 +13,25 @@ class CatalogueTests(unittest.TestCase):
         self.p = dict(id='1',name='Test',categories=['20'],quantity=5,status='sale',images=['https://example.org/image'])
         store.save_catalog(dict(categories=[dict(id='20',parent='10')],products={str(i):dict(self.p,id=str(i)) for i in range(1,4)}))
 
+    def test_photo_preferences(self):
+        import io
+        from PIL import Image
+        def frame(src, color):
+            buf = io.BytesIO()
+            Image.new('RGB', (5, 6), color).save(buf, 'PNG')
+            return dict(src=src, image='data:image/png;base64,' + base64.b64encode(buf.getvalue()).decode(), cut=False)
+        bad = dict(src='excluded', image='invalid')
+        prefs = dict(automatic=True, excluded=['excluded'], frames=[bad, frame('a','white'), frame('b','red')])
+        with patch.object(catalogue,'artwork',return_value=prefs), patch('random.shuffle',side_effect=lambda a:a.reverse()):
+            paths = render.prepared_images(self.p, store.DATA)
+            self.assertEqual(len(paths), 2)
+            with Image.open(paths[0]) as im:
+                self.assertEqual(im.size, (5,6))
+                self.assertEqual(im.getpixel((0,0)), (255,0,0,255))
+            prefs['frames'] = [bad]
+            with self.assertRaises(ValueError):
+                render.prepared_images(self.p, store.DATA)
+
     def test_branches(self):
         with patch.object(salla,'_pages',return_value=[dict(id=1,items=[dict(id=2)]),dict(id=3,parent_id=2)]) as pages:
             self.assertEqual(catalogue.branches(salla.categories(),['1']),{'1','2','3'})

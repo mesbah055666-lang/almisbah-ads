@@ -10,9 +10,9 @@ GRACE = datetime.timedelta(hours=3)      # an ad approved late still goes out wi
 
 
 def slots(s, now):
-    """Today's and yesterday's publish slots as (key, datetime)."""
+    """Yesterday's, today's and tomorrow's publish slots as (key, datetime)."""
     out = []
-    for back in (1, 0):
+    for back in (1, 0, -1):
         d = (now - datetime.timedelta(days=back)).date()
         if d.weekday() not in (s.get('days') or list(range(7))): continue
         for hm in sorted(set(s.get('publish_times') or ['18:00'])):
@@ -26,6 +26,20 @@ def allowed(m, s, now, slot):
     if m.get('approved'): return True
     if s.get('mode') == 'auto': return True
     return s.get('if_no_review') == 'auto' and now >= slot
+
+
+def linked_for_slot(st, slot):
+    linked = (st.get('connected') or {}).get('snap')
+    if not linked: return False
+    # Linking at night must not send an earlier missed ad.
+    return datetime.datetime.fromisoformat(linked.replace('Z','+00:00')) <= slot
+
+
+def can_publish(m, s, st, key, slot, now):
+    return (not s.get('paused') and not m.get('deleted') and
+            st['slots'].get(key) == m.get('id') and m.get('slot') == key and
+            slot <= now < slot + GRACE and linked_for_slot(st, slot) and
+            allowed(m, s, now, slot))
 
 
 def decide(now=None):
@@ -44,13 +58,13 @@ def decide(now=None):
         m = store.meta(aid); status = m.get('status')
         if m.get('deleted') or status in ('published', 'skipped'): continue
         if status in ('ready', 'approved') and now >= slot:
-            if allowed(m, s, now, slot) and now < slot + GRACE:
+            if can_publish(m,s,st,key,slot,now):
                 return 'publish', aid, key
-            if not allowed(m, s, now, slot) and key not in (st.get('reminded') or {}):
-                return 'remind', aid, key
             if now >= slot + GRACE:
                 return 'expire', aid, key
-        if status == 'failed' and m.get('failed_action') == 'publish' and m.get('retries', 0) < 2 and now < slot + GRACE:
+            if key not in (st.get('reminded') or {}):
+                return 'remind', aid, key
+        if status == 'failed' and m.get('failed_action') == 'publish' and m.get('retries', 0) < 2 and can_publish(m,s,st,key,slot,now):
             return 'publish', aid, key
     return '', '', ''
 
