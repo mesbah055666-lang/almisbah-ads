@@ -1,7 +1,7 @@
 {
  "id": "20261221-d4d804",
  "created": "2026-12-21T14:06:42Z",
- "status": "ready",
+ "status": "approved",
  "source": "url",
  "product": {
   "id": "url-30279790",
@@ -103,7 +103,7 @@
  },
  "scenes": {
   "hook": [
-   0.0,
+   0,
    9.211
   ],
   "hero": [
@@ -207,7 +207,7 @@
   "name": "JIAxGmc1VaVSBIoJ66Ck"
  },
  "version": 1,
- "approved": false,
+ "approved": true,
  "cost": 0.02956,
  "warnings": [],
  "log": [
