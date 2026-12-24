@@ -12,16 +12,6 @@
   "sale"
  ],
  "recent_lines": [
-  "كان ٥٨ صار ١٩",
-  "من ٥٨ إلى ١٩ المصباح الأزرق",
-  "كان بثمانية وخمسين ريال. [pause] واليوم؟ تسعة عشر.",
-  "صباحك، دوامك، مسائك... وبين كل هذا ما تحتاج وقت طويل عشان تقرر. الفرق واضح قدامك.",
-  "قبل العرض ثمانية وخمسين، وبعده تسعة عشر. يعني توفّر تسعة وثلاثين ريال.",
-  "تسعة عشر ريال بس.",
-  "[calm] ضيفه لسلتك، وإذا تبي تقسّط، تمارا معك. المصباح الأزرق.",
-  "الفرق بالأرقام",
-  "بدل ٥٨ صار",
-  "أضفه لسلتك",
   "٣ .. ٢ .. ١ افتح الصندوق",
   "اطلبه من المصباح الأزرق اسمعه بنفسك",
   "[whispers] ثلاثة... اثنين... واحد. [pause] افتح الصندوق، وأحلى شي في الآخر.",
@@ -51,18 +41,19 @@
   "[calm] اطلب كيسك من المصباح الأزرق، والعجين عليك.",
   "وش داخل الكيس",
   "والسعر؟",
-  "اطلب كيسك"
+  "اطلب كيسك",
+  "أغلب الناس يحذفون ألعابهم",
+  "لعبتك الجاية لها مكان",
+  "[excited] أغلب الناس يحذفون لعبة عشان ينزّلون لعبة ثانية. والأذكياء؟ يختارون مساحة أكبر من البداية.",
+  "يا اللي تحب القيمنق! الذاكرة ممتلئة، والتحديث واقف، وصحابك ينتظرونك أونلاين. [pause] عشان كذا أنا اخترت فيفو واي واحد وعشرين، فايف جي.",
+  "مئتين وستة وخمسين قيقا تخزين، وأربع قيقا رام، وشبكة فايف جي. وبلون أسود.",
+  "[excited] بألف وعشرين ريال بس. وإذا تبي تقسّط، تمارا معك. والكمية قليلة، باقي قطعة وحدة!",
+  "[calm] اطلب جوالك من المصباح الأزرق، وخلّ ألعابك ترتاح.",
+  "مواصفات تهمك",
+  "الحين بـ",
+  "اطلب جوالك"
  ],
  "recent_recipes": [
-  {
-   "hook": "declare",
-   "body": "cascade",
-   "cta": "curiosity",
-   "tone": "حماسي وسريع",
-   "voice_of": "صاحب المتجر",
-   "twist": "استخدم سؤال في النص الصوتي وجوابه على الشاشة",
-   "segment": "محب ألعاب"
-  },
   {
    "hook": "proof",
    "body": "myth",
@@ -125,29 +116,18 @@
    "voice_of": "عميل جرّبه",
    "twist": "",
    "segment": ""
+  },
+  {
+   "hook": "usthem",
+   "body": "pas",
+   "cta": "direct",
+   "tone": "حماسي وسريع",
+   "voice_of": "عميل جرّبه",
+   "twist": "كلّم المشاهد باسم فئته (يا الطلاب / يا اللي تحب القيمنق...) حسب المنتج",
+   "segment": "محب ألعاب"
   }
  ],
  "recent_parts": [
-  "tr-stack",
-  "sc-hook-reveal",
-  "tx-rise",
-  "pr-push",
-  "sc-hero-card",
-  "tx-highlight",
-  "pr-tilt",
-  "sc-specs-bento",
-  "tx-pop",
-  "pr-popspin",
-  "sc-price-message",
-  "tx-underline",
-  "pr-push",
-  "sc-cta-mini",
-  "tx-flip",
-  "pr-float",
-  "bg-palette-grid",
-  "fr-letterbox",
-  "ov-dust",
-  "ov-sweep",
   "tr-shutter",
   "tr-burn",
   "tr-flare",
@@ -187,15 +167,35 @@
   "pr-pulse",
   "sc-cta-button",
   "tx-kinetic",
-  "pr-spin3d"
+  "pr-spin3d",
+  "bg-palette-grid",
+  "tr-clock",
+  "tr-tiles",
+  "tr-halftone",
+  "tr-rings",
+  "sc-hook-big",
+  "tx-blur",
+  "pr-flip",
+  "sc-hero-podium",
+  "tx-rise",
+  "pr-spin3d",
+  "sc-specs-chips",
+  "tx-type",
+  "pr-lift",
+  "sc-price-card",
+  "tx-stamp",
+  "pr-float",
+  "sc-cta-mini",
+  "tx-rise",
+  "pr-float"
  ],
  "recent_ads": [
-  "ad-tech-studio",
   "ad-cine-gold",
   "ad-food-paper",
   "ad-estate-modern",
   "ad-tech-dark",
-  "ad-brand-bold"
+  "ad-brand-bold",
+  "ad-tech-blue"
  ],
  "recent_collections": [
   "col-electric-lime",
@@ -203,14 +203,16 @@
   "col-mono-light",
   "col-misbah-rainbow",
   "col-coral",
-  "col-mint"
+  "col-mint",
+  "col-coffee"
  ],
  "recent_fontsets": [
   "fs-kids",
   "fs-fun",
   "fs-calligraphy",
   "fs-heritage",
-  "fs-classic"
+  "fs-classic",
+  "fs-sport"
  ],
  "connected": {
   "salla": "2026-12-21T16:57:29Z"

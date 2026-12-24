@@ -1,0 +1,245 @@
+{
+ "id": "20261224-909ae3",
+ "created": "2026-12-24T13:24:27Z",
+ "status": "ready",
+ "source": "picked",
+ "product": {
+  "id": "663046639",
+  "name": "VIVO Y21 5G 256 GB 4 GB RAM 5G BLACK",
+  "url": "https://bluem.co/ar/PDNWgbW",
+  "price": 1020.0,
+  "regular_price": null,
+  "currency": "SAR",
+  "images": [
+   "https://cdn.salla.sa/dPNRyP/98f20bab-b3a2-4c75-ad60-905a7b9b8c23-1000x1000-so02ktDc6ufqLFLyJsVSdKhttEiV3YRmojUOAF39.png",
+   "https://cdn.salla.sa/dPNRyP/62695ed0-73ce-4da4-92c9-8b094721311c-1000x1000-i3JPYQMYMBaLDdcO6uAhluhURH3KS9R3qH3gsWa5.jpg",
+   "https://cdn.salla.sa/dPNRyP/b9e9540f-a2e3-46ba-be8d-447a1d780c83-1000x500-M904NUiEy4FEHSyUqjvLFr6W8uCt5wBi8KE5eJQc.jpg",
+   "https://cdn.files.salla.network/products/1303026490/66e85aa7-a98e-4d5f-8e71-8bb18473c9ad-original.webp"
+  ],
+  "description": "",
+  "quantity": 1,
+  "unlimited": false,
+  "status": "sale",
+  "categories": [
+   "534055542",
+   "1094969790",
+   "1986637892"
+  ],
+  "brand": null,
+  "subtitle": "",
+  "promotion": "",
+  "options": [],
+  "weight": 0.5,
+  "sku": "6932204527356",
+  "specs": [],
+  "last_ad": null,
+  "ads": 0,
+  "checked": "2026-12-24T13:24:26Z",
+  "store_specs": [],
+  "manual_specs": [],
+  "feature_text": ""
+ },
+ "note": "",
+ "updated": "2026-12-24T13:27:29Z",
+ "script": {
+  "hook": [
+   "أغلب الناس",
+   "يحذفون ألعابهم"
+  ],
+  "words": [
+   "ألعاب",
+   "تطبيقات",
+   "فيديوهات",
+   "صور",
+   "تحميل",
+   "تصفح",
+   "بث",
+   "مكالمات",
+   "ملفات",
+   "5G"
+  ],
+  "title": "VIVO Y21 5G",
+  "subtitle": "مساحة كبيرة وشبكة 5G",
+  "specs": [
+   {
+    "value": "256GB",
+    "label": "تخزين"
+   },
+   {
+    "value": "4GB",
+    "label": "رام"
+   },
+   {
+    "value": "5G",
+    "label": "شبكة"
+   },
+   {
+    "value": "أسود",
+    "label": "اللون"
+   }
+  ],
+  "labels": {
+   "specs_title": "مواصفات تهمك",
+   "price_title": "الحين بـ",
+   "price_note": "سعر القطعة",
+   "installment": "قسّطه مع تمارا",
+   "limited": "باقي قطعة وحدة",
+   "cta": "اطلب جوالك"
+  },
+  "end": [
+   "لعبتك الجاية",
+   "لها مكان"
+  ],
+  "vo": {
+   "hook": "[excited] أغلب الناس يحذفون لعبة عشان ينزّلون لعبة ثانية. والأذكياء؟ يختارون مساحة أكبر من البداية.",
+   "hero": "يا اللي تحب القيمنق! الذاكرة ممتلئة، والتحديث واقف، وصحابك ينتظرونك أونلاين. [pause] عشان كذا أنا اخترت فيفو واي واحد وعشرين، فايف جي.",
+   "specs": "مئتين وستة وخمسين قيقا تخزين، وأربع قيقا رام، وشبكة فايف جي. وبلون أسود.",
+   "price": "[excited] بألف وعشرين ريال بس. وإذا تبي تقسّط، تمارا معك. والكمية قليلة، باقي قطعة وحدة!",
+   "cta": "[calm] اطلب جوالك من المصباح الأزرق، وخلّ ألعابك ترتاح."
+  },
+  "caption": "VIVO Y21 5G بمساحة 256GB، وتقدر تقسّطه مع تمارا. باقي قطعة وحدة 🎮 #المصباح_الأزرق #فيفو #قيمنق",
+  "template": "neon",
+  "music": "Energetic electronic gaming-style instrumental, fast tempo around 128 BPM, punchy synth bass, pulsing arpeggios, crisp electronic drums, confident and exciting mood, builds up quickly and drops, no vocals",
+  "angle": "أغلب الناس + مشكلة ← توتر ← حل",
+  "tone": "حماسي وسريع",
+  "recipe": {
+   "hook": "usthem",
+   "body": "pas",
+   "cta": "direct",
+   "tone": "حماسي وسريع",
+   "voice_of": "عميل جرّبه",
+   "twist": "كلّم المشاهد باسم فئته (يا الطلاب / يا اللي تحب القيمنق...) حسب المنتج",
+   "segment": "محب ألعاب"
+  }
+ },
+ "caption": "VIVO Y21 5G بمساحة 256GB، وتقدر تقسّطه مع تمارا. باقي قطعة وحدة 🎮 #المصباح_الأزرق #فيفو #قيمنق",
+ "total": 35.28,
+ "voice": "eleven",
+ "music_used": "ai",
+ "music_stem": true,
+ "mix_volume": 0.13,
+ "sfx": 19,
+ "sfx_pack": "punchy",
+ "recipe": {
+  "hook": "usthem",
+  "body": "pas",
+  "cta": "direct",
+  "tone": "حماسي وسريع",
+  "voice_of": "عميل جرّبه",
+  "twist": "كلّم المشاهد باسم فئته (يا الطلاب / يا اللي تحب القيمنق...) حسب المنتج",
+  "segment": "محب ألعاب"
+ },
+ "scenes": {
+  "hook": [
+   0.0,
+   7.228
+  ],
+  "hero": [
+   7.228,
+   11.033
+  ],
+  "specs": [
+   18.261,
+   6.09
+  ],
+  "price": [
+   24.351,
+   6.653
+  ],
+  "cta": [
+   31.004,
+   3.671
+  ]
+ },
+ "template": "compose",
+ "seed": 54995,
+ "composition": {
+  "base": "ad-tech-blue",
+  "base_name": "تقني أزرق",
+  "mode": "mix",
+  "industry": "electronics",
+  "scenes": {
+   "hook": {
+    "scene": "sc-hook-big",
+    "text_fx": "tx-blur",
+    "product_fx": "pr-flip"
+   },
+   "hero": {
+    "scene": "sc-hero-podium",
+    "text_fx": "tx-rise",
+    "product_fx": "pr-spin3d"
+   },
+   "specs": {
+    "scene": "sc-specs-chips",
+    "text_fx": "tx-type",
+    "product_fx": "pr-lift"
+   },
+   "price": {
+    "scene": "sc-price-card",
+    "text_fx": "tx-stamp",
+    "product_fx": "pr-float"
+   },
+   "cta": {
+    "scene": "sc-cta-mini",
+    "text_fx": "tx-rise",
+    "product_fx": "pr-float"
+   }
+  },
+  "bg": "bg-palette-grid",
+  "frame": null,
+  "overlays": [],
+  "transitions": [
+   "tr-clock",
+   "tr-tiles",
+   "tr-halftone",
+   "tr-rings"
+  ],
+  "fonts": {
+   "head": "font-changa",
+   "body": "font-mada"
+  },
+  "palette": {
+   "acc": "#6f4e37",
+   "acc2": "#e9c46a",
+   "head": "#e9c46a",
+   "card": "#ffffff",
+   "card_ink": "#483324",
+   "tx": [
+    "#6f4e37",
+    "#e9c46a"
+   ],
+   "fixed": true,
+   "bg": "#3d2b1e",
+   "bg2": "#593e2c"
+  },
+  "sounds": [
+   "snd-pack-punchy",
+   "snd-zap",
+   "snd-blip"
+  ],
+  "music": "trap",
+  "collection": "col-coffee",
+  "collection_name": "قهوة",
+  "fontset": "fs-sport",
+  "fontset_name": "رياضي"
+ },
+ "compose_why": "mix: تقني أزرق",
+ "pace": "fixed",
+ "speech_speed": 1.35,
+ "logo": "logo-classic",
+ "speaker": {
+  "provider": "ElevenLabs",
+  "id": "JIAxGmc1VaVSBIoJ66Ck",
+  "name": "JIAxGmc1VaVSBIoJ66Ck"
+ },
+ "version": 1,
+ "approved": false,
+ "cost": 0.03495,
+ "warnings": [],
+ "log": [
+  {
+   "t": "2026-12-24T13:27:29Z",
+   "msg": "الإعلان جاهز"
+  }
+ ]
+}

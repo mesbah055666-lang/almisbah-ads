@@ -20301,7 +20301,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/88da8b99-3ef8-4c54-abf9-07cecfc46084-500x500-so02ktDc6ufqLFLyJsVSdKhttEiV3YRmojUOAF39.png",
     "https://cdn.salla.sa/dPNRyP/98f20bab-b3a2-4c75-ad60-905a7b9b8c23-1000x1000-so02ktDc6ufqLFLyJsVSdKhttEiV3YRmojUOAF39.png",
     "https://cdn.salla.sa/dPNRyP/62695ed0-73ce-4da4-92c9-8b094721311c-1000x1000-i3JPYQMYMBaLDdcO6uAhluhURH3KS9R3qH3gsWa5.jpg",
     "https://cdn.salla.sa/dPNRyP/b9e9540f-a2e3-46ba-be8d-447a1d780c83-1000x500-M904NUiEy4FEHSyUqjvLFr6W8uCt5wBi8KE5eJQc.jpg",
@@ -20325,7 +20324,8 @@
    "specs": [],
    "last_ad": null,
    "ads": 0,
-   "checked": "2026-12-24T11:35:44Z"
+   "checked": "2026-12-24T13:24:26Z",
+   "last_made": "2026-12-24T13:27:33Z"
   },
   "2077428717": {
    "id": "2077428717",
