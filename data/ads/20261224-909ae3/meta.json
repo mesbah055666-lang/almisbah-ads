@@ -1,13 +1,13 @@
 {
  "id": "20261224-909ae3",
  "created": "2026-12-24T13:24:27Z",
- "status": "ready",
+ "status": "approved",
  "source": "picked",
  "product": {
   "id": "663046639",
   "name": "VIVO Y21 5G 256 GB 4 GB RAM 5G BLACK",
   "url": "https://bluem.co/ar/PDNWgbW",
-  "price": 1020.0,
+  "price": 1020,
   "regular_price": null,
   "currency": "SAR",
   "images": [
@@ -131,7 +131,7 @@
  },
  "scenes": {
   "hook": [
-   0.0,
+   0,
    7.228
   ],
   "hero": [
@@ -233,7 +233,7 @@
   "name": "JIAxGmc1VaVSBIoJ66Ck"
  },
  "version": 1,
- "approved": false,
+ "approved": true,
  "cost": 0.03495,
  "warnings": [],
  "log": [
