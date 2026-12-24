@@ -12,16 +12,6 @@
   "sale"
  ],
  "recent_lines": [
-  "٣ .. ٢ .. ١ افتح الصندوق",
-  "اطلبه من المصباح الأزرق اسمعه بنفسك",
-  "[whispers] ثلاثة... اثنين... واحد. [pause] افتح الصندوق، وأحلى شي في الآخر.",
-  "ثلاثة: الصندوق بين يدك. [pause] اثنين: سبيكر من أنكر، ساوند كور نانو.",
-  "ماركة أنكر. سلسلة نانو. وجاهز.",
-  "[excited] وواحد، اللي وعدتك فيه: واحد وسبعين ريال بس. وتمارا موجودة، تقسّط على راحتك. والكمية قليلة.",
-  "[calm] اطلبه من المصباح الأزرق. [pause] اسمعه بنفسك.",
-  "داخل الصندوق",
-  "الأحلى في الآخر",
-  "اطلب الآن",
   "وش أهدي لبيت جديد؟",
   "هدية تنفع كل يوم المصباح الأزرق",
   "[excited] وش أهدي لبيت جديد؟ اسمع، عندي لك الجواب!",
@@ -51,18 +41,19 @@
   "[calm] اطلب جوالك من المصباح الأزرق، وخلّ ألعابك ترتاح.",
   "مواصفات تهمك",
   "الحين بـ",
-  "اطلب جوالك"
+  "اطلب جوالك",
+  "١١ ألف بطارية",
+  "فاجئ اللي تحبه من المصباح الأزرق",
+  "[calm] أحد عشر ألف. هذا رقم بطاريته.",
+  "جرّبت هونر إكس ناين إي برو. بني هادئ، وإحساسه فخم.",
+  "مئتين وستة وخمسين جيجا تخزين. رام ثمانية، وتوصل لستة عشر. [whispers] وكاميرا مية وثمانية ميجا بكسل.",
+  "بألف وثمانمية وثمانين ريال. وتمارا تقسّطها عليك. والكمية قليلة.",
+  "[calm] فاجئ اللي تحبه بهدية تنذكر. من المصباح الأزرق.",
+  "تفاصيل فخمة",
+  "سعره",
+  "اطلب هديتك"
  ],
  "recent_recipes": [
-  {
-   "hook": "proof",
-   "body": "myth",
-   "cta": "curiosity",
-   "tone": "شبابي",
-   "voice_of": "صديق يوصي صديقه",
-   "twist": "اختم بجملة قصيرة جداً من كلمتين",
-   "segment": ""
-  },
   {
    "hook": "pattern",
    "body": "pas",
@@ -125,31 +116,18 @@
    "voice_of": "عميل جرّبه",
    "twist": "كلّم المشاهد باسم فئته (يا الطلاب / يا اللي تحب القيمنق...) حسب المنتج",
    "segment": "محب ألعاب"
+  },
+  {
+   "hook": "stat",
+   "body": "asmr",
+   "cta": "gift",
+   "tone": "فخم وقليل الكلام",
+   "voice_of": "عميل جرّبه",
+   "twist": "",
+   "segment": ""
   }
  ],
  "recent_parts": [
-  "tr-shutter",
-  "tr-burn",
-  "tr-flare",
-  "tr-ink",
-  "sc-hook-cine",
-  "tx-blur",
-  "pr-rise",
-  "sc-hero-podium",
-  "tx-blur",
-  "pr-tilt",
-  "sc-specs-one",
-  "tx-blur",
-  "pr-push",
-  "sc-price-plaque",
-  "tx-blur",
-  "pr-drop",
-  "sc-cta-cine",
-  "tx-blur",
-  "pr-wipe",
-  "bg-palette-dots",
-  "ov-bubbles",
-  "tr-slices",
   "tr-flash",
   "tr-flare",
   "tr-zoomblur",
@@ -187,15 +165,37 @@
   "pr-float",
   "sc-cta-mini",
   "tx-rise",
+  "pr-float",
+  "bg-palette-grid",
+  "fr-corners",
+  "ov-confetti",
+  "tr-burn",
+  "tr-tiles",
+  "tr-chevron",
+  "tr-stripes",
+  "sc-hook-reveal",
+  "tx-wave",
+  "pr-wipe",
+  "sc-hero-center",
+  "tx-type",
+  "pr-lift",
+  "sc-specs-callouts",
+  "tx-type",
+  "pr-tilt",
+  "sc-price-card",
+  "tx-type",
+  "pr-float",
+  "sc-cta-swipe",
+  "tx-rise",
   "pr-float"
  ],
  "recent_ads": [
-  "ad-cine-gold",
   "ad-food-paper",
   "ad-estate-modern",
   "ad-tech-dark",
   "ad-brand-bold",
-  "ad-tech-blue"
+  "ad-tech-blue",
+  "ad-tech-blueprint"
  ],
  "recent_collections": [
   "col-electric-lime",
@@ -204,7 +204,8 @@
   "col-misbah-rainbow",
   "col-coral",
   "col-mint",
-  "col-coffee"
+  "col-coffee",
+  "col-cherry"
  ],
  "recent_fontsets": [
   "fs-kids",
@@ -212,7 +213,8 @@
   "fs-calligraphy",
   "fs-heritage",
   "fs-classic",
-  "fs-sport"
+  "fs-sport",
+  "fs-playful"
  ],
  "connected": {
   "salla": "2026-12-21T16:57:29Z"

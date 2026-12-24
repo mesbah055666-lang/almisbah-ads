@@ -1,0 +1,246 @@
+{
+ "id": "20261224-732549",
+ "created": "2026-12-24T16:29:55Z",
+ "status": "ready",
+ "source": "picked",
+ "product": {
+  "id": "593480008",
+  "name": "HONOR X9E PRO 5G 256GB RAM16 BROWN",
+  "url": "https://bluem.co/ar/BpgGEEV",
+  "price": 1880.0,
+  "regular_price": null,
+  "currency": "SAR",
+  "images": [
+   "https://cdn.salla.sa/dPNRyP/b1e290fb-7787-4084-b822-822797e5b01d-1000x1000-8MvJewvGA4PKlRM1fFbT8pPn9mNE7Tjmzp1vnZOU.jpg",
+   "https://cdn.salla.sa/dPNRyP/e35ddaaa-420e-40f4-a966-3cfafeaaf225-1000x1000-M0cLJx12Eg6C62xPV4YBV4hz177RAfj2uqUmCqMJ.jpg",
+   "https://cdn.salla.sa/dPNRyP/e63d74cc-55ed-463b-94f4-2263cead114a-1000x1000-3MqC5nYLpkvWglDFfahXKjXrLk6tpFKmKUDtYh2h.jpg",
+   "https://cdn.files.salla.network/products/1303026490/3f7d8d50-b20c-4f27-9a52-82511688da1a-original.webp"
+  ],
+  "description": "",
+  "quantity": 1,
+  "unlimited": false,
+  "status": "sale",
+  "categories": [
+   "1094969790",
+   "1986637892"
+  ],
+  "brand": null,
+  "subtitle": "",
+  "promotion": "",
+  "options": [],
+  "weight": 0.5,
+  "sku": "6942785113299",
+  "specs": [],
+  "last_ad": null,
+  "ads": 0,
+  "checked": "2026-12-24T16:29:54Z",
+  "store_specs": [],
+  "manual_specs": [],
+  "feature_text": "256 جيجا \nرام 8 قابل للزيادة الى ١٦ رام \nبطارية ١١ الف \nكاميرا 108 ميجا بكسل"
+ },
+ "note": "",
+ "updated": "2026-12-24T16:32:21Z",
+ "script": {
+  "hook": [
+   "*١١ ألف*",
+   "بطارية"
+  ],
+  "words": [
+   "تصوير",
+   "ألعاب",
+   "مشاهدة",
+   "سفر",
+   "تصفح",
+   "مكالمات",
+   "تطبيقات",
+   "صور",
+   "فيديو",
+   "تخزين"
+  ],
+  "title": "HONOR X9E PRO 5G",
+  "subtitle": "فايف جي بلون بني",
+  "specs": [
+   {
+    "value": "11000",
+    "label": "بطارية"
+   },
+   {
+    "value": "108MP",
+    "label": "كاميرا"
+   },
+   {
+    "value": "256GB",
+    "label": "تخزين"
+   },
+   {
+    "value": "8→16GB",
+    "label": "رام"
+   }
+  ],
+  "labels": {
+   "specs_title": "تفاصيل فخمة",
+   "price_title": "سعره",
+   "price_note": "بالريال السعودي",
+   "installment": "قسّطه مع تمارا",
+   "limited": "الكمية قليلة",
+   "cta": "اطلب هديتك"
+  },
+  "end": [
+   "فاجئ *اللي تحبه*",
+   "من المصباح الأزرق"
+  ],
+  "vo": {
+   "hook": "[calm] أحد عشر ألف. هذا رقم بطاريته.",
+   "hero": "جرّبت هونر إكس ناين إي برو. بني هادئ، وإحساسه فخم.",
+   "specs": "مئتين وستة وخمسين جيجا تخزين. رام ثمانية، وتوصل لستة عشر. [whispers] وكاميرا مية وثمانية ميجا بكسل.",
+   "price": "بألف وثمانمية وثمانين ريال. وتمارا تقسّطها عليك. والكمية قليلة.",
+   "cta": "[calm] فاجئ اللي تحبه بهدية تنذكر. من المصباح الأزرق."
+  },
+  "caption": "هونر X9E Pro فايف جي: بطارية ١١ ألف وكاميرا ١٠٨ ميجا. التقسيط متاح مع تمارا #هونر #جوالات #المصباح_الأزرق",
+  "template": "impact",
+  "music": "Calm, luxurious modern instrumental for a premium smartphone ad: soft deep synth pads, minimal piano notes, subtle warm bass and light airy percussion, slow-to-mid tempo around 85 BPM, elegant, confident and intimate, gentle build toward a warm gift-giving ending",
+  "angle": "رقم يلفت + هادئ وقريب",
+  "tone": "فخم وقليل الكلام",
+  "recipe": {
+   "hook": "stat",
+   "body": "asmr",
+   "cta": "gift",
+   "tone": "فخم وقليل الكلام",
+   "voice_of": "عميل جرّبه",
+   "twist": "",
+   "segment": ""
+  }
+ },
+ "caption": "هونر X9E Pro فايف جي: بطارية ١١ ألف وكاميرا ١٠٨ ميجا. التقسيط متاح مع تمارا #هونر #جوالات #المصباح_الأزرق",
+ "total": 26.59,
+ "voice": "eleven",
+ "music_used": "ai",
+ "music_stem": true,
+ "mix_volume": 0.13,
+ "sfx": 20,
+ "sfx_pack": "soft",
+ "recipe": {
+  "hook": "stat",
+  "body": "asmr",
+  "cta": "gift",
+  "tone": "فخم وقليل الكلام",
+  "voice_of": "عميل جرّبه",
+  "twist": "",
+  "segment": ""
+ },
+ "scenes": {
+  "hook": [
+   0.0,
+   3.319
+  ],
+  "hero": [
+   3.319,
+   4.087
+  ],
+  "specs": [
+   7.406,
+   8.757
+  ],
+  "price": [
+   16.163,
+   5.624
+  ],
+  "cta": [
+   21.788,
+   4.204
+  ]
+ },
+ "template": "compose",
+ "seed": 710354,
+ "composition": {
+  "base": "ad-tech-blueprint",
+  "base_name": "مخطط تقني",
+  "mode": "mix",
+  "industry": "electronics",
+  "scenes": {
+   "hook": {
+    "scene": "sc-hook-reveal",
+    "text_fx": "tx-wave",
+    "product_fx": "pr-wipe"
+   },
+   "hero": {
+    "scene": "sc-hero-center",
+    "text_fx": "tx-type",
+    "product_fx": "pr-lift"
+   },
+   "specs": {
+    "scene": "sc-specs-callouts",
+    "text_fx": "tx-type",
+    "product_fx": "pr-tilt"
+   },
+   "price": {
+    "scene": "sc-price-card",
+    "text_fx": "tx-type",
+    "product_fx": "pr-float"
+   },
+   "cta": {
+    "scene": "sc-cta-swipe",
+    "text_fx": "tx-rise",
+    "product_fx": "pr-float"
+   }
+  },
+  "bg": "bg-palette-grid",
+  "frame": "fr-corners",
+  "overlays": [
+   "ov-confetti"
+  ],
+  "transitions": [
+   "tr-burn",
+   "tr-tiles",
+   "tr-chevron",
+   "tr-stripes"
+  ],
+  "fonts": {
+   "head": "font-baloo-bhaijaan-2",
+   "body": "font-mada"
+  },
+  "palette": {
+   "acc": "#c1121f",
+   "acc2": "#ffd6d6",
+   "head": "#ffd6d6",
+   "card": "#ffffff",
+   "card_ink": "#7d0c14",
+   "tx": [
+    "#c1121f",
+    "#ffd6d6"
+   ],
+   "fixed": true,
+   "bg": "#6a0a11",
+   "bg2": "#9a0e19"
+  },
+  "sounds": [
+   "snd-pack-soft",
+   "snd-blip",
+   "snd-sizzle"
+  ],
+  "music": "house",
+  "collection": "col-cherry",
+  "collection_name": "كرزي",
+  "fontset": "fs-playful",
+  "fontset_name": "لعوب"
+ },
+ "compose_why": "mix: مخطط تقني",
+ "pace": "fixed",
+ "speech_speed": 1.35,
+ "logo": "logo-classic",
+ "speaker": {
+  "provider": "ElevenLabs",
+  "id": "JIAxGmc1VaVSBIoJ66Ck",
+  "name": "JIAxGmc1VaVSBIoJ66Ck"
+ },
+ "version": 1,
+ "approved": false,
+ "cost": 0.03336,
+ "warnings": [],
+ "log": [
+  {
+   "t": "2026-12-24T16:32:21Z",
+   "msg": "الإعلان جاهز"
+  }
+ ]
+}
