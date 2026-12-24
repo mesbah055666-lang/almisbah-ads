@@ -10,8 +10,8 @@ class CatalogueTests(unittest.TestCase):
         data = patch.object(store,'DATA',tmp.name)
         data.start()
         self.addCleanup(data.stop)
-        self.p = dict(id='1',name='Test',categories=['b'],quantity=5,status='sale',images=['https://example.org/image'])
-        store.save_catalog(dict(categories=[dict(id='b',parent='a')],products={str(i):dict(self.p,id=str(i)) for i in range(1,4)}))
+        self.p = dict(id='1',name='Test',categories=['20'],quantity=5,status='sale',images=['https://example.org/image'])
+        store.save_catalog(dict(categories=[dict(id='20',parent='10')],products={str(i):dict(self.p,id=str(i)) for i in range(1,4)}))
 
     def test_branches(self):
         with patch.object(salla,'_pages',return_value=[dict(id=1,items=[dict(id=2)]),dict(id=3,parent_id=2)]) as pages:
@@ -31,11 +31,11 @@ class CatalogueTests(unittest.TestCase):
             self.assertEqual(catalogue.pick({})['id'],'2')
             catalogue.made('2')
             self.assertEqual(store.load(path)['ids'],['3'])
-            self.assertEqual(catalogue.pick({'categories':['a']})['id'],'1')
+            self.assertEqual(catalogue.pick({'categories':['10']})['id'],'1')
             self.assertEqual([x.args[0] for x in get.call_args_list],['3','2','1'])
 
     def test_slot(self):
-        with patch.object(salla,'product',return_value=self.p) as get, patch.object(main,'make') as make, patch.object(store,'settings',return_value={'categories':['a']}):
+        with patch.object(salla,'product',return_value=self.p) as get, patch.object(main,'make') as make, patch.object(store,'settings',return_value={'categories':['10']}):
             main.prepare('slot')
             self.assertEqual(get.call_count,1)
             self.assertEqual(make.call_args.kwargs['verified']['id'],'1')
@@ -59,3 +59,20 @@ class CatalogueTests(unittest.TestCase):
         store.save(os.path.join(store.DATA,'art','1.json'),dict(frames=[dict(image=src)]))
         out = render.prepared_images(self.p,store.DATA)[0]
         with Image.open(out) as im: self.assertEqual(im.tobytes(),pic.tobytes())
+
+    def test_partial_sync(self):
+        with patch.object(salla,'product',return_value=dict(self.p,quantity=11)) as get:
+            main.sync('product-1')
+            get.assert_called_once_with('1')
+        c = store.catalog()
+        self.assertEqual(c['products']['1']['quantity'],11)
+        c['products']['3']['categories']=['other']
+        untouched=c['products']['3'].copy()
+        store.save_catalog(c)
+        with patch.object(salla,'products_in',side_effect=lambda cid:[self.p.copy()] if cid=='20' else []) as group:
+            main.sync('category-10')
+            self.assertEqual(group.call_count,2)
+        result=store.catalog()['products']
+        self.assertEqual(result['3'],untouched)
+        self.assertEqual(result['2']['categories'],[])
+        self.assertEqual(result['1']['categories'],['20'])

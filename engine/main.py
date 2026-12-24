@@ -12,21 +12,52 @@ def link(aid): return f'{APP}/#ad/{aid}'
 
 
 # ---------------------------------------------------------------- products
-def sync(_id='', _arg=''):
+def sync(target='', _arg=''):
     from engine import salla
     c = store.catalog()
-    c['categories'] = salla.categories()
-    keep = {}
-    for raw in salla._pages('/products'):
-        p = salla.normalize(raw)
-        old = c['products'].get(p['id']) or {}
+    previous = c['products']
+    scope, _, key = target.partition('-')
+    if target and (not key.isdigit() or scope not in ('product', 'category')):
+        raise ValueError('نطاق التحديث غير صالح')
+    now = store.now_iso()
+    keep = previous.copy() if target else {}
+
+    def update(p):
+        old = previous.get(p['id'], {})
         for field in ('last_ad', 'ads', 'last_made'):
             if field in old: p[field] = old[field]
-        p['checked'] = store.now_iso()
+        p['checked'] = now
         keep[p['id']] = p
-    c['products'] = keep; c['synced'] = store.now_iso()
+
+    if scope == 'product':
+        try:
+            p = salla.product(key)
+            if p['id'] != key: raise ValueError('رقم المنتج غير مطابق')
+            update(p)
+        except salla.Missing:
+            if key not in previous: raise
+            update(dict(previous[key],status='deleted',quantity=0,unlimited=False))
+    elif scope == 'category':
+        ids = catalogue.branches(c['categories'], [key])
+        # Products leaving this group may still belong to other groups.
+        for pid, p in previous.items():
+            if ids.intersection(p['categories']):
+                keep[pid] = dict(p, categories=[i for i in p['categories'] if i not in ids])
+        for cid in sorted(ids):
+            for p in salla.products_in(cid):
+                existing = keep.get(p['id'], {})
+                other = existing.get('categories', []) if existing.get('checked') == now else []
+                p['categories'] = list(dict.fromkeys(p['categories'] + other + [cid]))
+                update(p)
+    else:
+        c['categories'] = salla.categories()
+        for raw in salla._pages('/products'):
+            update(salla.normalize(raw))
+        c['synced'] = now
+    c['products'] = keep
+    c['last_sync'] = dict(scope=target or 'store', time=now)
     store.save_catalog(c)
-    print(f"synced {len(c['categories'])} categories, {len(keep)} products")
+    print(f"synced {target or 'store'}: {len(c['categories'])} categories, {len(keep)} products")
 
 
 def new_ad(product, source, note=''):
@@ -477,7 +508,7 @@ def push_test(*_):
     notify('إشعار تجريبي ✓', 'الإشعارات تعمل على جهازك، وستصلك هنا تنبيهات الإعلانات الجاهزة وعمليات النشر.')
 
 
-ACTIONS = {'revoice': revoice, 'voices': voices, 'add_text': add_text, 'diag': diag, 'lib_index': lib_index, 'remix': remix, 'oauth': oauth, 'push_setup': push_setup, 'push_test': push_test, 'sync': lambda i, a: sync(), 'make_product': make_product, 'add_url': add_url, 'make': lambda i, a: make(i, a), 'redo': lambda i, a: redo(i, a),
+ACTIONS = {'revoice': revoice, 'voices': voices, 'add_text': add_text, 'diag': diag, 'lib_index': lib_index, 'remix': remix, 'oauth': oauth, 'push_setup': push_setup, 'push_test': push_test, 'sync': sync, 'make_product': make_product, 'add_url': add_url, 'make': lambda i, a: make(i, a), 'redo': lambda i, a: redo(i, a),
            'prepare': prepare, 'publish': publish, 'remind': remind, 'expire': expire}
 
 
