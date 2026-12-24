@@ -7,7 +7,7 @@
   "id": "2139832966",
   "name": "LENOVO TAB TB305FU 8IN WIFI4+128GB GRAY",
   "url": "https://bluem.co/ar/ZqNrdEn",
-  "price": 540.0,
+  "price": 540,
   "regular_price": null,
   "currency": "SAR",
   "images": [
@@ -109,7 +109,7 @@
  },
  "scenes": {
   "hook": [
-   0.0,
+   0,
    2.608
   ],
   "hero": [
@@ -133,11 +133,12 @@
  "seed": 736067,
  "version": 1,
  "approved": false,
- "cost": 0.0,
+ "cost": 0,
  "log": [
   {
    "t": "2026-12-20T16:19:39Z",
    "msg": "الإعلان جاهز"
   }
- ]
+ ],
+ "deleted": true
 }

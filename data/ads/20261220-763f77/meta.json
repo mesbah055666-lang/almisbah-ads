@@ -7,7 +7,7 @@
   "id": "2044444147",
   "name": "I TEL A100 CS 128 GB 6 GB RAM GREEN",
   "url": "https://bluem.co/ar/azlORVX",
-  "price": 450.0,
+  "price": 450,
   "regular_price": null,
   "currency": "SAR",
   "images": [
@@ -105,7 +105,7 @@
  },
  "scenes": {
   "hook": [
-   0.0,
+   0,
    2.978
   ],
   "hero": [
@@ -188,11 +188,12 @@
  "compose_why": "mix: فلاش سريع",
  "version": 1,
  "approved": false,
- "cost": 0.0,
+ "cost": 0,
  "log": [
   {
    "t": "2026-12-20T18:51:58Z",
    "msg": "الإعلان جاهز"
   }
- ]
+ ],
+ "deleted": true
 }

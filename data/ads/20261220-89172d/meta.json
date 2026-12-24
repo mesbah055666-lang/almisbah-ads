@@ -7,7 +7,7 @@
   "id": "1791702356",
   "name": "INFINIX SMART20 4+128GB 4G TITANIUM",
   "url": "https://bluem.co/ar/dbNRDDr",
-  "price": 680.0,
+  "price": 680,
   "regular_price": null,
   "currency": "SAR",
   "images": [
@@ -72,11 +72,12 @@
  "voice": "edge",
  "version": 1,
  "approved": false,
- "cost": 0.0,
+ "cost": 0,
  "log": [
   {
    "t": "2026-12-20T13:50:57Z",
    "msg": "الإعلان جاهز"
   }
- ]
+ ],
+ "deleted": true
 }

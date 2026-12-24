@@ -7,7 +7,7 @@
   "id": "1405158532",
   "name": "BRAVE TAB T4 LITE 10.1INCH WIFI 4+128GB GRAY",
   "url": "https://bluem.co/ar/qGlwXyK",
-  "price": 530.0,
+  "price": 530,
   "regular_price": null,
   "currency": "SAR",
   "images": [
@@ -113,7 +113,7 @@
  },
  "scenes": {
   "hook": [
-   0.0,
+   0,
    2.463
   ],
   "hero": [
@@ -202,5 +202,6 @@
    "t": "2026-12-20T19:57:12Z",
    "msg": "الإعلان جاهز"
   }
- ]
+ ],
+ "deleted": true
 }

@@ -7,7 +7,7 @@
   "id": "71166598",
   "name": "دقيق فينة ابيض 10 كيلو",
   "url": "https://bluem.co/ar/dbaqEKl",
-  "price": 10.0,
+  "price": 10,
   "regular_price": null,
   "currency": "SAR",
   "images": [
@@ -119,7 +119,7 @@
  },
  "scenes": {
   "hook": [
-   0.0,
+   0,
    5.038
   ],
   "hero": [
@@ -230,5 +230,6 @@
    "t": "2026-12-24T12:01:15Z",
    "msg": "الإعلان جاهز"
   }
- ]
+ ],
+ "deleted": true
 }
