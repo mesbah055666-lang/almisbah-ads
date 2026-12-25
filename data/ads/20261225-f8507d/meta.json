@@ -1,0 +1,278 @@
+{
+ "id": "20261225-f8507d",
+ "created": "2026-12-25T04:35:23Z",
+ "status": "ready",
+ "source": "picked",
+ "product": {
+  "id": "128152593",
+  "name": "قلاية متعددة الاستخدامات كبيرة 8 لتر DLC-37892",
+  "url": "https://bluem.co/ar/RvBrllP",
+  "price": 205.0,
+  "regular_price": 255.0,
+  "currency": "SAR",
+  "images": [
+   "https://cdn.files.salla.network/products/1303026490/405e9cd6-b84c-4c95-ba99-ed481d6d1edb-thumbnail.webp",
+   "https://cdn.files.salla.network/products/1303026490/405e9cd6-b84c-4c95-ba99-ed481d6d1edb-standard.jpeg",
+   "https://cdn.files.salla.network/products/1303026490/e8cf200e-b4d3-430d-9b47-e29ae2ce486a-standard.jpeg"
+  ],
+  "description": "قلاية هوائية رقمية بنافذة رؤية من DLC – سعة 8 لتر (موديل DLC-37892) \n حضّر وجباتك المفضلة مقرمشة وصحية بدون زيت أو بأقل كمية دهون مع القلاية الهوائية الرقمية ذات السعة الكبيرة من DLC . تتميز بتصميم أنيق من الستانلس ستيل مع نافذة أمامية شفافة تتيح لك مراقبة نضج الطعام دون الحاجة لفتح السلة.\n المميزات: \n • سعة عائلية كبيرة (8 لتر): مثالية لتحضير كميات وفيرة من البطاطس، الدجاج، واللحوم دفعة واحدة.\n • نافذة رؤية شفافة وإضاءة داخلية: تمكنك من متابعة مستوى التحمير والنضج بوضوح تام دون فقدان الحرارة.\n • لوحة تحكم رقمية باللمس: مزودة بشاشة LED وبرامج طهي مسبقة الإعداد لسهولة التحكم في الوقت ودرجة الحرارة.\n المواصفات الفنية: \n • العلامة التجارية: DLC | الموديل: DLC-37892\n • السعة: 8 لتر | القدرة: 1500 واط\n • الجهد والتردد: 220-240 فولت ~ 50/60 هرتز\n • الضمان: ضمان لمدة عامين (حسب ما هو موضح على العبوة)",
+  "quantity": 1,
+  "unlimited": false,
+  "status": "sale",
+  "categories": [
+   "176702571",
+   "1146480585",
+   "674837276"
+  ],
+  "brand": null,
+  "subtitle": "",
+  "promotion": "",
+  "options": [],
+  "weight": 0.1,
+  "sku": "4894992015809",
+  "specs": [
+   {
+    "label": "العلامة التجارية",
+    "value": "DLC | الموديل: DLC-37892"
+   },
+   {
+    "label": "السعة",
+    "value": "8 لتر | القدرة: 1500 واط"
+   },
+   {
+    "label": "الجهد والتردد",
+    "value": "220-240 فولت ~ 50/60 هرتز"
+   },
+   {
+    "label": "الضمان",
+    "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
+   }
+  ],
+  "checked": "2026-12-25T04:35:23Z",
+  "store_specs": [
+   {
+    "label": "العلامة التجارية",
+    "value": "DLC | الموديل: DLC-37892"
+   },
+   {
+    "label": "السعة",
+    "value": "8 لتر | القدرة: 1500 واط"
+   },
+   {
+    "label": "الجهد والتردد",
+    "value": "220-240 فولت ~ 50/60 هرتز"
+   },
+   {
+    "label": "الضمان",
+    "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
+   }
+  ],
+  "manual_specs": [],
+  "feature_text": ""
+ },
+ "note": "",
+ "updated": "2026-12-25T04:38:06Z",
+ "script": {
+  "hook": [
+   "*شوف* الطبخ",
+   "من برّا"
+  ],
+  "words": [
+   "بطاطس",
+   "دجاج",
+   "لحم",
+   "وجبات عائلية",
+   "مقرمش",
+   "بدون زيت",
+   "تحمير",
+   "طبخ صحي",
+   "برامج جاهزة",
+   "سعة كبيرة"
+  ],
+  "title": "DLC Air Fryer 8L",
+  "subtitle": "قلاية هوائية رقمية",
+  "specs": [
+   {
+    "value": "8 لتر",
+    "label": "السعة"
+   },
+   {
+    "value": "1500 واط",
+    "label": "القدرة"
+   },
+   {
+    "value": "نافذة + LED",
+    "label": "رؤية وإضاءة"
+   },
+   {
+    "value": "عامين",
+    "label": "ضمان"
+   }
+  ],
+  "labels": {
+   "specs_title": "تفاصيل تفرق",
+   "price_title": "سعرها اليوم",
+   "price_note": "بدل 255 ريال",
+   "installment": "قسّطها مع تمارا",
+   "limited": "الكمية قليلة",
+   "cta": "اطلبها"
+  },
+  "end": [
+   "*قرمشة* بدون زيت",
+   "المصباح الأزرق"
+  ],
+  "vo": {
+   "hook": "أغلب الناس يفتحون السلة كل شوي، وتطلع الحرارة. [whispers] والأذكياء... يتفرجون من النافذة.",
+   "hero": "هذي قلاية دي إل سي. تطبخ بدون زيت، أو بأقل دهون. وتطلع مقرمشة.",
+   "specs": "ثمانية لتر، تكفي العائلة. ألف وخمسمية واط. شاشة لمس، وإضاءة من الداخل. وضمان عامين.",
+   "price": "[calm] بمئتين وخمسة ريال، وكانت بمئتين وخمسة وخمسين. وتمارا تقسّطها عليك. والكمية قليلة.",
+   "cta": "اطلبها وأنت جالس مكانك، ونوصلها لين بابك."
+  },
+  "caption": "قلاية DLC سعة 8 لتر بنافذة رؤية وشاشة لمس. بمئتين وخمسة ريال وتقسيط تمارا. #قلاية_هوائية #المصباح_الأزرق",
+  "template": "sale",
+  "music": "Calm, elegant instrumental lounge with soft warm piano, subtle deep bass, light brushed percussion and gentle ambient pads, slow-to-mid tempo around 90 BPM, refined, intimate and luxurious mood, minimal and spacious, with a soft modern Arabic touch",
+  "angle": "أغلب الناس + هادئ وقريب",
+  "tone": "فخم وقليل الكلام",
+  "recipe": {
+   "hook": "usthem",
+   "body": "asmr",
+   "cta": "easy",
+   "tone": "فخم وقليل الكلام",
+   "voice_of": "صاحب المتجر",
+   "twist": "خلّ الهوك على الشاشة مختلف عن اللي يقوله المعلّق، وكل واحد يكمّل الثاني",
+   "segment": ""
+  }
+ },
+ "caption": "قلاية DLC سعة 8 لتر بنافذة رؤية وشاشة لمس. بمئتين وخمسة ريال وتقسيط تمارا. #قلاية_هوائية #المصباح_الأزرق",
+ "total": 29.56,
+ "voice": "eleven",
+ "music_used": "ai",
+ "music_stem": true,
+ "mix_volume": 0.13,
+ "sfx": 13,
+ "sfx_pack": "soft",
+ "recipe": {
+  "hook": "usthem",
+  "body": "asmr",
+  "cta": "easy",
+  "tone": "فخم وقليل الكلام",
+  "voice_of": "صاحب المتجر",
+  "twist": "خلّ الهوك على الشاشة مختلف عن اللي يقوله المعلّق، وكل واحد يكمّل الثاني",
+  "segment": ""
+ },
+ "scenes": {
+  "hook": [
+   0.0,
+   7.009
+  ],
+  "hero": [
+   7.009,
+   5.064
+  ],
+  "specs": [
+   12.072,
+   6.898
+  ],
+  "price": [
+   18.971,
+   6.783
+  ],
+  "cta": [
+   25.753,
+   3.205
+  ]
+ },
+ "template": "compose",
+ "seed": 406877,
+ "composition": {
+  "base": "ad-food-paper",
+  "base_name": "ورق المطبخ",
+  "mode": "mix",
+  "industry": "food",
+  "scenes": {
+   "hook": {
+    "scene": "sc-hook-split",
+    "text_fx": "tx-elastic",
+    "product_fx": "pr-steam"
+   },
+   "hero": {
+    "scene": "sc-hero-type",
+    "text_fx": "tx-mask-up",
+    "product_fx": "pr-jelly"
+   },
+   "specs": {
+    "scene": "sc-specs-bubbles",
+    "text_fx": "tx-wave",
+    "product_fx": "pr-lift"
+   },
+   "price": {
+    "scene": "sc-price-tag",
+    "text_fx": "tx-mask-up",
+    "product_fx": "pr-swing"
+   },
+   "cta": {
+    "scene": "sc-cta-card",
+    "text_fx": "tx-mask-up",
+    "product_fx": "pr-tilt"
+   }
+  },
+  "bg": "bg-palette-split",
+  "frame": null,
+  "overlays": [
+   "ov-grain"
+  ],
+  "transitions": [
+   "tr-flare",
+   "tr-iris",
+   "tr-split",
+   "tr-ink"
+  ],
+  "fonts": {
+   "head": "font-lalezar",
+   "body": "font-cairo"
+  },
+  "palette": {
+   "acc": "#8bccb9",
+   "acc2": "#c4ffe6",
+   "head": "#8bccb9",
+   "card": "#c4ffe6",
+   "card_ink": "#293865",
+   "tx": [
+    "#8bccb9",
+    "#c4ffe6"
+   ],
+   "fixed": true,
+   "bg": "#293865",
+   "bg2": "#843054"
+  },
+  "sounds": [
+   "snd-pack-soft",
+   "snd-pluck",
+   "snd-sizzle"
+  ],
+  "music": "lofi",
+  "collection": "mi-nt",
+  "collection_name": "mint",
+  "fontset": "fs-sale",
+  "fontset_name": "تخفيضات جريئة"
+ },
+ "compose_why": "mix: ورق المطبخ",
+ "pace": "fixed",
+ "speech_speed": 1.35,
+ "logo": "logo-classic",
+ "speaker": {
+  "provider": "ElevenLabs",
+  "id": "JIAxGmc1VaVSBIoJ66Ck",
+  "name": "JIAxGmc1VaVSBIoJ66Ck"
+ },
+ "version": 1,
+ "approved": false,
+ "cost": 0.03397,
+ "warnings": [],
+ "log": [
+  {
+   "t": "2026-12-25T04:38:06Z",
+   "msg": "الإعلان جاهز"
+  }
+ ]
+}

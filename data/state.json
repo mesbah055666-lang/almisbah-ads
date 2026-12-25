@@ -13,16 +13,6 @@
   "studio"
  ],
  "recent_lines": [
-  "اطلب جوالك",
-  "١١ ألف بطارية",
-  "فاجئ اللي تحبه من المصباح الأزرق",
-  "[calm] أحد عشر ألف. هذا رقم بطاريته.",
-  "جرّبت هونر إكس ناين إي برو. بني هادئ، وإحساسه فخم.",
-  "مئتين وستة وخمسين جيجا تخزين. رام ثمانية، وتوصل لستة عشر. [whispers] وكاميرا مية وثمانية ميجا بكسل.",
-  "بألف وثمانمية وثمانين ريال. وتمارا تقسّطها عليك. والكمية قليلة.",
-  "[calm] فاجئ اللي تحبه بهدية تنذكر. من المصباح الأزرق.",
-  "تفاصيل فخمة",
-  "سعره",
   "اطلب هديتك",
   "ثلاثة أشياء والأخيرة تستاهل",
   "حمّل التطبيق وشوف بنفسك",
@@ -52,18 +42,19 @@
   "[calm] اختر الشخص، والباقي علينا. من المصباح الأزرق.",
   "ليش هو هدية",
   "هديتك بـ",
-  "أهدِ الآن"
+  "أهدِ الآن",
+  "شوف الطبخ من برّا",
+  "قرمشة بدون زيت المصباح الأزرق",
+  "أغلب الناس يفتحون السلة كل شوي، وتطلع الحرارة. [whispers] والأذكياء... يتفرجون من النافذة.",
+  "هذي قلاية دي إل سي. تطبخ بدون زيت، أو بأقل دهون. وتطلع مقرمشة.",
+  "ثمانية لتر، تكفي العائلة. ألف وخمسمية واط. شاشة لمس، وإضاءة من الداخل. وضمان عامين.",
+  "[calm] بمئتين وخمسة ريال، وكانت بمئتين وخمسة وخمسين. وتمارا تقسّطها عليك. والكمية قليلة.",
+  "اطلبها وأنت جالس مكانك، ونوصلها لين بابك.",
+  "تفاصيل تفرق",
+  "سعرها اليوم",
+  "اطلبها"
  ],
  "recent_recipes": [
-  {
-   "hook": "countdown",
-   "body": "unbox",
-   "cta": "direct",
-   "tone": "فخم وقليل الكلام",
-   "voice_of": "عميل جرّبه",
-   "twist": "اختم بجملة قصيرة جداً من كلمتين",
-   "segment": ""
-  },
   {
    "hook": "question",
    "body": "gift",
@@ -126,30 +117,18 @@
    "voice_of": "راوي قصة",
    "twist": "",
    "segment": ""
+  },
+  {
+   "hook": "usthem",
+   "body": "asmr",
+   "cta": "easy",
+   "tone": "فخم وقليل الكلام",
+   "voice_of": "صاحب المتجر",
+   "twist": "خلّ الهوك على الشاشة مختلف عن اللي يقوله المعلّق، وكل واحد يكمّل الثاني",
+   "segment": ""
   }
  ],
  "recent_parts": [
-  "tr-tiles",
-  "tr-chevron",
-  "tr-stripes",
-  "sc-hook-reveal",
-  "tx-wave",
-  "pr-wipe",
-  "sc-hero-center",
-  "tx-type",
-  "pr-lift",
-  "sc-specs-callouts",
-  "tx-type",
-  "pr-tilt",
-  "sc-price-card",
-  "tx-type",
-  "pr-float",
-  "sc-cta-swipe",
-  "tx-rise",
-  "pr-float",
-  "bg-palette-dots",
-  "tr-flash",
-  "tr-split",
   "tr-iris",
   "tr-curtain",
   "sc-hook-reveal",
@@ -188,15 +167,36 @@
   "pr-pulse",
   "sc-cta-ticket",
   "tx-pop",
-  "pr-jelly"
+  "pr-jelly",
+  "bg-palette-split",
+  "ov-grain",
+  "tr-flare",
+  "tr-iris",
+  "tr-split",
+  "tr-ink",
+  "sc-hook-split",
+  "tx-elastic",
+  "pr-steam",
+  "sc-hero-type",
+  "tx-mask-up",
+  "pr-jelly",
+  "sc-specs-bubbles",
+  "tx-wave",
+  "pr-lift",
+  "sc-price-tag",
+  "tx-mask-up",
+  "pr-swing",
+  "sc-cta-card",
+  "tx-mask-up",
+  "pr-tilt"
  ],
  "recent_ads": [
-  "ad-tech-dark",
   "ad-brand-bold",
   "ad-tech-blue",
   "ad-tech-blueprint",
   "ad-tech-studio",
-  "ad-sale-blast"
+  "ad-sale-blast",
+  "ad-food-paper"
  ],
  "recent_collections": [
   "col-electric-lime",
@@ -207,7 +207,8 @@
   "col-mint",
   "col-coffee",
   "col-cherry",
-  "col-berry"
+  "col-berry",
+  "mi-nt"
  ],
  "recent_fontsets": [
   "fs-kids",
@@ -217,7 +218,8 @@
   "fs-classic",
   "fs-sport",
   "fs-playful",
-  "fs-brand"
+  "fs-brand",
+  "fs-sale"
  ],
  "connected": {
   "salla": "2026-12-21T16:57:29Z"
