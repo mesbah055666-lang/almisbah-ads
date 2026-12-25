@@ -1,0 +1,168 @@
+{
+ "id": "20261225-11fb7b",
+ "created": "2026-12-25T04:23:15Z",
+ "status": "ready",
+ "source": "picked",
+ "product": {
+  "id": "82675677",
+  "name": "بخور اماراتي روائع النبيل 40ج",
+  "url": "https://bluem.co/ar/zoWWBgb",
+  "price": 28.0,
+  "regular_price": 35.0,
+  "currency": "SAR",
+  "images": [
+   "https://cdn.files.salla.network/products/1303026490/47afb895-a1d6-4aa0-9f4f-2b6e2729375e-standard.webp"
+  ],
+  "description": "جاهز",
+  "quantity": 6,
+  "unlimited": false,
+  "status": "sale",
+  "categories": [
+   "1328309259",
+   "1900794656",
+   "1146480585"
+  ],
+  "brand": null,
+  "subtitle": "",
+  "promotion": "",
+  "options": [],
+  "weight": 0.1,
+  "sku": "6288043038899",
+  "specs": [],
+  "checked": "2026-12-25T04:23:14Z",
+  "store_specs": [],
+  "manual_specs": [],
+  "feature_text": ""
+ },
+ "note": "",
+ "updated": "2026-12-25T04:25:38Z",
+ "script": {
+  "hook": [
+   "بخور *إماراتي*",
+   "جاهز لهديتك"
+  ],
+  "words": [
+   "مجلس",
+   "ضيوف",
+   "هدية",
+   "بيت",
+   "مناسبات",
+   "سهرة",
+   "استقبال",
+   "ريحة",
+   "ذوق"
+  ],
+  "title": "روائع النبيل",
+  "subtitle": "بخور إماراتي ٤٠ جرام",
+  "specs": [
+   {
+    "value": "إماراتي",
+    "label": "الأصل"
+   },
+   {
+    "value": "40g",
+    "label": "الوزن"
+   },
+   {
+    "value": "جاهز",
+    "label": "الاستخدام"
+   }
+  ],
+  "labels": {
+   "specs_title": "ليش هو هدية",
+   "price_title": "هديتك بـ",
+   "price_note": "بدل ٣٥ ريال",
+   "installment": "قسّطها مع تمارا",
+   "limited": "",
+   "cta": "أهدِ الآن"
+  },
+  "end": [
+   "*بخور* إماراتي",
+   "وهدية تفوح"
+  ],
+  "vo": {
+   "hook": "[excited] بخور إماراتي، وجاهز. وهديتك خلصت.",
+   "hero": "تخيّل الباب ينفتح، وتدخل وبيدك روائع النبيل. أول ما يشمّها، يبتسم قبل لا يقول شكراً.",
+   "specs": "بخور إماراتي، أربعين جرام، وجاهز. ما عليه إلا يهديه ويفرح.",
+   "price": "[excited] وسعره ثمانية وعشرين ريال، وكان بخمسة وثلاثين. وتمارا تقسّطه عليك.",
+   "cta": "[calm] اختر الشخص، والباقي علينا. من المصباح الأزرق."
+  },
+  "caption": "روائع النبيل بخور إماراتي ٤٠ جرام، هدية جاهزة بـ٢٨ ريال وتقسيط تمارا ✨ #بخور #هدايا #المصباح_الأزرق",
+  "template": "studio",
+  "music": "Warm instrumental Arabian Gulf storytelling vibe, plucked oud melody with soft hand percussion (daf), subtle strings and light shimmering chimes, upbeat mid-tempo around 105 BPM, elegant, festive and inviting, no vocals",
+  "angle": "ادعاء جريء صادق + هدية",
+  "tone": "حماسي وسريع",
+  "recipe": {
+   "hook": "bold",
+   "body": "gift",
+   "cta": "urgency",
+   "tone": "حماسي وسريع",
+   "voice_of": "راوي قصة",
+   "twist": "",
+   "segment": ""
+  }
+ },
+ "caption": "روائع النبيل بخور إماراتي ٤٠ جرام، هدية جاهزة بـ٢٨ ريال وتقسيط تمارا ✨ #بخور #هدايا #المصباح_الأزرق",
+ "total": 24.09,
+ "voice": "eleven",
+ "music_used": "ai",
+ "music_stem": true,
+ "mix_volume": 0.13,
+ "sfx": 17,
+ "sfx_pack": "soft",
+ "recipe": {
+  "hook": "bold",
+  "body": "gift",
+  "cta": "urgency",
+  "tone": "حماسي وسريع",
+  "voice_of": "راوي قصة",
+  "twist": "",
+  "segment": ""
+ },
+ "scenes": {
+  "hook": [
+   0.0,
+   3.189
+  ],
+  "hero": [
+   3.189,
+   6.935
+  ],
+  "specs": [
+   10.124,
+   4.942
+  ],
+  "price": [
+   15.066,
+   4.426
+  ],
+  "cta": [
+   19.492,
+   3.998
+  ]
+ },
+ "template": "studio",
+ "seed": 828442,
+ "composition": {
+  "legacy": "studio"
+ },
+ "compose_why": "من القوالب الأصلية",
+ "pace": "fixed",
+ "speech_speed": 1.35,
+ "logo": "logo-classic",
+ "speaker": {
+  "provider": "ElevenLabs",
+  "id": "JIAxGmc1VaVSBIoJ66Ck",
+  "name": "JIAxGmc1VaVSBIoJ66Ck"
+ },
+ "version": 1,
+ "approved": false,
+ "cost": 0.02787,
+ "warnings": [],
+ "log": [
+  {
+   "t": "2026-12-25T04:25:38Z",
+   "msg": "الإعلان جاهز"
+  }
+ ]
+}
