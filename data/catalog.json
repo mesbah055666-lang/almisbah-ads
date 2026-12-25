@@ -460,7 +460,8 @@
    "regular_price": 8.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.files.salla.network/products/1303026490/036aef34-81b8-488f-92fa-608ad8340e2d-standard.webp"
+    "https://cdn.files.salla.network/products/1303026490/036aef34-81b8-488f-92fa-608ad8340e2d-standard.webp",
+    "https://cdn.files.salla.network/products/1303026490/bcb35dea-38f3-4359-aedc-9fce48e09e20-standard.jpeg"
    ],
    "description": "جاهز",
    "quantity": 24,
@@ -477,7 +478,7 @@
    "weight": 0.1,
    "sku": "6952112613811",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1626751475": {
    "id": "1626751475",
@@ -504,7 +505,7 @@
    "weight": 0.1,
    "sku": "6952112613804",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "388571890": {
    "id": "388571890",
@@ -531,7 +532,7 @@
    "weight": 0.1,
    "sku": "6952112611374",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1162609649": {
    "id": "1162609649",
@@ -558,7 +559,7 @@
    "weight": 0.1,
    "sku": "261395",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1801970928": {
    "id": "1801970928",
@@ -585,7 +586,7 @@
    "weight": 0.1,
    "sku": "261396",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "429573623": {
    "id": "429573623",
@@ -612,7 +613,7 @@
    "weight": 0.1,
    "sku": "6952116469476",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1337829110": {
    "id": "1337829110",
@@ -639,7 +640,7 @@
    "weight": 0.1,
    "sku": "6952112613774",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2110818293": {
    "id": "2110818293",
@@ -666,7 +667,7 @@
    "weight": 0.1,
    "sku": "20257999",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1203912213": {
    "id": "1203912213",
@@ -676,7 +677,6 @@
    "regular_price": 15.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/cf67b312-94d1-4408-97c7-568abc881f93-500x500-hTH5K8mJhWr5mXexdTPIaslgVXmSswlsZ8mT0lA2.jpg",
     "https://cdn.salla.sa/dPNRyP/8b5b8413-5e50-4aff-8b49-1d8b332148f0-1000x1000-hTH5K8mJhWr5mXexdTPIaslgVXmSswlsZ8mT0lA2.jpg"
    ],
    "description": "جاهز",
@@ -694,7 +694,7 @@
    "weight": 0.1,
    "sku": "6908765430046",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1977949972": {
    "id": "1977949972",
@@ -704,7 +704,6 @@
    "regular_price": 15.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/9a6aa024-51e5-4aef-9583-3ecfae766d13-500x500-SKdhl5HULgNWUnhqBZYjpPqHLAiItScpYzSpzRR8.jpg",
     "https://cdn.salla.sa/dPNRyP/904cbfd9-fd11-4902-8e1c-a3de3f3d4e57-1000x1000-SKdhl5HULgNWUnhqBZYjpPqHLAiItScpYzSpzRR8.jpg"
    ],
    "description": "جاهز",
@@ -722,7 +721,7 @@
    "weight": 0.1,
    "sku": "6955561234569",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "404287499": {
    "id": "404287499",
@@ -732,7 +731,6 @@
    "regular_price": 15.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/26ea027b-95b0-4f66-a02d-5b2926880b39-500x500-9uwlYtfrtrctQcSjfHoHaBPJVcyJw1e5rT6GbIVR.jpg",
     "https://cdn.salla.sa/dPNRyP/8601839b-7af2-4a1b-8ecc-222d3eeb5a5a-1000x1000-9uwlYtfrtrctQcSjfHoHaBPJVcyJw1e5rT6GbIVR.jpg"
    ],
    "description": "جاهز",
@@ -750,7 +748,7 @@
    "weight": 0.1,
    "sku": "6908765430107",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1312018698": {
    "id": "1312018698",
@@ -760,7 +758,6 @@
    "regular_price": 15.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/e85331b7-5040-4b73-af24-80f290d1977f-500x500-O1igPOoiwz5jiiqx5fdnV51G2yNUv3MJ93MoCzGT.jpg",
     "https://cdn.salla.sa/dPNRyP/55cc4ebf-95b4-4e04-bc87-94804c1190cd-1000x1000-O1igPOoiwz5jiiqx5fdnV51G2yNUv3MJ93MoCzGT.jpg"
    ],
    "description": "جاهز",
@@ -778,7 +775,7 @@
    "weight": 0.1,
    "sku": "6908765430145",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2086056457": {
    "id": "2086056457",
@@ -788,7 +785,6 @@
    "regular_price": 15.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/dbf6990a-15a9-461c-b64d-6b9804072cc3-500x500-GoyIdyV2xtuBCfjJwkAq20CwNO2RrneKjCysd7ZY.jpg",
     "https://cdn.salla.sa/dPNRyP/b30c52c2-e92f-4a61-8102-eee108e111e6-1000x1000-GoyIdyV2xtuBCfjJwkAq20CwNO2RrneKjCysd7ZY.jpg"
    ],
    "description": "جاهز",
@@ -806,7 +802,7 @@
    "weight": 0.1,
    "sku": "6903202651930",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "579441416": {
    "id": "579441416",
@@ -816,7 +812,6 @@
    "regular_price": 15.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/a29b2a86-0e0d-43d9-b09b-3ac9b3d04d54-500x500-P1wiE3FJj4zJg8cyWpSSeqDGV9dLf7C5KtSDBOkf.jpg",
     "https://cdn.salla.sa/dPNRyP/f80fa6bb-ce2a-44c6-a623-11b1118210c9-1000x1000-P1wiE3FJj4zJg8cyWpSSeqDGV9dLf7C5KtSDBOkf.jpg"
    ],
    "description": "جاهز",
@@ -834,7 +829,7 @@
    "weight": 0.1,
    "sku": "6903202651794",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1352889359": {
    "id": "1352889359",
@@ -844,7 +839,6 @@
    "regular_price": 15.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/dc663789-1395-4c9b-a0da-9ded53aaeb39-500x500-BXmAUaH4euNi1bRZwXf4ibDOOq8R6WbocKKtMMhU.jpg",
     "https://cdn.salla.sa/dPNRyP/7c8c1057-e61c-459e-bb67-b7cfbae214cc-1000x1000-BXmAUaH4euNi1bRZwXf4ibDOOq8R6WbocKKtMMhU.jpg"
    ],
    "description": "جاهز",
@@ -862,7 +856,7 @@
    "weight": 0.1,
    "sku": "6903202651886",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "113661198": {
    "id": "113661198",
@@ -872,7 +866,6 @@
    "regular_price": 15.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/ac1fc6c8-a66e-4f2f-99ae-4e217a7434f1-500x500-LTbBmgncmpZtdl5ugsjgY7uUntrbZyegf2l1QWzy.jpg",
     "https://cdn.salla.sa/dPNRyP/923701b7-560a-42d3-b29c-6de2221d731b-1000x1000-LTbBmgncmpZtdl5ugsjgY7uUntrbZyegf2l1QWzy.jpg"
    ],
    "description": "جاهز",
@@ -890,7 +883,7 @@
    "weight": 0.1,
    "sku": "SW-1922",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "888747533": {
    "id": "888747533",
@@ -900,7 +893,6 @@
    "regular_price": 15.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/6f0f5aee-5061-453d-95d7-7ec44f7b0450-500x500-O1OWTZFP0KBIxNrxjRXAlC5cLrkLeHsCEeqTp9CT.jpg",
     "https://cdn.salla.sa/dPNRyP/2151cc18-6951-4b5d-a147-dbb882cf616e-1000x1000-O1OWTZFP0KBIxNrxjRXAlC5cLrkLeHsCEeqTp9CT.jpg"
    ],
    "description": "جاهز",
@@ -918,7 +910,7 @@
    "weight": 0.1,
    "sku": "SW-2075",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1528567564": {
    "id": "1528567564",
@@ -928,7 +920,6 @@
    "regular_price": 15.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/5c96f698-34eb-4850-8bee-ff29f6e0fdab-500x500-5sCSdxWO6QHf6cDH0d1fwwl9wYlFv3hcth7t43JQ.jpg",
     "https://cdn.salla.sa/dPNRyP/c6768dec-efc2-4b17-9da1-b4347455a7ee-1000x1000-5sCSdxWO6QHf6cDH0d1fwwl9wYlFv3hcth7t43JQ.jpg"
    ],
    "description": "جاهز",
@@ -946,7 +937,7 @@
    "weight": 0.1,
    "sku": "6906202551095",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "154601475": {
    "id": "154601475",
@@ -956,7 +947,6 @@
    "regular_price": 15.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/db09de2a-501b-4366-9f5d-ae0156cbd8d4-500x500-x6PkpKInSofcmSEQwSvkpoCHEnwZAUGsRJi7bIPG.jpg",
     "https://cdn.salla.sa/dPNRyP/518bb8fe-b5c5-46c4-8bd7-ffe719d24a3c-1000x1000-x6PkpKInSofcmSEQwSvkpoCHEnwZAUGsRJi7bIPG.jpg"
    ],
    "description": "جاهز",
@@ -974,7 +964,7 @@
    "weight": 0.1,
    "sku": "6901202550123",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1838008833": {
    "id": "1838008833",
@@ -984,7 +974,6 @@
    "regular_price": 15.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/0bf49544-96cc-4f3c-8002-f4c270f12d8c-500x500-AzaReNL5wzpwgReBnC3kppQMwDriy983exgEygcU.jpg",
     "https://cdn.salla.sa/dPNRyP/d9574c4f-123c-4b1f-957a-7c9976a93656-1000x1000-AzaReNL5wzpwgReBnC3kppQMwDriy983exgEygcU.jpg"
    ],
    "description": "جاهز",
@@ -1002,7 +991,7 @@
    "weight": 0.1,
    "sku": "6903202651909",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "329296640": {
    "id": "329296640",
@@ -1012,7 +1001,6 @@
    "regular_price": 15.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/8cd39c1a-fb71-40bf-b08b-98ebdc99b097-500x500-wyFW0dnmNTKw9GSxoeKLgFFlRXgsxqdsMOM0iSE6.jpg",
     "https://cdn.salla.sa/dPNRyP/34e87051-0e47-47b0-a553-202247258f29-1000x1000-wyFW0dnmNTKw9GSxoeKLgFFlRXgsxqdsMOM0iSE6.jpg"
    ],
    "description": "جاهز",
@@ -1030,7 +1018,7 @@
    "weight": 0.1,
    "sku": "6903202651893",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1104907271": {
    "id": "1104907271",
@@ -1040,7 +1028,6 @@
    "regular_price": 15.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/9c2976d2-18f1-4d3e-9472-7ec25b6cdb00-500x500-FxUBbmOhp01ahHsA8E8PZgjAhHSDHnKSfP1dFNSl.jpg",
     "https://cdn.salla.sa/dPNRyP/cff0e775-a78e-4856-9d14-1aa00a528e0c-1000x1000-FxUBbmOhp01ahHsA8E8PZgjAhHSDHnKSfP1dFNSl.jpg"
    ],
    "description": "جاهز",
@@ -1058,7 +1045,7 @@
    "weight": 0.1,
    "sku": "SW-1857",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "437276165": {
    "id": "437276165",
@@ -1068,7 +1055,6 @@
    "regular_price": 15.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/27df36a0-f978-4447-b235-3bf60837ede1-500x500-JYZTEOxtkqlLmes2xO8sXNhmUrVzISsbP5nYCTuh.jpg",
     "https://cdn.salla.sa/dPNRyP/356e6756-77e9-4001-b8c1-dc8f70aba420-1000x1000-JYZTEOxtkqlLmes2xO8sXNhmUrVzISsbP5nYCTuh.jpg"
    ],
    "description": "جاهز",
@@ -1086,7 +1072,7 @@
    "weight": 0.1,
    "sku": "6903202651862",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1212886788": {
    "id": "1212886788",
@@ -1096,7 +1082,6 @@
    "regular_price": 15.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/9410428e-fb73-4bfd-b822-71186aa359d3-500x500-GP4eZ6xhOpygt8VP1r3S14RZS1srY8JcYWCXevv9.jpg",
     "https://cdn.salla.sa/dPNRyP/91560c36-b432-464e-baa7-6df66d280dd2-1000x1000-GP4eZ6xhOpygt8VP1r3S14RZS1srY8JcYWCXevv9.jpg"
    ],
    "description": "جاهز",
@@ -1115,7 +1100,7 @@
    "weight": 0.1,
    "sku": "6908202652710",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "746709306": {
    "id": "746709306",
@@ -1125,7 +1110,6 @@
    "regular_price": 15.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/8cb2aa1e-9df4-428e-ae70-f968612b78df-500x500-FXnJK5x6gKBJM530fSFKD5bCpIQf1BomjC6XXDoN.jpg",
     "https://cdn.salla.sa/dPNRyP/ef9ab59b-16a7-414d-b1fd-2d46d70e88b7-1000x1000-FXnJK5x6gKBJM530fSFKD5bCpIQf1BomjC6XXDoN.jpg"
    ],
    "description": "جاهز",
@@ -1143,7 +1127,7 @@
    "weight": 0.1,
    "sku": "SW-1925",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "14656312": {
    "id": "14656312",
@@ -1153,7 +1137,6 @@
    "regular_price": 35.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/a8ac81f1-46b0-40f7-af34-8068ce95059a-500x500-6fHIWJfab19m1BA6w99PjgeGfthfCbQwcXjPoe1Z.jpg",
     "https://cdn.salla.sa/dPNRyP/6c849291-4782-46dd-97a3-d576466547d6-1000x1000-6fHIWJfab19m1BA6w99PjgeGfthfCbQwcXjPoe1Z.jpg"
    ],
    "description": "جاهز",
@@ -1171,7 +1154,7 @@
    "weight": 0.1,
    "sku": "6903202550240",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1695835454": {
    "id": "1695835454",
@@ -1181,7 +1164,6 @@
    "regular_price": 15.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/ea846093-be63-4001-b7e6-5a9f5a1b9e12-500x500-UgipgQFyJ2Fo4gjt7DrYF1ENzg2qGjFSfJAd4bQG.jpg",
     "https://cdn.salla.sa/dPNRyP/b896a6f9-7106-4ae7-ac93-e4e35d575ff0-1000x1000-UgipgQFyJ2Fo4gjt7DrYF1ENzg2qGjFSfJAd4bQG.jpg"
    ],
    "description": "جاهز",
@@ -1199,7 +1181,7 @@
    "weight": 0.1,
    "sku": "6908765430091",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1870993459": {
    "id": "1870993459",
@@ -1209,7 +1191,6 @@
    "regular_price": 15.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/f47378e0-2064-441d-a39f-d4550c34831b-500x500-tIh2Va1lD2P4pj0SdhAXfBBgRuY5L2chVg6RHOpv.jpg",
     "https://cdn.salla.sa/dPNRyP/5e80ff08-da5d-451d-9c8b-bf47a2aaeaf1-1000x1000-tIh2Va1lD2P4pj0SdhAXfBBgRuY5L2chVg6RHOpv.jpg"
    ],
    "description": "جاهز",
@@ -1228,7 +1209,7 @@
    "weight": 0.1,
    "sku": "6908202652642",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1137957425": {
    "id": "1137957425",
@@ -1238,7 +1219,6 @@
    "regular_price": 15.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/27b49f5c-6a50-469e-bcbc-ff747ed2b7e5-500x500-93Kar4M3AtSWjfin6cBdz4lGMU0knDVHk5Snqw8i.jpg",
     "https://cdn.salla.sa/dPNRyP/feadf10c-61c8-4dac-a4ef-baa8ca19c990-1000x1000-93Kar4M3AtSWjfin6cBdz4lGMU0knDVHk5Snqw8i.jpg"
    ],
    "description": "جاهز",
@@ -1257,7 +1237,7 @@
    "weight": 0.1,
    "sku": "6908202652628",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "606706743": {
    "id": "606706743",
@@ -1267,7 +1247,6 @@
    "regular_price": 15.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/f60577f0-24fd-4cb4-84ee-c0dacf47b673-500x500-ZTAOT4PhyrnQW9jdEAqcLFvHr5ApMsJWti5I5x20.jpg",
     "https://cdn.salla.sa/dPNRyP/f66d381f-c898-4f50-a076-6e1b2d80c754-1000x1000-ZTAOT4PhyrnQW9jdEAqcLFvHr5ApMsJWti5I5x20.jpg"
    ],
    "description": "جاهز",
@@ -1286,7 +1265,7 @@
    "weight": 0.1,
    "sku": "6908202652765",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "822792745": {
    "id": "822792745",
@@ -1296,7 +1275,6 @@
    "regular_price": 15.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/914119e0-73de-48b7-ad2d-97ff4f7280b8-500x500-XeA47WeVeP3b9Rw6rpieummDxsbFromirS3cjRAz.jpg",
     "https://cdn.salla.sa/dPNRyP/6353d1ba-1b9f-4cb1-8ae1-74ee74b3e02c-1000x1000-XeA47WeVeP3b9Rw6rpieummDxsbFromirS3cjRAz.jpg"
    ],
    "description": "جاهز",
@@ -1314,7 +1292,7 @@
    "weight": 0.1,
    "sku": "SW-2224",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "546817503": {
    "id": "546817503",
@@ -1342,7 +1320,7 @@
    "weight": 0.1,
    "sku": "6287021452573",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1456121566": {
    "id": "1456121566",
@@ -1370,7 +1348,7 @@
    "weight": 0.1,
    "sku": "6288922153934",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "82675677": {
    "id": "82675677",
@@ -1398,7 +1376,7 @@
    "weight": 0.1,
    "sku": "6288043038899",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "721909980": {
    "id": "721909980",
@@ -1426,7 +1404,7 @@
    "weight": 0.1,
    "sku": "6288043037847",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1496996307": {
    "id": "1496996307",
@@ -1481,7 +1459,7 @@
    "weight": 0.1,
    "sku": "6289221636784",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "298769879": {
    "id": "298769879",
@@ -1509,7 +1487,7 @@
    "weight": 0.1,
    "sku": "0020833",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1205976790": {
    "id": "1205976790",
@@ -1537,7 +1515,7 @@
    "weight": 0.1,
    "sku": "0020805",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1778687957": {
    "id": "1778687957",
@@ -1593,7 +1571,7 @@
    "weight": 0.1,
    "sku": "6934770124359",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "301171775": {
    "id": "301171775",
@@ -1644,7 +1622,7 @@
    "weight": 0.1,
    "sku": "8000000269522",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1271084185": {
    "id": "1271084185",
@@ -1672,7 +1650,7 @@
    "weight": 0.1,
    "sku": "8901162033955",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2045121944": {
    "id": "2045121944",
@@ -1700,7 +1678,7 @@
    "weight": 0.1,
    "sku": "8901162002821",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "739899039": {
    "id": "739899039",
@@ -1728,7 +1706,7 @@
    "weight": 0.1,
    "sku": "6932511234510",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1379719070": {
    "id": "1379719070",
@@ -1756,7 +1734,7 @@
    "weight": 0.1,
    "sku": "8439627632486",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "5752989": {
    "id": "5752989",
@@ -1784,7 +1762,7 @@
    "weight": 0.1,
    "sku": "8909106057487",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "915057052": {
    "id": "915057052",
@@ -1812,7 +1790,7 @@
    "weight": 0.1,
    "sku": "8439627632479",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1689094803": {
    "id": "1689094803",
@@ -1840,7 +1818,7 @@
    "weight": 0.1,
    "sku": "8439627619821",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "180841362": {
    "id": "180841362",
@@ -1853,7 +1831,7 @@
     "https://cdn.files.salla.network/products/1303026490/780593ae-48e6-4190-b624-82b0f58672b9-standard.webp"
    ],
    "description": "جاهز",
-   "quantity": 6,
+   "quantity": 5,
    "unlimited": false,
    "status": "sale",
    "categories": [
@@ -1868,7 +1846,7 @@
    "weight": 0.1,
    "sku": "8901360393912",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "955927697": {
    "id": "955927697",
@@ -1896,7 +1874,7 @@
    "weight": 0.1,
    "sku": "8439627619845",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1864183184": {
    "id": "1864183184",
@@ -1924,7 +1902,7 @@
    "weight": 0.1,
    "sku": "5000158063709",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "489688727": {
    "id": "489688727",
@@ -1937,7 +1915,7 @@
     "https://cdn.files.salla.network/products/1303026490/23315e3f-6fad-4dba-9e29-655e14d717e8-standard.webp"
    ],
    "description": "جاهز",
-   "quantity": 6,
+   "quantity": 5,
    "unlimited": false,
    "status": "sale",
    "categories": [
@@ -1952,7 +1930,7 @@
    "weight": 0.1,
    "sku": "8901360394018",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1131147158": {
    "id": "1131147158",
@@ -1979,7 +1957,7 @@
    "weight": 0.1,
    "sku": "8690239035274",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1905180821": {
    "id": "1905180821",
@@ -2006,7 +1984,7 @@
    "weight": 0.1,
    "sku": "6924051163818",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "664904084": {
    "id": "664904084",
@@ -2034,7 +2012,7 @@
    "weight": 0.1,
    "sku": "6281001305026",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1438941835": {
    "id": "1438941835",
@@ -2062,7 +2040,7 @@
    "weight": 0.1,
    "sku": "5019091500882",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2080269194": {
    "id": "2080269194",
@@ -2090,7 +2068,7 @@
    "weight": 0.1,
    "sku": "1981682046724",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "772883593": {
    "id": "772883593",
@@ -2117,7 +2095,7 @@
    "weight": 0.1,
    "sku": "6973038015138",
    "specs": [],
-   "checked": "2026-12-24T11:35:06Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1546921352": {
    "id": "1546921352",
@@ -2144,7 +2122,7 @@
    "weight": 0.1,
    "sku": "6224001465512",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "40830607": {
    "id": "40830607",
@@ -2172,7 +2150,7 @@
    "weight": 0.1,
    "sku": "8908000105058",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "813885326": {
    "id": "813885326",
@@ -2200,7 +2178,7 @@
    "weight": 0.1,
    "sku": "8908000105157",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1722144909": {
    "id": "1722144909",
@@ -2228,7 +2206,7 @@
    "weight": 0.1,
    "sku": "8908000105089",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "349747596": {
    "id": "349747596",
@@ -2256,7 +2234,7 @@
    "weight": 0.1,
    "sku": "8908000105041",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "989043331": {
    "id": "989043331",
@@ -2284,7 +2262,7 @@
    "weight": 0.1,
    "sku": "4084500795341",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1763015554": {
    "id": "1763015554",
@@ -2312,7 +2290,7 @@
    "weight": 0.1,
    "sku": "4084500795174",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "524835969": {
    "id": "524835969",
@@ -2340,7 +2318,7 @@
    "weight": 0.1,
    "sku": "8001090151001",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1298349440": {
    "id": "1298349440",
@@ -2368,7 +2346,7 @@
    "weight": 0.1,
    "sku": "8001090165893",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1938169479": {
    "id": "1938169479",
@@ -2396,7 +2374,7 @@
    "weight": 0.1,
    "sku": "6291069716450",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "565837702": {
    "id": "565837702",
@@ -2424,7 +2402,7 @@
    "weight": 0.1,
    "sku": "6971867351212",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1474089093": {
    "id": "1474089093",
@@ -2451,7 +2429,7 @@
    "weight": 0.1,
    "sku": "4651683287880",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "100118916": {
    "id": "100118916",
@@ -2461,7 +2439,6 @@
    "regular_price": 33.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/7246a460-e773-44cf-98aa-bcd9b6c0274e-500x500-QbSGClJBfSAWL75qgZPNBHYMgtmmEyS5EybTJ6bH.jpg",
     "https://cdn.salla.sa/dPNRyP/b3beb720-e39d-4bb3-9641-9e96d08c4249-1000x1000-QbSGClJBfSAWL75qgZPNBHYMgtmmEyS5EybTJ6bH.jpg"
    ],
    "description": "جاهز",
@@ -2480,7 +2457,7 @@
    "weight": 0.1,
    "sku": "8808394310017",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "673878715": {
    "id": "673878715",
@@ -2508,7 +2485,7 @@
    "weight": 0.1,
    "sku": "6920805678287",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1582068666": {
    "id": "1582068666",
@@ -2535,7 +2512,7 @@
    "weight": 0.1,
    "sku": "6976306396618",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "208098489": {
    "id": "208098489",
@@ -2562,7 +2539,7 @@
    "weight": 0.1,
    "sku": "6973291890343",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "848967096": {
    "id": "848967096",
@@ -2589,7 +2566,7 @@
    "weight": 0.1,
    "sku": "8906008202557",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1623004863": {
    "id": "1623004863",
@@ -2617,7 +2594,7 @@
    "weight": 0.1,
    "sku": "6927800478942",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "382793662": {
    "id": "382793662",
@@ -2645,7 +2622,7 @@
    "weight": 0.1,
    "sku": "6931191523280",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1158408381": {
    "id": "1158408381",
@@ -2673,7 +2650,7 @@
    "weight": 0.1,
    "sku": "041833007002",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1798228412": {
    "id": "1798228412",
@@ -2702,7 +2679,7 @@
    "weight": 0.1,
    "sku": "6945190418652",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "423733939": {
    "id": "423733939",
@@ -2730,7 +2707,7 @@
    "weight": 0.1,
    "sku": "6932511228656",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1331989426": {
    "id": "1331989426",
@@ -2758,7 +2735,7 @@
    "weight": 0.1,
    "sku": "8901023001208",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2107534513": {
    "id": "2107534513",
@@ -2786,7 +2763,7 @@
    "weight": 0.1,
    "sku": "639072226577",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "598822320": {
    "id": "598822320",
@@ -2814,7 +2791,7 @@
    "weight": 0.1,
    "sku": "6974254453100",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1372860087": {
    "id": "1372860087",
@@ -2842,7 +2819,7 @@
    "weight": 0.1,
    "sku": "8853976004488",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "68095926": {
    "id": "68095926",
@@ -2870,7 +2847,7 @@
    "weight": 0.1,
    "sku": "6223002050482",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "706928821": {
    "id": "706928821",
@@ -2898,7 +2875,7 @@
    "weight": 0.1,
    "sku": "046688100250",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1480966580": {
    "id": "1480966580",
@@ -2926,7 +2903,7 @@
    "weight": 0.1,
    "sku": "4006000005157",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "242786987": {
    "id": "242786987",
@@ -2954,7 +2931,7 @@
    "weight": 0.1,
    "sku": "8806173420377",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1016300458": {
    "id": "1016300458",
@@ -2967,7 +2944,7 @@
     "https://cdn.files.salla.network/products/1303026490/bd0b7952-8d44-463a-ac23-abacde079a14-standard.webp"
    ],
    "description": "جاهز",
-   "quantity": 6,
+   "quantity": 5,
    "unlimited": false,
    "status": "sale",
    "categories": [
@@ -2982,7 +2959,7 @@
    "weight": 0.1,
    "sku": "4897075020035",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "283657640": {
    "id": "283657640",
@@ -3010,7 +2987,7 @@
    "weight": 0.1,
    "sku": "202181",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1191388847": {
    "id": "1191388847",
@@ -3038,7 +3015,7 @@
    "weight": 0.1,
    "sku": "6942581759363",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1965426606": {
    "id": "1965426606",
@@ -3066,7 +3043,7 @@
    "weight": 0.1,
    "sku": "1472583691002",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "458881197": {
    "id": "458881197",
@@ -3094,7 +3071,7 @@
    "weight": 0.1,
    "sku": "1472583691026",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1232918956": {
    "id": "1232918956",
@@ -3122,7 +3099,7 @@
    "weight": 0.1,
    "sku": "544000",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2140650147": {
    "id": "2140650147",
@@ -3149,7 +3126,7 @@
    "weight": 0.1,
    "sku": "1002003001359",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "768252834": {
    "id": "768252834",
@@ -3204,7 +3181,7 @@
    "weight": 0.1,
    "sku": "6921199140794",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "101146016": {
    "id": "101146016",
@@ -3231,7 +3208,7 @@
    "weight": 0.1,
    "sku": "46722",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "876232359": {
    "id": "876232359",
@@ -3259,7 +3236,7 @@
    "weight": 0.1,
    "sku": "151973298090",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1516052390": {
    "id": "1516052390",
@@ -3287,7 +3264,7 @@
    "weight": 0.1,
    "sku": "6291069702651",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "141619365": {
    "id": "141619365",
@@ -3315,7 +3292,7 @@
    "weight": 0.1,
    "sku": "6945241241529",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1051447716": {
    "id": "1051447716",
@@ -3343,7 +3320,7 @@
    "weight": 0.1,
    "sku": "010181066207",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1825485659": {
    "id": "1825485659",
@@ -3371,7 +3348,7 @@
    "weight": 0.1,
    "sku": "6291069702644",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "316773466": {
    "id": "316773466",
@@ -3399,7 +3376,7 @@
    "weight": 0.1,
    "sku": "010181025051",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1092318553": {
    "id": "1092318553",
@@ -3427,7 +3404,7 @@
    "weight": 0.1,
    "sku": "817513010033",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2000574040": {
    "id": "2000574040",
@@ -3454,7 +3431,7 @@
    "weight": 0.1,
    "sku": "6281105541580",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "626079583": {
    "id": "626079583",
@@ -3481,7 +3458,7 @@
    "weight": 0.1,
    "sku": "6224008699163",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "658980452": {
    "id": "658980452",
@@ -3508,7 +3485,7 @@
    "weight": 0.1,
    "sku": "52828",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1392365483": {
    "id": "1392365483",
@@ -3536,7 +3513,7 @@
    "weight": 0.1,
    "sku": "4894992007620",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1958972791": {
    "id": "1958972791",
@@ -3564,7 +3541,7 @@
    "weight": 0.1,
    "sku": "4897103870311",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1226329973": {
    "id": "1226329973",
@@ -3574,7 +3551,6 @@
    "regular_price": 55.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/99852569-8f9a-4c6c-8a23-4f1af122157b-500x500-dSSO7UZKp7oiPUIbSfqcmgCA4HPaHWOlIjkfT3Uj.jpg",
     "https://cdn.salla.sa/dPNRyP/a70e924d-b028-473b-ab89-57ac72f19237-1000x1000-dSSO7UZKp7oiPUIbSfqcmgCA4HPaHWOlIjkfT3Uj.jpg"
    ],
    "description": "جاهز",
@@ -3593,7 +3569,7 @@
    "weight": 0.1,
    "sku": "4895239183787",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1401545322": {
    "id": "1401545322",
@@ -3603,7 +3579,6 @@
    "regular_price": 75.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/422a2af0-c26a-4bda-a19d-605cd215de9f-500x500-8o4Pb1c5bkWpOD3fBnGvYXP1UyhRJBn3ariqIy97.jpg",
     "https://cdn.salla.sa/dPNRyP/d51e2b85-fd43-4faa-ba14-754ea59f23fb-1000x1000-8o4Pb1c5bkWpOD3fBnGvYXP1UyhRJBn3ariqIy97.jpg"
    ],
    "description": "جاهز",
@@ -3621,7 +3596,7 @@
    "weight": 0.1,
    "sku": "4897103870861",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "935830632": {
    "id": "935830632",
@@ -3631,7 +3606,6 @@
    "regular_price": 20.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/4aba0e25-93b6-469c-801e-433abc6748b1-500x500-WpihssXPv0XfY2fsbyyJXVDlwVdqdlghsizFn0Db.jpg",
     "https://cdn.salla.sa/dPNRyP/5d34a2d4-457a-4834-84e6-e8ca3d444148-1000x1000-WpihssXPv0XfY2fsbyyJXVDlwVdqdlghsizFn0Db.jpg"
    ],
    "description": "جاهز",
@@ -3649,7 +3623,7 @@
    "weight": 0.1,
    "sku": "838108",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1043810157": {
    "id": "1043810157",
@@ -3659,7 +3633,6 @@
    "regular_price": 55.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/6ca3417c-f96b-4695-8052-94cc2193f3a0-500x500-dH2i4gYXz7wXLTu3Rhc6XKSVgmzs3nTdtzuudgpI.jpg",
     "https://cdn.salla.sa/dPNRyP/2ff55074-48b1-43d2-880a-227a73a4294e-1000x1000-dH2i4gYXz7wXLTu3Rhc6XKSVgmzs3nTdtzuudgpI.jpg"
    ],
    "description": "جاهز",
@@ -3678,7 +3651,7 @@
    "weight": 0.1,
    "sku": "8906182422208",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "311236963": {
    "id": "311236963",
@@ -3688,7 +3661,6 @@
    "regular_price": 45.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/a7397830-f3e9-4be8-990b-446b62d04408-500x500-j8obfxbaZbHYOZRzZKzawTaTrt4KppjNk1ObAXS0.jpg",
     "https://cdn.salla.sa/dPNRyP/e0bda5fb-b3e9-4436-89ec-5d6d8a09500f-1000x1000-j8obfxbaZbHYOZRzZKzawTaTrt4KppjNk1ObAXS0.jpg"
    ],
    "description": "جاهز",
@@ -3707,7 +3679,7 @@
    "weight": 0.1,
    "sku": "8906182421751",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1994120033": {
    "id": "1994120033",
@@ -3717,7 +3689,6 @@
    "regular_price": 25.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/5d068287-f2ff-4e19-89c0-59774e698c7d-500x500-TIblwQ2X9H2KBNqqz1IHbUNfR4Az8QZbcchthguB.jpg",
     "https://cdn.salla.sa/dPNRyP/ec7f3404-ee34-4968-bea9-ab5aa51ec976-1000x1000-TIblwQ2X9H2KBNqqz1IHbUNfR4Az8QZbcchthguB.jpg"
    ],
    "description": "جاهز",
@@ -3735,7 +3706,7 @@
    "weight": 0.1,
    "sku": "6934700372058",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1259445607": {
    "id": "1259445607",
@@ -3745,7 +3716,6 @@
    "regular_price": 45.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/aaf82da5-d8d0-4ad4-a8cd-4de7ad154de7-500x500-ZBXK9HhRy62zroNdDo4a9ixljECcn0MqrOMts0Vg.jpg",
     "https://cdn.salla.sa/dPNRyP/6fc4e5ec-f46e-41d9-9a76-56792d986505-1000x1000-ZBXK9HhRy62zroNdDo4a9ixljECcn0MqrOMts0Vg.jpg"
    ],
    "description": "جاهز",
@@ -3764,7 +3734,7 @@
    "weight": 0.1,
    "sku": "4895239191744",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "795762533": {
    "id": "795762533",
@@ -3774,7 +3744,6 @@
    "regular_price": 95.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/1b93e0c8-c47b-48f4-b400-461e2509e36d-500x500-82gDo1d0n5Slqk1koZlKTZPIRXSEMvI7upweBrnm.jpg",
     "https://cdn.salla.sa/dPNRyP/c711675d-a6e2-4b4e-bbed-2abd8bbb68e7-1000x1000-82gDo1d0n5Slqk1koZlKTZPIRXSEMvI7upweBrnm.jpg"
    ],
    "description": "جاهز",
@@ -3793,7 +3762,7 @@
    "weight": 0.1,
    "sku": "4894992012426",
    "specs": [],
-   "checked": "2026-12-24T11:35:10Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "61083931": {
    "id": "61083931",
@@ -3803,7 +3772,6 @@
    "regular_price": 90.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/db021b90-bc64-4b0a-9bd0-c2438d166f37-500x500-BXSxKgD7YoZs9mgV9qCmQVGiGGn3oO4tvuBBi9WO.jpg",
     "https://cdn.salla.sa/dPNRyP/919c4379-8c87-4e84-83b6-39f4d7f4e6c8-1000x1000-BXSxKgD7YoZs9mgV9qCmQVGiGGn3oO4tvuBBi9WO.jpg"
    ],
    "description": "جاهز",
@@ -3821,7 +3789,7 @@
    "weight": 0.1,
    "sku": "440024390037",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1743967001": {
    "id": "1743967001",
@@ -3831,7 +3799,6 @@
    "regular_price": 115.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/6c450400-ac1b-4824-9c9a-2dd02f8abd23-500x500-lldYnihSDPc27dk2D4kwxBgmFojkkdMSiPIbxSRC.jpg",
     "https://cdn.salla.sa/dPNRyP/4d655339-0391-431a-bd0e-b9b3409fee11-1000x1000-lldYnihSDPc27dk2D4kwxBgmFojkkdMSiPIbxSRC.jpg"
    ],
    "description": "جاهز",
@@ -3850,7 +3817,7 @@
    "weight": 0.1,
    "sku": "6934720375022",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "944280863": {
    "id": "944280863",
@@ -3860,7 +3827,6 @@
    "regular_price": 12.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/79acac2a-73cc-4887-a62b-e832c7ca9799-500x500-8qKNGIPTJVUhZrYdTOe0FRNDcKUxMcC3kv2GLKKf.jpg",
     "https://cdn.salla.sa/dPNRyP/5fb7e678-379c-4b7a-a945-2e658a16d8a4-1000x1000-8qKNGIPTJVUhZrYdTOe0FRNDcKUxMcC3kv2GLKKf.jpg"
    ],
    "description": "جاهز",
@@ -3878,7 +3844,7 @@
    "weight": 0.1,
    "sku": "8906099695344",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "478500637": {
    "id": "478500637",
@@ -3888,7 +3854,6 @@
    "regular_price": 195.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/b449de90-c4fc-44d5-a178-af880068f3f0-500x500-8kCVPejsKMbuOnrbcpOdWyqfmaxnG4xEkNH291sj.jpg",
     "https://cdn.salla.sa/dPNRyP/f44d663e-75b1-41bd-972e-a7f0ccd483e0-1000x1000-8kCVPejsKMbuOnrbcpOdWyqfmaxnG4xEkNH291sj.jpg"
    ],
    "description": "جاهز",
@@ -3907,7 +3872,7 @@
    "weight": 0.1,
    "sku": "4894992000225",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1119373340": {
    "id": "1119373340",
@@ -3917,7 +3882,6 @@
    "regular_price": 65.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/6ca5fe0b-ea67-48c9-b52d-efe2cb97aadb-500x500-YEcjzgDW0F6MWkPaQadt2bz71UzR7WOlGyz3Rd7l.jpg",
     "https://cdn.salla.sa/dPNRyP/c0318733-2d2e-4eb4-b733-a2714f4490eb-1000x1000-YEcjzgDW0F6MWkPaQadt2bz71UzR7WOlGyz3Rd7l.jpg"
    ],
    "description": "جاهز",
@@ -3937,7 +3901,7 @@
    "weight": 0.1,
    "sku": "4894992016035",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "653658642": {
    "id": "653658642",
@@ -3947,7 +3911,6 @@
    "regular_price": 80.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/0256de26-cbc6-4cfe-add0-d5b05a56a6bb-500x500-K08QN4GWHmpLWMPcqf55EcaBSzGPUjbyLHELk9Kt.jpg",
     "https://cdn.salla.sa/dPNRyP/2b2d9f6a-e15a-4d92-8a92-6358652fc9eb-1000x1000-K08QN4GWHmpLWMPcqf55EcaBSzGPUjbyLHELk9Kt.jpg"
    ],
    "description": "جاهز",
@@ -3966,7 +3929,7 @@
    "weight": 0.1,
    "sku": "440022449096",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "344879232": {
    "id": "344879232",
@@ -3976,7 +3939,6 @@
    "regular_price": 95.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/28910768-b4ba-4a0e-a96b-eda6db45733e-500x500-nXXSw23sWuhTHAt6FgCrVKi9kztyJg5Uv3ErksDP.jpg",
     "https://cdn.salla.sa/dPNRyP/a8f42fbf-2ab5-4f27-acdf-42ac48a2b0b0-1000x1000-nXXSw23sWuhTHAt6FgCrVKi9kztyJg5Uv3ErksDP.jpg"
    ],
    "description": "",
@@ -3996,7 +3958,7 @@
    "weight": 0.1,
    "sku": "4894992012433",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "221280250": {
    "id": "221280250",
@@ -4006,7 +3968,6 @@
    "regular_price": 95.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/3e5332b1-d3b9-4959-be9b-07e3ec150852-500x500-zE6ffWonKRwj4mfWfC9RznP3wbTTts1kOeSTV2x5.jpg",
     "https://cdn.salla.sa/dPNRyP/8bcf78fc-f928-4ee8-a85e-3cb3efb5334b-1000x1000-zE6ffWonKRwj4mfWfC9RznP3wbTTts1kOeSTV2x5.jpg"
    ],
    "description": "",
@@ -4027,7 +3988,7 @@
    "weight": 0.1,
    "sku": "6934770512002",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1303254907": {
    "id": "1303254907",
@@ -4037,7 +3998,6 @@
    "regular_price": 85.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/b9fe2aa0-182a-4a01-86c3-0654446eb35b-500x500-t04aPLr8jUQ7YHtKgd20dGBmcVQSq7kblBYQUu2l.jpg",
     "https://cdn.salla.sa/dPNRyP/278e9c77-2a18-4ae2-97e0-7807ad9cb84e-1000x1000-t04aPLr8jUQ7YHtKgd20dGBmcVQSq7kblBYQUu2l.jpg"
    ],
    "description": "",
@@ -4057,7 +4017,7 @@
    "weight": 0.1,
    "sku": "442015003049",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "33863364": {
    "id": "33863364",
@@ -4067,7 +4027,6 @@
    "regular_price": 85.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/6ef6e985-07fd-4fc3-9688-9d13f7f43365-500x500-mO4eAaik1vlkDzGls3hKF1WriqePZKWX2kMxJKQB.jpg",
     "https://cdn.salla.sa/dPNRyP/e13420fe-e32d-4d81-be02-856ff55f197d-1000x1000-mO4eAaik1vlkDzGls3hKF1WriqePZKWX2kMxJKQB.jpg"
    ],
    "description": "",
@@ -4086,7 +4045,7 @@
    "weight": 0.1,
    "sku": "4894992016493",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1218068499": {
    "id": "1218068499",
@@ -4096,7 +4055,6 @@
    "regular_price": 100.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/823056e9-dd49-47f3-8ac4-0662664ae7fa-500x500-gVBGs5NiB7MRSIbSRvjSk1A9oFow7fBhznWjErnu.jpg",
     "https://cdn.salla.sa/dPNRyP/f1f26972-67e5-4ea2-a14b-489f8901a47f-1000x1000-gVBGs5NiB7MRSIbSRvjSk1A9oFow7fBhznWjErnu.jpg"
    ],
    "description": "",
@@ -4115,7 +4073,7 @@
    "weight": 0.1,
    "sku": "550025000078",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2129320370": {
    "id": "2129320370",
@@ -4125,7 +4083,6 @@
    "regular_price": 12.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/c5a9378e-20a7-4237-8b59-140589504695-500x500-wrT18A5jJ74OF6pibqOd2gEyXSUy7dvZNn2U2snA.jpg",
     "https://cdn.salla.sa/dPNRyP/8d8e1310-f509-49f9-a839-bb5d1f6a999f-1000x1000-wrT18A5jJ74OF6pibqOd2gEyXSUy7dvZNn2U2snA.jpg"
    ],
    "description": "جاهز",
@@ -4143,7 +4100,7 @@
    "weight": 0.1,
    "sku": "6917030805342",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "755874481": {
    "id": "755874481",
@@ -4153,7 +4110,6 @@
    "regular_price": 12.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/ce12e16f-e9b8-4da4-b733-d79830de98c6-500x500-EHPK8KtMm0J2KqxW52WyY0mO4Vr83cXOgTdMlP0r.jpg",
     "https://cdn.salla.sa/dPNRyP/406177a2-136a-42a2-9148-25d0c0cc87a7-1000x1000-EHPK8KtMm0J2KqxW52WyY0mO4Vr83cXOgTdMlP0r.jpg"
    ],
    "description": "جاهز",
@@ -4171,7 +4127,7 @@
    "weight": 0.1,
    "sku": "2270942033178",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1394645936": {
    "id": "1394645936",
@@ -4181,7 +4137,6 @@
    "regular_price": 8.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/072ea321-1fef-4557-b876-e5752d9c24d1-500x500-yIVGNHX7k2VEvQmoRhq48gyG4mpsU7oh61NEpo3E.jpg",
     "https://cdn.salla.sa/dPNRyP/13c72e10-2e52-469a-9a27-19e0f91b3a53-1000x1000-yIVGNHX7k2VEvQmoRhq48gyG4mpsU7oh61NEpo3E.jpg"
    ],
    "description": "جاهز",
@@ -4199,7 +4154,7 @@
    "weight": 0.1,
    "sku": "6985623511864",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "22707383": {
    "id": "22707383",
@@ -4209,7 +4164,6 @@
    "regular_price": 15.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/e82345cf-a538-42c3-b10d-fffa5adb4a32-500x500-H72pRZwjoGyGTBm5kx9zEGjk4EgVurxYQHT1GMZi.jpg",
     "https://cdn.salla.sa/dPNRyP/460a45fc-25a4-4d75-bcac-11a53a00d749-1000x1000-H72pRZwjoGyGTBm5kx9zEGjk4EgVurxYQHT1GMZi.jpg"
    ],
    "description": "جاهز",
@@ -4227,7 +4181,7 @@
    "weight": 0.1,
    "sku": "6946481324171",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "930962870": {
    "id": "930962870",
@@ -4237,7 +4191,6 @@
    "regular_price": 12.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/0a528c3d-bbd7-492a-b6be-bea0b1f40e0c-500x500-m6UYX1PrEv2JEhpxViIuBAjyjjlTm4pLgL4hKA2h.jpg",
     "https://cdn.salla.sa/dPNRyP/175ab901-a79e-437f-b0fe-cc77c6c8f5ae-1000x1000-m6UYX1PrEv2JEhpxViIuBAjyjjlTm4pLgL4hKA2h.jpg"
    ],
    "description": "جاهز",
@@ -4255,7 +4208,7 @@
    "weight": 0.1,
    "sku": "2304952051669",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1703952053": {
    "id": "1703952053",
@@ -4265,7 +4218,6 @@
    "regular_price": 12.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/5b1750f9-bc7d-4a1e-880e-2d41d5fefd9f-500x500-ZJcHaFl2WItXsCGWgPnaX5lLwHJVAOHaKrhzoOkx.jpg",
     "https://cdn.salla.sa/dPNRyP/057ebdb3-1200-4095-9e9c-7ceeccae9507-1000x1000-ZJcHaFl2WItXsCGWgPnaX5lLwHJVAOHaKrhzoOkx.jpg"
    ],
    "description": "جاهز",
@@ -4283,7 +4235,7 @@
    "weight": 0.1,
    "sku": "2304952053144",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "197861300": {
    "id": "197861300",
@@ -4293,7 +4245,6 @@
    "regular_price": 12.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/150a2079-4478-4d30-838e-80bb4aa23b40-500x500-jmCb5UBvlqBo9babquW91RwZmegH3UlDaDfCFmy4.jpg",
     "https://cdn.salla.sa/dPNRyP/98c53e67-a682-440a-b649-de2b7667a15e-1000x1000-jmCb5UBvlqBo9babquW91RwZmegH3UlDaDfCFmy4.jpg"
    ],
    "description": "جاهز",
@@ -4311,7 +4262,7 @@
    "weight": 0.1,
    "sku": "2304952030411",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "971960491": {
    "id": "971960491",
@@ -4321,7 +4272,6 @@
    "regular_price": 12.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/2d4bf71e-17e0-476c-9dbe-d2ca10223ee4-500x500-qsdraeQVS9KKsVZwvLDNDzAz3BP1hHKVodSk3dDj.jpg",
     "https://cdn.salla.sa/dPNRyP/72eeeab3-9850-409b-9c13-eaf794df3534-1000x1000-qsdraeQVS9KKsVZwvLDNDzAz3BP1hHKVodSk3dDj.jpg"
    ],
    "description": "جاهز",
@@ -4339,7 +4289,7 @@
    "weight": 0.1,
    "sku": "2304952053168",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1812058538": {
    "id": "1812058538",
@@ -4349,7 +4299,6 @@
    "regular_price": 35.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/0fa12e8b-4064-468e-ae4d-878b1232fb63-500x500-fPlIQeCQwsprvMY97JZxyywMfFzV9NphNZekbJMB.jpg",
     "https://cdn.salla.sa/dPNRyP/5f7a7808-bdb4-433d-893e-dac1fe220477-1000x1000-fPlIQeCQwsprvMY97JZxyywMfFzV9NphNZekbJMB.jpg"
    ],
    "description": "جاهز",
@@ -4368,7 +4317,7 @@
    "weight": 0.1,
    "sku": "6972857372033",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "304394921": {
    "id": "304394921",
@@ -4378,7 +4327,6 @@
    "regular_price": 12.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/bf9c2b79-17b0-4c2a-bb7a-69e27cb54387-500x500-tomn30qpXU4IkuE1QsxdvE8uvEQOiqStAYCCqo4M.jpg",
     "https://cdn.salla.sa/dPNRyP/d236f99a-f95f-42e8-a50d-934e0635175f-1000x1000-tomn30qpXU4IkuE1QsxdvE8uvEQOiqStAYCCqo4M.jpg"
    ],
    "description": "جاهز",
@@ -4396,7 +4344,7 @@
    "weight": 0.1,
    "sku": "2680232021929",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1080005544": {
    "id": "1080005544",
@@ -4406,7 +4354,6 @@
    "regular_price": 14.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/bfdeffc2-a47f-4825-b8bd-6595e5c62078-500x500-o0INmAnMzJoCP3KuwFHAAzS5XCP23Qm0mFrePyso.jpg",
     "https://cdn.salla.sa/dPNRyP/8d26a04a-e961-4e51-9708-250e028ea0da-1000x1000-o0INmAnMzJoCP3KuwFHAAzS5XCP23Qm0mFrePyso.jpg"
    ],
    "description": "جاهز",
@@ -4424,7 +4371,7 @@
    "weight": 0.1,
    "sku": "6977429990929",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1987146927": {
    "id": "1987146927",
@@ -4434,7 +4381,6 @@
    "regular_price": 18.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/9b04cf1f-622d-4ae3-9c36-ed12aed1420f-500x500-wTBAItknbxfYqz9o7ACMkeqO5jrwiRNRaKijOa3w.jpg",
     "https://cdn.salla.sa/dPNRyP/ebe27ca4-0c97-4a14-a99b-47594c28a473-1000x1000-wTBAItknbxfYqz9o7ACMkeqO5jrwiRNRaKijOa3w.jpg"
    ],
    "description": "جاهز",
@@ -4453,7 +4399,7 @@
    "weight": 0.1,
    "sku": "6926919577959",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "613701038": {
    "id": "613701038",
@@ -4463,7 +4409,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/35bde768-629a-4d28-87e3-721dfd7efd66-500x500-YwUkgNhyzbRGRBXVqbNY39SCB8WWoRxggnOvdh0c.jpg",
     "https://cdn.salla.sa/dPNRyP/6ad47135-9df2-4b0c-a71b-c71f8019a261-1000x1000-YwUkgNhyzbRGRBXVqbNY39SCB8WWoRxggnOvdh0c.jpg"
    ],
    "description": "جاهز",
@@ -4481,7 +4426,7 @@
    "weight": 0.1,
    "sku": "362",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1255093933": {
    "id": "1255093933",
@@ -4491,7 +4436,6 @@
    "regular_price": 12.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/039f105e-0687-4d8f-97ea-acc6cc6ff466-500x500-1UbODofAe81bFhEKtDgoIYZkt4I1WMYWWc6qmCIf.jpg",
     "https://cdn.salla.sa/dPNRyP/c7d8331f-2943-4c5b-87e6-a43ed3684858-1000x1000-1UbODofAe81bFhEKtDgoIYZkt4I1WMYWWc6qmCIf.jpg"
    ],
    "description": "جاهز",
@@ -4509,7 +4453,7 @@
    "weight": 0.1,
    "sku": "2693912011264",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2028083116": {
    "id": "2028083116",
@@ -4519,7 +4463,6 @@
    "regular_price": 18.0,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/a8792b9c-74aa-4a33-8eb5-3a3c1e0f7175-500x500-l0S5HOVLvLwpvEV2F1nCtUuRDCSjgx2ccqkbZ5E1.jpg",
     "https://cdn.salla.sa/dPNRyP/8c5e1460-799f-46a0-baa8-ba05c2fd7e13-1000x1000-l0S5HOVLvLwpvEV2F1nCtUuRDCSjgx2ccqkbZ5E1.jpg",
     "https://cdn.salla.sa/dPNRyP/ca0599b3-6c12-413e-aaa6-9df6e7c80a5d-1000x1000-8pYRCB5uBAWYG0SbFmEPUOQZKN5KbxuJkIaQ1qyw.jpg"
    ],
@@ -4539,7 +4482,7 @@
    "weight": 0.1,
    "sku": "6920260701018",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1103033705": {
    "id": "1103033705",
@@ -4568,7 +4511,7 @@
    "weight": 1,
    "sku": "",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2122195341": {
    "id": "2122195341",
@@ -4597,7 +4540,7 @@
    "weight": 1,
    "sku": "",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "241268178": {
    "id": "241268178",
@@ -4626,7 +4569,7 @@
    "weight": 1,
    "sku": "",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1937168999": {
    "id": "1937168999",
@@ -4655,7 +4598,7 @@
    "weight": 1,
    "sku": "",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "14258037": {
    "id": "14258037",
@@ -4684,7 +4627,7 @@
    "weight": 1,
    "sku": "6972115499878",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1522502106": {
    "id": "1522502106",
@@ -4713,7 +4656,7 @@
    "weight": 1,
    "sku": "194644101953",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "10810243": {
    "id": "10810243",
@@ -4738,7 +4681,7 @@
    "weight": 5,
    "sku": "",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2097562014": {
    "id": "2097562014",
@@ -4751,9 +4694,9 @@
     "https://cdn.files.salla.network/other/1303026490/9ae862ad-165a-4787-9430-0d13b4574316-standard.jpeg"
    ],
    "description": "",
-   "quantity": 4,
+   "quantity": 0,
    "unlimited": false,
-   "status": "sale",
+   "status": "out",
    "categories": [
     "2049234972",
     "1146480585",
@@ -4766,7 +4709,7 @@
    "weight": 50,
    "sku": "6977623102906",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "992168655": {
    "id": "992168655",
@@ -4793,7 +4736,7 @@
    "weight": 0.1,
    "sku": "5033712160057",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1766206414": {
    "id": "1766206414",
@@ -4821,7 +4764,7 @@
    "weight": 0.1,
    "sku": "5033712176751",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "528026829": {
    "id": "528026829",
@@ -4849,7 +4792,7 @@
    "weight": 0.1,
    "sku": "5033712116665",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1941425859": {
    "id": "1941425859",
@@ -4859,13 +4802,12 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/21cdded2-7188-49be-a548-1b48913aeff0-500x500-45r2cLPUmlh0i2GKJ0BYCYvMYIjKXnKqobO7kdaR.jpg",
     "https://cdn.salla.sa/dPNRyP/85f8b943-79df-466c-85ae-7a520547ef2b-1000x1000-45r2cLPUmlh0i2GKJ0BYCYvMYIjKXnKqobO7kdaR.jpg"
    ],
    "description": "جاهز",
-   "quantity": 0,
+   "quantity": 6,
    "unlimited": false,
-   "status": "out",
+   "status": "sale",
    "categories": [
     "2049234972",
     "1146480585"
@@ -4877,7 +4819,7 @@
    "weight": 0.1,
    "sku": "1676",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "569028546": {
    "id": "569028546",
@@ -4887,13 +4829,12 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/4753a8d5-4c06-4a9e-aeaa-66beb089e2fe-500x500-5svSJY4Mk0BskMzh5HqxfTGex4ck7NkwHFXikZYX.jpg",
     "https://cdn.salla.sa/dPNRyP/6cf964a2-3971-474d-9348-5246cd27a6c9-1000x1000-5svSJY4Mk0BskMzh5HqxfTGex4ck7NkwHFXikZYX.jpg"
    ],
    "description": "جاهز",
-   "quantity": 0,
+   "quantity": 6,
    "unlimited": false,
-   "status": "out",
+   "status": "sale",
    "categories": [
     "2049234972",
     "1146480585"
@@ -4905,7 +4846,7 @@
    "weight": 0.1,
    "sku": "1750",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1410171073": {
    "id": "1410171073",
@@ -4915,13 +4856,12 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/5baaed21-cf8e-4941-82cd-02aad43c0026-500x500-Xzq00PzD2Znp58bD8IaW6Puosx2PhmeqjfTbK6WN.jpg",
     "https://cdn.salla.sa/dPNRyP/c36e2351-8a6b-4a74-9599-e036ca0ed7c1-1000x1000-Xzq00PzD2Znp58bD8IaW6Puosx2PhmeqjfTbK6WN.jpg"
    ],
    "description": "جاهز",
-   "quantity": 0,
+   "quantity": 6,
    "unlimited": false,
-   "status": "out",
+   "status": "sale",
    "categories": [
     "2049234972",
     "1146480585"
@@ -4933,7 +4873,7 @@
    "weight": 0.1,
    "sku": "1086",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "677003975": {
    "id": "677003975",
@@ -4943,13 +4883,12 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/6be47cca-3e1c-4185-82a6-9d8231b5c209-500x500-RhLp8yuOVwSgi2sZn4NGrf1Np0sbiWbeyDfWfYUr.jpg",
     "https://cdn.salla.sa/dPNRyP/b99f7cf9-e641-4c22-aa76-235dbc083e19-1000x1000-RhLp8yuOVwSgi2sZn4NGrf1Np0sbiWbeyDfWfYUr.jpg"
    ],
    "description": "جاهز",
-   "quantity": 0,
+   "quantity": 6,
    "unlimited": false,
-   "status": "out",
+   "status": "sale",
    "categories": [
     "2049234972",
     "1146480585"
@@ -4961,7 +4900,7 @@
    "weight": 0.1,
    "sku": "1692",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1585259462": {
    "id": "1585259462",
@@ -4971,13 +4910,12 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/bc6f9415-6ed0-4bd3-bba0-c69d35ac0c39-500x500-qYYaJAHg7e8MFBjHvoQKANCQWDbH0zj29fTyJKQT.jpg",
     "https://cdn.salla.sa/dPNRyP/71855719-3eb1-412b-820d-988524951904-1000x1000-qYYaJAHg7e8MFBjHvoQKANCQWDbH0zj29fTyJKQT.jpg"
    ],
    "description": "جاهز",
-   "quantity": 0,
+   "quantity": 6,
    "unlimited": false,
-   "status": "out",
+   "status": "sale",
    "categories": [
     "2049234972",
     "1146480585"
@@ -4989,7 +4927,7 @@
    "weight": 0.1,
    "sku": "2149",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "210764997": {
    "id": "210764997",
@@ -4999,7 +4937,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/3d02bca4-44a2-456d-8dd7-9d1c22c6d1fa-500x500-Zmo67y0vRN3nXvQhWenXexhKzOKQdqZLQRnDEwUs.jpg",
     "https://cdn.salla.sa/dPNRyP/a767a94e-713d-4c47-a87a-0ef8d2d9065c-1000x1000-Zmo67y0vRN3nXvQhWenXexhKzOKQdqZLQRnDEwUs.jpg"
    ],
    "description": "جاهز",
@@ -5017,7 +4954,7 @@
    "weight": 0.1,
    "sku": "2046",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "852223428": {
    "id": "852223428",
@@ -5027,7 +4964,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/ca6df3bd-4bdc-4681-affb-f68bf70ce9ef-500x500-0ODi1gYWKyO1zupm2toxNliVyHeUgHGTF9JrWe8p.jpg",
     "https://cdn.salla.sa/dPNRyP/63bfd82f-f924-487a-9442-aa886b9b03ee-1000x1000-0ODi1gYWKyO1zupm2toxNliVyHeUgHGTF9JrWe8p.jpg"
    ],
    "description": "جاهز",
@@ -5045,7 +4981,7 @@
    "weight": 0.1,
    "sku": "1700",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1626261243": {
    "id": "1626261243",
@@ -5055,7 +4991,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/adab2c63-d85f-4ca5-b725-62055d5a05c2-500x500-RJ55Q9TMii4eTA7x3JBUAOKEWveLJ6K5OquKrHPd.jpg",
     "https://cdn.salla.sa/dPNRyP/8914d8ca-1e51-4a37-a91c-2832ef781be8-1000x1000-RJ55Q9TMii4eTA7x3JBUAOKEWveLJ6K5OquKrHPd.jpg"
    ],
    "description": "جاهز",
@@ -5073,7 +5008,7 @@
    "weight": 0.1,
    "sku": "2049",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "385984506": {
    "id": "385984506",
@@ -5083,7 +5018,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/f321bd5f-7d56-47d1-86b6-8f26f4271413-500x500-772mBQs4mLSD30RkzxMvcavGlFQEY5sGJAuUeDd7.jpg",
     "https://cdn.salla.sa/dPNRyP/18058fe3-a43d-4c8c-9032-1bf4f19c3b07-1000x1000-772mBQs4mLSD30RkzxMvcavGlFQEY5sGJAuUeDd7.jpg"
    ],
    "description": "جاهز",
@@ -5101,7 +5035,7 @@
    "weight": 0.1,
    "sku": "2063",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1160026361": {
    "id": "1160026361",
@@ -5111,7 +5045,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/c78ec255-8560-4e0a-b90d-bf54de45b7c8-500x500-UaZmzn4tJsjbwsNgjM7ES7rz6uJ13zojSXx4Rlo3.jpg",
     "https://cdn.salla.sa/dPNRyP/e606d6a5-2b1e-426d-b1f2-32af9a3ea464-1000x1000-UaZmzn4tJsjbwsNgjM7ES7rz6uJ13zojSXx4Rlo3.jpg"
    ],
    "description": "جاهز",
@@ -5129,7 +5062,7 @@
    "weight": 0.1,
    "sku": "8183",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1801353720": {
    "id": "1801353720",
@@ -5139,7 +5072,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/624b204d-56ef-47bf-ab57-3fe8fb970bf8-500x500-Loi79WnQftedjdUgz2qvDlZT5OpotO5H3wifwDob.jpg",
     "https://cdn.salla.sa/dPNRyP/e0705200-d4d7-41d1-8cc9-bddce25a1597-1000x1000-Loi79WnQftedjdUgz2qvDlZT5OpotO5H3wifwDob.jpg"
    ],
    "description": "جاهز",
@@ -5157,7 +5089,7 @@
    "weight": 0.1,
    "sku": "2042",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "426859263": {
    "id": "426859263",
@@ -5167,7 +5099,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/210f5dad-17f0-4657-a39d-b24694d553c2-500x500-InUx4Ytq4gTpJMdyuWLquRNU6MvsVM4cHMw84hPX.jpg",
     "https://cdn.salla.sa/dPNRyP/1c5738c3-7d5e-40c6-8ec5-5d1404bc9cbe-1000x1000-InUx4Ytq4gTpJMdyuWLquRNU6MvsVM4cHMw84hPX.jpg"
    ],
    "description": "جاهز",
@@ -5185,7 +5116,7 @@
    "weight": 0.1,
    "sku": "1871",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1335114750": {
    "id": "1335114750",
@@ -5195,7 +5126,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/272c54e3-7a85-4118-beae-bcfe16c4b371-500x500-z6aS1Og3jYo3OvkJMfDya4X2RsAHiBvkW96AKkwc.jpg",
     "https://cdn.salla.sa/dPNRyP/59e11fef-56a9-4e89-92ae-3a032f32f51b-1000x1000-z6aS1Og3jYo3OvkJMfDya4X2RsAHiBvkW96AKkwc.jpg"
    ],
    "description": "جاهز",
@@ -5213,7 +5143,7 @@
    "weight": 0.1,
    "sku": "2077",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2110725373": {
    "id": "2110725373",
@@ -5223,7 +5153,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/bb525dc9-f537-4e32-a1dc-f228b0726cdf-500x500-HMmPoD58P3PeLgxF5g7IVtrsXSp6eYtg0LADeAfe.jpg",
     "https://cdn.salla.sa/dPNRyP/2de6e781-d207-40be-8ceb-51921dae067b-1000x1000-HMmPoD58P3PeLgxF5g7IVtrsXSp6eYtg0LADeAfe.jpg"
    ],
    "description": "جاهز",
@@ -5241,7 +5170,7 @@
    "weight": 0.1,
    "sku": "1718",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "602078716": {
    "id": "602078716",
@@ -5278,7 +5207,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/6f092bf6-2495-4dc3-9735-1901a929e06e-500x500-HaNt7h8I7PmLvdLqlnrRoa7r5XON3j04rXCepJSR.jpg",
     "https://cdn.salla.sa/dPNRyP/a35a0b8c-b97a-4c42-9de0-d8c35ba49af0-1000x1000-HaNt7h8I7PmLvdLqlnrRoa7r5XON3j04rXCepJSR.jpg"
    ],
    "description": "جاهز",
@@ -5296,7 +5224,7 @@
    "weight": 0.1,
    "sku": "120BTPA504R28102305",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "70828018": {
    "id": "70828018",
@@ -5306,7 +5234,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/05242958-d9f8-47c7-8b31-2616acb4c61c-500x500-xJV7VmhO9uelR8k7qDEZP5QxNJJFgb3LVjZBYx2a.jpg",
     "https://cdn.salla.sa/dPNRyP/ed02eab5-4846-4b11-a65a-653ec0692892-1000x1000-xJV7VmhO9uelR8k7qDEZP5QxNJJFgb3LVjZBYx2a.jpg"
    ],
    "description": "جاهز",
@@ -5324,7 +5251,7 @@
    "weight": 0.1,
    "sku": "6285847000299",
    "specs": [],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1717128552": {
    "id": "1717128552",
@@ -5334,7 +5261,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/0ff6f006-d858-49a1-a875-e66c1eaa5d5d-500x500-Yte6LFpFVeOkz0ajWI4debsof3ItdCNBi34oFoTF.jpg",
     "https://cdn.salla.sa/dPNRyP/923c10cc-72d4-4b29-8931-47619078184f-1000x1000-Yte6LFpFVeOkz0ajWI4debsof3ItdCNBi34oFoTF.jpg",
     "https://cdn.salla.sa/dPNRyP/8b5c77d3-bcaa-46c1-8efb-0410dd5bd466-1000x1000-LnmzIHjwcFwexHq77vX22K2JWyu2KDqcRSjH37Kw.jpg"
    ],
@@ -5375,7 +5301,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "343682671": {
    "id": "343682671",
@@ -5409,7 +5335,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/34d2a2e7-f7b5-4d16-b241-2bd9a60a1207-500x500-E6blymkuVGjPQpAHqBobPtpOqo7sqA3VXiHcnswd.jpg",
     "https://cdn.salla.sa/dPNRyP/ce723607-ef67-4cc8-adde-cabdc258b914-1000x1000-E6blymkuVGjPQpAHqBobPtpOqo7sqA3VXiHcnswd.jpg",
     "https://cdn.salla.sa/dPNRyP/d0830579-7677-464a-b449-b8427e80ae32-1000x1000-DY9Bmx9MerKro2RIWrv07bsWVdfFVJJeTwwRxkJ4.jpg"
    ],
@@ -5454,14 +5379,14 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1758126189": {
    "id": "1758126189",
    "name": "شواية فورية استخدام لمرة واحدة CM-31506",
    "url": "https://bluem.co/ar/pAymeel",
    "price": 49.0,
-   "regular_price": 59.0,
+   "regular_price": null,
    "currency": "SAR",
    "images": [
     "https://cdn.files.salla.network/products/1303026490/71fb6e41-ba62-482e-a8eb-bcba9ebdbab9-thumbnail.webp",
@@ -5501,7 +5426,7 @@
      "value": "شواية فحم فورية (استخدام لمرة واحدة)"
     }
    ],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "518898028": {
    "id": "518898028",
@@ -5552,7 +5477,7 @@
      "value": "شنطة حفظ قماشية محمولة + ليّ توصيل الغاز."
     }
    ],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1291887203": {
    "id": "1291887203",
@@ -5598,7 +5523,7 @@
      "value": "يدوية (مقبض تدوير جانبي)"
     }
    ],
-   "checked": "2026-12-24T11:35:16Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1933280098": {
    "id": "1933280098",
@@ -5656,7 +5581,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "559768673": {
    "id": "559768673",
@@ -5707,7 +5632,7 @@
      "value": "حزام ربط وحمل مدمج."
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1466975584": {
    "id": "1466975584",
@@ -5765,7 +5690,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "95102567": {
    "id": "95102567",
@@ -5817,14 +5742,14 @@
      "value": "رملي (بيج صحراوي) مع أغطية باللون البني"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "734922598": {
    "id": "734922598",
    "name": "موقد غاز للرحلات حقيبة cm-38573",
    "url": "https://bluem.co/ar/NAGqYYe",
    "price": 120.0,
-   "regular_price": 145.0,
+   "regular_price": null,
    "currency": "SAR",
    "images": [
     "https://cdn.files.salla.network/products/1303026490/ceca77b0-4dc0-416c-8071-eeca6a9c62ec-thumbnail.webp",
@@ -5872,14 +5797,14 @@
      "value": "شنطة حمل قماشية + ليّ توصيل الغاز."
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1507981413": {
    "id": "1507981413",
    "name": "موقد تخييم 2 في 1 CM-38550",
    "url": "https://bluem.co/ar/mZBmeeG",
    "price": 130.0,
-   "regular_price": 158.0,
+   "regular_price": null,
    "currency": "SAR",
    "images": [
     "https://cdn.files.salla.network/products/1303026490/d83d593d-c82b-4dec-90eb-95ba02aaaae3-thumbnail.webp",
@@ -5927,7 +5852,7 @@
      "value": "شنطة حمل قماشية + ليّ توصيل الغاز."
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "201644388": {
    "id": "201644388",
@@ -5978,7 +5903,7 @@
      "value": "رحلات برية، تخييم، كشتات، ونزهات خارجية"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "843037211": {
    "id": "843037211",
@@ -6029,14 +5954,14 @@
      "value": "رحلات برية، تخييم، كشتات، ونزهات خارجية"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1616026394": {
    "id": "1616026394",
    "name": "موقد غاز حجم كبير DLC-39252",
    "url": "https://bluem.co/ar/qGdmeeK",
    "price": 110.0,
-   "regular_price": 145.0,
+   "regular_price": null,
    "currency": "SAR",
    "images": [
     "https://cdn.files.salla.network/products/1303026490/f490ea40-5af5-4262-96fa-220ad05c5396-thumbnail.webp",
@@ -6079,14 +6004,14 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "376732697": {
    "id": "376732697",
    "name": "موقد طبخ سفري KW-28200",
    "url": "https://bluem.co/ar/XzKaEEY",
    "price": 132.0,
-   "regular_price": 165.0,
+   "regular_price": null,
    "currency": "SAR",
    "images": [
     "https://cdn.files.salla.network/products/1303026490/33a26738-8b01-4dc3-9618-e07c523e6e45-thumbnail.webp",
@@ -6129,7 +6054,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1152343320": {
    "id": "1152343320",
@@ -6182,7 +6107,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1791114783": {
    "id": "1791114783",
@@ -6238,7 +6163,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "417668894": {
    "id": "417668894",
@@ -6290,7 +6215,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1327034397": {
    "id": "1327034397",
@@ -6340,7 +6265,7 @@
      "value": "المنزل، المجلس، المكتب، السيارة، والضيافة"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2100547868": {
    "id": "2100547868",
@@ -6393,7 +6318,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "592884243": {
    "id": "592884243",
@@ -6443,7 +6368,7 @@
      "value": "السيارة، المنزل، المكتب، والسفر"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "128152593": {
    "id": "128152593",
@@ -6490,7 +6415,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "902190352": {
    "id": "902190352",
@@ -6537,14 +6462,14 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1543058967": {
    "id": "1543058967",
    "name": "خلاط كهربائي استيل 1.5 لتر DLC-39131",
    "url": "https://bluem.co/ar/bwEQyyw",
    "price": 95.0,
-   "regular_price": 128.0,
+   "regular_price": null,
    "currency": "SAR",
    "images": [
     "https://cdn.files.salla.network/products/1303026490/620a9d8d-fe1e-4011-8e90-d832ae3ade1b-thumbnail.webp",
@@ -6584,7 +6509,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "236721942": {
    "id": "236721942",
@@ -6632,7 +6557,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1010239509": {
    "id": "1010239509",
@@ -6680,7 +6605,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1651173652": {
    "id": "1651173652",
@@ -6726,7 +6651,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "277727755": {
    "id": "277727755",
@@ -6770,7 +6695,7 @@
      "value": "أخضر وأبيض مع وعاء شفاف"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1184934666": {
    "id": "1184934666",
@@ -6818,7 +6743,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1960545289": {
    "id": "1960545289",
@@ -6865,7 +6790,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "452816136": {
    "id": "452816136",
@@ -6912,7 +6837,7 @@
      "value": "أبيض وأخضر"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1225805327": {
    "id": "1225805327",
@@ -6960,7 +6885,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2135633678": {
    "id": "2135633678",
@@ -7004,7 +6929,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "762183693": {
    "id": "762183693",
@@ -7055,7 +6980,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1401020684": {
    "id": "1401020684",
@@ -7102,7 +7027,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "27574787": {
    "id": "27574787",
@@ -7149,7 +7074,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "937403138": {
    "id": "937403138",
@@ -7197,7 +7122,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1710392321": {
    "id": "1710392321",
@@ -7245,7 +7170,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "135554304": {
    "id": "135554304",
@@ -7292,7 +7217,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1045382663": {
    "id": "1045382663",
@@ -7339,7 +7264,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1818371846": {
    "id": "1818371846",
@@ -7386,7 +7311,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "310712325": {
    "id": "310712325",
@@ -7429,7 +7354,7 @@
      "value": "بني داكن مع رأس خفق ستانلس ستيل"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1085864196": {
    "id": "1085864196",
@@ -7476,7 +7401,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1993595451": {
    "id": "1993595451",
@@ -7523,7 +7448,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1261018169": {
    "id": "1261018169",
@@ -7591,7 +7516,7 @@
      "value": "أسود مطفي مع تفاصيل فضية"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2034466104": {
    "id": "2034466104",
@@ -7638,14 +7563,14 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "795237951": {
    "id": "795237951",
    "name": "جهاز مساج MC62235",
    "url": "https://bluem.co/ar/XzKaEAY",
    "price": 29.0,
-   "regular_price": 55.0,
+   "regular_price": 37.0,
    "currency": "SAR",
    "images": [
     "https://cdn.files.salla.network/products/1303026490/66a6e4df-3fe5-425a-8e5a-35bf2b531b34-thumbnail.webp",
@@ -7686,7 +7611,7 @@
      "value": "رمادي معدني مع تفاصيل ذهبية"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1570324286": {
    "id": "1570324286",
@@ -7731,7 +7656,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "62656573": {
    "id": "62656573",
@@ -7796,7 +7721,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "836235580": {
    "id": "836235580",
@@ -7844,7 +7769,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1678430771": {
    "id": "1678430771",
@@ -7887,7 +7812,7 @@
      "value": "220-240 فولت ~ 50/60 هرتز"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "480073271": {
    "id": "480073271",
@@ -7933,7 +7858,7 @@
      "value": "مخصصة لحفظ الطعام ولا توضع مباشرة على النار"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1118844726": {
    "id": "1118844726",
@@ -7984,7 +7909,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1894459445": {
    "id": "1894459445",
@@ -8033,7 +7958,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "655231284": {
    "id": "655231284",
@@ -8079,7 +8004,7 @@
      "value": "مخصصة لحفظ الطعام ولا توضع مباشرة على النار"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1428285995": {
    "id": "1428285995",
@@ -8122,7 +8047,7 @@
      "value": "1 كجم (72 مكعب)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2068106026": {
    "id": "2068106026",
@@ -8169,7 +8094,7 @@
      "value": "مخصصة لحفظ الطعام ولا توضع مباشرة على النار"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "696233001": {
    "id": "696233001",
@@ -8221,7 +8146,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1603439912": {
    "id": "1603439912",
@@ -8269,7 +8194,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "229928495": {
    "id": "229928495",
@@ -8316,7 +8241,7 @@
      "value": "مخصصة لحفظ الطعام ولا توضع مباشرة على النار"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1711415341": {
    "id": "1711415341",
@@ -8362,14 +8287,14 @@
      "value": "مخصصة لحفظ الطعام ولا توضع مباشرة على النار"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "337969452": {
    "id": "337969452",
    "name": "كشاف بطاريه دبل DLC32990",
    "url": "https://bluem.co/ar/BpROzAR",
    "price": 87.0,
-   "regular_price": 105.0,
+   "regular_price": null,
    "currency": "SAR",
    "images": [
     "https://cdn.files.salla.network/products/1303026490/b8ff565b-f54b-449c-85a5-9be0dbfb607d-thumbnail.webp",
@@ -8410,7 +8335,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "978903587": {
    "id": "978903587",
@@ -8462,7 +8387,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1752417058": {
    "id": "1752417058",
@@ -8504,7 +8429,7 @@
      "value": "أخضر زيتوني (Olive Green)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "513188897": {
    "id": "513188897",
@@ -8546,14 +8471,14 @@
      "value": "وردي (Pink)"
     }
    ],
-   "checked": "2026-12-24T11:35:20Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1288275232": {
    "id": "1288275232",
    "name": "وسادة التدليك المريحه DLC 6406",
    "url": "https://bluem.co/ar/YzaOlwO",
    "price": 67.0,
-   "regular_price": 95.0,
+   "regular_price": null,
    "currency": "SAR",
    "images": [
     "https://cdn.files.salla.network/products/1303026490/f4362362-4069-49b3-a4eb-18de364c8d2c-thumbnail.webp",
@@ -8595,7 +8520,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1927505447": {
    "id": "1927505447",
@@ -8645,7 +8570,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "554059558": {
    "id": "554059558",
@@ -8693,7 +8618,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1463367717": {
    "id": "1463367717",
@@ -8725,7 +8650,7 @@
    "weight": 0.1,
    "sku": "4894992001512",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "89921828": {
    "id": "89921828",
@@ -8769,7 +8694,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "729283291": {
    "id": "729283291",
@@ -8816,7 +8741,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1504369626": {
    "id": "1504369626",
@@ -8863,7 +8788,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1038130648": {
    "id": "1038130648",
@@ -8906,7 +8831,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1612349151": {
    "id": "1612349151",
@@ -8953,7 +8878,7 @@
      "value": "مناسب لمواقد الرحلات والغاز والمنزل"
     }
    ],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "373120990": {
    "id": "373120990",
@@ -9000,7 +8925,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1146106077": {
    "id": "1146106077",
@@ -9055,7 +8980,7 @@
      "value": "ضمان لمدة عامين (حسب ما هو موضح على العبوة)"
     }
    ],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "414118611": {
    "id": "414118611",
@@ -9084,7 +9009,7 @@
    "weight": 0.1,
    "sku": "8906099695276",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1321325522": {
    "id": "1321325522",
@@ -9113,7 +9038,7 @@
    "weight": 0.1,
    "sku": "8906124337973",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "721014629": {
    "id": "721014629",
@@ -9123,7 +9048,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/e4fdd26e-14db-441d-b028-87f7ea255091-500x500-e5qoEErWgF2ozOaGKz3GETrhYTeWEEbQkV4262A8.jpg",
     "https://cdn.salla.sa/dPNRyP/dab46edc-4dc2-4bce-bf42-1c1b9196d3b1-1000x1000-e5qoEErWgF2ozOaGKz3GETrhYTeWEEbQkV4262A8.jpg",
     "https://cdn.files.salla.network/products/1303026490/2e3fc0f7-e01c-4794-aa49-d54400a76ad9-standard.jpeg",
     "https://cdn.files.salla.network/products/1303026490/8b3b2a50-219e-4213-8b3d-63f0a59c4516-standard.jpeg"
@@ -9143,7 +9067,7 @@
    "weight": 0.1,
    "sku": "1819",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "115227664": {
    "id": "115227664",
@@ -9153,7 +9077,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/aed9d93c-77f5-4553-87f8-f84baf64565f-500x500-36OSPanQTSSulikga8mDkHUCc6JYh5FDhyOLOaW9.jpg",
     "https://cdn.salla.sa/dPNRyP/a923e335-09f2-4665-a80d-665368a0e2e9-1000x1000-36OSPanQTSSulikga8mDkHUCc6JYh5FDhyOLOaW9.jpg",
     "https://cdn.files.salla.network/products/1303026490/333838ec-1d0b-45a0-bbfc-72fb25f54ab3-standard.jpeg",
     "https://cdn.files.salla.network/products/1303026490/9057ae5c-c247-404c-8aa7-078f65dacd21-standard.jpeg"
@@ -9173,7 +9096,7 @@
    "weight": 0.1,
    "sku": "6464647381627",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "438834447": {
    "id": "438834447",
@@ -9183,7 +9106,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/3368933e-e25b-4209-8fa2-434c79283bfb-500x500-NV9KuXjDqoEsMwDnIPUPtqCKnNSoIYT38djwZfR4.jpg",
     "https://cdn.salla.sa/dPNRyP/8b6d9720-8c81-4415-a274-28c7ed13b4cb-1000x1000-NV9KuXjDqoEsMwDnIPUPtqCKnNSoIYT38djwZfR4.jpg",
     "https://cdn.files.salla.network/products/1303026490/ae820e02-19fe-46b0-adbd-c549a47a693d-standard.jpeg",
     "https://cdn.files.salla.network/products/1303026490/fd9ff370-7920-443f-b89b-e7ddd3f3124f-standard.jpeg"
@@ -9203,7 +9125,7 @@
    "weight": 0.1,
    "sku": "6464647394344",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "533208630": {
    "id": "533208630",
@@ -9213,7 +9135,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/1b336398-db6a-444e-bf48-e20ac72d6e24-500x500-TsmFWLxFXJIKsl9Ue1keIFnJ7SvmLtbzuDS8mFSo.jpg",
     "https://cdn.salla.sa/dPNRyP/3f79f5a8-efed-41bf-8972-4a088c987f40-1000x1000-TsmFWLxFXJIKsl9Ue1keIFnJ7SvmLtbzuDS8mFSo.jpg",
     "https://cdn.files.salla.network/products/1303026490/d44a89b2-25b4-454f-8bec-f65894544d0c-standard.jpeg"
    ],
@@ -9232,7 +9153,7 @@
    "weight": 0.1,
    "sku": "6464647393101",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "540086053": {
    "id": "540086053",
@@ -9242,7 +9163,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/e8b0a8a8-2b3d-4373-897a-f80eb00e104b-500x500-G9WvlVq9U8GnGZpNPH4du6MQySl1AIrsnTZ5ZwYt.jpg",
     "https://cdn.salla.sa/dPNRyP/f2ee2d06-3482-46e4-b93b-197249c48913-1000x1000-G9WvlVq9U8GnGZpNPH4du6MQySl1AIrsnTZ5ZwYt.jpg",
     "https://cdn.files.salla.network/products/1303026490/125c5ba9-b516-46cf-ad11-0c5496b493a7-standard.jpeg"
    ],
@@ -9261,7 +9181,7 @@
    "weight": 0.1,
    "sku": "6464647392661",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "884666580": {
    "id": "884666580",
@@ -9271,7 +9191,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/cbdc9029-a8e9-4b70-b548-82c4b8e6ae5b-500x500-8W2zFkyewlSJree5abFD8NYphdfuRXNQllzjt9x4.jpg",
     "https://cdn.salla.sa/dPNRyP/4ad2b4ac-1a55-41cc-af4a-f48ce75f91d5-1000x1000-8W2zFkyewlSJree5abFD8NYphdfuRXNQllzjt9x4.jpg",
     "https://cdn.files.salla.network/products/1303026490/6a1a97e1-28ca-4067-b871-60abf08aee2a-standard.jpeg"
    ],
@@ -9290,7 +9209,7 @@
    "weight": 0.1,
    "sku": "6464647388206",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1134331128": {
    "id": "1134331128",
@@ -9300,7 +9219,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/aa288067-0c2b-4484-b78f-f8d0de9d3447-500x500-7d6oBN8ccxOOEgYtcAb4p6dxVKamUSBPtZObsRFA.jpg",
     "https://cdn.salla.sa/dPNRyP/e2c8849b-0239-4448-9046-728b0fd29b40-1000x1000-7d6oBN8ccxOOEgYtcAb4p6dxVKamUSBPtZObsRFA.jpg",
     "https://cdn.files.salla.network/products/1303026490/50653b42-4b60-4e82-834f-7e9f05bc73fd-standard.jpeg"
    ],
@@ -9319,7 +9237,7 @@
    "weight": 0.1,
    "sku": "6464647388190",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1828083597": {
    "id": "1828083597",
@@ -9329,7 +9247,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/d27b6392-e54f-4862-b6e7-322c6836d354-500x500-GbB3xaoaidZmNPMDvEw6veoOFd7ZWOTphqRkvbT5.jpg",
     "https://cdn.salla.sa/dPNRyP/e97d1b40-bade-4295-a386-3dc6305c2c4a-1000x1000-GbB3xaoaidZmNPMDvEw6veoOFd7ZWOTphqRkvbT5.jpg",
     "https://cdn.files.salla.network/products/1303026490/f5b727aa-4410-46bb-ba93-24733369a24b-standard.jpeg"
    ],
@@ -9348,7 +9265,7 @@
    "weight": 0.1,
    "sku": "967",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "518244461": {
    "id": "518244461",
@@ -9358,7 +9275,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/309f6e72-d0f3-4a27-bf3c-39cc6fbdf397-500x500-u9YSwVGdOcClQ3s7kUgde19k7wh4mP498m6wiUwB.jpg",
     "https://cdn.salla.sa/dPNRyP/f42bfbe0-c0dc-47d1-a23a-13ca0b19afa5-1000x1000-u9YSwVGdOcClQ3s7kUgde19k7wh4mP498m6wiUwB.jpg",
     "https://cdn.files.salla.network/products/1303026490/13cf042f-fa53-41ba-9dce-1acc061f0ca9-standard.jpeg"
    ],
@@ -9377,7 +9293,7 @@
    "weight": 0.1,
    "sku": "6464647395327",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "43947050": {
    "id": "43947050",
@@ -9387,7 +9303,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/6ae22e7f-9165-473c-a6ff-3ee3aa59bd42-500x500-Qcfm0Ta1CRaSg6w3Stt2VK9Td3bveyyR6uFSrtvJ.jpg",
     "https://cdn.salla.sa/dPNRyP/6387572e-369f-4403-b24e-ec7d3e1e92db-1000x1000-Qcfm0Ta1CRaSg6w3Stt2VK9Td3bveyyR6uFSrtvJ.jpg",
     "https://cdn.files.salla.network/products/1303026490/53cce8b5-e643-481c-a9dc-2f942bbe13e9-standard.jpeg"
    ],
@@ -9406,7 +9321,7 @@
    "weight": 0.1,
    "sku": "1135",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "816870697": {
    "id": "816870697",
@@ -9416,7 +9331,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/527480f9-98b9-412f-b506-01e18244ed59-500x500-PSllELVnCMqNfmyFbnEni4UMwYpXmVfy6T9B4mZu.jpg",
     "https://cdn.salla.sa/dPNRyP/b2655240-f6ea-4142-8eb1-a9436f299881-1000x1000-PSllELVnCMqNfmyFbnEni4UMwYpXmVfy6T9B4mZu.jpg",
     "https://cdn.files.salla.network/products/1303026490/e8ec22bd-064b-425f-a34b-bd0cfb6b5221-standard.jpeg"
    ],
@@ -9435,7 +9349,7 @@
    "weight": 0.1,
    "sku": "6911011871111",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1726699048": {
    "id": "1726699048",
@@ -9445,7 +9359,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/64bc0746-438c-4ee2-b595-7d4965db4fdb-500x500-fNXcsaOKE0gKgCQ4id6sb2qYPqaHfN9Zkm1kKAYO.jpg",
     "https://cdn.salla.sa/dPNRyP/a80fe506-a05d-4da7-b945-fda8fa687a9a-1000x1000-fNXcsaOKE0gKgCQ4id6sb2qYPqaHfN9Zkm1kKAYO.jpg",
     "https://cdn.files.salla.network/products/1303026490/49f4cced-ef76-4be4-bb98-dee64c83c06b-standard.jpeg"
    ],
@@ -9464,7 +9377,7 @@
    "weight": 0.1,
    "sku": "6464647379112",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "353253167": {
    "id": "353253167",
@@ -9474,7 +9387,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/8bd7d007-2d62-4145-a076-ca152586b15b-500x500-2pc3u07ZWiXHYa2S9CIvxKRSaif8k20pXJyIjCmh.jpg",
     "https://cdn.salla.sa/dPNRyP/39c386ed-e95e-44ca-b383-d5636942541e-1000x1000-2pc3u07ZWiXHYa2S9CIvxKRSaif8k20pXJyIjCmh.jpg",
     "https://cdn.files.salla.network/products/1303026490/a4d8ae60-9285-4e3f-bf98-a7080ea8084f-standard.jpeg"
    ],
@@ -9493,7 +9405,7 @@
    "weight": 0.1,
    "sku": "6464647391091",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "992028718": {
    "id": "992028718",
@@ -9503,7 +9415,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/1b80cba1-6272-44ae-a1ec-e62ae0a2f57b-500x500-sURekBthufqyecYif7t1yI9C6DuCpZuUTq10zB4h.jpg",
     "https://cdn.salla.sa/dPNRyP/081f3b57-8390-4196-9be3-1a7fa300f60d-1000x1000-sURekBthufqyecYif7t1yI9C6DuCpZuUTq10zB4h.jpg",
     "https://cdn.files.salla.network/products/1303026490/ab66979c-4598-4017-a830-dbdb8abeb8fb-standard.jpeg"
    ],
@@ -9522,7 +9433,7 @@
    "weight": 0.1,
    "sku": "6974198815811",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1766066477": {
    "id": "1766066477",
@@ -9532,7 +9443,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/01fed760-788e-4586-8ed8-9edb19d3e734-500x500-THR0xIJlqT8Qq0x8ChfSzOVx3ibP66pUxgMimjvB.jpg",
     "https://cdn.salla.sa/dPNRyP/4a91527b-682a-487f-9315-c428972bb0f3-1000x1000-THR0xIJlqT8Qq0x8ChfSzOVx3ibP66pUxgMimjvB.jpg",
     "https://cdn.files.salla.network/products/1303026490/6abc8e9a-11d2-42ec-bb7f-c5e8c57a37cf-standard.jpeg"
    ],
@@ -9551,7 +9461,7 @@
    "weight": 0.1,
    "sku": "6919134311118",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "528476716": {
    "id": "528476716",
@@ -9561,7 +9471,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/97712237-eeab-458f-94d0-633894089cfa-500x500-3EKghHN8HPDXscmPm2eJqkecowLqfqHpMOQaFL3k.jpg",
     "https://cdn.salla.sa/dPNRyP/0dc07331-5426-4b82-9eaf-3d4f411b5eef-1000x1000-3EKghHN8HPDXscmPm2eJqkecowLqfqHpMOQaFL3k.jpg",
     "https://cdn.files.salla.network/products/1303026490/be37cb03-c387-4d1b-b39e-c82355fa309f-standard.jpeg"
    ],
@@ -9580,7 +9489,7 @@
    "weight": 0.1,
    "sku": "395055",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1301465891": {
    "id": "1301465891",
@@ -9590,7 +9499,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/833c6d83-24ea-4902-9904-22fca40dce00-500x500-MJxqcPaSMCpCtwqO1yIyxMIeVjHKLfBKNXJftPd8.jpg",
     "https://cdn.salla.sa/dPNRyP/6e721323-ea1a-463a-836c-26727f7f70b0-1000x1000-MJxqcPaSMCpCtwqO1yIyxMIeVjHKLfBKNXJftPd8.jpg",
     "https://cdn.files.salla.network/products/1303026490/03f03c55-9940-474f-a855-ecebac990a89-standard.jpeg"
    ],
@@ -9609,7 +9517,7 @@
    "weight": 0.1,
    "sku": "39505",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1941285922": {
    "id": "1941285922",
@@ -9619,7 +9527,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/2ef1313a-5602-4f79-bf72-ca25f3fcc051-500x500-uuH5eSV7dIRU1RXKbw9dm9D8dWO4Jpwk5X8zhnAK.jpg",
     "https://cdn.salla.sa/dPNRyP/4296a0f8-74ce-43d4-a31f-31ea5d559694-1000x1000-uuH5eSV7dIRU1RXKbw9dm9D8dWO4Jpwk5X8zhnAK.jpg",
     "https://cdn.files.salla.network/products/1303026490/6d74557c-1370-40ed-866c-80db76d26f17-standard.jpeg"
    ],
@@ -9638,7 +9545,7 @@
    "weight": 0.1,
    "sku": "39557",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "568888609": {
    "id": "568888609",
@@ -9648,7 +9555,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/a79e26e1-cb25-45df-9321-8d354390818d-500x500-M9w8RH9MRT2HJRzcFrsRGNZTua7O74SYyGLb88nB.jpg",
     "https://cdn.salla.sa/dPNRyP/7e0feaf7-9ce3-4bb7-81c3-386b4235c226-1000x1000-M9w8RH9MRT2HJRzcFrsRGNZTua7O74SYyGLb88nB.jpg",
     "https://cdn.files.salla.network/products/1303026490/b217bd79-e615-4959-a615-2b6e35c0602b-standard.jpeg"
    ],
@@ -9667,7 +9573,7 @@
    "weight": 0.1,
    "sku": "6972948922567",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1409445408": {
    "id": "1409445408",
@@ -9677,7 +9583,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/5b4435a3-59ed-4bd5-a2d1-ff27636b947c-500x500-khNtnD5dWl37TpjUyXY3YjS0TDuWtw2DFTprChK1.jpg",
     "https://cdn.salla.sa/dPNRyP/60b5dd0d-9dbb-4b05-945c-6cdb9941232d-1000x1000-khNtnD5dWl37TpjUyXY3YjS0TDuWtw2DFTprChK1.jpg",
     "https://cdn.files.salla.network/products/1303026490/0261ea6f-a6f5-4b6d-813e-0b16148f0359-standard.jpeg"
    ],
@@ -9696,7 +9601,7 @@
    "weight": 0.1,
    "sku": "50023",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2049265447": {
    "id": "2049265447",
@@ -9706,7 +9611,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/0d0736f1-bf4c-4b18-8269-e4d58e62be94-500x500-6YcEz1bsui26w551PdVejy9hYmpP97rKgni6wAvK.jpg",
     "https://cdn.salla.sa/dPNRyP/af173c2a-4c65-462a-ac13-5d0c5a76045c-1000x1000-6YcEz1bsui26w551PdVejy9hYmpP97rKgni6wAvK.jpg",
     "https://cdn.files.salla.network/products/1303026490/262d02a8-ff84-4e2a-816e-14bd6138e5a9-standard.jpeg"
    ],
@@ -9725,7 +9629,7 @@
    "weight": 0.1,
    "sku": "6919134211111",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "676864038": {
    "id": "676864038",
@@ -9735,7 +9639,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/595feddd-2847-4273-bb29-17400fce2a27-500x500-SGzZyyE84vxQ88FGXCtrQtcjwt5arMj0YkgowUmp.jpg",
     "https://cdn.salla.sa/dPNRyP/7e7286ff-1e90-439e-a5b8-2fdc84b12e60-1000x1000-SGzZyyE84vxQ88FGXCtrQtcjwt5arMj0YkgowUmp.jpg",
     "https://cdn.files.salla.network/products/1303026490/e248b646-8de8-4296-b654-dbb6e676f313-standard.jpeg"
    ],
@@ -9754,7 +9657,7 @@
    "weight": 0.1,
    "sku": "39329",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1584595237": {
    "id": "1584595237",
@@ -9764,7 +9667,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/b89379a1-3843-440a-8b50-fb06e68e1aed-500x500-ELB4So4o7R3RmJLFa2JtK7R1XjxgISHmDc7UK0xz.jpg",
     "https://cdn.salla.sa/dPNRyP/db3a7b06-7444-4a2f-a021-844cd484f5d8-1000x1000-ELB4So4o7R3RmJLFa2JtK7R1XjxgISHmDc7UK0xz.jpg",
     "https://cdn.files.salla.network/products/1303026490/69366da2-ac53-4dc3-ad52-84b90e641173-standard.jpeg"
    ],
@@ -9783,7 +9685,7 @@
    "weight": 0.1,
    "sku": "39107",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "211214884": {
    "id": "211214884",
@@ -9793,7 +9695,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/4adb6d16-4137-4bc2-9c75-de8b325a611e-500x500-bUggattaAT1XyXgctAwJxJiqnqTdyKjSo4017p0E.jpg",
     "https://cdn.salla.sa/dPNRyP/d8220476-d197-40f7-85c6-66d1ec571240-1000x1000-bUggattaAT1XyXgctAwJxJiqnqTdyKjSo4017p0E.jpg",
     "https://cdn.files.salla.network/products/1303026490/aabfca6a-3b7b-46da-b5f3-e76b1b61b6d2-standard.jpeg"
    ],
@@ -9812,7 +9713,7 @@
    "weight": 0.1,
    "sku": "9785554515149",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "852083675": {
    "id": "852083675",
@@ -9822,7 +9723,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/c9b0407d-9f47-48e9-b3cb-75937ecf4863-500x500-oPYaXAVMpn9cJ6rzCIHCLgGOWD57nylwwLTo93V7.jpg",
     "https://cdn.salla.sa/dPNRyP/77caf797-122d-43cc-b15c-8000aa25b720-1000x1000-oPYaXAVMpn9cJ6rzCIHCLgGOWD57nylwwLTo93V7.jpg",
     "https://cdn.files.salla.network/products/1303026490/59fc31b2-4be9-4da2-ba1f-4d03422464ed-standard.jpeg"
    ],
@@ -9841,7 +9741,7 @@
    "weight": 0.1,
    "sku": "1339",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "386368985": {
    "id": "386368985",
@@ -9851,7 +9751,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/bcba4191-6d56-482a-ac95-9d8d6a69a510-500x500-QFoFGnlQyHh1cf8cGV1oeeLgB46yxeO7n3ZuwLoG.jpg",
     "https://cdn.salla.sa/dPNRyP/fee443fc-9884-4e71-82ac-26b9d7ed9550-1000x1000-QFoFGnlQyHh1cf8cGV1oeeLgB46yxeO7n3ZuwLoG.jpg",
     "https://cdn.files.salla.network/products/1303026490/2809b889-5cc5-478e-a879-a71e615bf55c-standard.jpeg"
    ],
@@ -9870,7 +9769,7 @@
    "weight": 0.1,
    "sku": "26386",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1161389784": {
    "id": "1161389784",
@@ -9880,7 +9779,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/fb5040b6-fa47-47bb-8a66-6e8a4d385cd6-500x500-NA22SNzmMdBLDeI7KQZjbYCbUFidZ2nD0glHt4PO.jpg",
     "https://cdn.salla.sa/dPNRyP/83422986-fa96-41cb-84cc-7f4fd628f1ad-1000x1000-NA22SNzmMdBLDeI7KQZjbYCbUFidZ2nD0glHt4PO.jpg",
     "https://cdn.files.salla.network/products/1303026490/5ea45c48-6b6c-4b85-adac-380e33d3aff7-standard.jpeg"
    ],
@@ -9899,7 +9797,7 @@
    "weight": 0.1,
    "sku": "6953314153860",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1801209823": {
    "id": "1801209823",
@@ -9909,7 +9807,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/b1c1b422-3621-4cb5-aece-17e7e6ab07cb-500x500-QQmN47axFI7WyEIBGhmoJUEBdPaVeFn8oZTkLIv4.jpg",
     "https://cdn.salla.sa/dPNRyP/2b29de33-ccdd-432a-972d-9a814728d941-1000x1000-QQmN47axFI7WyEIBGhmoJUEBdPaVeFn8oZTkLIv4.jpg",
     "https://cdn.files.salla.network/products/1303026490/28e47bda-2cbc-4691-8281-78ee1f3027f4-standard.jpeg"
    ],
@@ -9928,7 +9825,7 @@
    "weight": 0.1,
    "sku": "39300",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "427243742": {
    "id": "427243742",
@@ -9938,7 +9835,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/0ec7c1be-634e-4e04-a692-4b6e4fbe8f3d-500x500-X6njjdOYXSJhuTOTze1geK2T0j4Fd72TiqntFIGM.jpg",
     "https://cdn.salla.sa/dPNRyP/6d862020-402b-45b1-8b89-19676b0b9596-1000x1000-X6njjdOYXSJhuTOTze1geK2T0j4Fd72TiqntFIGM.jpg",
     "https://cdn.files.salla.network/products/1303026490/01f35106-f803-4f38-b565-b0c775667072-standard.jpeg"
    ],
@@ -9957,7 +9853,7 @@
    "weight": 0.1,
    "sku": "6952214153703",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1336547805": {
    "id": "1336547805",
@@ -9967,7 +9863,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/ec6334c1-a697-4c46-b5c7-e258b6e9d110-500x500-oo6qSNYGsAhqIIb3gSDQnDjgHfaOPUssD7Y8hShU.jpg",
     "https://cdn.salla.sa/dPNRyP/8a1d9334-9721-4f05-bcf9-a0edc6fbcdee-1000x1000-oo6qSNYGsAhqIIb3gSDQnDjgHfaOPUssD7Y8hShU.jpg",
     "https://cdn.files.salla.network/products/1303026490/870d8b85-bc73-45b7-982e-1d5bfdb62c83-standard.jpeg"
    ],
@@ -9986,7 +9881,7 @@
    "weight": 0.1,
    "sku": "6950021152858",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2110651100": {
    "id": "2110651100",
@@ -9996,7 +9891,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/93fbeef8-78cc-422e-bd08-ce9c6ec7f027-500x500-KRr2FWG8RskI4PVojdMo4VGwD2BOXFoCZi51M5YV.jpg",
     "https://cdn.salla.sa/dPNRyP/30f1c18f-1eae-4829-99fb-3b4dda490c72-1000x1000-KRr2FWG8RskI4PVojdMo4VGwD2BOXFoCZi51M5YV.jpg",
     "https://cdn.files.salla.network/products/1303026490/2f584ab7-5c00-495e-a06e-854c604de30e-standard.jpeg"
    ],
@@ -10015,7 +9909,7 @@
    "weight": 0.1,
    "sku": "6972948920723",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "601938899": {
    "id": "601938899",
@@ -10025,7 +9919,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/4f1b3ad4-8c9e-4e91-9ff8-7f5e902f59b6-500x500-ua7uz9YbIB52GR1RQrCX92v9aeP8u4BZWhSXj2uW.jpg",
     "https://cdn.salla.sa/dPNRyP/fa7de09f-5a57-464b-b266-585e20e83ac1-1000x1000-ua7uz9YbIB52GR1RQrCX92v9aeP8u4BZWhSXj2uW.jpg",
     "https://cdn.files.salla.network/products/1303026490/a0aaa626-7b40-4d9d-9c3e-b5164afb1308-standard.jpeg"
    ],
@@ -10044,7 +9937,7 @@
    "weight": 0.1,
    "sku": "39155",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1444658386": {
    "id": "1444658386",
@@ -10054,7 +9947,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/054c1532-603a-45f5-b305-5ddf0a803853-500x500-ct4Vt3DyzA1HaovtJzdP9eYEhD1C4LHaws4hFxLZ.jpg",
     "https://cdn.salla.sa/dPNRyP/2d5c8117-89cc-40c6-af97-db4cc004abca-1000x1000-ct4Vt3DyzA1HaovtJzdP9eYEhD1C4LHaws4hFxLZ.jpg",
     "https://cdn.files.salla.network/products/1303026490/17ef4e5a-0b92-4c47-8284-f9e8d00efb39-standard.jpeg"
    ],
@@ -10073,7 +9965,7 @@
    "weight": 0.1,
    "sku": "50052",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "71212497": {
    "id": "71212497",
@@ -10083,7 +9975,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/3b1e6284-2ffa-4085-be15-5c82110ab679-500x500-uRivjhGNClXgcYMxRu7MCJWRbJKUrm1H6iv30MbZ.jpg",
     "https://cdn.salla.sa/dPNRyP/ef974901-5635-41e6-83dd-edd5a204914c-1000x1000-uRivjhGNClXgcYMxRu7MCJWRbJKUrm1H6iv30MbZ.jpg",
     "https://cdn.files.salla.network/products/1303026490/d8fc1985-969b-4692-85ab-1df0ea5fe521-standard.jpeg"
    ],
@@ -10102,7 +9993,7 @@
    "weight": 0.1,
    "sku": "5186",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1485529047": {
    "id": "1485529047",
@@ -10112,7 +10003,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/2d37fba5-883b-4b62-b543-6fe55c9bd962-500x500-1UFjXdiKO10SMOUq1B3IBq9JKHW0FplyH5d4g9lu.jpg",
     "https://cdn.salla.sa/dPNRyP/ab2a3033-4e1f-4d2d-841c-1a2241bfce5c-1000x1000-1UFjXdiKO10SMOUq1B3IBq9JKHW0FplyH5d4g9lu.jpg",
     "https://cdn.files.salla.network/products/1303026490/0650da02-fbce-4ee3-9805-5d137042a145-standard.jpeg"
    ],
@@ -10131,7 +10021,7 @@
    "weight": 0.1,
    "sku": "6941057466156",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1019285973": {
    "id": "1019285973",
@@ -10141,7 +10031,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/0bd2c377-e2fe-4c49-9ccd-57aaf45e6494-500x500-Iph9I1YSl3vfK8m5c5KNxGO9UPkeNeAbzzzX2tj8.jpg",
     "https://cdn.salla.sa/dPNRyP/97ab07d2-6bee-4215-82a5-dbfdb4b36c4c-1000x1000-Iph9I1YSl3vfK8m5c5KNxGO9UPkeNeAbzzzX2tj8.jpg",
     "https://cdn.files.salla.network/products/1303026490/1ebbad2e-f386-42d6-8420-69fcdc4136f5-standard.jpeg"
    ],
@@ -10160,7 +10049,7 @@
    "weight": 0.1,
    "sku": "6959914339338",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "287298507": {
    "id": "287298507",
@@ -10199,7 +10088,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/c8075a63-584d-4418-8449-3d2cc169f360-500x500-lHduUt5Z87imtgjm701BoG9QdwL9ZHawjNrVDi64.jpg",
     "https://cdn.salla.sa/dPNRyP/445835b6-e90e-4475-ac28-e2bec83778ed-1000x1000-lHduUt5Z87imtgjm701BoG9QdwL9ZHawjNrVDi64.jpg",
     "https://cdn.files.salla.network/products/1303026490/5a40c31d-4f19-4bdc-a975-172c2c5f19c3-standard.jpeg"
    ],
@@ -10218,7 +10106,7 @@
    "weight": 0.1,
    "sku": "6919134711116",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "459616155": {
    "id": "459616155",
@@ -10228,7 +10116,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/16a2aba7-e165-4e88-8c0d-ec231f65a2bf-500x500-siNn0vbwUq71IOXg7mIqcplTIz90teNEk1qUZkln.jpg",
     "https://cdn.salla.sa/dPNRyP/4108934e-fa51-4a4b-9963-9b78f2aa408c-1000x1000-siNn0vbwUq71IOXg7mIqcplTIz90teNEk1qUZkln.jpg",
     "https://cdn.files.salla.network/products/1303026490/76c7ff0f-137b-4348-af5f-700a1d79de3b-standard.jpeg"
    ],
@@ -10247,7 +10134,7 @@
    "weight": 0.1,
    "sku": "6464647381764",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1234698394": {
    "id": "1234698394",
@@ -10257,7 +10144,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/33c80fb2-8feb-4b10-8e08-b47156b3ee08-500x500-lyXwa0nMzSX5HaJFNof5Cjpw54oj1RKzydN5w3MK.jpg",
     "https://cdn.salla.sa/dPNRyP/181e6dda-eb9e-461a-b892-e829ab441ec2-1000x1000-lyXwa0nMzSX5HaJFNof5Cjpw54oj1RKzydN5w3MK.jpg",
     "https://cdn.files.salla.network/products/1303026490/51f5a2a3-3ba2-4993-89bc-a025c4f6687b-standard.jpeg"
    ],
@@ -10276,7 +10162,7 @@
    "weight": 0.1,
    "sku": "6464647388831",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2142495129": {
    "id": "2142495129",
@@ -10286,7 +10172,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/b7fd69a2-4a49-48de-90e9-f3f2a5aa941e-500x500-hgADwMC0WuAUC2W8jR1XpqktVArqAPd5WWFQb93M.jpg",
     "https://cdn.salla.sa/dPNRyP/e5f2f5e4-5c20-4b91-aaf5-818469ad9d2c-1000x1000-hgADwMC0WuAUC2W8jR1XpqktVArqAPd5WWFQb93M.jpg",
     "https://cdn.files.salla.network/products/1303026490/63bf5d8b-e920-47c3-b5e6-031c33c16d21-standard.jpeg"
    ],
@@ -10305,7 +10190,7 @@
    "weight": 0.1,
    "sku": "6464647390742",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "769049240": {
    "id": "769049240",
@@ -10315,7 +10200,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/d5327fdc-1bcb-4ec3-9899-ecb1b6612918-500x500-zrefjURrBjBEXx7t1S4UmcJcQdrkOlfBcP85NEMX.jpg",
     "https://cdn.salla.sa/dPNRyP/00dc1924-9e54-4bbe-b26d-a67e1e8c65a6-1000x1000-zrefjURrBjBEXx7t1S4UmcJcQdrkOlfBcP85NEMX.jpg",
     "https://cdn.files.salla.network/products/1303026490/43493542-7c49-42c6-b774-8a946d3f10e6-standard.jpeg"
    ],
@@ -10334,7 +10218,7 @@
    "weight": 0.1,
    "sku": "M11",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "596394212": {
    "id": "596394212",
@@ -10344,7 +10228,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/615dab44-58fe-4bfd-a9c1-80aa2571374e-500x500-zohtHF5dVQChrZ4enanO4nvpTpxVTuXnbsyN9ruW.jpg",
     "https://cdn.salla.sa/dPNRyP/e2f19c0f-0aff-4723-a63b-7295e68811eb-1000x1000-zohtHF5dVQChrZ4enanO4nvpTpxVTuXnbsyN9ruW.jpg",
     "https://cdn.files.salla.network/products/1303026490/5bbbbc93-f57c-40ea-8526-c7a19b510f1f-standard.jpeg"
    ],
@@ -10363,7 +10246,7 @@
    "weight": 0.1,
    "sku": "6917139111115",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "327669128": {
    "id": "327669128",
@@ -10373,7 +10256,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/f18a56c8-a9ee-4fcb-9131-efdef7768ffd-500x500-4qSd8CsQyIgGJsVSSQmmcsK1PDD2cBkrg4cPN2yB.jpg",
     "https://cdn.salla.sa/dPNRyP/1935e167-0906-47c8-8091-f65587b7ee2d-1000x1000-4qSd8CsQyIgGJsVSSQmmcsK1PDD2cBkrg4cPN2yB.jpg",
     "https://cdn.files.salla.network/products/1303026490/dba08c5d-15e6-4a01-ace7-c192ec47b98e-standard.jpeg"
    ],
@@ -10392,7 +10274,7 @@
    "weight": 0.1,
    "sku": "6917162311117",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1187570758": {
    "id": "1187570758",
@@ -10402,7 +10284,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/4a05893e-6bfd-4eae-8c44-3d850a771c01-500x500-emTx8NvMaufEdAHFvP5Ejy72r0CiI0ISUEr4jxQ1.jpg",
     "https://cdn.salla.sa/dPNRyP/5f671fa9-6417-4188-a99f-f7f30cd778d8-1000x1000-emTx8NvMaufEdAHFvP5Ejy72r0CiI0ISUEr4jxQ1.jpg",
     "https://cdn.files.salla.network/products/1303026490/bff410bd-cfbc-45ef-a24b-5339c8c0b576-standard.jpeg"
    ],
@@ -10421,7 +10302,7 @@
    "weight": 0.1,
    "sku": "6464647383355",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1850868788": {
    "id": "1850868788",
@@ -10431,7 +10312,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/94e4387c-3d20-49b7-a805-c1aa68db83e6-500x500-vY8raXXqy8GgibYiQmjxNLw8nMs0EwENgDruKaYu.jpg",
     "https://cdn.salla.sa/dPNRyP/623b2dd6-7525-4bc7-b298-e008cefdf9c2-1000x1000-vY8raXXqy8GgibYiQmjxNLw8nMs0EwENgDruKaYu.jpg",
     "https://cdn.files.salla.network/products/1303026490/373430d1-2a7b-4d62-affa-890cc78c8f94-standard.jpeg"
    ],
@@ -10450,7 +10330,7 @@
    "weight": 0.1,
    "sku": "6464647393989",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "477488427": {
    "id": "477488427",
@@ -10460,7 +10340,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/290421b2-b8a3-4b0e-84af-d67a6ed2324f-500x500-jffGamQcCfF5A0s6qQoDDyI2dJa0GlFxunez5V7Y.jpg",
     "https://cdn.salla.sa/dPNRyP/7fe0439b-f9f7-4a8c-b561-2713db113797-1000x1000-jffGamQcCfF5A0s6qQoDDyI2dJa0GlFxunez5V7Y.jpg",
     "https://cdn.files.salla.network/products/1303026490/ebb47401-f17f-401a-8f46-e2a2c682c03a-standard.jpeg"
    ],
@@ -10479,7 +10358,7 @@
    "weight": 0.1,
    "sku": "6464647394535",
    "specs": [],
-   "checked": "2026-12-24T11:35:24Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "652646440": {
    "id": "652646440",
@@ -10489,7 +10368,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/de7df863-ff1e-4b00-af68-962d79e49d78-500x500-PK1z1R5qJ8gQZ8HvMv08Aj52lhLluE8qdFxncLx8.jpg",
     "https://cdn.salla.sa/dPNRyP/664672cd-0bc8-4679-96ab-ccfef5664234-1000x1000-PK1z1R5qJ8gQZ8HvMv08Aj52lhLluE8qdFxncLx8.jpg",
     "https://cdn.files.salla.network/products/1303026490/3fc716ed-83fd-4093-9e1f-95120668864c-standard.jpeg"
    ],
@@ -10508,7 +10386,7 @@
    "weight": 0.1,
    "sku": "6464647396430",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2066962990": {
    "id": "2066962990",
@@ -10518,7 +10396,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/d4058aef-40a5-47cd-a862-8cfa65a7ed7f-500x500-PftkVBLeWhUv4sy4w4b9df8e1jQWwfmrlRlxU1HN.jpg",
     "https://cdn.salla.sa/dPNRyP/45852487-1e6e-4bbd-91dd-63cc4d298876-1000x1000-PftkVBLeWhUv4sy4w4b9df8e1jQWwfmrlRlxU1HN.jpg",
     "https://cdn.files.salla.network/products/1303026490/3d9237fa-1a76-410e-a0fe-4d6e98b37ad2-standard.jpeg"
    ],
@@ -10537,7 +10414,7 @@
    "weight": 0.1,
    "sku": "6464647389036",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "693517101": {
    "id": "693517101",
@@ -10547,7 +10424,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/7cd1833a-db1c-440e-b106-c477db9e1852-500x500-hgaf8CZElK3tfnsAt0T7Kk070306nTj5V6u6LLVD.jpg",
     "https://cdn.salla.sa/dPNRyP/3bdcda80-cfd0-4d6d-a140-bf01cbc7a814-1000x1000-hgaf8CZElK3tfnsAt0T7Kk070306nTj5V6u6LLVD.jpg",
     "https://cdn.files.salla.network/products/1303026490/46444b92-736e-4cca-ac9b-8ee1ed870e91-standard.jpeg"
    ],
@@ -10566,7 +10442,7 @@
    "weight": 0.1,
    "sku": "6464647389968",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1602821164": {
    "id": "1602821164",
@@ -10576,7 +10452,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/e3b85629-7569-405b-8e54-bd15c5020440-500x500-PRrbHwzQpLEjB9gnTibKRiVR1GiZbj055NVX8ahy.jpg",
     "https://cdn.salla.sa/dPNRyP/21441d20-18ba-4f05-99bb-0a7b97866761-1000x1000-PRrbHwzQpLEjB9gnTibKRiVR1GiZbj055NVX8ahy.jpg",
     "https://cdn.files.salla.network/products/1303026490/4d1715a6-4f83-4516-a2bf-86dbc9f3547a-standard.jpeg"
    ],
@@ -10595,7 +10470,7 @@
    "weight": 0.1,
    "sku": "6464647393606",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "229440803": {
    "id": "229440803",
@@ -10605,7 +10480,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/648b58fa-a01e-4181-926b-8e6cd2082159-500x500-kwHNRMU8cfItJ4FxaLlPEauZJeCY9JF5nqjIKegj.jpg",
     "https://cdn.salla.sa/dPNRyP/03857dec-621a-48b2-ab61-e132722ac4e3-1000x1000-kwHNRMU8cfItJ4FxaLlPEauZJeCY9JF5nqjIKegj.jpg",
     "https://cdn.files.salla.network/products/1303026490/de1584d3-b161-4108-b534-e0825f63ac68-standard.jpeg"
    ],
@@ -10624,7 +10498,7 @@
    "weight": 0.1,
    "sku": "6464647393347",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "868736546": {
    "id": "868736546",
@@ -10634,7 +10508,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/af2eef17-88ad-46b3-b60f-722e095c9dbc-500x500-qowTk7S2UeT6hXPPfUxL9Btgm4h3xT0lnEirJU6j.jpg",
     "https://cdn.salla.sa/dPNRyP/1e86b10d-17d0-4d19-95c5-51673750c101-1000x1000-qowTk7S2UeT6hXPPfUxL9Btgm4h3xT0lnEirJU6j.jpg",
     "https://cdn.files.salla.network/products/1303026490/b25d907a-2cde-449c-865a-f9e76226a51b-standard.jpeg"
    ],
@@ -10653,7 +10526,7 @@
    "weight": 0.1,
    "sku": "6464647393354",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1643822881": {
    "id": "1643822881",
@@ -10663,7 +10536,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/80414f5c-d299-41e4-a3ef-bbef05d5b325-500x500-tr5Uu1MVtrb6HWHezVTpY1WbeHRNXh2QBPdLd6nl.jpg",
     "https://cdn.salla.sa/dPNRyP/2a49d90b-35ce-43f0-8924-ef806aa850c6-1000x1000-tr5Uu1MVtrb6HWHezVTpY1WbeHRNXh2QBPdLd6nl.jpg",
     "https://cdn.files.salla.network/products/1303026490/41d5b640-82d9-4205-ab7c-a8170c4797ae-standard.jpeg"
    ],
@@ -10682,7 +10554,7 @@
    "weight": 0.1,
    "sku": "6464647395099",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "337481760": {
    "id": "337481760",
@@ -10692,7 +10564,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/50aa4759-8955-43e1-898b-47c5ee24eb94-500x500-8WrvlwxItonayuNPYyc2A732fKG6CoNoagnO4Cg3.jpg",
     "https://cdn.salla.sa/dPNRyP/6cb5b23e-3496-4c7e-9170-756d953edf67-1000x1000-8WrvlwxItonayuNPYyc2A732fKG6CoNoagnO4Cg3.jpg",
     "https://cdn.files.salla.network/products/1303026490/7b48eceb-e7f0-4c32-8f4f-a4add2178881-standard.jpeg"
    ],
@@ -10711,7 +10582,7 @@
    "weight": 0.1,
    "sku": "6464647395082",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "976711975": {
    "id": "976711975",
@@ -10721,7 +10592,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/4e7ef146-d1fa-4d6f-a414-03ff88da1439-500x500-guThjk2Zx8vIAMXhDPj0p9nc8Uad4DGy5FyKKVdU.jpg",
     "https://cdn.salla.sa/dPNRyP/c7172d2d-35cc-40fa-ab5a-4c036413c1ac-1000x1000-guThjk2Zx8vIAMXhDPj0p9nc8Uad4DGy5FyKKVdU.jpg",
     "https://cdn.files.salla.network/products/1303026490/3f2538db-e001-4dd0-aa39-00007756dced-standard.jpeg"
    ],
@@ -10740,7 +10610,7 @@
    "weight": 0.1,
    "sku": "6464647395075",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1285559332": {
    "id": "1285559332",
@@ -10750,7 +10620,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/04d33a0b-7d72-46ab-9081-90e4f31a2671-500x500-vu9KBZ1R3DMhnBLq4dDymjUGfu4jzwNCXC8WGFrF.jpg",
     "https://cdn.salla.sa/dPNRyP/72bc72af-92ac-4b08-ace1-7785a44f3a72-1000x1000-vu9KBZ1R3DMhnBLq4dDymjUGfu4jzwNCXC8WGFrF.jpg",
     "https://cdn.files.salla.network/products/1303026490/f34ef1a9-3b3c-49a2-88c0-074860035b6d-standard.jpeg"
    ],
@@ -10769,7 +10638,7 @@
    "weight": 0.1,
    "sku": "6464647393903",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "728730079": {
    "id": "728730079",
@@ -10779,7 +10648,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/d6c646bc-ff0f-4616-b5e7-67761dde2366-500x500-7xhRVRHNNc7KNnT5jotAFof5jHRvh3RLeiojQXDK.jpg",
     "https://cdn.salla.sa/dPNRyP/cd324d5b-4b7f-486e-9507-384113ae536a-1000x1000-7xhRVRHNNc7KNnT5jotAFof5jHRvh3RLeiojQXDK.jpg",
     "https://cdn.files.salla.network/products/1303026490/29fafb05-39da-4073-a5ce-7501fa129623-standard.jpeg"
    ],
@@ -10798,7 +10666,7 @@
    "weight": 0.1,
    "sku": "6950018960725",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1501653726": {
    "id": "1501653726",
@@ -10808,7 +10676,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/59d52fa5-2870-4059-bea7-ad7eb435e25c-500x500-D7xHxEyQrT9OEcbOKgs0wAi8BeiQjEI1tRJuXLnv.jpg",
     "https://cdn.salla.sa/dPNRyP/ecc8e1c5-d423-4648-9ed2-ce2629cf81aa-1000x1000-D7xHxEyQrT9OEcbOKgs0wAi8BeiQjEI1tRJuXLnv.jpg",
     "https://cdn.files.salla.network/products/1303026490/8a46ec6a-a04c-4ef9-a119-49b6f05851c9-standard.jpeg"
    ],
@@ -10827,7 +10694,7 @@
    "weight": 0.1,
    "sku": "6464647392340",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1038036188": {
    "id": "1038036188",
@@ -10837,7 +10704,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/96dc2370-2ae0-496f-9d14-f0166a5ebe3f-500x500-EaGZzcUSzWQ3Kr84F0eiYirZbliJfIWnVu44rXgJ.jpg",
     "https://cdn.salla.sa/dPNRyP/c3c05da4-3237-4b19-896d-edd3b71dd423-1000x1000-EaGZzcUSzWQ3Kr84F0eiYirZbliJfIWnVu44rXgJ.jpg",
     "https://cdn.files.salla.network/products/1303026490/4b57cf53-e38f-4fc3-b508-5d10873a33cc-standard.jpeg"
    ],
@@ -10856,7 +10722,7 @@
    "weight": 0.1,
    "sku": "6464647393910",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1676807635": {
    "id": "1676807635",
@@ -10866,7 +10732,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/a23dcbaa-ec03-452c-b4d0-f43b14800af0-500x500-SjINxGrEiDs2lZO9FMlfD51oZBxo0Vy0ehs8FIeG.jpg",
     "https://cdn.salla.sa/dPNRyP/614df4f4-b3c7-4b28-b015-13c50479ff1f-1000x1000-SjINxGrEiDs2lZO9FMlfD51oZBxo0Vy0ehs8FIeG.jpg",
     "https://cdn.files.salla.network/products/1303026490/91036b10-8441-48cc-9ad1-b8b14bf20c8c-standard.jpeg"
    ],
@@ -10885,7 +10750,7 @@
    "weight": 0.1,
    "sku": "6464647391084",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "370536146": {
    "id": "370536146",
@@ -10895,7 +10760,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/d9c33549-d5b2-4109-aab5-7d886f6be3f2-500x500-fDP07Fucc0CjxkXJ9lBHfprW0AS9EpYMO3bgs9f1.jpg",
     "https://cdn.salla.sa/dPNRyP/b38ad42d-e812-4b10-a76b-99df5dccbfd6-1000x1000-fDP07Fucc0CjxkXJ9lBHfprW0AS9EpYMO3bgs9f1.jpg",
     "https://cdn.files.salla.network/products/1303026490/94f06f2f-d91e-4720-b061-c1c3d321bde3-standard.jpeg"
    ],
@@ -10914,7 +10778,7 @@
    "weight": 0.1,
    "sku": "6464647393613",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1784914128": {
    "id": "1784914128",
@@ -10949,7 +10813,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/bd13feb2-aee3-4613-9d3e-21ee0f52276d-500x500-O2lWINMvJzm1I1gnhsNYof6jQ4Bv0M8LhrrPfngP.jpg",
     "https://cdn.salla.sa/dPNRyP/de17896c-8a20-476c-b0a8-222391f42298-1000x1000-O2lWINMvJzm1I1gnhsNYof6jQ4Bv0M8LhrrPfngP.jpg",
     "https://cdn.files.salla.network/products/1303026490/dbaa57d7-1394-45ee-aa13-6bc79d5174b8-standard.jpeg"
    ],
@@ -10968,7 +10831,7 @@
    "weight": 0.1,
    "sku": "6464647395648",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "586556628": {
    "id": "586556628",
@@ -10978,7 +10841,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/722ce6e0-615b-42e6-bf07-4ea2537c30ab-500x500-qNTof41sBy9keSJ4S1hMjrJVzz0Ee4gXECZ6j0BY.jpg",
     "https://cdn.salla.sa/dPNRyP/fc0e90fc-1ad7-46a6-9e8e-2c75b02165e5-1000x1000-qNTof41sBy9keSJ4S1hMjrJVzz0Ee4gXECZ6j0BY.jpg",
     "https://cdn.files.salla.network/products/1303026490/56b116ef-7ceb-4a95-826e-42d3904cebea-standard.jpeg"
    ],
@@ -10997,7 +10859,7 @@
    "weight": 0.1,
    "sku": "6464647392593",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "895993801": {
    "id": "895993801",
@@ -11007,7 +10869,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/06ccd90e-b744-4477-981e-b35767810627-500x500-UZOv60vOBX6oEIlz5Nc1FRrZwPOMswgal7aCbIfP.jpg",
     "https://cdn.salla.sa/dPNRyP/0f699a40-792d-4095-a967-5e9ed35ec109-1000x1000-UZOv60vOBX6oEIlz5Nc1FRrZwPOMswgal7aCbIfP.jpg",
     "https://cdn.files.salla.network/products/1303026490/c4c29825-6681-4d5c-95df-da382e23dba7-standard.jpeg"
    ],
@@ -11026,7 +10887,7 @@
    "weight": 0.1,
    "sku": "6464647393934",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1536866504": {
    "id": "1536866504",
@@ -11036,7 +10897,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/45d66909-c7ed-4598-8e49-c3966f747ab8-500x500-CSs9ufbyZj2t4KuY7FNUMdpw73l1fq1PMtuIHO1v.jpg",
     "https://cdn.salla.sa/dPNRyP/1418bd93-e967-4af1-ad67-67d77d58f0c7-1000x1000-CSs9ufbyZj2t4KuY7FNUMdpw73l1fq1PMtuIHO1v.jpg",
     "https://cdn.files.salla.network/products/1303026490/159bad34-21f3-4a28-9007-6bde95bef21f-standard.jpeg"
    ],
@@ -11055,7 +10915,7 @@
    "weight": 0.1,
    "sku": "6464647392395",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "163420623": {
    "id": "163420623",
@@ -11065,7 +10925,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/8009023c-1085-4f10-b24e-4f58a9e8a4a5-500x500-DFXQTFgzngY9yOMZBNhTrlbahvxLhJrywRHJcBqu.jpg",
     "https://cdn.salla.sa/dPNRyP/e19c75a5-70e7-4ed3-911b-60bcba3c5761-1000x1000-DFXQTFgzngY9yOMZBNhTrlbahvxLhJrywRHJcBqu.jpg",
     "https://cdn.files.salla.network/products/1303026490/51af73bd-173d-40a7-917a-d10d56b3b1a7-standard.jpeg"
    ],
@@ -11084,7 +10943,7 @@
    "weight": 0.1,
    "sku": "6464647387827",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1071086286": {
    "id": "1071086286",
@@ -11094,7 +10953,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/e7e6ba68-e54f-4302-b7bc-0290a947e149-500x500-vLpGlVtBza0u5szmcLSg8MB1sTUqSvXsFoyqLRas.jpg",
     "https://cdn.salla.sa/dPNRyP/0bb3fe4e-b4d7-4f83-be96-cc7746f33e97-1000x1000-vLpGlVtBza0u5szmcLSg8MB1sTUqSvXsFoyqLRas.jpg",
     "https://cdn.files.salla.network/products/1303026490/2caae613-11c0-464e-b844-10f0cf25b399-standard.jpeg"
    ],
@@ -11113,7 +10971,7 @@
    "weight": 0.1,
    "sku": "6464647392401",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "271400140": {
    "id": "271400140",
@@ -11150,7 +11008,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/89d129f9-fc80-4ef1-a8de-63a9cb8876ce-500x500-BbqSJR9OUI92HxIg8ZMBHdXmSti3Omr4W0d5y7m0.jpg",
     "https://cdn.salla.sa/dPNRyP/75b47e9e-d3ce-441c-abf0-99cf11fad030-1000x1000-BbqSJR9OUI92HxIg8ZMBHdXmSti3Omr4W0d5y7m0.jpg",
     "https://cdn.files.salla.network/products/1303026490/6099ade6-cedb-40e2-942c-f6a7dd9c9c4c-standard.jpeg"
    ],
@@ -11169,7 +11026,7 @@
    "weight": 0.1,
    "sku": "6464647387148",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1954283202": {
    "id": "1954283202",
@@ -11179,7 +11036,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/511348d5-0050-4e05-bfea-3601e97ad7c3-500x500-aNJBOszP15zLEXrojMrK4Jz4soud5zZ2Fsun2eVw.jpg",
     "https://cdn.salla.sa/dPNRyP/5336b65c-fbab-40a2-8401-ea04a94b88d5-1000x1000-aNJBOszP15zLEXrojMrK4Jz4soud5zZ2Fsun2eVw.jpg",
     "https://cdn.files.salla.network/products/1303026490/e68db51e-ea17-4e45-b696-bc3697c51809-standard.jpeg"
    ],
@@ -11198,7 +11054,7 @@
    "weight": 0.1,
    "sku": "6464647394283",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "446619585": {
    "id": "446619585",
@@ -11208,7 +11064,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/e14ac15c-4f7b-4fa7-b099-464f34283852-500x500-0GCNVkdl857MouARSnyH2pXRyCGhKwKtnWUIJR2v.jpg",
     "https://cdn.salla.sa/dPNRyP/dd618f4b-1af6-4888-8527-b72ceb37f8c3-1000x1000-0GCNVkdl857MouARSnyH2pXRyCGhKwKtnWUIJR2v.jpg",
     "https://cdn.files.salla.network/products/1303026490/0f73c173-c11a-4a41-a5c3-04e0afd77186-standard.jpeg"
    ],
@@ -11227,7 +11082,7 @@
    "weight": 0.1,
    "sku": "6464647391305",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1219604672": {
    "id": "1219604672",
@@ -11264,7 +11119,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/442f0c64-af45-4525-88c9-765413a87350-500x500-ymU8OoeJGvQv28IrmXuA0hLwgYfC5EW9o9lh3MLL.jpg",
     "https://cdn.salla.sa/dPNRyP/771fa09b-d74a-4c4a-acdb-f22bbc0176f6-1000x1000-ymU8OoeJGvQv28IrmXuA0hLwgYfC5EW9o9lh3MLL.jpg",
     "https://cdn.files.salla.network/products/1303026490/695a3bef-d934-4c94-a955-2f9c2d72168d-standard.jpeg"
    ],
@@ -11283,7 +11137,7 @@
    "weight": 0.1,
    "sku": "6464647391367",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "21247172": {
    "id": "21247172",
@@ -11293,7 +11147,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/fb2e903a-79ed-49e4-97d1-0b2b000b7d00-500x500-F0aKQFdyMd3NPKV0LaPZQn80N4tWh72en6Tklxaa.jpg",
     "https://cdn.salla.sa/dPNRyP/6856b3c8-4f75-450a-af68-1806af388357-1000x1000-F0aKQFdyMd3NPKV0LaPZQn80N4tWh72en6Tklxaa.jpg",
     "https://cdn.files.salla.network/products/1303026490/1bb46eff-08bf-41bc-900d-d6760c1215ad-standard.jpeg"
    ],
@@ -11312,7 +11165,7 @@
    "weight": 0.1,
    "sku": "6464647374827",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "931075579": {
    "id": "931075579",
@@ -11322,7 +11175,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/1cee90c1-8a88-431d-8bc1-40633caebd6d-500x500-LCNlr3MJs6EvPRlkcK2unoHw8eQXYOIVxACCvjK9.jpg",
     "https://cdn.salla.sa/dPNRyP/aed1cdc2-b3fc-40b1-8071-440f5eb0b838-1000x1000-LCNlr3MJs6EvPRlkcK2unoHw8eQXYOIVxACCvjK9.jpg",
     "https://cdn.files.salla.network/products/1303026490/033e0bf6-66a7-4e88-a13b-e5bf7e0948bc-standard.jpeg"
    ],
@@ -11341,7 +11193,7 @@
    "weight": 0.1,
    "sku": "6464647386653",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1704130298": {
    "id": "1704130298",
@@ -11351,7 +11203,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/dd5906e8-e981-41d0-b998-a6aa498cf5a0-500x500-Z9sgIEbS7B603N6SLyPnwUcsaRkBCcad21uZx3G1.jpg",
     "https://cdn.salla.sa/dPNRyP/b1316cb1-4625-46f1-84df-241360dd6308-1000x1000-Z9sgIEbS7B603N6SLyPnwUcsaRkBCcad21uZx3G1.jpg",
     "https://cdn.files.salla.network/products/1303026490/878e190f-68f8-481e-9787-314ef4eb26cf-standard.jpeg"
    ],
@@ -11370,7 +11221,7 @@
    "weight": 0.1,
    "sku": "6464647392852",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "971557112": {
    "id": "971557112",
@@ -11380,7 +11231,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/83aa511a-b379-4998-921f-859d616cb6e8-500x500-aEdaOu1wSvczLQxNdR8jBpsKXQlY13dyU3xXEOOp.jpg",
     "https://cdn.salla.sa/dPNRyP/e7b77527-94a1-4a7a-817c-0f1f25b3afbd-1000x1000-aEdaOu1wSvczLQxNdR8jBpsKXQlY13dyU3xXEOOp.jpg",
     "https://cdn.files.salla.network/products/1303026490/db38e68a-f86f-4fc3-84f5-f2dbccf002c0-standard.jpeg"
    ],
@@ -11399,7 +11249,7 @@
    "weight": 0.1,
    "sku": "6464647392548",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1288149737": {
    "id": "1288149737",
@@ -11409,7 +11259,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/fff83ae3-aeb5-4ee4-a2be-1d847e3ed0e3-500x500-63MJhHTERJsIAFe3Sh6WNkMVelxEHrUdGEOGfAoF.jpg",
     "https://cdn.salla.sa/dPNRyP/18d9be73-5793-4528-94a3-21369005f29d-1000x1000-63MJhHTERJsIAFe3Sh6WNkMVelxEHrUdGEOGfAoF.jpg",
     "https://cdn.files.salla.network/products/1303026490/5dec358b-1b4b-463a-b86f-82df371316fe-standard.jpeg"
    ],
@@ -11428,7 +11277,7 @@
    "weight": 0.1,
    "sku": "6281187040001",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1928952808": {
    "id": "1928952808",
@@ -11438,7 +11287,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/81fbdf14-6cc4-447d-ad02-57f088ff5e38-500x500-SMBYSzl16owfcrtUIVGRJZYPVwDrHnXfLfRt7rvU.jpg",
     "https://cdn.salla.sa/dPNRyP/f3f4856f-dace-4412-835c-08d4172740a8-1000x1000-SMBYSzl16owfcrtUIVGRJZYPVwDrHnXfLfRt7rvU.jpg",
     "https://cdn.files.salla.network/products/1303026490/88e4d67b-79c3-4ce3-8546-d512a0d8bbe6-standard.jpeg"
    ],
@@ -11457,7 +11305,7 @@
    "weight": 0.1,
    "sku": "6281104610171",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "555506927": {
    "id": "555506927",
@@ -11467,7 +11315,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/327e8e09-99b4-4bfe-bf7b-d83852707b55-500x500-lcmaguKCF3ypQZRrMQeLtIMDu0iN6BaGFxMh3GEe.jpg",
     "https://cdn.salla.sa/dPNRyP/4af866a7-7417-4157-8e65-d8a10997de0e-1000x1000-lcmaguKCF3ypQZRrMQeLtIMDu0iN6BaGFxMh3GEe.jpg",
     "https://cdn.files.salla.network/products/1303026490/780bc6c2-641b-41c3-a48c-a83e0009a849-standard.jpeg"
    ],
@@ -11486,7 +11333,7 @@
    "weight": 0.1,
    "sku": "6281076100335",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1463238126": {
    "id": "1463238126",
@@ -11496,7 +11343,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/20b0c476-405e-4fa5-9292-e149b79c8784-500x500-uzgSDFmltzVwhON6b1EFc24oG4895lrXQ7YQCOJl.jpg",
     "https://cdn.salla.sa/dPNRyP/f239f6d9-bd61-4422-a27d-951871760ade-1000x1000-uzgSDFmltzVwhON6b1EFc24oG4895lrXQ7YQCOJl.jpg",
     "https://cdn.files.salla.network/products/1303026490/ff9d7498-b0f1-4b04-82c0-a66f3e0df303-standard.jpeg"
    ],
@@ -11515,7 +11361,7 @@
    "weight": 0.1,
    "sku": "101769",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "90840813": {
    "id": "90840813",
@@ -11525,7 +11371,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/de6a9e7c-4ff7-492e-8edc-3e622d8ce26c-500x500-rghbXN9s53XiBS5JyRnMq6Zmb43Qx7xrMZtd9bJu.jpg",
     "https://cdn.salla.sa/dPNRyP/432b4d3b-e9f3-4148-b5d9-a7df856fc778-1000x1000-rghbXN9s53XiBS5JyRnMq6Zmb43Qx7xrMZtd9bJu.jpg",
     "https://cdn.files.salla.network/products/1303026490/61c94311-61bf-43ae-a6c6-b60d15bee081-standard.jpeg"
    ],
@@ -11544,7 +11389,7 @@
    "weight": 0.1,
    "sku": "101771",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "730726380": {
    "id": "730726380",
@@ -11554,7 +11399,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/28fd9fb2-a551-4256-ba4e-02c4af72046c-500x500-MUVUQfcWz66emEF8THdOiIylVQIKBIXzp6hJXZpv.jpg",
     "https://cdn.salla.sa/dPNRyP/5a3b93b0-9ee3-4094-9cd9-02df2e933ad3-1000x1000-MUVUQfcWz66emEF8THdOiIylVQIKBIXzp6hJXZpv.jpg",
     "https://cdn.files.salla.network/products/1303026490/47d596b5-6c79-4a4e-9f90-18fdfc6cf2ae-standard.jpeg"
    ],
@@ -11573,7 +11417,7 @@
    "weight": 0.1,
    "sku": "101767",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1503711459": {
    "id": "1503711459",
@@ -11583,7 +11427,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/3c8fdbe7-af1e-4c03-a76f-51019a0d2aa7-500x500-dEk3lLUIoXczUsyOaOt3qDXRAKeMfsOhxkbij64B.jpg",
     "https://cdn.salla.sa/dPNRyP/1793e6c9-c1f8-43e0-8f35-688a24bd8e4a-1000x1000-dEk3lLUIoXczUsyOaOt3qDXRAKeMfsOhxkbij64B.jpg",
     "https://cdn.files.salla.network/products/1303026490/10af4fc6-ae06-4a2f-aed7-bc43e20e401b-standard.jpeg"
    ],
@@ -11602,7 +11445,7 @@
    "weight": 0.1,
    "sku": "101772",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "374035687": {
    "id": "374035687",
@@ -11612,7 +11455,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/12a4eb84-2a1f-417e-b7d4-e96c49efb48c-500x500-cGn11vzkPeE0oS4xuvvEbLMR4HSHeldCnQNt5vQd.jpg",
     "https://cdn.salla.sa/dPNRyP/92b73b52-afd7-4e48-8ca4-82e6fa9fb0ee-1000x1000-cGn11vzkPeE0oS4xuvvEbLMR4HSHeldCnQNt5vQd.jpg",
     "https://cdn.files.salla.network/products/1303026490/66a7668e-0f21-4b96-b5ef-197848b78f88-standard.jpeg"
    ],
@@ -11631,7 +11473,7 @@
    "weight": 0.1,
    "sku": "101770",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1148073446": {
    "id": "1148073446",
@@ -11641,11 +11483,10 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/dc646162-7c83-448e-b237-2f9d37c0d120-500x500-4NOHhJDqsiMKiNEkffB4oMoQIv0EyESNWb9sB3lr.jpg",
     "https://cdn.salla.sa/dPNRyP/bc184260-d95d-4ea9-aa77-5c6c51f8e6c2-1000x1000-4NOHhJDqsiMKiNEkffB4oMoQIv0EyESNWb9sB3lr.jpg"
    ],
    "description": "جاهز",
-   "quantity": 10,
+   "quantity": 9,
    "unlimited": false,
    "status": "sale",
    "categories": [
@@ -11659,7 +11500,7 @@
    "weight": 0.1,
    "sku": "6287045011107",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1786844901": {
    "id": "1786844901",
@@ -11669,7 +11510,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/9fadabf2-bf29-493a-8fb3-415f54a2eca0-500x500-FrCM2oyOwP0HL7x7BgZtR0v0mVD7Lgzv6rcLAbfD.jpg",
     "https://cdn.salla.sa/dPNRyP/fdcceea7-9fd6-47c1-82e8-4bf5234f32d9-1000x1000-FrCM2oyOwP0HL7x7BgZtR0v0mVD7Lgzv6rcLAbfD.jpg",
     "https://cdn.files.salla.network/products/1303026490/1dcb1b2e-bbc4-4ebb-b4c4-6245cd7cef7a-standard.jpeg"
    ],
@@ -11688,7 +11528,7 @@
    "weight": 0.1,
    "sku": "2091656165",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "413464548": {
    "id": "413464548",
@@ -11698,7 +11538,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/d6edbc70-8652-42b4-b9a5-a2e1906a73f9-500x500-wBu4vjbppWar256Vu4twNVU9LSm3R05VKcOXeIhR.jpg",
     "https://cdn.salla.sa/dPNRyP/e01e97de-9d30-410c-8c63-b68bae42a876-1000x1000-wBu4vjbppWar256Vu4twNVU9LSm3R05VKcOXeIhR.jpg",
     "https://cdn.files.salla.network/products/1303026490/045d8792-8241-4c35-a6aa-a3a9f7a846cd-standard.jpeg"
    ],
@@ -11717,7 +11556,7 @@
    "weight": 0.1,
    "sku": "6281076100663",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1323296923": {
    "id": "1323296923",
@@ -11727,7 +11566,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/7c7b67a2-c41b-47d0-ae95-777e7a7aac1b-500x500-Ggm3fh9JHMC7tcHHvDj1Qp3YRnFjJd30Gq809Fg1.jpg",
     "https://cdn.salla.sa/dPNRyP/d077c1db-fd92-466b-9f6a-84d2c7fc8c27-1000x1000-Ggm3fh9JHMC7tcHHvDj1Qp3YRnFjJd30Gq809Fg1.jpg",
     "https://cdn.files.salla.network/products/1303026490/a86c1425-187e-4196-9171-11e7c549a8f7-standard.jpeg"
    ],
@@ -11746,7 +11584,7 @@
    "weight": 0.1,
    "sku": "6287034930815",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2096286106": {
    "id": "2096286106",
@@ -11756,7 +11594,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/45f40350-b539-472d-8d55-144ad3583148-500x500-WAOgSA5HIHAD3ESP7EmKL5ZvNWYlM1vYGXwkwZ7U.jpg",
     "https://cdn.salla.sa/dPNRyP/f2594ae8-3b52-44fe-a6fa-fedda6d7348a-1000x1000-WAOgSA5HIHAD3ESP7EmKL5ZvNWYlM1vYGXwkwZ7U.jpg",
     "https://cdn.files.salla.network/products/1303026490/2998e529-db2b-419b-a75a-c3cc9c4ec871-standard.jpeg"
    ],
@@ -11775,7 +11612,7 @@
    "weight": 0.1,
    "sku": "618",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "588622489": {
    "id": "588622489",
@@ -11785,7 +11622,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/2d22d7f9-03e0-4ac9-8ef0-1f458ab57c43-500x500-8dumAjAWkoWEGVbHeertWc9zm1CWDTjRbBmW6rxg.jpg",
     "https://cdn.salla.sa/dPNRyP/bf67bc46-652d-48fd-a173-e42411aea3bf-1000x1000-8dumAjAWkoWEGVbHeertWc9zm1CWDTjRbBmW6rxg.jpg",
     "https://cdn.files.salla.network/products/1303026490/804a0c81-d4ac-4838-be0a-aa20475bdaa8-standard.jpeg"
    ],
@@ -11804,7 +11640,7 @@
    "weight": 0.1,
    "sku": "745178417624",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1363708824": {
    "id": "1363708824",
@@ -11814,7 +11650,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/cb2f7b4f-81c5-469a-a6c3-048d34de935e-500x500-3ioMNHkTTdJXNCrEPfhm6kBWQUWKpvSB3qDrGsFC.jpg",
     "https://cdn.salla.sa/dPNRyP/c31acfe8-f9ac-46b8-848d-08e648bc4f1e-1000x1000-3ioMNHkTTdJXNCrEPfhm6kBWQUWKpvSB3qDrGsFC.jpg",
     "https://cdn.files.salla.network/products/1303026490/de0e3b5e-f98e-4558-99ad-96e5dd95b358-standard.jpeg"
    ],
@@ -11833,7 +11668,7 @@
    "weight": 0.1,
    "sku": "7867867810745",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "123890847": {
    "id": "123890847",
@@ -11843,7 +11678,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/09d99e75-6db5-4aa4-8859-aa3e6054bc67-500x500-49Gu4o9SMpP7fbxcC2rQONnCYqUkq2DBYxfZLVts.jpg",
     "https://cdn.salla.sa/dPNRyP/e37a0a98-255a-4286-a49b-d4db87d4b7f8-1000x1000-49Gu4o9SMpP7fbxcC2rQONnCYqUkq2DBYxfZLVts.jpg",
     "https://cdn.files.salla.network/products/1303026490/a1db1e68-d7b2-4798-8ebd-bd8bb5450e06-standard.jpeg"
    ],
@@ -11862,7 +11696,7 @@
    "weight": 0.1,
    "sku": "7867867811476",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "897928606": {
    "id": "897928606",
@@ -11872,7 +11706,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/336ef09a-38e7-4d03-a9d7-86bdd7e752ae-500x500-cn7p2kqFeGRhtgUvPEgISvLOcR5fFNnn4muX6Y18.jpg",
     "https://cdn.salla.sa/dPNRyP/3155951e-e7d7-4a36-bad4-cee41a728f9b-1000x1000-cn7p2kqFeGRhtgUvPEgISvLOcR5fFNnn4muX6Y18.jpg",
     "https://cdn.files.salla.network/products/1303026490/6ae4c07d-278d-42b3-a5b8-9eb1fa6cc348-standard.jpeg"
    ],
@@ -11891,7 +11724,7 @@
    "weight": 0.1,
    "sku": "7867867811483",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1538797213": {
    "id": "1538797213",
@@ -11901,7 +11734,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/f62dc78a-2ce2-4a3d-a0d4-9299db6a3294-500x500-byPY4myEeBjqQGkbMM7xWxlL2y68uMnYO1FW8jgf.jpg",
     "https://cdn.salla.sa/dPNRyP/d5e0b1d0-3192-45d5-bed2-f9d93e03cbde-1000x1000-byPY4myEeBjqQGkbMM7xWxlL2y68uMnYO1FW8jgf.jpg",
     "https://cdn.files.salla.network/products/1303026490/2412ad38-c8e3-47f0-887d-e7d8d44d572b-standard.jpeg"
    ],
@@ -11920,7 +11752,7 @@
    "weight": 0.1,
    "sku": "7867867810738",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "164827036": {
    "id": "164827036",
@@ -11930,7 +11762,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/fbf9b105-a8b1-4444-92dd-c552feb751bd-500x500-dGZYecMwGjcVk9vZdnLAm00zspcc9T3PBU1hVbIz.jpg",
     "https://cdn.salla.sa/dPNRyP/f875b8f0-89d6-4787-956b-62db0bb9ceaf-1000x1000-dGZYecMwGjcVk9vZdnLAm00zspcc9T3PBU1hVbIz.jpg",
     "https://cdn.files.salla.network/products/1303026490/aba00cda-3182-4208-92f6-891ff77df0a0-standard.jpeg"
    ],
@@ -11949,7 +11780,7 @@
    "weight": 0.1,
    "sku": "6287037421303",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1073143955": {
    "id": "1073143955",
@@ -11959,7 +11790,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/377d719c-6d40-4911-b0c0-f0d002b9e5ba-500x500-MzOBkLKACT4EPgpGebsjmrFvFVASku9Q87Rrs0t8.jpg",
     "https://cdn.salla.sa/dPNRyP/30d27b5c-a493-4579-922d-67698d009f81-1000x1000-MzOBkLKACT4EPgpGebsjmrFvFVASku9Q87Rrs0t8.jpg",
     "https://cdn.files.salla.network/products/1303026490/87ac7a80-d56e-4ede-950b-9cfee7bef02a-standard.jpeg"
    ],
@@ -11978,7 +11808,7 @@
    "weight": 0.1,
    "sku": "6287043951320",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1646903698": {
    "id": "1646903698",
@@ -11988,7 +11818,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/1b01acef-66df-4e51-a1e4-a970ba6ac28c-500x500-IMkJipc9mX0J2bUtdz6BTTd3UhJ7VDFP33KjahdN.jpg",
     "https://cdn.salla.sa/dPNRyP/cadc0726-f941-42ab-ad4f-d98a812e7c7d-1000x1000-IMkJipc9mX0J2bUtdz6BTTd3UhJ7VDFP33KjahdN.jpg"
    ],
    "description": "جاهز",
@@ -12006,7 +11835,7 @@
    "weight": 0.1,
    "sku": "5109620260681",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "273457809": {
    "id": "273457809",
@@ -12016,7 +11845,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/ebe35dc3-2837-4ad9-8cf8-a35244193fa5-500x500-oCmx7LGn8lLwSr1wkJmeMJUnJwBpz2M5I6roftRX.jpg",
     "https://cdn.salla.sa/dPNRyP/ce6c4c02-88d0-4486-8526-a639da425d05-1000x1000-oCmx7LGn8lLwSr1wkJmeMJUnJwBpz2M5I6roftRX.jpg"
    ],
    "description": "جاهز",
@@ -12034,7 +11862,7 @@
    "weight": 0.1,
    "sku": "5107720260686",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1181189008": {
    "id": "1181189008",
@@ -12044,7 +11872,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/cff2aee7-4ff0-4388-a6ee-88c82edc1dd4-500x500-SGjvKsSGMzLmou6eXAVDNQ9gGsQ4UypIt2GX9rdH.jpg",
     "https://cdn.salla.sa/dPNRyP/7f2b4205-5af0-43a6-afda-6e277b16e435-1000x1000-SGjvKsSGMzLmou6eXAVDNQ9gGsQ4UypIt2GX9rdH.jpg",
     "https://cdn.files.salla.network/products/1303026490/ac3421d9-3f02-4828-a74d-6f2223f5f710-standard.jpeg"
    ],
@@ -12063,7 +11890,7 @@
    "weight": 0.1,
    "sku": "6287001920092",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1956209815": {
    "id": "1956209815",
@@ -12073,7 +11900,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/72e39027-033c-4b73-9e88-64d521ef2fe7-500x500-lbhxgzQsUZH69u2R3ThoYtS1fXvx8fSQhEvpoqBr.jpg",
     "https://cdn.salla.sa/dPNRyP/b1bf7b85-8130-4384-ac70-ed1998bf120c-1000x1000-lbhxgzQsUZH69u2R3ThoYtS1fXvx8fSQhEvpoqBr.jpg"
    ],
    "description": "جاهز",
@@ -12091,7 +11917,7 @@
    "weight": 0.1,
    "sku": "5109120260686",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "448546198": {
    "id": "448546198",
@@ -12101,7 +11927,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/82630671-9a4e-4f7d-8b2b-269a434da262-500x500-YqeH4vPL0Wp4Ukdt4N694dcbnZBrynAkU8GTb6l9.jpg",
     "https://cdn.salla.sa/dPNRyP/3731667a-7641-4b65-ac59-b1170b35774f-1000x1000-YqeH4vPL0Wp4Ukdt4N694dcbnZBrynAkU8GTb6l9.jpg"
    ],
    "description": "جاهز",
@@ -12119,7 +11944,7 @@
    "weight": 0.1,
    "sku": "0798118954598",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1222059669": {
    "id": "1222059669",
@@ -12129,7 +11954,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/6995fbb3-97b9-4f2a-a56e-2971484b6e77-500x500-qLa5YoXe6oGx5U5psufXzh0g7dKqNoyfMx63uKhb.jpg",
     "https://cdn.salla.sa/dPNRyP/aa99fc57-a32c-4f0c-8de4-8287ceab69b3-1000x1000-qLa5YoXe6oGx5U5psufXzh0g7dKqNoyfMx63uKhb.jpg"
    ],
    "description": "جاهز",
@@ -12147,7 +11971,7 @@
    "weight": 0.1,
    "sku": "6285634001768",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2131363732": {
    "id": "2131363732",
@@ -12157,7 +11981,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/dc78c63d-7414-48eb-9860-9c8dd4482995-500x500-lBOyJe0vm5NDuI85rBxq51rSzCFG2yf3tQoxCkT3.jpg",
     "https://cdn.salla.sa/dPNRyP/9ae03583-8bcb-4d74-af56-abf96a91c998-1000x1000-lBOyJe0vm5NDuI85rBxq51rSzCFG2yf3tQoxCkT3.jpg"
    ],
    "description": "جاهز",
@@ -12176,7 +11999,7 @@
    "weight": 0.1,
    "sku": "6973155631396",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "757987467": {
    "id": "757987467",
@@ -12186,7 +12009,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/c8d9701c-102b-4f81-880e-eb44e8331c20-500x500-B7vbpFfKsyl7VJQBdiiLP7kaswJwnHqWj7K6MgRW.jpg",
     "https://cdn.salla.sa/dPNRyP/4871c6d7-332c-44f6-91ab-990a11fd647b-1000x1000-B7vbpFfKsyl7VJQBdiiLP7kaswJwnHqWj7K6MgRW.jpg"
    ],
    "description": "جاهز",
@@ -12204,7 +12026,7 @@
    "weight": 0.1,
    "sku": "4763",
    "specs": [],
-   "checked": "2026-12-24T11:35:28Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1396758922": {
    "id": "1396758922",
@@ -12214,7 +12036,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/2808bebe-afbf-49ab-8027-8493ed017014-500x500-TfdGn3YU2I9xlCqWM1IMdVkd2GyE2vERfjvwLkMD.jpg",
     "https://cdn.salla.sa/dPNRyP/3c1729e8-a182-43b0-b392-aef5dc422860-1000x1000-TfdGn3YU2I9xlCqWM1IMdVkd2GyE2vERfjvwLkMD.jpg"
    ],
    "description": "جاهز",
@@ -12232,7 +12053,7 @@
    "weight": 0.1,
    "sku": "84139398",
    "specs": [],
-   "checked": "2026-12-24T11:35:30Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "24885897": {
    "id": "24885897",
@@ -12242,7 +12063,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/a1eefed3-fd59-43c2-a48e-d830b64a8717-500x500-EOwsPA4zLLEYHzHHbovZUl3o1NzBF6Ouo3lqNsg7.jpg",
     "https://cdn.salla.sa/dPNRyP/981984ab-a962-4bb4-9319-9ef22cd4f141-1000x1000-EOwsPA4zLLEYHzHHbovZUl3o1NzBF6Ouo3lqNsg7.jpg"
    ],
    "description": "جاهز",
@@ -12260,7 +12080,7 @@
    "weight": 0.1,
    "sku": "1000001393841",
    "specs": [],
-   "checked": "2026-12-24T11:35:30Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "933141384": {
    "id": "933141384",
@@ -12270,7 +12090,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/b200bb7a-0909-41a9-9f94-5157b16aad81-500x500-Z4aNEaebLq4e3aEsjXh2jdPBKO9hYRnCL6t9gQeN.jpg",
     "https://cdn.salla.sa/dPNRyP/28a18330-2952-4af5-9571-4c91cc5bba56-1000x1000-Z4aNEaebLq4e3aEsjXh2jdPBKO9hYRnCL6t9gQeN.jpg"
    ],
    "description": "جاهز",
@@ -12288,7 +12107,7 @@
    "weight": 0.1,
    "sku": "84139397",
    "specs": [],
-   "checked": "2026-12-24T11:35:30Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1706065039": {
    "id": "1706065039",
@@ -12298,7 +12117,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/f4f1c259-bbc8-403b-a166-c55e9fd0a02f-500x500-vWOTtE1xswHrsyuUi5nL8SYzbKFKqszYIRTbBsgX.jpg",
     "https://cdn.salla.sa/dPNRyP/802979e4-b4d4-4321-9c21-9cd9ea515771-1000x1000-vWOTtE1xswHrsyuUi5nL8SYzbKFKqszYIRTbBsgX.jpg"
    ],
    "description": "جاهز",
@@ -12316,7 +12134,7 @@
    "weight": 0.1,
    "sku": "1000001393896",
    "specs": [],
-   "checked": "2026-12-24T11:35:30Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "199974286": {
    "id": "199974286",
@@ -12326,7 +12144,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/00154a46-4f5e-4bbb-9d5f-4e85a26c3a6b-500x500-N1xSo3LqIH4o5scl5XFA9S7w2tgwcbI0Vk3VuU9z.jpg",
     "https://cdn.salla.sa/dPNRyP/6962b553-1a80-4c51-b8c3-e9f611c814cb-1000x1000-N1xSo3LqIH4o5scl5XFA9S7w2tgwcbI0Vk3VuU9z.jpg"
    ],
    "description": "جاهز",
@@ -12344,7 +12161,7 @@
    "weight": 0.1,
    "sku": "3757",
    "specs": [],
-   "checked": "2026-12-24T11:35:30Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1282401518": {
    "id": "1282401518",
@@ -14638,7 +14455,7 @@
      "value": "18 DUO، 18 PRO MAX، 18 PRO، 18، 17 PRO MAX"
     }
    ],
-   "checked": "2026-12-24T11:35:33Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "226546488": {
    "id": "226546488",
@@ -14651,7 +14468,7 @@
     "https://cdn.files.salla.network/products/1303026490/6d80aed0-f2d4-4786-82ca-e759bff295c4-standard.webp"
    ],
    "description": "",
-   "quantity": 6,
+   "quantity": 5,
    "unlimited": false,
    "status": "sale",
    "categories": [
@@ -14665,7 +14482,7 @@
    "weight": 0.5,
    "sku": "890002900050",
    "specs": [],
-   "checked": "2026-12-24T11:35:33Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "261628202": {
    "id": "261628202",
@@ -14692,7 +14509,7 @@
    "weight": 0.5,
    "sku": "6906879809154",
    "specs": [],
-   "checked": "2026-12-24T11:35:33Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "268505817": {
    "id": "268505817",
@@ -14719,7 +14536,7 @@
    "weight": 0.5,
    "sku": "6926556542310",
    "specs": [],
-   "checked": "2026-12-24T11:35:33Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2025899470": {
    "id": "2025899470",
@@ -14746,7 +14563,7 @@
    "weight": 0.5,
    "sku": "711719870258",
    "specs": [],
-   "checked": "2026-12-24T11:35:33Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1280175606": {
    "id": "1280175606",
@@ -14773,7 +14590,7 @@
    "weight": 0.5,
    "sku": "6906879871359",
    "specs": [],
-   "checked": "2026-12-24T11:35:33Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1139090575": {
    "id": "1139090575",
@@ -14800,7 +14617,7 @@
    "weight": 0.5,
    "sku": "6906879696204",
    "specs": [],
-   "checked": "2026-12-24T11:35:33Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1201503136": {
    "id": "1201503136",
@@ -14853,7 +14670,7 @@
    "weight": 0.5,
    "sku": "6973772269132",
    "specs": [],
-   "checked": "2026-12-24T11:35:33Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2110948719": {
    "id": "2110948719",
@@ -14880,7 +14697,7 @@
    "weight": 0.5,
    "sku": "6973772269149",
    "specs": [],
-   "checked": "2026-12-24T11:35:33Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "630484757": {
    "id": "630484757",
@@ -14907,7 +14724,7 @@
    "weight": 0.5,
    "sku": "6973772265431",
    "specs": [],
-   "checked": "2026-12-24T11:35:33Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1438686726": {
    "id": "1438686726",
@@ -14934,7 +14751,7 @@
    "weight": 0.5,
    "sku": "6973772265417",
    "specs": [],
-   "checked": "2026-12-24T11:35:33Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "40571450": {
    "id": "40571450",
@@ -14961,7 +14778,7 @@
    "weight": 0.5,
    "sku": "6973772265424",
    "specs": [],
-   "checked": "2026-12-24T11:35:33Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1331726125": {
    "id": "1331726125",
@@ -14988,7 +14805,7 @@
    "weight": 0.5,
    "sku": "6973772264601",
    "specs": [],
-   "checked": "2026-12-24T11:35:33Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1480711463": {
    "id": "1480711463",
@@ -15015,7 +14832,7 @@
    "weight": 0.5,
    "sku": "6973772263345",
    "specs": [],
-   "checked": "2026-12-24T11:35:33Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1090552020": {
    "id": "1090552020",
@@ -15042,7 +14859,7 @@
    "weight": 0.5,
    "sku": "6973772263833",
    "specs": [],
-   "checked": "2026-12-24T11:35:33Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "802088399": {
    "id": "802088399",
@@ -15069,7 +14886,7 @@
    "weight": 0.5,
    "sku": "6973772264656",
    "specs": [],
-   "checked": "2026-12-24T11:35:33Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "700855289": {
    "id": "700855289",
@@ -15096,7 +14913,7 @@
    "weight": 0.5,
    "sku": "6973772264496",
    "specs": [],
-   "checked": "2026-12-24T11:35:33Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "377874158": {
    "id": "377874158",
@@ -15123,7 +14940,7 @@
    "weight": 0.5,
    "sku": "6973772268517",
    "specs": [],
-   "checked": "2026-12-24T11:35:33Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1510084246": {
    "id": "1510084246",
@@ -15150,7 +14967,7 @@
    "weight": 0.5,
    "sku": "6973772262072",
    "specs": [],
-   "checked": "2026-12-24T11:35:33Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1429296312": {
    "id": "1429296312",
@@ -15177,7 +14994,7 @@
    "weight": 0.5,
    "sku": "6973772263222",
    "specs": [],
-   "checked": "2026-12-24T11:35:33Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "590290853": {
    "id": "590290853",
@@ -15204,7 +15021,7 @@
    "weight": 0.5,
    "sku": "6973772268654",
    "specs": [],
-   "checked": "2026-12-24T11:35:33Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1707860555": {
    "id": "1707860555",
@@ -15231,7 +15048,7 @@
    "weight": 0.5,
    "sku": "6973772265479",
    "specs": [],
-   "checked": "2026-12-24T11:35:33Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1467507345": {
    "id": "1467507345",
@@ -15259,7 +15076,7 @@
    "weight": 0.5,
    "sku": "6287019070024",
    "specs": [],
-   "checked": "2026-12-24T11:35:33Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1084229301": {
    "id": "1084229301",
@@ -15287,7 +15104,7 @@
    "weight": 0.5,
    "sku": "7613036352024",
    "specs": [],
-   "checked": "2026-12-24T11:35:33Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "197486198": {
    "id": "197486198",
@@ -15300,7 +15117,7 @@
     "https://cdn.files.salla.network/products/1303026490/33352e3a-e767-4164-a148-b5df17bbeb82-standard.webp"
    ],
    "description": "",
-   "quantity": 153,
+   "quantity": 154,
    "unlimited": false,
    "status": "sale",
    "categories": [
@@ -15315,7 +15132,7 @@
    "weight": 0.5,
    "sku": "6281016800813",
    "specs": [],
-   "checked": "2026-12-24T11:35:33Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1250062380": {
    "id": "1250062380",
@@ -15328,7 +15145,7 @@
     "https://cdn.files.salla.network/products/1303026490/d295c3e8-bbc7-4c05-8c3f-c459cd52e499-standard.webp"
    ],
    "description": "",
-   "quantity": 12,
+   "quantity": 11,
    "unlimited": false,
    "status": "sale",
    "categories": [
@@ -15342,7 +15159,7 @@
    "weight": 0.5,
    "sku": "6281016475400",
    "specs": [],
-   "checked": "2026-12-24T11:35:33Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1832813489": {
    "id": "1832813489",
@@ -15352,7 +15169,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/be2cafc1-b19b-482c-8266-ef7299b62efc-500x500-hMsFQ1dM7RUq1006Bg1uX7RFxmmASFn1kgSTKr5F.png",
     "https://cdn.salla.sa/dPNRyP/db0d4311-8fe2-4074-ad1c-1d8b58ecd167-1000x1000-hMsFQ1dM7RUq1006Bg1uX7RFxmmASFn1kgSTKr5F.png"
    ],
    "description": "",
@@ -15370,7 +15186,7 @@
    "weight": 0.5,
    "sku": "6281016850719",
    "specs": [],
-   "checked": "2026-12-24T11:35:33Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1386386937": {
    "id": "1386386937",
@@ -15398,7 +15214,7 @@
    "weight": 0.5,
    "sku": "6253002434364",
    "specs": [],
-   "checked": "2026-12-24T11:35:33Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "390509977": {
    "id": "390509977",
@@ -15426,7 +15242,7 @@
    "weight": 0.5,
    "sku": "6933227303255",
    "specs": [],
-   "checked": "2026-12-24T11:35:33Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1385523051": {
    "id": "1385523051",
@@ -15440,7 +15256,7 @@
     "https://cdn.salla.sa/dPNRyP/64f2a71f-a606-44a6-9969-595349e61840-986.03351955307x1000-Msnhb1NI0gY1M8wXTHPZ2xJMm21CPmpGgx63kh4t.png"
    ],
    "description": "",
-   "quantity": 8,
+   "quantity": 7,
    "unlimited": false,
    "status": "sale",
    "categories": [
@@ -15454,7 +15270,7 @@
    "weight": 0.5,
    "sku": "6253002434388",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1235111166": {
    "id": "1235111166",
@@ -15482,7 +15298,7 @@
    "weight": 0.5,
    "sku": "6253350101130",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1963552189": {
    "id": "1963552189",
@@ -15510,7 +15326,7 @@
    "weight": 0.5,
    "sku": "6931722306757",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1173985993": {
    "id": "1173985993",
@@ -15539,7 +15355,7 @@
    "weight": 0.5,
    "sku": "6256451231560",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1073837287": {
    "id": "1073837287",
@@ -15567,7 +15383,7 @@
    "weight": 0.5,
    "sku": "6213383648521",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "680074057": {
    "id": "680074057",
@@ -15596,7 +15412,7 @@
    "weight": 0.5,
    "sku": "6961945500229",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "385372929": {
    "id": "385372929",
@@ -15624,7 +15440,7 @@
    "weight": 0.5,
    "sku": "6211074456714",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2067364180": {
    "id": "2067364180",
@@ -15652,7 +15468,7 @@
    "weight": 0.5,
    "sku": "215474456240",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2088912176": {
    "id": "2088912176",
@@ -15680,7 +15496,7 @@
    "weight": 0.5,
    "sku": "6211074456240",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1591865804": {
    "id": "1591865804",
@@ -15693,7 +15509,7 @@
     "https://cdn.files.salla.network/products/1303026490/26fcaa4c-2808-4c17-88d4-69d9e553ac1d-standard.webp"
    ],
    "description": "",
-   "quantity": 8,
+   "quantity": 10,
    "unlimited": false,
    "status": "sale",
    "categories": [
@@ -15707,7 +15523,7 @@
    "weight": 0.5,
    "sku": "6931722306726",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1905982858": {
    "id": "1905982858",
@@ -15717,7 +15533,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/8c9b2b27-2b72-43fd-b5db-71b3d2a3acb0-500x500-w4QzbzDNXxKdwzOuKezm9rwquKityewfCPvB1GVk.png",
     "https://cdn.salla.sa/dPNRyP/165889e5-4015-451b-b36e-01053ee4e897-1000x1000-w4QzbzDNXxKdwzOuKezm9rwquKityewfCPvB1GVk.png"
    ],
    "description": "",
@@ -15735,7 +15550,7 @@
    "weight": 0.5,
    "sku": "2200144241101",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "36443969": {
    "id": "36443969",
@@ -15763,7 +15578,7 @@
    "weight": 0.5,
    "sku": "6214320564263",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1011913836": {
    "id": "1011913836",
@@ -15777,7 +15592,7 @@
     "https://cdn.salla.sa/dPNRyP/36df5cbe-1acd-4df6-8981-92493388a003-994.41340782123x1000-6I02xgbNoJzIuS9BbCvB4U0HbKgCA1WC6e6GsODF.png"
    ],
    "description": "",
-   "quantity": 20,
+   "quantity": 19,
    "unlimited": false,
    "status": "sale",
    "categories": [
@@ -15791,7 +15606,7 @@
    "weight": 0.5,
    "sku": "6217000387510",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2084506215": {
    "id": "2084506215",
@@ -15819,7 +15634,7 @@
    "weight": 0.5,
    "sku": "6217000387411",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "739450069": {
    "id": "739450069",
@@ -15847,7 +15662,7 @@
    "weight": 0.5,
    "sku": "6217000387435",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1225096": {
    "id": "1225096",
@@ -15861,7 +15676,7 @@
     "https://cdn.salla.sa/dPNRyP/157873e0-93dd-4725-b393-aea9abaf01a9-997.171145686x1000-c41bLystWpeEKwYVOeKibjaEKTQ6FBzmNsQgQSjq.png"
    ],
    "description": "",
-   "quantity": 84,
+   "quantity": 82,
    "unlimited": false,
    "status": "sale",
    "categories": [
@@ -15875,7 +15690,7 @@
    "weight": 0.5,
    "sku": "2266340121180",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "682196089": {
    "id": "682196089",
@@ -15903,7 +15718,7 @@
    "weight": 0.5,
    "sku": "6937310898369",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1336690741": {
    "id": "1336690741",
@@ -15931,7 +15746,7 @@
    "weight": 0.5,
    "sku": "6937310898383",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "123831499": {
    "id": "123831499",
@@ -15959,7 +15774,7 @@
    "weight": 0.5,
    "sku": "6281105501096",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1566461936": {
    "id": "1566461936",
@@ -16068,7 +15883,7 @@
    "weight": 0.5,
    "sku": "840205789351",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "734014812": {
    "id": "734014812",
@@ -16096,7 +15911,7 @@
    "weight": 0.5,
    "sku": "6281007075213",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2069811552": {
    "id": "2069811552",
@@ -16124,7 +15939,7 @@
    "weight": 0.5,
    "sku": "6720240221068",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "448288315": {
    "id": "448288315",
@@ -16151,7 +15966,7 @@
    "weight": 1,
    "sku": "5715685027642",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1748946141": {
    "id": "1748946141",
@@ -16178,7 +15993,7 @@
    "weight": 0.5,
    "sku": "5715685027666",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "442583544": {
    "id": "442583544",
@@ -16206,7 +16021,7 @@
    "weight": 0.5,
    "sku": "6281007077705",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1979710860": {
    "id": "1979710860",
@@ -16235,7 +16050,7 @@
    "specs": [],
    "last_ad": null,
    "ads": 0,
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1246059438": {
    "id": "1246059438",
@@ -16262,7 +16077,7 @@
    "weight": 0.5,
    "sku": "6287001640587",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1200484418": {
    "id": "1200484418",
@@ -16290,7 +16105,7 @@
    "weight": 0.5,
    "sku": "6281105361416",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1161725205": {
    "id": "1161725205",
@@ -16317,7 +16132,7 @@
    "weight": 0.5,
    "sku": "9783940040008",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "321601586": {
    "id": "321601586",
@@ -16346,7 +16161,7 @@
    "weight": 0.5,
    "sku": "6920031003167",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1191163588": {
    "id": "1191163588",
@@ -16359,7 +16174,7 @@
     "https://cdn.files.salla.network/products/1303026490/b16cc235-ec4b-40d9-b5f3-9432f5aadbac-standard.webp"
    ],
    "description": "",
-   "quantity": 11,
+   "quantity": 10,
    "unlimited": false,
    "status": "sale",
    "categories": [
@@ -16373,7 +16188,7 @@
    "weight": 0.5,
    "sku": "6944912421970",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "559768208": {
    "id": "559768208",
@@ -16402,7 +16217,7 @@
    "weight": 0.5,
    "sku": "4719853464001",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2034465711": {
    "id": "2034465711",
@@ -16430,7 +16245,7 @@
    "weight": 0.5,
    "sku": "6287001920214",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1706714741": {
    "id": "1706714741",
@@ -16460,7 +16275,7 @@
    "weight": 0.5,
    "sku": "6988698540043",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "335515452": {
    "id": "335515452",
@@ -16474,7 +16289,7 @@
     "https://cdn.files.salla.network/products/1303026490/30a83824-c2d0-4df1-b3ce-ee998ee6c571-standard.webp"
    ],
    "description": "",
-   "quantity": 22,
+   "quantity": 21,
    "unlimited": false,
    "status": "sale",
    "categories": [
@@ -16489,7 +16304,7 @@
    "weight": 0.5,
    "sku": "6988698540029",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1668559808": {
    "id": "1668559808",
@@ -16517,7 +16332,7 @@
    "weight": 0.5,
    "sku": "6287016960113",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1695825135": {
    "id": "1695825135",
@@ -16544,7 +16359,7 @@
    "weight": 0.5,
    "sku": "6281036026682",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1347694269": {
    "id": "1347694269",
@@ -16571,7 +16386,7 @@
    "weight": 0.5,
    "sku": "6281036026781",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "319895915": {
    "id": "319895915",
@@ -16598,7 +16413,7 @@
    "weight": 0.5,
    "sku": "6281036113108",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1230324274": {
    "id": "1230324274",
@@ -16627,7 +16442,7 @@
    "weight": 0.5,
    "sku": "5000159561266",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1467890888": {
    "id": "1467890888",
@@ -16654,7 +16469,7 @@
    "weight": 0.5,
    "sku": "",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1322240698": {
    "id": "1322240698",
@@ -16681,7 +16496,7 @@
    "weight": 0.5,
    "sku": "6281007076432",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1598052437": {
    "id": "1598052437",
@@ -16709,7 +16524,7 @@
    "weight": 0.5,
    "sku": "883314279535",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1216937065": {
    "id": "1216937065",
@@ -16736,7 +16551,7 @@
    "weight": 0.5,
    "sku": "6937311819004",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1452398087": {
    "id": "1452398087",
@@ -16763,7 +16578,7 @@
    "weight": 0.5,
    "sku": "6720240221051",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "821068499": {
    "id": "821068499",
@@ -16790,7 +16605,7 @@
    "weight": 0.5,
    "sku": "160010",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "957467291": {
    "id": "957467291",
@@ -16817,7 +16632,7 @@
    "weight": 0.5,
    "sku": "160006",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "69635512": {
    "id": "69635512",
@@ -16844,7 +16659,7 @@
    "weight": 0.5,
    "sku": "16525",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1963293045": {
    "id": "1963293045",
@@ -16871,7 +16686,7 @@
    "weight": 0.5,
    "sku": "5185202503025",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1932415747": {
    "id": "1932415747",
@@ -16898,7 +16713,7 @@
    "weight": 0.5,
    "sku": "6971840598071",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "27824684": {
    "id": "27824684",
@@ -16908,7 +16723,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/19c7b325-144b-4a1d-a931-9a6d1bc5483d-500x500-8xRoTgRBME4uFpiXXQuP62sfOtl1Aaoj9p2ZpK1R.png",
     "https://cdn.salla.sa/dPNRyP/43e20fb2-a78a-48c1-a266-c0d0f09b3c94-1000x1000-8xRoTgRBME4uFpiXXQuP62sfOtl1Aaoj9p2ZpK1R.png"
    ],
    "description": "",
@@ -16926,7 +16740,7 @@
    "weight": 0.5,
    "sku": "6281014303910",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2095613170": {
    "id": "2095613170",
@@ -16953,7 +16767,7 @@
    "weight": 0.5,
    "sku": "6971269682594",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "614624920": {
    "id": "614624920",
@@ -16967,7 +16781,7 @@
     "https://cdn.salla.sa/dPNRyP/6dd177ed-2cc1-4b17-ab0b-e9e31abe6c99-993.01675977654x1000-mSjcgWW7pOkWSExLX3bwORW00CYeYXgOI8ygdYLh.png"
    ],
    "description": "",
-   "quantity": 3,
+   "quantity": 4,
    "unlimited": false,
    "status": "sale",
    "categories": [
@@ -16981,7 +16795,7 @@
    "weight": 0.5,
    "sku": "6281014304306",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "300548796": {
    "id": "300548796",
@@ -17008,7 +16822,7 @@
    "weight": 0.5,
    "sku": "6281014303828",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1700211364": {
    "id": "1700211364",
@@ -17035,7 +16849,7 @@
    "weight": 0.5,
    "sku": "6972856522019",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "113966697": {
    "id": "113966697",
@@ -17062,7 +16876,7 @@
    "weight": 0.5,
    "sku": "6972991255049",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1174612710": {
    "id": "1174612710",
@@ -17072,7 +16886,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/b0df4b42-e99e-4cbc-9a50-b5bd4aa29322-500x500-IqUQ9ljoSm3siODQIbrZqAteKGPLd3Pi1TT60taZ.jpg",
     "https://cdn.salla.sa/dPNRyP/2cc72a4e-e572-41e5-9444-ad2c6ae3f904-1000x1000-IqUQ9ljoSm3siODQIbrZqAteKGPLd3Pi1TT60taZ.jpg"
    ],
    "description": "",
@@ -17090,7 +16903,7 @@
    "weight": 0.5,
    "sku": "6281013483170",
    "specs": [],
-   "checked": "2026-12-24T11:35:36Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "684653879": {
    "id": "684653879",
@@ -17118,7 +16931,7 @@
    "weight": 0.5,
    "sku": "6942625567510",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1201701339": {
    "id": "1201701339",
@@ -17128,7 +16941,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/d7071d44-ef6c-42b9-8115-0d99a87fb83c-500x500-kLRLvcDmJyBJy5kGaVPDADLxRlvT0ahR9OsUWlLk.jpg",
     "https://cdn.salla.sa/dPNRyP/d2b26b8a-d137-49f6-a7b8-dc383e9a8b97-1000x1000-kLRLvcDmJyBJy5kGaVPDADLxRlvT0ahR9OsUWlLk.jpg"
    ],
    "description": "",
@@ -17146,7 +16958,7 @@
    "weight": 0.5,
    "sku": "6942625520089",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "187541955": {
    "id": "187541955",
@@ -17156,11 +16968,10 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/ce09ab03-859e-4b3b-8875-ec2b68f02542-500x500-1jlNJskSSQlAFWWnHDYKRdcaiKGdm9qZf1Ywz6Pt.jpg",
     "https://cdn.salla.sa/dPNRyP/174d0db6-6424-450e-a538-51eaff3803fc-1000x1000-1jlNJskSSQlAFWWnHDYKRdcaiKGdm9qZf1Ywz6Pt.jpg"
    ],
    "description": "",
-   "quantity": 4,
+   "quantity": 3,
    "unlimited": false,
    "status": "sale",
    "categories": [
@@ -17174,7 +16985,7 @@
    "weight": 0.5,
    "sku": "6942625520072",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1593923776": {
    "id": "1593923776",
@@ -17187,7 +16998,7 @@
     "https://cdn.files.salla.network/products/1303026490/ff458fb2-39bf-49e9-a0a4-ce88c28a5331-standard.webp"
    ],
    "description": "",
-   "quantity": 36,
+   "quantity": 33,
    "unlimited": false,
    "status": "sale",
    "categories": [
@@ -17201,7 +17012,7 @@
    "weight": 1,
    "sku": "6979024890840",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1809602733": {
    "id": "1809602733",
@@ -17228,7 +17039,7 @@
    "weight": 1,
    "sku": "6904556202670",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "149906187": {
    "id": "149906187",
@@ -17255,7 +17066,7 @@
    "weight": 1,
    "sku": "6904556202663",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1743477743": {
    "id": "1743477743",
@@ -17282,7 +17093,7 @@
    "weight": 1,
    "sku": "6218710310355",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "480689280": {
    "id": "480689280",
@@ -17295,7 +17106,7 @@
     "https://cdn.files.salla.network/products/1303026490/9cfc0688-97e9-429b-b630-523dd817cdb7-standard.webp"
    ],
    "description": "",
-   "quantity": 8,
+   "quantity": 9,
    "unlimited": false,
    "status": "sale",
    "categories": [
@@ -17309,7 +17120,7 @@
    "weight": 0.5,
    "sku": "6281014004244",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "652161914": {
    "id": "652161914",
@@ -17336,7 +17147,7 @@
    "weight": 0.5,
    "sku": "6971255012411",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2061428797": {
    "id": "2061428797",
@@ -17363,7 +17174,7 @@
    "weight": 0.5,
    "sku": "6976587154570",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1449408749": {
    "id": "1449408749",
@@ -17390,7 +17201,7 @@
    "weight": 0.5,
    "sku": "6912458989827",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "989621107": {
    "id": "989621107",
@@ -17417,7 +17228,7 @@
    "weight": 0.5,
    "sku": "6972992558040",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1712353271": {
    "id": "1712353271",
@@ -17444,7 +17255,7 @@
    "weight": 0.5,
    "sku": "6971288522888",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1778092924": {
    "id": "1778092924",
@@ -17454,7 +17265,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/093a5695-579d-4e32-8fa1-f08a3d5ee8ec-500x500-CRmZruXjeQZmcDeN0DyKgfCPKygtCSGAU028qT6Q.png",
     "https://cdn.salla.sa/dPNRyP/13df04ee-fdec-4867-be63-d7ac6b143143-1000x1000-CRmZruXjeQZmcDeN0DyKgfCPKygtCSGAU028qT6Q.png"
    ],
    "description": "",
@@ -17472,7 +17282,7 @@
    "weight": 0.5,
    "sku": "6915823230142",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1162526433": {
    "id": "1162526433",
@@ -17499,7 +17309,7 @@
    "weight": 0.5,
    "sku": "6224000107420",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1463111712": {
    "id": "1463111712",
@@ -17526,7 +17336,7 @@
    "weight": 0.5,
    "sku": "5000394162617",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "161088907": {
    "id": "161088907",
@@ -17554,7 +17364,7 @@
    "weight": 0.5,
    "sku": "8909106057630",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1969473227": {
    "id": "1969473227",
@@ -17581,7 +17391,7 @@
    "weight": 0.5,
    "sku": "8673958567837",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2008558201": {
    "id": "2008558201",
@@ -17594,7 +17404,7 @@
     "https://cdn.files.salla.network/products/1303026490/22b6c0e1-d22f-49fe-9b70-04d9c2efd9ca-standard.webp"
    ],
    "description": "",
-   "quantity": 6,
+   "quantity": 5,
    "unlimited": false,
    "status": "sale",
    "categories": [
@@ -17608,7 +17418,7 @@
    "weight": 0.5,
    "sku": "6281006570306",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "141331448": {
    "id": "141331448",
@@ -17635,7 +17445,7 @@
    "weight": 0.5,
    "sku": "6221155609236",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "540670602": {
    "id": "540670602",
@@ -17662,7 +17472,7 @@
    "weight": 0.5,
    "sku": "8700216977135",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1195161414": {
    "id": "1195161414",
@@ -17689,7 +17499,7 @@
    "weight": 0.5,
    "sku": "6285602011867",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "84139855": {
    "id": "84139855",
@@ -17699,7 +17509,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/3d03a139-074b-49d3-8570-8a652fe8e41e-500x500-qrvAWFbue6IoVb3F1TAhhwBAOzBTq9Ci18Oh0zY0.png",
     "https://cdn.salla.sa/dPNRyP/6f512236-9b12-49e4-a7f7-5bbecfce3713-1000x1000-qrvAWFbue6IoVb3F1TAhhwBAOzBTq9Ci18Oh0zY0.png"
    ],
    "description": "",
@@ -17717,7 +17526,7 @@
    "weight": 0.5,
    "sku": "6285602011782",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "887611709": {
    "id": "887611709",
@@ -17744,7 +17553,7 @@
    "weight": 0.5,
    "sku": "6285602018057",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1235894972": {
    "id": "1235894972",
@@ -17773,7 +17582,7 @@
    "weight": 0.5,
    "sku": "6285602012123",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "874158964": {
    "id": "874158964",
@@ -17801,7 +17610,7 @@
    "weight": 0.5,
    "sku": "8801073117334",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "991427796": {
    "id": "991427796",
@@ -17830,7 +17639,7 @@
    "weight": 0.1,
    "sku": "7622202333897",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "173442141": {
    "id": "173442141",
@@ -17859,7 +17668,7 @@
    "weight": 0.1,
    "sku": "6285602012611",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "22964512": {
    "id": "22964512",
@@ -17869,11 +17678,10 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/a18ef77a-84ec-4dd7-848d-9eff85a21e9a-500x500-F7v272f0lnoLi42L9tU7Yx7uHEEGqRh73cvs1hBW.png",
     "https://cdn.salla.sa/dPNRyP/e70913df-b51c-4dd0-9d13-d509ee403de1-1000x1000-F7v272f0lnoLi42L9tU7Yx7uHEEGqRh73cvs1hBW.png"
    ],
    "description": "",
-   "quantity": 17,
+   "quantity": 21,
    "unlimited": false,
    "status": "sale",
    "categories": [
@@ -17888,7 +17696,7 @@
    "weight": 0.5,
    "sku": "6285602012581",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2024794002": {
    "id": "2024794002",
@@ -17916,7 +17724,7 @@
    "weight": 0.1,
    "sku": "6285602011980",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "309227265": {
    "id": "309227265",
@@ -17944,7 +17752,7 @@
    "weight": 0.5,
    "sku": "6285602011744",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1435257903": {
    "id": "1435257903",
@@ -17973,7 +17781,7 @@
    "weight": 0.1,
    "sku": "6285602010877",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "378782695": {
    "id": "378782695",
@@ -18001,7 +17809,7 @@
    "weight": 0.1,
    "sku": "8852111025944",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1793689061": {
    "id": "1793689061",
@@ -18029,7 +17837,7 @@
    "weight": 0.1,
    "sku": "6281100041306",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1327908763": {
    "id": "1327908763",
@@ -18057,7 +17865,7 @@
    "weight": 0.1,
    "sku": "8410660043699",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2102999194": {
    "id": "2102999194",
@@ -18067,7 +17875,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/aa1da026-269e-4e72-9c8d-3ed6bba206b8-500x500-LyvaGCfUDO5iH7p6jbCTzY2WCxtUol8OjtIGyWfr.jpg",
     "https://cdn.salla.sa/dPNRyP/bf590556-6b78-4f3d-b855-3e90cada6499-1000x1000-LyvaGCfUDO5iH7p6jbCTzY2WCxtUol8OjtIGyWfr.jpg"
    ],
    "description": "جاهز",
@@ -18086,7 +17893,7 @@
    "weight": 0.1,
    "sku": "6281102641559",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1329225351": {
    "id": "1329225351",
@@ -18115,7 +17922,7 @@
    "weight": 0.5,
    "sku": "7622201128630",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "38207224": {
    "id": "38207224",
@@ -18248,7 +18055,7 @@
    "specs": [],
    "last_ad": null,
    "ads": 0,
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "354895045": {
    "id": "354895045",
@@ -18276,7 +18083,7 @@
    "weight": 0.5,
    "sku": "10254",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "575358150": {
    "id": "575358150",
@@ -18303,7 +18110,7 @@
    "weight": 0.5,
    "sku": "6291014129380",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1349395909": {
    "id": "1349395909",
@@ -18330,7 +18137,7 @@
    "weight": 0.5,
    "sku": "6285602013496",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "109119172": {
    "id": "109119172",
@@ -18357,7 +18164,7 @@
    "weight": 0.5,
    "sku": "6285602016718",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "883222523": {
    "id": "883222523",
@@ -18384,7 +18191,7 @@
    "weight": 0.5,
    "sku": "6285602016978",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2116661745": {
    "id": "2116661745",
@@ -18411,7 +18218,7 @@
    "weight": 0.5,
    "sku": "6281026175666",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1382446071": {
    "id": "1382446071",
@@ -18424,7 +18231,7 @@
     "https://cdn.files.salla.network/products/1303026490/6327422c-5d07-44c6-8e23-4687ba0551da-original.webp"
    ],
    "description": "",
-   "quantity": 13,
+   "quantity": 14,
    "unlimited": false,
    "status": "sale",
    "categories": [
@@ -18438,7 +18245,7 @@
    "weight": 0.5,
    "sku": "7893000089600",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "10048758": {
    "id": "10048758",
@@ -18465,7 +18272,7 @@
    "weight": 0.5,
    "sku": "5033712150225",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1691817716": {
    "id": "1691817716",
@@ -18492,7 +18299,7 @@
    "weight": 0.5,
    "sku": "5033712150539",
    "specs": [],
-   "checked": "2026-12-24T11:35:40Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "185268203": {
    "id": "185268203",
@@ -52214,7 +52021,7 @@
    "weight": 0.1,
    "sku": "4895239145792",
    "specs": [],
-   "checked": "2026-12-24T11:36:58Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1333640802": {
    "id": "1333640802",
@@ -131982,7 +131789,7 @@
    "weight": 1,
    "sku": "442015758307-1",
    "specs": [],
-   "checked": "2026-12-24T11:39:38Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "576756395": {
    "id": "576756395",
@@ -202747,7 +202554,7 @@
      "value": "أبيض"
     }
    ],
-   "checked": "2026-12-24T11:41:56Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "1445436840": {
    "id": "1445436840",
@@ -202936,7 +202743,7 @@
    "weight": 1,
    "sku": "442015758307",
    "specs": [],
-   "checked": "2026-12-24T11:41:59Z"
+   "checked": "2026-12-25T01:56:48Z"
   },
   "2145462692": {
    "id": "2145462692",
@@ -292531,5 +292338,9 @@
    "checked": "2026-12-24T11:45:06Z"
   }
  },
- "synced": "2026-12-24T11:45:06Z"
+ "synced": "2026-12-24T11:45:06Z",
+ "last_sync": {
+  "scope": "category-1146480585",
+  "time": "2026-12-25T01:56:48Z"
+ }
 }
