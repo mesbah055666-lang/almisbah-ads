@@ -1,13 +1,13 @@
 {
  "id": "20261224-732549",
  "created": "2026-12-24T16:29:55Z",
- "status": "approved",
+ "status": "ready",
  "source": "picked",
  "product": {
   "id": "593480008",
   "name": "HONOR X9E PRO 5G 256GB RAM16 BROWN",
   "url": "https://bluem.co/ar/BpgGEEV",
-  "price": 1880,
+  "price": 1880.0,
   "regular_price": null,
   "currency": "SAR",
   "images": [
@@ -33,198 +33,181 @@
   "specs": [],
   "last_ad": null,
   "ads": 0,
-  "checked": "2026-12-24T16:29:54Z",
+  "checked": "2026-12-25T04:16:25Z",
   "store_specs": [],
   "manual_specs": [],
   "feature_text": "256 جيجا \nرام 8 قابل للزيادة الى ١٦ رام \nبطارية ١١ الف \nكاميرا 108 ميجا بكسل"
  },
- "note": "",
- "updated": "2026-12-25T01:27:52Z",
+ "note": "هذا هو المنتج الوحيد الذي يحتوي على أفضل سعر مخفض",
+ "updated": "2026-12-25T04:18:09Z",
  "script": {
   "hook": [
-   "*١١ ألف*",
-   "بطارية"
+   "*أخيراً*",
+   "نزل عندنا"
   ],
   "words": [
-   "تصوير",
-   "ألعاب",
-   "مشاهدة",
-   "سفر",
-   "تصفح",
-   "مكالمات",
-   "تطبيقات",
-   "صور",
-   "فيديو",
-   "تخزين"
+   "عملي",
+   "توصيل",
+   "هدية",
+   "جودة",
+   "جديد",
+   "متوفر",
+   "يومي",
+   "عروض"
   ],
   "title": "HONOR X9E PRO 5G",
-  "subtitle": "فايف جي بلون بني",
+  "subtitle": "جاهز للتوصيل",
   "specs": [
    {
-    "value": "11000",
-    "label": "بطارية"
+    "label": "",
+    "value": "256 جيجا"
    },
    {
-    "value": "108MP",
-    "label": "كاميرا"
+    "label": "",
+    "value": "بطارية ١١ الف"
    },
    {
-    "value": "256GB",
-    "label": "تخزين"
-   },
-   {
-    "value": "8→16GB",
-    "label": "رام"
+    "label": "",
+    "value": "كاميرا 108 ميجا بكسل"
    }
   ],
   "labels": {
-   "specs_title": "تفاصيل فخمة",
-   "price_title": "سعره",
-   "price_note": "بالريال السعودي",
-   "installment": "قسّطه مع تمارا",
-   "limited": "الكمية قليلة",
-   "cta": "اطلب هديتك"
+   "specs_title": "من الداخل",
+   "price_title": "خذه بـ",
+   "price_note": "شامل الضريبة",
+   "installment": "",
+   "limited": "الكمية على وشك تخلص",
+   "cta": "احجز قطعتك"
   },
   "end": [
-   "فاجئ *اللي تحبه*",
-   "من المصباح الأزرق"
+   "خطوة *وحدة*",
+   "ويوصلك"
   ],
   "vo": {
-   "hook": "[calm] أحد عشر ألف. هذا رقم بطاريته.",
-   "hero": "جرّبت هونر إكس ناين إي برو. بني هادئ، وإحساسه فخم.",
-   "specs": "مئتين وستة وخمسين جيجا تخزين. رام ثمانية، وتوصل لستة عشر. [whispers] وكاميرا مية وثمانية ميجا بكسل.",
-   "price": "بألف وثمانمية وثمانين ريال. وتمارا تقسّطها عليك. والكمية قليلة.",
-   "cta": "[calm] فاجئ اللي تحبه بهدية تنذكر. من المصباح الأزرق."
+   "hook": "وصلنا شي حلو.",
+   "hero": "من أول نظرة يعجبك.",
+   "specs": "256 جيجا، بطارية ١١ الف، كاميرا 108 ميجا بكسل",
+   "price": "كله بـ 1880 ريال.",
+   "cta": "اطلب الحين، والرابط في الحساب."
   },
-  "caption": "هونر X9E Pro فايف جي: بطارية ١١ ألف وكاميرا ١٠٨ ميجا. التقسيط متاح مع تمارا #هونر #جوالات #المصباح_الأزرق",
-  "template": "impact",
-  "music": "Calm, luxurious modern instrumental for a premium smartphone ad: soft deep synth pads, minimal piano notes, subtle warm bass and light airy percussion, slow-to-mid tempo around 85 BPM, elegant, confident and intimate, gentle build toward a warm gift-giving ending",
-  "angle": "رقم يلفت + هادئ وقريب",
-  "tone": "فخم وقليل الكلام",
+  "caption": "HONOR X9E PRO 5G 256GB RAM16 BROWN بـ 1880 ريال #المصباح_الأزرق #عروض",
+  "music": "",
+  "template": null,
+  "angle": "بنك العبارات",
+  "tone": "",
   "recipe": {
-   "hook": "stat",
-   "body": "asmr",
-   "cta": "gift",
-   "tone": "فخم وقليل الكلام",
+   "hook": "oldnew",
+   "body": "three",
+   "cta": "benefit",
+   "tone": "عملي ومباشر",
    "voice_of": "عميل جرّبه",
-   "twist": "",
-   "segment": ""
+   "twist": "اختم بجملة قصيرة جداً من كلمتين",
+   "segment": "محب للفخامة"
   }
  },
- "caption": "هونر X9E Pro فايف جي: بطارية ١١ ألف وكاميرا ١٠٨ ميجا. التقسيط متاح مع تمارا #هونر #جوالات #المصباح_الأزرق",
- "total": 26.59,
+ "caption": "HONOR X9E PRO 5G 256GB RAM16 BROWN بـ 1880 ريال #المصباح_الأزرق #عروض",
+ "total": 14.66,
  "voice": "eleven",
  "music_used": "ai",
  "music_stem": true,
  "mix_volume": 0.13,
- "sfx": 20,
- "sfx_pack": "soft",
+ "sfx": 28,
+ "sfx_pack": "punchy",
  "recipe": {
-  "hook": "stat",
-  "body": "asmr",
-  "cta": "gift",
-  "tone": "فخم وقليل الكلام",
+  "hook": "oldnew",
+  "body": "three",
+  "cta": "benefit",
+  "tone": "عملي ومباشر",
   "voice_of": "عميل جرّبه",
-  "twist": "",
-  "segment": ""
+  "twist": "اختم بجملة قصيرة جداً من كلمتين",
+  "segment": "محب للفخامة"
  },
  "scenes": {
   "hook": [
-   0,
-   3.319
+   0.0,
+   1.848
   ],
   "hero": [
-   3.319,
-   4.087
+   1.848,
+   2.219
   ],
   "specs": [
-   7.406,
-   8.757
+   4.067,
+   5.258
   ],
   "price": [
-   16.163,
-   5.624
+   9.326,
+   2.325
   ],
   "cta": [
-   21.788,
-   4.204
+   11.651,
+   2.41
   ]
  },
  "template": "compose",
- "seed": 710354,
+ "seed": 689661,
  "composition": {
-  "base": "ad-tech-blueprint",
-  "base_name": "مخطط تقني",
-  "mode": "mix",
-  "industry": "electronics",
+  "base": "ad-sale-blast",
+  "base_name": "انفجار العروض",
+  "mode": null,
+  "industry": null,
   "scenes": {
    "hook": {
-    "scene": "sc-hook-reveal",
-    "text_fx": "tx-wave",
-    "product_fx": "pr-wipe"
+    "scene": "sc-hook-count",
+    "text_fx": "tx-stamp",
+    "product_fx": "pr-drop"
    },
    "hero": {
     "scene": "sc-hero-center",
-    "text_fx": "tx-type",
-    "product_fx": "pr-lift"
+    "text_fx": "tx-pop",
+    "product_fx": "pr-popspin"
    },
    "specs": {
-    "scene": "sc-specs-callouts",
-    "text_fx": "tx-type",
-    "product_fx": "pr-tilt"
+    "scene": "sc-specs-stack",
+    "text_fx": "tx-pop",
+    "product_fx": "pr-pulse"
    },
    "price": {
-    "scene": "sc-price-card",
-    "text_fx": "tx-type",
-    "product_fx": "pr-float"
+    "scene": "sc-price-burst",
+    "text_fx": "tx-stamp",
+    "product_fx": "pr-pulse"
    },
    "cta": {
-    "scene": "sc-cta-swipe",
-    "text_fx": "tx-rise",
-    "product_fx": "pr-float"
+    "scene": "sc-cta-ticket",
+    "text_fx": "tx-pop",
+    "product_fx": "pr-jelly"
    }
   },
-  "bg": "bg-palette-grid",
-  "frame": "fr-corners",
+  "bg": "bg-rays",
+  "frame": "fr-ticker",
   "overlays": [
    "ov-confetti"
   ],
   "transitions": [
-   "tr-burn",
-   "tr-tiles",
    "tr-chevron",
-   "tr-stripes"
+   "tr-stripes",
+   "tr-flash",
+   "tr-slices"
   ],
   "fonts": {
-   "head": "font-baloo-bhaijaan-2",
-   "body": "font-mada"
+   "head": "font-lalezar",
+   "body": "font-tajawal"
   },
   "palette": {
-   "acc": "#c1121f",
-   "acc2": "#ffd6d6",
-   "head": "#ffd6d6",
-   "card": "#ffffff",
-   "card_ink": "#7d0c14",
-   "tx": [
-    "#c1121f",
-    "#ffd6d6"
-   ],
-   "fixed": true,
-   "bg": "#6a0a11",
-   "bg2": "#9a0e19"
+   "acc": "#ff2d55",
+   "acc2": "#ffd21f"
   },
   "sounds": [
-   "snd-pack-soft",
-   "snd-blip",
-   "snd-sizzle"
+   "snd-pack-punchy",
+   "snd-cash"
   ],
-  "music": "house",
-  "collection": "col-cherry",
-  "collection_name": "كرزي",
-  "fontset": "fs-playful",
-  "fontset_name": "لعوب"
+  "music": "trap",
+  "collection": null,
+  "collection_name": null,
+  "fontset": null,
+  "fontset_name": null
  },
- "compose_why": "mix: مخطط تقني",
+ "compose_why": "اخترته أنت",
  "pace": "fixed",
  "speech_speed": 1.35,
  "logo": "logo-classic",
@@ -233,15 +216,22 @@
   "id": "JIAxGmc1VaVSBIoJ66Ck",
   "name": "JIAxGmc1VaVSBIoJ66Ck"
  },
- "version": 1,
- "approved": true,
- "cost": 0.03336,
- "warnings": [],
+ "version": 2,
+ "approved": false,
+ "cost": 0.04695,
+ "warnings": [
+  "لم يُستخدم Claude لكتابة النص، واستُخدمت العبارات الجاهزة. السبب: Claude: Expecting value: line 1 column 1 (char 0)"
+ ],
  "log": [
   {
    "t": "2026-12-24T16:32:21Z",
    "msg": "الإعلان جاهز"
+  },
+  {
+   "t": "2026-12-25T04:18:09Z",
+   "msg": "الإعلان جاهز"
   }
  ],
- "slot": "2026-12-25 18:00"
+ "slot": "2026-12-25 18:00",
+ "template_pick": "ad-sale-blast"
 }
