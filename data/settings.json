@@ -3,7 +3,8 @@
  "store_url": "bluem.co",
  "timezone": "Asia/Riyadh",
  "publish_times": [
-  "18:00"
+  "18:00",
+  "21:00"
  ],
  "days": [
   0,
@@ -88,6 +89,8 @@
  "pace_vary": false,
  "voice_rotate": false,
  "tamara_categories": [
-  "1094969790"
- ]
+  "1146480585",
+  "95988253"
+ ],
+ "auto_on_snap_link": true
 }
