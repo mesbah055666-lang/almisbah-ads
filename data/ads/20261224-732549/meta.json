@@ -1,13 +1,13 @@
 {
  "id": "20261224-732549",
  "created": "2026-12-24T16:29:55Z",
- "status": "ready",
+ "status": "approved",
  "source": "picked",
  "product": {
   "id": "593480008",
   "name": "HONOR X9E PRO 5G 256GB RAM16 BROWN",
   "url": "https://bluem.co/ar/BpgGEEV",
-  "price": 1880.0,
+  "price": 1880,
   "regular_price": null,
   "currency": "SAR",
   "images": [
@@ -124,7 +124,7 @@
  },
  "scenes": {
   "hook": [
-   0.0,
+   0,
    1.848
   ],
   "hero": [
@@ -217,7 +217,7 @@
   "name": "JIAxGmc1VaVSBIoJ66Ck"
  },
  "version": 2,
- "approved": false,
+ "approved": true,
  "cost": 0.04695,
  "warnings": [
   "لم يُستخدم Claude لكتابة النص، واستُخدمت العبارات الجاهزة. السبب: Claude: Expecting value: line 1 column 1 (char 0)"
