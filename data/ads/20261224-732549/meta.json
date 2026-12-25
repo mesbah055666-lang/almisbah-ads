@@ -233,5 +233,6 @@
   }
  ],
  "slot": "2026-12-25 18:00",
- "template_pick": "ad-sale-blast"
+ "template_pick": "ad-sale-blast",
+ "deleted": true
 }
