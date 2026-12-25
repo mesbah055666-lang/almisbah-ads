@@ -13,15 +13,6 @@
   "sale"
  ],
  "recent_lines": [
-  "وش أهدي لبيت جديد؟",
-  "هدية تنفع كل يوم المصباح الأزرق",
-  "[excited] وش أهدي لبيت جديد؟ اسمع، عندي لك الجواب!",
-  "خلاط ستانلس ستيل، ومعاه مطحنة صغيرة. عصير الصبح، وتوابل وقهوة بعدها، وكله بجهاز واحد. صدقني، اللي بتهديه بيستخدمه كل يوم.",
-  "وعاء واسع، لتر ونص. قوة ثلاثمية واط. وسرعات تتحكم فيها على كيفك. [pause] وتنظيفه سهل.",
-  "[excited] بمية وسبعة ريال بس. وإذا تبي تقسّط، تمارا معك. والكمية قليلة، باقي قطعتين.",
-  "[calm] فرّح أخوك، أمك، أو صاحبك. تسوّق من المصباح الأزرق.",
-  "وش فيه؟",
-  "سعره",
   "تسوّق",
   "العجين جاهز والدقيق خلص؟",
   "دقيق فينة ١٠ كيلو بعشرة ريال بس",
@@ -52,18 +43,18 @@
   "[calm] فاجئ اللي تحبه بهدية تنذكر. من المصباح الأزرق.",
   "تفاصيل فخمة",
   "سعره",
-  "اطلب هديتك"
+  "اطلب هديتك",
+  "ثلاثة أشياء والأخيرة تستاهل",
+  "حمّل التطبيق وشوف بنفسك",
+  "[calm] ثلاثة أشياء في تطبيق واحد. والثالثة؟ آخر الإعلان.",
+  "واحد: كل المنتجات وكل الأقسام في جوالك. اثنين: توصيل لين بابك، أو استلام من الفرع الرئيسي. وإذا كنت مسافر وواصل ضباء؟ أكيد فيها.",
+  "[calm] والثالثة: فطائر وبيتزا طازجة، تتجهز وتوصلك بأقل من نصف ساعة. لقيت أحسن من كذا؟",
+  "حمّل التطبيق من آب ستور أو جوجل بلاي. وشوف بنفسك ليش يسألون عنه.",
+  "كل شي تحتاجه",
+  "الوعد الأخير",
+  "حمّل التطبيق"
  ],
  "recent_recipes": [
-  {
-   "hook": "pattern",
-   "body": "pas",
-   "cta": "direct",
-   "tone": "ودود وخفيف دم",
-   "voice_of": "راوي قصة",
-   "twist": "كلّم المشاهد باسم فئته (يا الطلاب / يا اللي تحب القيمنق...) حسب المنتج",
-   "segment": "رياضي"
-  },
   {
    "hook": "oldnew",
    "body": "three",
@@ -126,29 +117,18 @@
    "voice_of": "عميل جرّبه",
    "twist": "",
    "segment": ""
+  },
+  {
+   "hook": "countdown",
+   "body": "challenge",
+   "cta": "curiosity",
+   "tone": "فخم وقليل الكلام",
+   "voice_of": "مذيع واثق",
+   "twist": "خلّ جزء المواصفات بدون كلام والموسيقى تتكلم",
+   "segment": "مسافر"
   }
  ],
  "recent_parts": [
-  "tr-flash",
-  "tr-flare",
-  "tr-zoomblur",
-  "sc-hook-wall",
-  "tx-rise",
-  "pr-slide",
-  "sc-hero-side",
-  "tx-rise",
-  "pr-zoomblur",
-  "sc-specs-one",
-  "tx-rise",
-  "pr-push",
-  "sc-price-card",
-  "tx-swing",
-  "pr-pulse",
-  "sc-cta-button",
-  "tx-kinetic",
-  "pr-spin3d",
-  "bg-palette-grid",
-  "tr-clock",
   "tr-tiles",
   "tr-halftone",
   "tr-rings",
@@ -188,15 +168,35 @@
   "pr-float",
   "sc-cta-swipe",
   "tx-rise",
-  "pr-float"
+  "pr-float",
+  "bg-palette-dots",
+  "tr-flash",
+  "tr-split",
+  "tr-iris",
+  "tr-curtain",
+  "sc-hook-reveal",
+  "tx-spin",
+  "pr-rise",
+  "sc-hero-type",
+  "tx-slide-r",
+  "pr-lift",
+  "sc-specs-bento",
+  "tx-fade",
+  "pr-zoomblur",
+  "sc-price-message",
+  "tx-cinema",
+  "pr-lift",
+  "sc-cta-card",
+  "tx-flip",
+  "pr-lift"
  ],
  "recent_ads": [
-  "ad-food-paper",
   "ad-estate-modern",
   "ad-tech-dark",
   "ad-brand-bold",
   "ad-tech-blue",
-  "ad-tech-blueprint"
+  "ad-tech-blueprint",
+  "ad-tech-studio"
  ],
  "recent_collections": [
   "col-electric-lime",
@@ -206,7 +206,8 @@
   "col-coral",
   "col-mint",
   "col-coffee",
-  "col-cherry"
+  "col-cherry",
+  "col-berry"
  ],
  "recent_fontsets": [
   "fs-kids",
@@ -215,7 +216,8 @@
   "fs-heritage",
   "fs-classic",
   "fs-sport",
-  "fs-playful"
+  "fs-playful",
+  "fs-brand"
  ],
  "connected": {
   "salla": "2026-12-21T16:57:29Z"

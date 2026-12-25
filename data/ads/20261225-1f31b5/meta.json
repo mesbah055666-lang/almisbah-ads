@@ -1,0 +1,221 @@
+{
+ "id": "20261225-1f31b5",
+ "created": "2026-12-25T01:50:18Z",
+ "status": "ready",
+ "source": "text",
+ "product": {
+  "id": "text-da47da6e",
+  "kind": "text",
+  "name": "ممكن للحين منت مستوعب ايش تطبيق المصباح الأزرق",
+  "description": "ممكن للحين منت مستوعب ايش تطبيق المصباح الأزرق\nايوه تطبيق الكتروني تقدر تحمله على جوالك من اب استور او جوجل بلاي وفيه جميع المنتجات والأقسام صحيح.    نعم فيه توصيل وفيه الدفع عند الاستلام والدفع عن طريق الجوال وفيه تمارا نعم. وكمان تقدر تطلب كل شي من التطبيق وتختار الإستلام من الفرع الرئيسي اذا حاب تختصر وتاخذ طلبك بنفسك. وايش اقسام التطبيق. كل شي كل شي. حتى لو بغيت فطائر وبيتزا تتسوى عندهم طازه وتتجهز وتوصلك بأقل من نصف ساعه. في ضباء. اكيد في ضباء.حمل التطبيق واطلب وجرب",
+  "price": null,
+  "images": [
+   "/home/runner/work/almisbah-ads/almisbah-ads/library/assets/logos/misbah-classic.png"
+  ],
+  "url": "bluem.co",
+  "categories": []
+ },
+ "note": "",
+ "updated": "2026-12-25T01:53:00Z",
+ "script": {
+  "hook": [
+   "ثلاثة أشياء",
+   "والأخيرة تستاهل"
+  ],
+  "words": [
+   "تطبيق",
+   "كل الأقسام",
+   "توصيل",
+   "استلام من الفرع",
+   "دفع عند الاستلام",
+   "دفع بالجوال",
+   "فطائر",
+   "بيتزا",
+   "طازجة",
+   "ضباء"
+  ],
+  "title": "تطبيق المصباح الأزرق",
+  "subtitle": "كل شي في جوالك",
+  "specs": [
+   {
+    "value": "كل الأقسام",
+    "label": "تسوّق"
+   },
+   {
+    "value": "الفرع الرئيسي",
+    "label": "استلام"
+   },
+   {
+    "value": "عند الاستلام",
+    "label": "دفع"
+   },
+   {
+    "value": "فطائر وبيتزا",
+    "label": "طازجة"
+   }
+  ],
+  "highlight": "أقل من نصف ساعة",
+  "labels": {
+   "specs_title": "كل شي تحتاجه",
+   "price_title": "الوعد الأخير",
+   "price_note": "فطائر وبيتزا طازجة",
+   "installment": "",
+   "limited": "",
+   "cta": "حمّل التطبيق"
+  },
+  "end": [
+   "حمّل التطبيق",
+   "وشوف بنفسك"
+  ],
+  "vo": {
+   "hook": "[calm] ثلاثة أشياء في تطبيق واحد. والثالثة؟ آخر الإعلان.",
+   "hero": "واحد: كل المنتجات وكل الأقسام في جوالك. اثنين: توصيل لين بابك، أو استلام من الفرع الرئيسي. وإذا كنت مسافر وواصل ضباء؟ أكيد فيها.",
+   "specs": "",
+   "price": "[calm] والثالثة: فطائر وبيتزا طازجة، تتجهز وتوصلك بأقل من نصف ساعة. لقيت أحسن من كذا؟",
+   "cta": "حمّل التطبيق من آب ستور أو جوجل بلاي. وشوف بنفسك ليش يسألون عنه."
+  },
+  "caption": "ثلاثة أشياء في تطبيق واحد، والثالثة فطائر وبيتزا طازجة بأقل من نصف ساعة 🔵 #المصباح_الأزرق #ضباء",
+  "template": "impact",
+  "music": "Sleek cinematic electronic instrumental, confident and premium, a steady countdown-like pulse with deep bass, crisp percussive ticks, and warm synth pads that build tension. In the middle section, let the music carry the moment alone with a rising melodic hook, then resolve with a bright satisfying final hit. Tempo around 100 BPM, modern broadcast feel, no vocals.",
+  "angle": "عد تنازلي + تحدي",
+  "tone": "فخم وقليل الكلام",
+  "recipe": {
+   "hook": "countdown",
+   "body": "challenge",
+   "cta": "curiosity",
+   "tone": "فخم وقليل الكلام",
+   "voice_of": "مذيع واثق",
+   "twist": "خلّ جزء المواصفات بدون كلام والموسيقى تتكلم",
+   "segment": "مسافر"
+  }
+ },
+ "caption": "ثلاثة أشياء في تطبيق واحد، والثالثة فطائر وبيتزا طازجة بأقل من نصف ساعة 🔵 #المصباح_الأزرق #ضباء",
+ "total": 30.21,
+ "voice": "eleven",
+ "music_used": "ai",
+ "music_stem": true,
+ "mix_volume": 0.13,
+ "sfx": 13,
+ "sfx_pack": "soft",
+ "recipe": {
+  "hook": "countdown",
+  "body": "challenge",
+  "cta": "curiosity",
+  "tone": "فخم وقليل الكلام",
+  "voice_of": "مذيع واثق",
+  "twist": "خلّ جزء المواصفات بدون كلام والموسيقى تتكلم",
+  "segment": "مسافر"
+ },
+ "scenes": {
+  "hook": [
+   0.0,
+   4.05
+  ],
+  "hero": [
+   4.05,
+   11.714
+  ],
+  "specs": [
+   15.764,
+   1.963
+  ],
+  "price": [
+   17.727,
+   6.805
+  ],
+  "cta": [
+   24.532,
+   5.073
+  ]
+ },
+ "template": "compose",
+ "seed": 484383,
+ "composition": {
+  "base": "ad-tech-studio",
+  "base_name": "استوديو أبيض",
+  "mode": "mix",
+  "industry": "electronics",
+  "scenes": {
+   "hook": {
+    "scene": "sc-hook-reveal",
+    "text_fx": "tx-spin",
+    "product_fx": "pr-rise"
+   },
+   "hero": {
+    "scene": "sc-hero-type",
+    "text_fx": "tx-slide-r",
+    "product_fx": "pr-lift"
+   },
+   "specs": {
+    "scene": "sc-specs-bento",
+    "text_fx": "tx-fade",
+    "product_fx": "pr-zoomblur"
+   },
+   "price": {
+    "scene": "sc-price-message",
+    "text_fx": "tx-cinema",
+    "product_fx": "pr-lift"
+   },
+   "cta": {
+    "scene": "sc-cta-card",
+    "text_fx": "tx-flip",
+    "product_fx": "pr-lift"
+   }
+  },
+  "bg": "bg-palette-dots",
+  "frame": null,
+  "overlays": [],
+  "transitions": [
+   "tr-flash",
+   "tr-split",
+   "tr-iris",
+   "tr-curtain"
+  ],
+  "fonts": {
+   "head": "font-almarai",
+   "body": "font-almarai"
+  },
+  "palette": {
+   "acc": "#f7ffe0",
+   "acc2": "#ffffff",
+   "head": "#ca6180",
+   "card": "#9ed3dc",
+   "tx": [
+    "#f7ffe0",
+    "#ffffff"
+   ],
+   "fixed": true,
+   "bg": "#fcb7c7",
+   "bg2": "#ffffff"
+  },
+  "sounds": [
+   "snd-pack-soft",
+   "snd-glass",
+   "snd-riser-up"
+  ],
+  "music": "lofi",
+  "collection": "col-berry",
+  "collection_name": "توت",
+  "fontset": "fs-brand",
+  "fontset_name": "علامة تجارية"
+ },
+ "compose_why": "mix: استوديو أبيض",
+ "pace": "fixed",
+ "speech_speed": 1.35,
+ "logo": "logo-classic",
+ "speaker": {
+  "provider": "ElevenLabs",
+  "id": "JIAxGmc1VaVSBIoJ66Ck",
+  "name": "JIAxGmc1VaVSBIoJ66Ck"
+ },
+ "version": 1,
+ "approved": false,
+ "cost": 0.03443,
+ "warnings": [],
+ "log": [
+  {
+   "t": "2026-12-25T01:53:00Z",
+   "msg": "الإعلان جاهز"
+  }
+ ]
+}
