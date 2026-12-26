@@ -1,0 +1,235 @@
+{
+ "id": "20261226-6748a1",
+ "created": "2026-12-26T22:29:06Z",
+ "status": "ready",
+ "source": "picked",
+ "product": {
+  "id": "694868",
+  "name": "منصة شحن متعدد KOVOL-120W",
+  "url": "https://bluem.co/ar/dbyRblX",
+  "price": 17.0,
+  "regular_price": null,
+  "currency": "SAR",
+  "images": [
+   "https://cdn.salla.sa/dPNRyP/f1568837-bc7b-4e94-8c67-3e7da3847a73-498.28178694158x500-2Ks47GhqMJ1bTlNTA5hWkXcmMAIbtXCB8oVz0Ser.png",
+   "https://cdn.salla.sa/dPNRyP/ed95488e-b400-49db-a26b-cc927bfdc87e-996.56357388316x1000-2Ks47GhqMJ1bTlNTA5hWkXcmMAIbtXCB8oVz0Ser.png",
+   "https://cdn.salla.sa/dPNRyP/db041a2b-f030-4b26-a78e-055688b18198-916.13924050633x1000-OlOY41zGnh21fxx4lHY4FKNbar5ErlGNPcCPK91l.png",
+   "https://cdn.salla.sa/dPNRyP/79f81999-6162-4faf-bc20-314cc70ca52e-917.72151898734x1000-AUo0takaPFu4Eghybd74yXkVjOoeqs0yMBYkxrq8.png"
+  ],
+  "description": "جاهز",
+  "quantity": 1,
+  "unlimited": false,
+  "status": "sale",
+  "categories": [],
+  "brand": "KOVOL",
+  "subtitle": "",
+  "promotion": "",
+  "options": [],
+  "weight": 1,
+  "sku": "1239",
+  "specs": [],
+  "checked": "2026-12-26T22:29:05Z",
+  "store_specs": [],
+  "manual_specs": [],
+  "feature_text": ""
+ },
+ "note": "",
+ "updated": "2026-12-26T22:32:19Z",
+ "script": {
+  "hook": [
+   "*٣... ٢... ١*",
+   "المفاجأة بالأخير"
+  ],
+  "words": [
+   "سفر",
+   "مطار",
+   "فندق",
+   "مكتب",
+   "جوال",
+   "أجهزة",
+   "طاولة",
+   "ترتيب",
+   "بيت",
+   "شحن"
+  ],
+  "title": "KOVOL-120W",
+  "subtitle": "منصة شحن متعدد",
+  "specs": [
+   {
+    "value": "120W",
+    "label": "قدرة"
+   },
+   {
+    "value": "KOVOL",
+    "label": "ماركة"
+   },
+   {
+    "value": "متعدد",
+    "label": "شحن"
+   }
+  ],
+  "labels": {
+   "specs_title": "وش داخل الصندوق",
+   "price_title": "الوعد اللي وعدتك",
+   "price_note": "سعر القطعة",
+   "installment": "",
+   "limited": "باقي قطعة وحدة",
+   "cta": "اطلب منصتك"
+  },
+  "end": [
+   "شوف بنفسك",
+   "*اشحن وانطلق*"
+  ],
+  "vo": {
+   "hook": "[excited] ثلاثة... اثنين... واحد. افتح الصندوق معي. وفي الآخر، شي حلو وعدتك فيه.",
+   "hero": "وش عندنا هنا؟ منصة شحن متعدد من كوفول. [whispers] كأن شنطة السفر لقت لها بيت.",
+   "specs": "مكتوب عليها مية وعشرين واط. وشحن متعدد، يعني أجهزتك كلها في مكان واحد، بدون ما تدوّر على فيشة لكل جهاز.",
+   "price": "والشي اللي وعدتك فيه؟ سعرها. سبعة عشر ريال بس. [excited] والكمية؟ قطعة وحدة.",
+   "cta": "افتح الصفحة وشوفها بنفسك، وتعرف ليش تستاهل مكان في الشنطة. اشحن وانطلق."
+  },
+  "caption": "منصة شحن متعدد KOVOL-120W بسبعة عشر ريال. باقي قطعة وحدة! #المصباح_الأزرق #شاحن #سفر",
+  "template": "impact",
+  "music": "Upbeat playful instrumental with a ticking countdown intro that opens into a bright, light electro-pop groove, plucky synth, soft claps and a subtle bassline, travel-adventure feel, around 112 BPM, friendly and curious mood, a small sparkle hit on the reveal",
+  "angle": "عد تنازلي + فتح الصندوق",
+  "tone": "ودود وخفيف دم",
+  "recipe": {
+   "hook": "countdown",
+   "body": "unbox",
+   "cta": "curiosity",
+   "tone": "ودود وخفيف دم",
+   "voice_of": "راوي قصة",
+   "twist": "اختم بجملة قصيرة جداً من كلمتين",
+   "segment": "مسافر"
+  }
+ },
+ "caption": "منصة شحن متعدد KOVOL-120W بسبعة عشر ريال. باقي قطعة وحدة! #المصباح_الأزرق #شاحن #سفر",
+ "total": 37.58,
+ "voice": "eleven",
+ "music_used": "ai",
+ "music_stem": true,
+ "mix_volume": 0.13,
+ "sfx": 17,
+ "sfx_pack": "retro",
+ "recipe": {
+  "hook": "countdown",
+  "body": "unbox",
+  "cta": "curiosity",
+  "tone": "ودود وخفيف دم",
+  "voice_of": "راوي قصة",
+  "twist": "اختم بجملة قصيرة جداً من كلمتين",
+  "segment": "مسافر"
+ },
+ "scenes": {
+  "hook": [
+   0.0,
+   7.058
+  ],
+  "hero": [
+   7.058,
+   7.019
+  ],
+  "specs": [
+   14.077,
+   8.695
+  ],
+  "price": [
+   22.772,
+   6.443
+  ],
+  "cta": [
+   29.215,
+   7.769
+  ]
+ },
+ "template": "compose",
+ "seed": 824185,
+ "composition": {
+  "base": "ad-modern-pop",
+  "base_name": "بوب ملوّن",
+  "mode": "mix",
+  "industry": "electronics",
+  "scenes": {
+   "hook": {
+    "scene": "sc-hook-sticker",
+    "text_fx": "tx-bounce-in",
+    "product_fx": "pr-spin3d"
+   },
+   "hero": {
+    "scene": "sc-hero-fan",
+    "text_fx": "tx-bounce-in",
+    "product_fx": "pr-tilt"
+   },
+   "specs": {
+    "scene": "sc-specs-bento",
+    "text_fx": "tx-pop",
+    "product_fx": "pr-jelly"
+   },
+   "price": {
+    "scene": "sc-price-card",
+    "text_fx": "tx-skew",
+    "product_fx": "pr-flip"
+   },
+   "cta": {
+    "scene": "sc-cta-button",
+    "text_fx": "tx-bounce-in",
+    "product_fx": "pr-zoomblur"
+   }
+  },
+  "bg": "bg-palette-dots",
+  "frame": null,
+  "overlays": [],
+  "transitions": [
+   "tr-bubbles",
+   "tr-rings",
+   "tr-tiles",
+   "tr-halftone"
+  ],
+  "fonts": {
+   "head": "font-changa",
+   "body": "font-noto-kufi-arabic"
+  },
+  "palette": {
+   "acc": "#f8fcac",
+   "acc2": "#b7dabb",
+   "head": "#f8fcac",
+   "card": "#f8fcac",
+   "card_ink": "#4a1414",
+   "tx": [
+    "#f8fcac",
+    "#b7dabb"
+   ],
+   "fixed": true,
+   "bg": "#4a1414",
+   "bg2": "#c94e4e"
+  },
+  "sounds": [
+   "snd-pack-retro",
+   "snd-bubble",
+   "snd-sizzle"
+  ],
+  "music": "house",
+  "collection": "ki-ds",
+  "collection_name": "kids",
+  "fontset": "fs-tech",
+  "fontset_name": "تقني"
+ },
+ "compose_why": "mix: بوب ملوّن",
+ "pace": "fixed",
+ "speech_speed": 1.35,
+ "logo": "logo-classic",
+ "speaker": {
+  "provider": "ElevenLabs",
+  "id": "JIAxGmc1VaVSBIoJ66Ck",
+  "name": "JIAxGmc1VaVSBIoJ66Ck"
+ },
+ "version": 1,
+ "approved": false,
+ "cost": 0.03258,
+ "warnings": [],
+ "log": [
+  {
+   "t": "2026-12-26T22:32:19Z",
+   "msg": "الإعلان جاهز"
+  }
+ ]
+}

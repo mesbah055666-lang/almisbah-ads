@@ -15,16 +15,6 @@
   "studio"
  ],
  "recent_lines": [
-  "أخيراً نزل عندنا",
-  "خطوة وحدة ويوصلك",
-  "وصلنا شي حلو.",
-  "من أول نظرة يعجبك.",
-  "256 جيجا، بطارية ١١ الف، كاميرا 108 ميجا بكسل",
-  "كله بـ 1880 ريال.",
-  "اطلب الحين، والرابط في الحساب.",
-  "من الداخل",
-  "خذه بـ",
-  "احجز قطعتك",
   "بخور إماراتي جاهز لهديتك",
   "بخور إماراتي وهدية تفوح",
   "[excited] بخور إماراتي، وجاهز. وهديتك خلصت.",
@@ -54,18 +44,19 @@
   "فاجئ أحد تحبه. عبوة صغيرة، وابتسامة تكبر. من المصباح الأزرق.",
   "التفاصيل بإيجاز",
   "والمفاجأة",
-  "اطلب عصيرك"
+  "اطلب عصيرك",
+  "٣... ٢... ١ المفاجأة بالأخير",
+  "شوف بنفسك اشحن وانطلق",
+  "[excited] ثلاثة... اثنين... واحد. افتح الصندوق معي. وفي الآخر، شي حلو وعدتك فيه.",
+  "وش عندنا هنا؟ منصة شحن متعدد من كوفول. [whispers] كأن شنطة السفر لقت لها بيت.",
+  "مكتوب عليها مية وعشرين واط. وشحن متعدد، يعني أجهزتك كلها في مكان واحد، بدون ما تدوّر على فيشة لكل جهاز.",
+  "والشي اللي وعدتك فيه؟ سعرها. سبعة عشر ريال بس. [excited] والكمية؟ قطعة وحدة.",
+  "افتح الصفحة وشوفها بنفسك، وتعرف ليش تستاهل مكان في الشنطة. اشحن وانطلق.",
+  "وش داخل الصندوق",
+  "الوعد اللي وعدتك",
+  "اطلب منصتك"
  ],
  "recent_recipes": [
-  {
-   "hook": "pov",
-   "body": "cascade",
-   "cta": "direct",
-   "tone": "حماسي وسريع",
-   "voice_of": "عميل جرّبه",
-   "twist": "",
-   "segment": ""
-  },
   {
    "hook": "usthem",
    "body": "pas",
@@ -128,29 +119,18 @@
    "voice_of": "مذيع واثق",
    "twist": "",
    "segment": "محب للفخامة"
+  },
+  {
+   "hook": "countdown",
+   "body": "unbox",
+   "cta": "curiosity",
+   "tone": "ودود وخفيف دم",
+   "voice_of": "راوي قصة",
+   "twist": "اختم بجملة قصيرة جداً من كلمتين",
+   "segment": "مسافر"
   }
  ],
  "recent_parts": [
-  "tr-flash",
-  "tr-slices",
-  "sc-hook-count",
-  "tx-stamp",
-  "pr-drop",
-  "sc-hero-center",
-  "tx-pop",
-  "pr-popspin",
-  "sc-specs-stack",
-  "tx-pop",
-  "pr-pulse",
-  "sc-price-burst",
-  "tx-stamp",
-  "pr-pulse",
-  "sc-cta-ticket",
-  "tx-pop",
-  "pr-jelly",
-  "bg-palette-split",
-  "ov-grain",
-  "tr-flare",
   "tr-iris",
   "tr-split",
   "tr-ink",
@@ -190,18 +170,37 @@
   "pr-rise",
   "sc-cta-delivery",
   "tx-cinema",
-  "pr-dolly"
+  "pr-dolly",
+  "bg-palette-dots",
+  "tr-bubbles",
+  "tr-rings",
+  "tr-tiles",
+  "tr-halftone",
+  "sc-hook-sticker",
+  "tx-bounce-in",
+  "pr-spin3d",
+  "sc-hero-fan",
+  "tx-bounce-in",
+  "pr-tilt",
+  "sc-specs-bento",
+  "tx-pop",
+  "pr-jelly",
+  "sc-price-card",
+  "tx-skew",
+  "pr-flip",
+  "sc-cta-button",
+  "tx-bounce-in",
+  "pr-zoomblur"
  ],
  "recent_ads": [
-  "ad-tech-blue",
   "ad-tech-blueprint",
   "ad-tech-studio",
   "ad-sale-blast",
   "ad-food-paper",
-  "ad-estate-lux"
+  "ad-estate-lux",
+  "ad-modern-pop"
  ],
  "recent_collections": [
-  "col-royal-gold",
   "col-mono-light",
   "col-misbah-rainbow",
   "col-coral",
@@ -210,10 +209,10 @@
   "col-cherry",
   "col-berry",
   "mi-nt",
-  "col-ocean"
+  "col-ocean",
+  "ki-ds"
  ],
  "recent_fontsets": [
-  "fs-kids",
   "fs-fun",
   "fs-calligraphy",
   "fs-heritage",
@@ -222,7 +221,8 @@
   "fs-playful",
   "fs-brand",
   "fs-sale",
-  "fs-fun"
+  "fs-fun",
+  "fs-tech"
  ],
  "connected": {
   "salla": "2026-12-21T16:57:29Z"
