@@ -1,0 +1,238 @@
+{
+ "id": "20261226-867eb6",
+ "created": "2026-12-26T22:41:24Z",
+ "status": "ready",
+ "source": "picked",
+ "product": {
+  "id": "6563977",
+  "name": "عطر فيكتور نوير 100 مل",
+  "url": "https://bluem.co/ar/pAzBpjN",
+  "price": 23.0,
+  "regular_price": null,
+  "currency": "SAR",
+  "images": [
+   "https://cdn.salla.sa/dPNRyP/fd3513cc-0385-476a-89f8-77fcd07359c3-230.51735428946x500-xEhkIPEVYJCzIbEjXcfGPou3rcHYEic6RnYG6Ewj.png",
+   "https://cdn.salla.sa/dPNRyP/51a17757-efc0-426e-8d92-9071892064af-461.03470857891x1000-xEhkIPEVYJCzIbEjXcfGPou3rcHYEic6RnYG6Ewj.png",
+   "https://cdn.salla.sa/dPNRyP/a5fe1ba2-93c6-44fc-bd4d-0244d01d3ade-461.03470857891x1000-5RSmwpVZqFe13BvTQqK3IxLmvkwM0AGZmiJzR17A.png",
+   "https://cdn.salla.sa/dPNRyP/354a9701-a6b3-465c-bc4d-531feb80f1e9-461.03470857891x1000-ncOEZJR1B2toecCX04IXoTLZPentov7T255ZdBLA.png",
+   "https://cdn.salla.sa/dPNRyP/41da57c8-f60d-4d86-9a92-fdcf41bcde27-985.91549295775x1000-8o7oWCUGoCx2XZrVqEpUi9UI7YUCeTOV1FIsPj5H.png"
+  ],
+  "description": "عطر \"ريفيل فيكتور نوار\" – سحر الغموض والأناقة الهادئة\n اكتشف عمق الأناقة مع عطر \" ريفيل فيكتور نوار \" ، العطر الذي يجمع بين الفخامة الكلاسيكية واللمسة العصرية الجذابة. صُمم هذا العطر ليحاكي أرقى لحظات الاسترخاء والهدوء، مما يجعله الرفيق المثالي لكل من يبحث عن بصمة عطرية مميزة وهادئة في آنٍ واحد.\n مميزات العطر : \n  تركيبة فاخرة : يتميز بمزيج متناغم يمنحك شعوراً بالفخامة والسكينة، مما يجعله مناسباً لكل الأوقات التي تبحث فيها عن التميز بأسلوب ناعم.\n  تصميم فني : تأتي الزجاجة بلمسات ذهبية وتفاصيل دقيقة تزيد من فخامتها، لتكون قطعة فنية تليق باختياراتك الراقية في متجر \"المصباح الأزرق\".\n  تجربة حسية : يجسد العطر في تفاصيله روح الغموض الجذاب، مما يجعله خياراً لا يقاوم لمن يعشقون العطور التي تحكي قصة من الفخامة والنعومة.",
+  "quantity": 1,
+  "unlimited": false,
+  "status": "sale",
+  "categories": [
+   "1900794656"
+  ],
+  "brand": null,
+  "subtitle": "",
+  "promotion": "",
+  "options": [],
+  "weight": 1,
+  "sku": "8100744403715",
+  "specs": [],
+  "checked": "2026-12-26T22:41:23Z",
+  "store_specs": [],
+  "manual_specs": [],
+  "feature_text": ""
+ },
+ "note": "",
+ "updated": "2026-12-26T22:44:49Z",
+ "script": {
+  "hook": [
+   "*١٠٠* مل",
+   "غموض هادئ"
+  ],
+  "words": [
+   "دوام",
+   "اجتماعات",
+   "مقابلة عمل",
+   "عشاء",
+   "سهرة",
+   "مناسبات",
+   "هدية",
+   "يومي",
+   "مكتب",
+   "استرخاء"
+  ],
+  "title": "Revel Victor Noir",
+  "subtitle": "عطر الأناقة الهادئة",
+  "specs": [
+   {
+    "value": "100 مل",
+    "label": "السعة"
+   },
+   {
+    "value": "ذهبية",
+    "label": "لمسات الزجاجة"
+   },
+   {
+    "value": "فاخرة",
+    "label": "التركيبة"
+   }
+  ],
+  "labels": {
+   "specs_title": "ثلاثة أسباب",
+   "price_title": "وكل هذا بـ",
+   "price_note": "عبوة ١٠٠ مل",
+   "installment": "",
+   "limited": "قطعة وحدة بس",
+   "cta": "خذ عطرك"
+  },
+  "end": [
+   "الأناقة الهادئة",
+   "ما تحتاج *صوت*"
+  ],
+  "vo": {
+   "hook": "[calm] مية مل. وهذي نهاية القصة: موظف يدخل مكتبه، وحضوره هادي، وفيه غموض ما تشبع منه. خلنا نرجع للبداية.",
+   "hero": "البداية كانت زجاجة. ريفيل فيكتور نوار. لمسات ذهبية وتفاصيل دقيقة، كأنها قطعة فنية على مكتبك.",
+   "specs": "السبب الأول: مية مل بين يديك. الثاني: زجاجة بلمسات ذهبية تليق بذوقك. [whispers] والثالث، وهو الأقوى: تركيبة فاخرة تعطيك سكينة وفخامة، وروح غموض جذاب.",
+   "price": "وكل هذا بثلاثة وعشرين ريال بس. [excited] وفي المخزون قطعة وحدة.",
+   "cta": "ضغطة وحدة تكمل الطلب، ويطرق بابك المندوب. والأناقة الهادئة، ما تحتاج صوت."
+  },
+  "caption": "ريفيل فيكتور نوار ١٠٠ مل، غموض وأناقة هادئة بلمسات ذهبية. من المصباح الأزرق #عطور #فيكتور_نوار #المصباح_الأزرق",
+  "template": "studio",
+  "music": "Elegant cinematic lo-fi instrumental, mysterious and calm, soft deep piano, warm sustained strings, subtle low bass pulse, light airy pads, slow-to-medium tempo around 80 BPM, luxurious and confident storytelling mood, gentle build toward the end",
+  "angle": "رقم يلفت + ثلاث أسباب",
+  "tone": "واثق وهادئ",
+  "recipe": {
+   "hook": "stat",
+   "body": "three",
+   "cta": "easy",
+   "tone": "واثق وهادئ",
+   "voice_of": "راوي قصة",
+   "twist": "ابدأ بالنتيجة النهائية وارجع للبداية",
+   "segment": "موظف"
+  }
+ },
+ "caption": "ريفيل فيكتور نوار ١٠٠ مل، غموض وأناقة هادئة بلمسات ذهبية. من المصباح الأزرق #عطور #فيكتور_نوار #المصباح_الأزرق",
+ "total": 44.18,
+ "voice": "eleven",
+ "music_used": "ai",
+ "music_stem": true,
+ "mix_volume": 0.13,
+ "sfx": 11,
+ "sfx_pack": "soft",
+ "recipe": {
+  "hook": "stat",
+  "body": "three",
+  "cta": "easy",
+  "tone": "واثق وهادئ",
+  "voice_of": "راوي قصة",
+  "twist": "ابدأ بالنتيجة النهائية وارجع للبداية",
+  "segment": "موظف"
+ },
+ "scenes": {
+  "hook": [
+   0.0,
+   10.016
+  ],
+  "hero": [
+   10.016,
+   8.194
+  ],
+  "specs": [
+   18.209,
+   14.062
+  ],
+  "price": [
+   32.271,
+   4.863
+  ],
+  "cta": [
+   37.134,
+   6.446
+  ]
+ },
+ "template": "compose",
+ "seed": 632480,
+ "composition": {
+  "base": "ad-tech-studio",
+  "base_name": "استوديو أبيض",
+  "mode": "mix",
+  "industry": "brand",
+  "scenes": {
+   "hook": {
+    "scene": "sc-hook-cine",
+    "text_fx": "tx-mask-up",
+    "product_fx": "pr-drop"
+   },
+   "hero": {
+    "scene": "sc-hero-plate",
+    "text_fx": "tx-mask-up",
+    "product_fx": "pr-slide"
+   },
+   "specs": {
+    "scene": "sc-specs-chips",
+    "text_fx": "tx-mask-up",
+    "product_fx": "pr-float"
+   },
+   "price": {
+    "scene": "sc-price-burst",
+    "text_fx": "tx-mask-up",
+    "product_fx": "pr-pulse"
+   },
+   "cta": {
+    "scene": "sc-cta-mini",
+    "text_fx": "tx-mask-up",
+    "product_fx": "pr-lift"
+   }
+  },
+  "bg": "bg-palette",
+  "frame": null,
+  "overlays": [],
+  "transitions": [
+   "tr-curtain",
+   "tr-iris",
+   "tr-diag",
+   "tr-pixels"
+  ],
+  "fonts": {
+   "head": "font-readex-pro",
+   "body": "font-tajawal"
+  },
+  "palette": {
+   "acc": "#ec5f0a",
+   "acc2": "#f3b33e",
+   "head": "#ec5f0a",
+   "card": "#ffffff",
+   "card_ink": "#330072",
+   "tx": [
+    "#ec5f0a",
+    "#f3b33e"
+   ],
+   "fixed": true,
+   "bg": "#330072",
+   "bg2": "#8c0dce"
+  },
+  "sounds": [
+   "snd-pack-soft",
+   "snd-glass",
+   "snd-riser-up"
+  ],
+  "music": "lofi",
+  "collection": "hallo-ween",
+  "collection_name": "halloween",
+  "fontset": "fs-modern",
+  "fontset_name": "عصري نظيف"
+ },
+ "compose_why": "mix: استوديو أبيض",
+ "pace": "fixed",
+ "speech_speed": 1.35,
+ "logo": "logo-classic",
+ "speaker": {
+  "provider": "ElevenLabs",
+  "id": "JIAxGmc1VaVSBIoJ66Ck",
+  "name": "JIAxGmc1VaVSBIoJ66Ck"
+ },
+ "version": 1,
+ "approved": false,
+ "cost": 0.03378,
+ "warnings": [],
+ "log": [
+  {
+   "t": "2026-12-26T22:44:49Z",
+   "msg": "الإعلان جاهز"
+  }
+ ]
+}

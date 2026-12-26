@@ -15,16 +15,6 @@
   "studio"
  ],
  "recent_lines": [
-  "بخور إماراتي جاهز لهديتك",
-  "بخور إماراتي وهدية تفوح",
-  "[excited] بخور إماراتي، وجاهز. وهديتك خلصت.",
-  "تخيّل الباب ينفتح، وتدخل وبيدك روائع النبيل. أول ما يشمّها، يبتسم قبل لا يقول شكراً.",
-  "بخور إماراتي، أربعين جرام، وجاهز. ما عليه إلا يهديه ويفرح.",
-  "[excited] وسعره ثمانية وعشرين ريال، وكان بخمسة وثلاثين. وتمارا تقسّطه عليك.",
-  "[calm] اختر الشخص، والباقي علينا. من المصباح الأزرق.",
-  "ليش هو هدية",
-  "هديتك بـ",
-  "أهدِ الآن",
   "شوف الطبخ من برّا",
   "قرمشة بدون زيت المصباح الأزرق",
   "أغلب الناس يفتحون السلة كل شوي، وتطلع الحرارة. [whispers] والأذكياء... يتفرجون من النافذة.",
@@ -54,18 +44,19 @@
   "افتح الصفحة وشوفها بنفسك، وتعرف ليش تستاهل مكان في الشنطة. اشحن وانطلق.",
   "وش داخل الصندوق",
   "الوعد اللي وعدتك",
-  "اطلب منصتك"
+  "اطلب منصتك",
+  "١٠٠ مل غموض هادئ",
+  "الأناقة الهادئة ما تحتاج صوت",
+  "[calm] مية مل. وهذي نهاية القصة: موظف يدخل مكتبه، وحضوره هادي، وفيه غموض ما تشبع منه. خلنا نرجع للبداية.",
+  "البداية كانت زجاجة. ريفيل فيكتور نوار. لمسات ذهبية وتفاصيل دقيقة، كأنها قطعة فنية على مكتبك.",
+  "السبب الأول: مية مل بين يديك. الثاني: زجاجة بلمسات ذهبية تليق بذوقك. [whispers] والثالث، وهو الأقوى: تركيبة فاخرة تعطيك سكينة وفخامة، وروح غموض جذاب.",
+  "وكل هذا بثلاثة وعشرين ريال بس. [excited] وفي المخزون قطعة وحدة.",
+  "ضغطة وحدة تكمل الطلب، ويطرق بابك المندوب. والأناقة الهادئة، ما تحتاج صوت.",
+  "ثلاثة أسباب",
+  "وكل هذا بـ",
+  "خذ عطرك"
  ],
  "recent_recipes": [
-  {
-   "hook": "usthem",
-   "body": "pas",
-   "cta": "direct",
-   "tone": "حماسي وسريع",
-   "voice_of": "عميل جرّبه",
-   "twist": "كلّم المشاهد باسم فئته (يا الطلاب / يا اللي تحب القيمنق...) حسب المنتج",
-   "segment": "محب ألعاب"
-  },
   {
    "hook": "stat",
    "body": "asmr",
@@ -128,29 +119,18 @@
    "voice_of": "راوي قصة",
    "twist": "اختم بجملة قصيرة جداً من كلمتين",
    "segment": "مسافر"
+  },
+  {
+   "hook": "stat",
+   "body": "three",
+   "cta": "easy",
+   "tone": "واثق وهادئ",
+   "voice_of": "راوي قصة",
+   "twist": "ابدأ بالنتيجة النهائية وارجع للبداية",
+   "segment": "موظف"
   }
  ],
  "recent_parts": [
-  "tr-iris",
-  "tr-split",
-  "tr-ink",
-  "sc-hook-split",
-  "tx-elastic",
-  "pr-steam",
-  "sc-hero-type",
-  "tx-mask-up",
-  "pr-jelly",
-  "sc-specs-bubbles",
-  "tx-wave",
-  "pr-lift",
-  "sc-price-tag",
-  "tx-mask-up",
-  "pr-swing",
-  "sc-cta-card",
-  "tx-mask-up",
-  "pr-tilt",
-  "bg-palette-waves",
-  "fr-gold",
   "ov-bubbles",
   "tr-shutter",
   "tr-curtain",
@@ -190,18 +170,37 @@
   "pr-flip",
   "sc-cta-button",
   "tx-bounce-in",
-  "pr-zoomblur"
+  "pr-zoomblur",
+  "bg-palette",
+  "tr-curtain",
+  "tr-iris",
+  "tr-diag",
+  "tr-pixels",
+  "sc-hook-cine",
+  "tx-mask-up",
+  "pr-drop",
+  "sc-hero-plate",
+  "tx-mask-up",
+  "pr-slide",
+  "sc-specs-chips",
+  "tx-mask-up",
+  "pr-float",
+  "sc-price-burst",
+  "tx-mask-up",
+  "pr-pulse",
+  "sc-cta-mini",
+  "tx-mask-up",
+  "pr-lift"
  ],
  "recent_ads": [
-  "ad-tech-blueprint",
   "ad-tech-studio",
   "ad-sale-blast",
   "ad-food-paper",
   "ad-estate-lux",
-  "ad-modern-pop"
+  "ad-modern-pop",
+  "ad-tech-studio"
  ],
  "recent_collections": [
-  "col-mono-light",
   "col-misbah-rainbow",
   "col-coral",
   "col-mint",
@@ -210,10 +209,10 @@
   "col-berry",
   "mi-nt",
   "col-ocean",
-  "ki-ds"
+  "ki-ds",
+  "hallo-ween"
  ],
  "recent_fontsets": [
-  "fs-fun",
   "fs-calligraphy",
   "fs-heritage",
   "fs-classic",
@@ -222,7 +221,8 @@
   "fs-brand",
   "fs-sale",
   "fs-fun",
-  "fs-tech"
+  "fs-tech",
+  "fs-modern"
  ],
  "connected": {
   "salla": "2026-12-21T16:57:29Z"
