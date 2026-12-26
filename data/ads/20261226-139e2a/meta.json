@@ -1,0 +1,242 @@
+{
+ "id": "20261226-139e2a",
+ "created": "2026-12-26T18:46:52Z",
+ "status": "ready",
+ "source": "picked",
+ "product": {
+  "id": "3606084",
+  "name": "عصير الربيع توت مشكل 330م*",
+  "url": "https://bluem.co/ar/VDleXVl",
+  "price": 3.0,
+  "regular_price": null,
+  "currency": "SAR",
+  "images": [
+   "https://cdn.salla.sa/dPNRyP/d51344c4-c758-4ccc-a966-09e39c18d148-500x493.18181818182-4FlEs4ztrpyyjFpuGZFxqARGVoDHZGqIFjZBWP3Z.png",
+   "https://cdn.salla.sa/dPNRyP/8226f9e2-c826-487c-8aee-4ae876612a55-1000x986.36363636364-4FlEs4ztrpyyjFpuGZFxqARGVoDHZGqIFjZBWP3Z.png"
+  ],
+  "description": "جاهز",
+  "quantity": 8,
+  "unlimited": false,
+  "status": "sale",
+  "categories": [
+   "2101822730",
+   "1332122689"
+  ],
+  "brand": "الربيع",
+  "subtitle": "",
+  "promotion": "",
+  "options": [],
+  "weight": 1,
+  "sku": "6281026175727",
+  "specs": [],
+  "checked": "2026-12-26T18:46:51Z",
+  "store_specs": [],
+  "manual_specs": [],
+  "feature_text": ""
+ },
+ "note": "",
+ "updated": "2026-12-26T18:48:57Z",
+ "script": {
+  "hook": [
+   "وين ألقى",
+   "*توت مشكل*؟"
+  ],
+  "words": [
+   "ضيافة",
+   "جلسة",
+   "سفرة",
+   "استراحة",
+   "هدية",
+   "مشوار",
+   "فطور",
+   "سهرة",
+   "عصرية",
+   "مفاجأة"
+  ],
+  "title": "عصير الربيع توت مشكل",
+  "subtitle": "نكهة توت مشكل",
+  "specs": [
+   {
+    "value": "توت مشكل",
+    "label": "النكهة"
+   },
+   {
+    "value": "330 مل",
+    "label": "الحجم"
+   },
+   {
+    "value": "جاهز",
+    "label": "للشرب"
+   },
+   {
+    "value": "الربيع",
+    "label": "العلامة"
+   }
+  ],
+  "labels": {
+   "specs_title": "التفاصيل بإيجاز",
+   "price_title": "والمفاجأة",
+   "price_note": "عبوة 330 مل",
+   "installment": "",
+   "limited": "",
+   "cta": "اطلب عصيرك"
+  },
+  "end": [
+   "*فاجئ* أحد تحبه",
+   "من الربيع"
+  ],
+  "vo": {
+   "hook": "[calm] تدوّر على عصير توت مشكل؟",
+   "hero": "عصير الربيع. توت مشكل، بنكهة تعرف تختارها.",
+   "specs": "ثلاثمية وثلاثين مل. جاهز. وباسم الربيع.",
+   "price": "[excited] وسعره؟ ثلاثة ريال.",
+   "cta": "فاجئ أحد تحبه. عبوة صغيرة، وابتسامة تكبر. من المصباح الأزرق."
+  },
+  "caption": "عصير الربيع توت مشكل 330 مل، جاهز. مفاجأة صغيرة لأحد تحبه بثلاثة ريال فقط #عصير_الربيع #توت #المصباح_الأزرق",
+  "template": "studio",
+  "music": "Elegant, minimal luxury instrumental. Soft piano chords with warm light strings and a subtle deep bass pulse, slow-to-medium tempo around 90 BPM, confident and refined mood, gentle bell accent at the price reveal, clean and airy like a premium broadcast promo.",
+  "angle": "سؤال يفتح فضول + شلال المزايا",
+  "tone": "فخم وقليل الكلام",
+  "recipe": {
+   "hook": "question",
+   "body": "cascade",
+   "cta": "gift",
+   "tone": "فخم وقليل الكلام",
+   "voice_of": "مذيع واثق",
+   "twist": "",
+   "segment": "محب للفخامة"
+  }
+ },
+ "caption": "عصير الربيع توت مشكل 330 مل، جاهز. مفاجأة صغيرة لأحد تحبه بثلاثة ريال فقط #عصير_الربيع #توت #المصباح_الأزرق",
+ "total": 18.68,
+ "voice": "eleven",
+ "music_used": "ai",
+ "music_stem": true,
+ "mix_volume": 0.13,
+ "sfx": 13,
+ "sfx_pack": "cinematic",
+ "recipe": {
+  "hook": "question",
+  "body": "cascade",
+  "cta": "gift",
+  "tone": "فخم وقليل الكلام",
+  "voice_of": "مذيع واثق",
+  "twist": "",
+  "segment": "محب للفخامة"
+ },
+ "scenes": {
+  "hook": [
+   0.0,
+   2.094
+  ],
+  "hero": [
+   2.094,
+   3.935
+  ],
+  "specs": [
+   6.029,
+   3.804
+  ],
+  "price": [
+   9.833,
+   2.302
+  ],
+  "cta": [
+   12.134,
+   5.95
+  ]
+ },
+ "template": "compose",
+ "seed": 909842,
+ "composition": {
+  "base": "ad-estate-lux",
+  "base_name": "عقار فاخر",
+  "mode": "mix",
+  "industry": "food",
+  "scenes": {
+   "hook": {
+    "scene": "sc-hook-wall",
+    "text_fx": "tx-cinema",
+    "product_fx": "pr-dolly"
+   },
+   "hero": {
+    "scene": "sc-hero-circle",
+    "text_fx": "tx-rise",
+    "product_fx": "pr-wipe"
+   },
+   "specs": {
+    "scene": "sc-specs-list",
+    "text_fx": "tx-bounce-in",
+    "product_fx": "pr-push"
+   },
+   "price": {
+    "scene": "sc-price-plaque",
+    "text_fx": "tx-fade",
+    "product_fx": "pr-rise"
+   },
+   "cta": {
+    "scene": "sc-cta-delivery",
+    "text_fx": "tx-cinema",
+    "product_fx": "pr-dolly"
+   }
+  },
+  "bg": "bg-palette-waves",
+  "frame": "fr-gold",
+  "overlays": [
+   "ov-bubbles"
+  ],
+  "transitions": [
+   "tr-shutter",
+   "tr-curtain",
+   "tr-flare",
+   "tr-doors"
+  ],
+  "fonts": {
+   "head": "font-marhey",
+   "body": "font-tajawal"
+  },
+  "palette": {
+   "acc": "#0077b6",
+   "acc2": "#90e0ef",
+   "head": "#90e0ef",
+   "card": "#ffffff",
+   "card_ink": "#004d76",
+   "tx": [
+    "#0077b6",
+    "#90e0ef"
+   ],
+   "fixed": true,
+   "bg": "#001e2d",
+   "bg2": "#005f92"
+  },
+  "sounds": [
+   "snd-pack-cinematic",
+   "snd-door",
+   "snd-cash"
+  ],
+  "music": "lofi",
+  "collection": "col-ocean",
+  "collection_name": "محيط",
+  "fontset": "fs-fun",
+  "fontset_name": "مرح"
+ },
+ "compose_why": "mix: عقار فاخر",
+ "pace": "fixed",
+ "speech_speed": 1.35,
+ "logo": "logo-classic",
+ "speaker": {
+  "provider": "ElevenLabs",
+  "id": "JIAxGmc1VaVSBIoJ66Ck",
+  "name": "JIAxGmc1VaVSBIoJ66Ck"
+ },
+ "version": 1,
+ "approved": false,
+ "cost": 0.02919,
+ "warnings": [],
+ "log": [
+  {
+   "t": "2026-12-26T18:48:57Z",
+   "msg": "الإعلان جاهز"
+  }
+ ]
+}

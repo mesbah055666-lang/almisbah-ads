@@ -15,16 +15,6 @@
   "studio"
  ],
  "recent_lines": [
-  "اطلب هديتك",
-  "ثلاثة أشياء والأخيرة تستاهل",
-  "حمّل التطبيق وشوف بنفسك",
-  "[calm] ثلاثة أشياء في تطبيق واحد. والثالثة؟ آخر الإعلان.",
-  "واحد: كل المنتجات وكل الأقسام في جوالك. اثنين: توصيل لين بابك، أو استلام من الفرع الرئيسي. وإذا كنت مسافر وواصل ضباء؟ أكيد فيها.",
-  "[calm] والثالثة: فطائر وبيتزا طازجة، تتجهز وتوصلك بأقل من نصف ساعة. لقيت أحسن من كذا؟",
-  "حمّل التطبيق من آب ستور أو جوجل بلاي. وشوف بنفسك ليش يسألون عنه.",
-  "كل شي تحتاجه",
-  "الوعد الأخير",
-  "حمّل التطبيق",
   "أخيراً نزل عندنا",
   "خطوة وحدة ويوصلك",
   "وصلنا شي حلو.",
@@ -54,18 +44,19 @@
   "اطلبها وأنت جالس مكانك، ونوصلها لين بابك.",
   "تفاصيل تفرق",
   "سعرها اليوم",
-  "اطلبها"
+  "اطلبها",
+  "وين ألقى توت مشكل؟",
+  "فاجئ أحد تحبه من الربيع",
+  "[calm] تدوّر على عصير توت مشكل؟",
+  "عصير الربيع. توت مشكل، بنكهة تعرف تختارها.",
+  "ثلاثمية وثلاثين مل. جاهز. وباسم الربيع.",
+  "[excited] وسعره؟ ثلاثة ريال.",
+  "فاجئ أحد تحبه. عبوة صغيرة، وابتسامة تكبر. من المصباح الأزرق.",
+  "التفاصيل بإيجاز",
+  "والمفاجأة",
+  "اطلب عصيرك"
  ],
  "recent_recipes": [
-  {
-   "hook": "question",
-   "body": "gift",
-   "cta": "direct",
-   "tone": "حماسي وسريع",
-   "voice_of": "صديق يوصي صديقه",
-   "twist": "",
-   "segment": ""
-  },
   {
    "hook": "pov",
    "body": "cascade",
@@ -128,31 +119,18 @@
    "voice_of": "صاحب المتجر",
    "twist": "خلّ الهوك على الشاشة مختلف عن اللي يقوله المعلّق، وكل واحد يكمّل الثاني",
    "segment": ""
+  },
+  {
+   "hook": "question",
+   "body": "cascade",
+   "cta": "gift",
+   "tone": "فخم وقليل الكلام",
+   "voice_of": "مذيع واثق",
+   "twist": "",
+   "segment": "محب للفخامة"
   }
  ],
  "recent_parts": [
-  "tr-iris",
-  "tr-curtain",
-  "sc-hook-reveal",
-  "tx-spin",
-  "pr-rise",
-  "sc-hero-type",
-  "tx-slide-r",
-  "pr-lift",
-  "sc-specs-bento",
-  "tx-fade",
-  "pr-zoomblur",
-  "sc-price-message",
-  "tx-cinema",
-  "pr-lift",
-  "sc-cta-card",
-  "tx-flip",
-  "pr-lift",
-  "bg-rays",
-  "fr-ticker",
-  "ov-confetti",
-  "tr-chevron",
-  "tr-stripes",
   "tr-flash",
   "tr-slices",
   "sc-hook-count",
@@ -190,18 +168,39 @@
   "pr-swing",
   "sc-cta-card",
   "tx-mask-up",
-  "pr-tilt"
+  "pr-tilt",
+  "bg-palette-waves",
+  "fr-gold",
+  "ov-bubbles",
+  "tr-shutter",
+  "tr-curtain",
+  "tr-flare",
+  "tr-doors",
+  "sc-hook-wall",
+  "tx-cinema",
+  "pr-dolly",
+  "sc-hero-circle",
+  "tx-rise",
+  "pr-wipe",
+  "sc-specs-list",
+  "tx-bounce-in",
+  "pr-push",
+  "sc-price-plaque",
+  "tx-fade",
+  "pr-rise",
+  "sc-cta-delivery",
+  "tx-cinema",
+  "pr-dolly"
  ],
  "recent_ads": [
-  "ad-brand-bold",
   "ad-tech-blue",
   "ad-tech-blueprint",
   "ad-tech-studio",
   "ad-sale-blast",
-  "ad-food-paper"
+  "ad-food-paper",
+  "ad-estate-lux"
  ],
  "recent_collections": [
-  "col-electric-lime",
   "col-royal-gold",
   "col-mono-light",
   "col-misbah-rainbow",
@@ -210,7 +209,8 @@
   "col-coffee",
   "col-cherry",
   "col-berry",
-  "mi-nt"
+  "mi-nt",
+  "col-ocean"
  ],
  "recent_fontsets": [
   "fs-kids",
@@ -221,7 +221,8 @@
   "fs-sport",
   "fs-playful",
   "fs-brand",
-  "fs-sale"
+  "fs-sale",
+  "fs-fun"
  ],
  "connected": {
   "salla": "2026-12-21T16:57:29Z"
