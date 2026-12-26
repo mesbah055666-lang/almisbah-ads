@@ -110243,7 +110243,6 @@
    "regular_price": null,
    "currency": "SAR",
    "images": [
-    "https://cdn.salla.sa/dPNRyP/d8ec7023-4e40-46bd-9d24-ab78fb4b84a6-500x500-zywPAgk9FBWE1kmiUAe8As0U3O1u0keRnwK9cCJF.jpg",
     "https://cdn.salla.sa/dPNRyP/a8e68e13-dfc0-4f44-a361-cef26fdd7d25-1000x1000-zywPAgk9FBWE1kmiUAe8As0U3O1u0keRnwK9cCJF.jpg"
    ],
    "description": "جاهز",
@@ -110262,7 +110261,8 @@
    "specs": [],
    "last_ad": null,
    "ads": 0,
-   "checked": "2026-12-24T11:38:55Z"
+   "checked": "2026-12-26T23:04:29Z",
+   "last_made": "2026-12-26T23:07:41Z"
   },
   "917413357": {
    "id": "917413357",

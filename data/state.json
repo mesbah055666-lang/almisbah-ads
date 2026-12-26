@@ -15,16 +15,6 @@
   "studio"
  ],
  "recent_lines": [
-  "وين ألقى توت مشكل؟",
-  "فاجئ أحد تحبه من الربيع",
-  "[calm] تدوّر على عصير توت مشكل؟",
-  "عصير الربيع. توت مشكل، بنكهة تعرف تختارها.",
-  "ثلاثمية وثلاثين مل. جاهز. وباسم الربيع.",
-  "[excited] وسعره؟ ثلاثة ريال.",
-  "فاجئ أحد تحبه. عبوة صغيرة، وابتسامة تكبر. من المصباح الأزرق.",
-  "التفاصيل بإيجاز",
-  "والمفاجأة",
-  "اطلب عصيرك",
   "٣... ٢... ١ المفاجأة بالأخير",
   "شوف بنفسك اشحن وانطلق",
   "[excited] ثلاثة... اثنين... واحد. افتح الصندوق معي. وفي الآخر، شي حلو وعدتك فيه.",
@@ -54,18 +44,19 @@
   "جرّب أول ملعقة، وبتعرف ليش أوصيك فيه. من المصباح الأزرق.",
   "تفاصيل فخمة",
   "وسعره؟",
-  "اطلب عسلك"
+  "اطلب عسلك",
+  "زمان: سلك الحين: GUESS",
+  "زمان سلك والحين لمعة",
+  "[excited] زمان، سماعتك سلك يتشابك في جيبك. والحين؟ سماعة سودا لامعة، عليها شعار GUESS الذهبي.",
+  "علبة سودا تلمع، وشعار ذهبي، ومعها تعليقة معدنية ذهبية تعلقها وين ما تبي. تطلعها، والعيون عليها.",
+  "خمس ساعات موسيقى بشحنة وحدة. مكبر صوت ثلاثة عشر ملم، وميكروفون للمكالمات، وتحكم باللمس. وتشحنها من منفذ تايب سي.",
+  "طيب، تحدي صغير: لقيت أحسن من كذا بهالسعر؟ دوّر. [whispers] ستة وتسعين ريال بس. والكمية؟ قطعة وحدة.",
+  "[excited] إذا القطعة الأخيرة من نصيبك، اضغط وسجّلها باسمك. من المصباح الأزرق. زمان سلك، والحين لمعة.",
+  "وش داخل اللمعة؟",
+  "جرّب تلقى أحسن",
+  "سجّلها باسمك"
  ],
  "recent_recipes": [
-  {
-   "hook": "countdown",
-   "body": "challenge",
-   "cta": "curiosity",
-   "tone": "فخم وقليل الكلام",
-   "voice_of": "مذيع واثق",
-   "twist": "خلّ جزء المواصفات بدون كلام والموسيقى تتكلم",
-   "segment": "مسافر"
-  },
   {
    "hook": "oldnew",
    "body": "three",
@@ -128,31 +119,18 @@
    "voice_of": "صديق يوصي صديقه",
    "twist": "",
    "segment": "محب للفخامة"
+  },
+  {
+   "hook": "oldnew",
+   "body": "challenge",
+   "cta": "urgency",
+   "tone": "حماسي وسريع",
+   "voice_of": "راوي قصة",
+   "twist": "",
+   "segment": ""
   }
  ],
  "recent_parts": [
-  "tr-rings",
-  "tr-tiles",
-  "tr-halftone",
-  "sc-hook-sticker",
-  "tx-bounce-in",
-  "pr-spin3d",
-  "sc-hero-fan",
-  "tx-bounce-in",
-  "pr-tilt",
-  "sc-specs-bento",
-  "tx-pop",
-  "pr-jelly",
-  "sc-price-card",
-  "tx-skew",
-  "pr-flip",
-  "sc-cta-button",
-  "tx-bounce-in",
-  "pr-zoomblur",
-  "bg-palette",
-  "tr-curtain",
-  "tr-iris",
-  "tr-diag",
   "tr-pixels",
   "sc-hook-cine",
   "tx-mask-up",
@@ -190,18 +168,39 @@
   "pr-drop",
   "sc-cta-delivery",
   "tx-cinema",
-  "pr-popspin"
+  "pr-popspin",
+  "bg-palette-grid",
+  "fr-letterbox",
+  "ov-gold",
+  "tr-slices",
+  "tr-doors",
+  "tr-split",
+  "tr-flare",
+  "sc-hook-cine",
+  "tx-stamp",
+  "pr-rise",
+  "sc-hero-podium",
+  "tx-blur",
+  "pr-tilt",
+  "sc-specs-bento",
+  "tx-blur",
+  "pr-drop",
+  "sc-price-plaque",
+  "tx-blur",
+  "pr-flip",
+  "sc-cta-cine",
+  "tx-flip",
+  "pr-dolly"
  ],
  "recent_ads": [
-  "ad-sale-blast",
   "ad-food-paper",
   "ad-estate-lux",
   "ad-modern-pop",
   "ad-tech-studio",
-  "ad-food-dates"
+  "ad-food-dates",
+  "ad-cine-gold"
  ],
  "recent_collections": [
-  "col-coral",
   "col-mint",
   "col-coffee",
   "col-cherry",
@@ -210,10 +209,10 @@
   "col-ocean",
   "ki-ds",
   "hallo-ween",
-  "col-sunset"
+  "col-sunset",
+  "col-pastel"
  ],
  "recent_fontsets": [
-  "fs-heritage",
   "fs-classic",
   "fs-sport",
   "fs-playful",
@@ -222,7 +221,8 @@
   "fs-fun",
   "fs-tech",
   "fs-modern",
-  "fs-kids"
+  "fs-kids",
+  "fs-food"
  ],
  "connected": {
   "salla": "2026-12-21T16:57:29Z"

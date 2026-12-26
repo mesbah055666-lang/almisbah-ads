@@ -1,0 +1,236 @@
+{
+ "id": "20261226-602e18",
+ "created": "2026-12-26T23:04:30Z",
+ "status": "ready",
+ "source": "picked",
+ "product": {
+  "id": "9157870",
+  "name": "سماعه ايربود GUESS BLAK",
+  "url": "https://bluem.co/ar/ZqZrYlp",
+  "price": 96.0,
+  "regular_price": null,
+  "currency": "SAR",
+  "images": [
+   "https://cdn.salla.sa/dPNRyP/a8e68e13-dfc0-4f44-a361-cef26fdd7d25-1000x1000-zywPAgk9FBWE1kmiUAe8As0U3O1u0keRnwK9cCJF.jpg"
+  ],
+  "description": "جاهز",
+  "quantity": 1,
+  "unlimited": false,
+  "status": "sale",
+  "categories": [
+   "1094969790"
+  ],
+  "brand": "GUESS",
+  "subtitle": "",
+  "promotion": "",
+  "options": [],
+  "weight": 1,
+  "sku": "3666339338534-1",
+  "specs": [],
+  "last_ad": null,
+  "ads": 0,
+  "checked": "2026-12-26T23:04:29Z",
+  "store_specs": [],
+  "manual_specs": [],
+  "feature_text": "هذه السماعة هي CG Mobile Guess Charm TWS Wireless Earphones (الإصدار الأسود اللامع مع تعليقة شعار 4G الذهبية). إليك أبرز مواصفاتها التقنية:\n• التصميم والتعليقة: علبة شحن وسماعات داخل الأذن باللون الأسود اللامع مع طباعة شعار GUESS الذهبي، ومرفقة بتعليقة معدنية ذهبية لشعار 4G الدائري.\n• الاتصال: بلوتوث بإصدار 5.4 (في بعض الإصدارات الأحدث مثل طراز 36663393385) يوفر اتصالاً سريعاً ومستقراً مع الأجهزة الذكية.\n• البطارية والشحن:\n• مدة تشغيل الموسيقى تصل إلى 5 ساعات متواصلة بشحنة واحدة.\n• مدة وضع الاستعداد تصل إلى 180 يوماً.\n• وقت الشحن الكامل يستغرق ما بين 1.5 إلى ساعتين عبر منفذ USB-C.\n• الصوت والتحكم:\n• مكبر صوت داخلي (Driver) بحجم 13 ملم.\n• ميكروفون مدمج للمكالمات مع أزرار تحكم باللمس لتشغيل/إيقاف الموسيقى، التنقل بين المقاطع، والرد على المكالمات.\n• مقاومة الماء: حاصلة على تصنيف IPX4 لمقاومة رذاذ الماء الخفيف والتعرق (قد يختلف التصنيف حسب رقم الطراز الفرعي، فطراز GUTWSXMCCLK غير مقاوم للماء بينما طراز 36663393385 يدعم معيار IPX4).\nهل تود صياغة وصف تسويقي مختصر لها لعرضه في متجرك، أم تبحث عن معلومات إضافية حول طراز معين؟"
+ },
+ "note": "",
+ "updated": "2026-12-26T23:07:37Z",
+ "script": {
+  "hook": [
+   "زمان: *سلك*",
+   "الحين: *GUESS*"
+  ],
+  "words": [
+   "موسيقى",
+   "مكالمات",
+   "مشوار",
+   "دوام",
+   "سفر",
+   "بودكاست",
+   "سيارة",
+   "مشي"
+  ],
+  "title": "GUESS Charm TWS",
+  "subtitle": "أسود لامع بتعليقة ذهبية",
+  "specs": [
+   {
+    "value": "5 ساعات",
+    "label": "تشغيل متواصل"
+   },
+   {
+    "value": "13 ملم",
+    "label": "مكبر صوت"
+   },
+   {
+    "value": "USB-C",
+    "label": "شحن"
+   },
+   {
+    "value": "لمس",
+    "label": "تحكم كامل"
+   }
+  ],
+  "labels": {
+   "specs_title": "وش داخل اللمعة؟",
+   "price_title": "جرّب تلقى أحسن",
+   "price_note": "ريال سعودي",
+   "installment": "",
+   "limited": "قطعة وحدة بس",
+   "cta": "سجّلها باسمك"
+  },
+  "end": [
+   "زمان *سلك*",
+   "والحين *لمعة*"
+  ],
+  "vo": {
+   "hook": "[excited] زمان، سماعتك سلك يتشابك في جيبك. والحين؟ سماعة سودا لامعة، عليها شعار GUESS الذهبي.",
+   "hero": "علبة سودا تلمع، وشعار ذهبي، ومعها تعليقة معدنية ذهبية تعلقها وين ما تبي. تطلعها، والعيون عليها.",
+   "specs": "خمس ساعات موسيقى بشحنة وحدة. مكبر صوت ثلاثة عشر ملم، وميكروفون للمكالمات، وتحكم باللمس. وتشحنها من منفذ تايب سي.",
+   "price": "طيب، تحدي صغير: لقيت أحسن من كذا بهالسعر؟ دوّر. [whispers] ستة وتسعين ريال بس. والكمية؟ قطعة وحدة.",
+   "cta": "[excited] إذا القطعة الأخيرة من نصيبك، اضغط وسجّلها باسمك. من المصباح الأزرق. زمان سلك، والحين لمعة."
+  },
+  "caption": "زمان سلك، والحين لمعة ✨ سماعة GUESS السودا بتعليقة ذهبية، قطعة وحدة بس #سماعات #GUESS #المصباح_الأزرق",
+  "template": "neon",
+  "music": "Upbeat modern trap-pop instrumental with a glossy night-city vibe, punchy 808 bass, crisp hi-hats, bright synth plucks and a catchy short hook, fast confident tempo around 120 BPM, energetic storytelling mood, ends with a sharp stinger hit",
+  "angle": "زمان والحين + تحدي",
+  "tone": "حماسي وسريع",
+  "recipe": {
+   "hook": "oldnew",
+   "body": "challenge",
+   "cta": "urgency",
+   "tone": "حماسي وسريع",
+   "voice_of": "راوي قصة",
+   "twist": "",
+   "segment": ""
+  }
+ },
+ "caption": "زمان سلك، والحين لمعة ✨ سماعة GUESS السودا بتعليقة ذهبية، قطعة وحدة بس #سماعات #GUESS #المصباح_الأزرق",
+ "total": 43.41,
+ "voice": "eleven",
+ "music_used": "ai",
+ "music_stem": true,
+ "mix_volume": 0.13,
+ "sfx": 15,
+ "sfx_pack": "cinematic",
+ "recipe": {
+  "hook": "oldnew",
+  "body": "challenge",
+  "cta": "urgency",
+  "tone": "حماسي وسريع",
+  "voice_of": "راوي قصة",
+  "twist": "",
+  "segment": ""
+ },
+ "scenes": {
+  "hook": [
+   0.0,
+   7.995
+  ],
+  "hero": [
+   7.995,
+   8.556
+  ],
+  "specs": [
+   16.551,
+   9.793
+  ],
+  "price": [
+   26.344,
+   9.569
+  ],
+  "cta": [
+   35.913,
+   6.892
+  ]
+ },
+ "template": "compose",
+ "seed": 461651,
+ "composition": {
+  "base": "ad-cine-gold",
+  "base_name": "سجادة ذهبية",
+  "mode": "mix",
+  "industry": "electronics",
+  "scenes": {
+   "hook": {
+    "scene": "sc-hook-cine",
+    "text_fx": "tx-stamp",
+    "product_fx": "pr-rise"
+   },
+   "hero": {
+    "scene": "sc-hero-podium",
+    "text_fx": "tx-blur",
+    "product_fx": "pr-tilt"
+   },
+   "specs": {
+    "scene": "sc-specs-bento",
+    "text_fx": "tx-blur",
+    "product_fx": "pr-drop"
+   },
+   "price": {
+    "scene": "sc-price-plaque",
+    "text_fx": "tx-blur",
+    "product_fx": "pr-flip"
+   },
+   "cta": {
+    "scene": "sc-cta-cine",
+    "text_fx": "tx-flip",
+    "product_fx": "pr-dolly"
+   }
+  },
+  "bg": "bg-palette-grid",
+  "frame": "fr-letterbox",
+  "overlays": [
+   "ov-gold"
+  ],
+  "transitions": [
+   "tr-slices",
+   "tr-doors",
+   "tr-split",
+   "tr-flare"
+  ],
+  "fonts": {
+   "head": "font-rakkas",
+   "body": "font-cairo"
+  },
+  "palette": {
+   "acc": "#2200ff",
+   "acc2": "#ff006f",
+   "tx": [
+    "#2200ff",
+    "#ff006f"
+   ],
+   "fixed": true,
+   "bg": "#080040",
+   "bg2": "#13008c"
+  },
+  "sounds": [
+   "snd-pack-cinematic",
+   "snd-glass"
+  ],
+  "music": "lofi",
+  "collection": "col-pastel",
+  "collection_name": "باستيل",
+  "fontset": "fs-food",
+  "fontset_name": "مطاعم"
+ },
+ "compose_why": "mix: سجادة ذهبية",
+ "pace": "fixed",
+ "speech_speed": 1.35,
+ "logo": "logo-classic",
+ "speaker": {
+  "provider": "ElevenLabs",
+  "id": "JIAxGmc1VaVSBIoJ66Ck",
+  "name": "JIAxGmc1VaVSBIoJ66Ck"
+ },
+ "version": 1,
+ "approved": false,
+ "cost": 0.0324,
+ "warnings": [],
+ "log": [
+  {
+   "t": "2026-12-26T23:07:37Z",
+   "msg": "الإعلان جاهز"
+  }
+ ]
+}
