@@ -1,0 +1,39 @@
+{
+ "id": "20261226-0c731b",
+ "created": "2026-12-26T22:53:25Z",
+ "status": "making",
+ "source": "picked",
+ "product": {
+  "id": "1270004217",
+  "name": "عسل طبيعي المراعي 500مل*",
+  "url": "https://bluem.co/ar/oZxyPyO",
+  "price": 40.0,
+  "regular_price": null,
+  "currency": "SAR",
+  "images": [
+   "https://cdn.salla.sa/dPNRyP/761bd2a6-77ed-4a6c-993b-af4366561b82-500x498.64130434783-26495QSthBfzQ4WNcrM3UAYe0Bqig5mhwMiDDiZ5.png",
+   "https://cdn.salla.sa/dPNRyP/9f1760f5-d82a-4590-ba1d-f6bf3b6f9cf8-1000x997.28260869565-26495QSthBfzQ4WNcrM3UAYe0Bqig5mhwMiDDiZ5.png"
+  ],
+  "description": "جاهز",
+  "quantity": 2,
+  "unlimited": false,
+  "status": "sale",
+  "categories": [
+   "909345397",
+   "304142915"
+  ],
+  "brand": "المراعي",
+  "subtitle": "",
+  "promotion": "",
+  "options": [],
+  "weight": 0.1,
+  "sku": "6281007056120",
+  "specs": [],
+  "checked": "2026-12-26T22:53:24Z",
+  "store_specs": [],
+  "manual_specs": [],
+  "feature_text": ""
+ },
+ "note": "",
+ "updated": "2026-12-26T22:53:25Z"
+}
