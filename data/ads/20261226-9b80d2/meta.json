@@ -1,0 +1,241 @@
+{
+ "id": "20261226-9b80d2",
+ "created": "2026-12-26T22:55:40Z",
+ "status": "ready",
+ "source": "picked",
+ "product": {
+  "id": "1270004217",
+  "name": "عسل طبيعي المراعي 500مل*",
+  "url": "https://bluem.co/ar/oZxyPyO",
+  "price": 40.0,
+  "regular_price": null,
+  "currency": "SAR",
+  "images": [
+   "https://cdn.salla.sa/dPNRyP/761bd2a6-77ed-4a6c-993b-af4366561b82-500x498.64130434783-26495QSthBfzQ4WNcrM3UAYe0Bqig5mhwMiDDiZ5.png",
+   "https://cdn.salla.sa/dPNRyP/9f1760f5-d82a-4590-ba1d-f6bf3b6f9cf8-1000x997.28260869565-26495QSthBfzQ4WNcrM3UAYe0Bqig5mhwMiDDiZ5.png"
+  ],
+  "description": "جاهز",
+  "quantity": 2,
+  "unlimited": false,
+  "status": "sale",
+  "categories": [
+   "909345397",
+   "304142915"
+  ],
+  "brand": "المراعي",
+  "subtitle": "",
+  "promotion": "",
+  "options": [],
+  "weight": 0.1,
+  "sku": "6281007056120",
+  "specs": [],
+  "checked": "2026-12-26T22:55:40Z",
+  "store_specs": [],
+  "manual_specs": [],
+  "feature_text": "النوع: عسل نحل طبيعي صافي 100% من رحيق الزهور البرية.\n• الإضافات: خالٍ تماماً من المواد الحافظة والسكريات المضافة.\n• القوام والمذاق: لون ذهبي، قوام ناعم، وطعم حلو متوازن.\n• العبوة والأحجام: برطمان زجاجي بغطاء محكم، متوفر بأوزان (120 جم، 250 جم، 360 جم، 500 جم، 950 جم).\n• الاستخدام: مثالي للتحلية اليومية، المشروبات الساخنة، الإفطار، والحلويات."
+ },
+ "note": "",
+ "updated": "2026-12-26T22:58:24Z",
+ "script": {
+  "hook": [
+   "كنت أغلط",
+   "كل صباح"
+  ],
+  "words": [
+   "تحلية يومية",
+   "شاي",
+   "قهوة",
+   "مشروب ساخن",
+   "إفطار",
+   "حلويات",
+   "ضيافة",
+   "صباح هادي"
+  ],
+  "title": "عسل المراعي الطبيعي",
+  "subtitle": "صافي من الزهور البرية",
+  "specs": [
+   {
+    "value": "100%",
+    "label": "عسل نحل صافي"
+   },
+   {
+    "value": "زهور برية",
+    "label": "رحيق"
+   },
+   {
+    "value": "بدون",
+    "label": "مواد حافظة"
+   },
+   {
+    "value": "زجاج",
+    "label": "برطمان محكم"
+   }
+  ],
+  "labels": {
+   "specs_title": "تفاصيل فخمة",
+   "price_title": "وسعره؟",
+   "price_note": "للعبوة الواحدة",
+   "installment": "",
+   "limited": "باقي قطعتين بس",
+   "cta": "اطلب عسلك"
+  },
+  "end": [
+   "أول ملعقة",
+   "وتفهم *السر*"
+  ],
+  "vo": {
+   "hook": "[whispers] كنت أحلّي شايي بأي سكر، وأقول عادي. لين جاني هذا.",
+   "hero": "عسل المراعي الطبيعي. عسل نحل صافي، من رحيق الزهور البرية. لونه ذهبي، وقوامه ناعم.",
+   "specs": "مية بالمية صافي. بدون مواد حافظة، وبدون سكريات مضافة. وطعمه حلو، متوازن، ما يتعبك. في برطمان زجاجي بغطاء محكم، يستاهل مكانه على سفرتك.",
+   "price": "وسعره؟ أربعين ريال. [excited] وباقي قطعتين بس.",
+   "cta": "جرّب أول ملعقة، وبتعرف ليش أوصيك فيه. من المصباح الأزرق."
+  },
+  "caption": "عسل نحل طبيعي صافي من رحيق الزهور البرية، بدون مواد حافظة. باقي قطعتين 🍯 #عسل #المراعي #المصباح_الأزرق",
+  "template": "studio",
+  "music": "Warm, calm instrumental with soft acoustic guitar plucks, gentle piano and light strings, subtle golden-hour elegance, slow tempo around 70 BPM, intimate and refined, a small warm swell at the end, no vocals",
+  "angle": "اعتراف + هادئ وقريب",
+  "tone": "كأنه صديق يوصيك",
+  "recipe": {
+   "hook": "confession",
+   "body": "asmr",
+   "cta": "curiosity",
+   "tone": "كأنه صديق يوصيك",
+   "voice_of": "صديق يوصي صديقه",
+   "twist": "",
+   "segment": "محب للفخامة"
+  }
+ },
+ "caption": "عسل نحل طبيعي صافي من رحيق الزهور البرية، بدون مواد حافظة. باقي قطعتين 🍯 #عسل #المراعي #المصباح_الأزرق",
+ "total": 34.17,
+ "voice": "eleven",
+ "music_used": "ai",
+ "music_stem": true,
+ "mix_volume": 0.13,
+ "sfx": 14,
+ "sfx_pack": "soft",
+ "recipe": {
+  "hook": "confession",
+  "body": "asmr",
+  "cta": "curiosity",
+  "tone": "كأنه صديق يوصيك",
+  "voice_of": "صديق يوصي صديقه",
+  "twist": "",
+  "segment": "محب للفخامة"
+ },
+ "scenes": {
+  "hook": [
+   0.0,
+   6.512
+  ],
+  "hero": [
+   6.512,
+   7.133
+  ],
+  "specs": [
+   13.645,
+   12.196
+  ],
+  "price": [
+   25.841,
+   3.598
+  ],
+  "cta": [
+   29.439,
+   4.132
+  ]
+ },
+ "template": "compose",
+ "seed": 419274,
+ "composition": {
+  "base": "ad-food-dates",
+  "base_name": "تمور فاخرة",
+  "mode": "mix",
+  "industry": "food",
+  "scenes": {
+   "hook": {
+    "scene": "sc-hook-cine",
+    "text_fx": "tx-wave",
+    "product_fx": "pr-dolly"
+   },
+   "hero": {
+    "scene": "sc-hero-podium",
+    "text_fx": "tx-fade",
+    "product_fx": "pr-orbit"
+   },
+   "specs": {
+    "scene": "sc-specs-stack",
+    "text_fx": "tx-underline",
+    "product_fx": "pr-swing"
+   },
+   "price": {
+    "scene": "sc-price-plaque",
+    "text_fx": "tx-rise",
+    "product_fx": "pr-drop"
+   },
+   "cta": {
+    "scene": "sc-cta-delivery",
+    "text_fx": "tx-cinema",
+    "product_fx": "pr-popspin"
+   }
+  },
+  "bg": "bg-palette-split",
+  "frame": "fr-gold",
+  "overlays": [
+   "ov-leak"
+  ],
+  "transitions": [
+   "tr-split",
+   "tr-zoomblur",
+   "tr-flare",
+   "tr-whip"
+  ],
+  "fonts": {
+   "head": "font-lemonada",
+   "body": "font-baloo-bhaijaan-2"
+  },
+  "palette": {
+   "acc": "#ff4e50",
+   "acc2": "#f9d423",
+   "head": "#f9d423",
+   "card": "#ffffff",
+   "card_ink": "#a63334",
+   "tx": [
+    "#ff4e50",
+    "#f9d423"
+   ],
+   "fixed": true,
+   "bg": "#3f1314",
+   "bg2": "#cc3e40"
+  },
+  "sounds": [
+   "snd-pack-soft",
+   "snd-glass",
+   "snd-pluck",
+   "snd-sizzle"
+  ],
+  "music": "khaleeji",
+  "collection": "col-sunset",
+  "collection_name": "غروب",
+  "fontset": "fs-kids",
+  "fontset_name": "أطفال"
+ },
+ "compose_why": "mix: تمور فاخرة",
+ "pace": "fixed",
+ "speech_speed": 1.35,
+ "logo": "logo-classic",
+ "speaker": {
+  "provider": "ElevenLabs",
+  "id": "JIAxGmc1VaVSBIoJ66Ck",
+  "name": "JIAxGmc1VaVSBIoJ66Ck"
+ },
+ "version": 1,
+ "approved": false,
+ "cost": 0.03085,
+ "warnings": [],
+ "log": [
+  {
+   "t": "2026-12-26T22:58:24Z",
+   "msg": "الإعلان جاهز"
+  }
+ ]
+}

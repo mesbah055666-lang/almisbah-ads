@@ -15,16 +15,6 @@
   "studio"
  ],
  "recent_lines": [
-  "شوف الطبخ من برّا",
-  "قرمشة بدون زيت المصباح الأزرق",
-  "أغلب الناس يفتحون السلة كل شوي، وتطلع الحرارة. [whispers] والأذكياء... يتفرجون من النافذة.",
-  "هذي قلاية دي إل سي. تطبخ بدون زيت، أو بأقل دهون. وتطلع مقرمشة.",
-  "ثمانية لتر، تكفي العائلة. ألف وخمسمية واط. شاشة لمس، وإضاءة من الداخل. وضمان عامين.",
-  "[calm] بمئتين وخمسة ريال، وكانت بمئتين وخمسة وخمسين. وتمارا تقسّطها عليك. والكمية قليلة.",
-  "اطلبها وأنت جالس مكانك، ونوصلها لين بابك.",
-  "تفاصيل تفرق",
-  "سعرها اليوم",
-  "اطلبها",
   "وين ألقى توت مشكل؟",
   "فاجئ أحد تحبه من الربيع",
   "[calm] تدوّر على عصير توت مشكل؟",
@@ -54,18 +44,19 @@
   "ضغطة وحدة تكمل الطلب، ويطرق بابك المندوب. والأناقة الهادئة، ما تحتاج صوت.",
   "ثلاثة أسباب",
   "وكل هذا بـ",
-  "خذ عطرك"
+  "خذ عطرك",
+  "كنت أغلط كل صباح",
+  "أول ملعقة وتفهم السر",
+  "[whispers] كنت أحلّي شايي بأي سكر، وأقول عادي. لين جاني هذا.",
+  "عسل المراعي الطبيعي. عسل نحل صافي، من رحيق الزهور البرية. لونه ذهبي، وقوامه ناعم.",
+  "مية بالمية صافي. بدون مواد حافظة، وبدون سكريات مضافة. وطعمه حلو، متوازن، ما يتعبك. في برطمان زجاجي بغطاء محكم، يستاهل مكانه على سفرتك.",
+  "وسعره؟ أربعين ريال. [excited] وباقي قطعتين بس.",
+  "جرّب أول ملعقة، وبتعرف ليش أوصيك فيه. من المصباح الأزرق.",
+  "تفاصيل فخمة",
+  "وسعره؟",
+  "اطلب عسلك"
  ],
  "recent_recipes": [
-  {
-   "hook": "stat",
-   "body": "asmr",
-   "cta": "gift",
-   "tone": "فخم وقليل الكلام",
-   "voice_of": "عميل جرّبه",
-   "twist": "",
-   "segment": ""
-  },
   {
    "hook": "countdown",
    "body": "challenge",
@@ -128,31 +119,18 @@
    "voice_of": "راوي قصة",
    "twist": "ابدأ بالنتيجة النهائية وارجع للبداية",
    "segment": "موظف"
+  },
+  {
+   "hook": "confession",
+   "body": "asmr",
+   "cta": "curiosity",
+   "tone": "كأنه صديق يوصيك",
+   "voice_of": "صديق يوصي صديقه",
+   "twist": "",
+   "segment": "محب للفخامة"
   }
  ],
  "recent_parts": [
-  "ov-bubbles",
-  "tr-shutter",
-  "tr-curtain",
-  "tr-flare",
-  "tr-doors",
-  "sc-hook-wall",
-  "tx-cinema",
-  "pr-dolly",
-  "sc-hero-circle",
-  "tx-rise",
-  "pr-wipe",
-  "sc-specs-list",
-  "tx-bounce-in",
-  "pr-push",
-  "sc-price-plaque",
-  "tx-fade",
-  "pr-rise",
-  "sc-cta-delivery",
-  "tx-cinema",
-  "pr-dolly",
-  "bg-palette-dots",
-  "tr-bubbles",
   "tr-rings",
   "tr-tiles",
   "tr-halftone",
@@ -190,18 +168,39 @@
   "pr-pulse",
   "sc-cta-mini",
   "tx-mask-up",
-  "pr-lift"
+  "pr-lift",
+  "bg-palette-split",
+  "fr-gold",
+  "ov-leak",
+  "tr-split",
+  "tr-zoomblur",
+  "tr-flare",
+  "tr-whip",
+  "sc-hook-cine",
+  "tx-wave",
+  "pr-dolly",
+  "sc-hero-podium",
+  "tx-fade",
+  "pr-orbit",
+  "sc-specs-stack",
+  "tx-underline",
+  "pr-swing",
+  "sc-price-plaque",
+  "tx-rise",
+  "pr-drop",
+  "sc-cta-delivery",
+  "tx-cinema",
+  "pr-popspin"
  ],
  "recent_ads": [
-  "ad-tech-studio",
   "ad-sale-blast",
   "ad-food-paper",
   "ad-estate-lux",
   "ad-modern-pop",
-  "ad-tech-studio"
+  "ad-tech-studio",
+  "ad-food-dates"
  ],
  "recent_collections": [
-  "col-misbah-rainbow",
   "col-coral",
   "col-mint",
   "col-coffee",
@@ -210,10 +209,10 @@
   "mi-nt",
   "col-ocean",
   "ki-ds",
-  "hallo-ween"
+  "hallo-ween",
+  "col-sunset"
  ],
  "recent_fontsets": [
-  "fs-calligraphy",
   "fs-heritage",
   "fs-classic",
   "fs-sport",
@@ -222,7 +221,8 @@
   "fs-sale",
   "fs-fun",
   "fs-tech",
-  "fs-modern"
+  "fs-modern",
+  "fs-kids"
  ],
  "connected": {
   "salla": "2026-12-21T16:57:29Z"
