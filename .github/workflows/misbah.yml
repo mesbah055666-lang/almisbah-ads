@@ -50,10 +50,14 @@ jobs:
       - uses: actions/checkout@v4
         with: { fetch-depth: 1, ref: main }
       - name: System packages
+        if: needs.decide.outputs.action != 'bp_check'
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
       - uses: actions/setup-python@v5
         with: { python-version: '3.13', cache: pip }
-      - run: pip install -q -r requirements.txt && python -m playwright install --with-deps chromium > /dev/null
+      - if: needs.decide.outputs.action == 'bp_check'
+        run: pip install -q requests cryptography pywebpush
+      - if: needs.decide.outputs.action != 'bp_check'
+        run: pip install -q -r requirements.txt && python -m playwright install --with-deps chromium > /dev/null
       - name: Run
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -63,6 +67,7 @@ jobs:
           SALLA_CLIENT_SECRET: ${{ secrets.SALLA_CLIENT_SECRET }}
           SALLA_REFRESH_TOKEN: ${{ secrets.SALLA_REFRESH_TOKEN }}
           SALLA_ACCESS_TOKEN: ${{ secrets.SALLA_ACCESS_TOKEN }}
+          BULKPUBLISH_API_KEY: ${{ (needs.decide.outputs.action == 'publish' || needs.decide.outputs.action == 'bp_check') && secrets.BULKPUBLISH_API_KEY || '' }}
           SNAP_CLIENT_ID: ${{ secrets.SNAP_CLIENT_ID }}
           SNAP_CLIENT_SECRET: ${{ secrets.SNAP_CLIENT_SECRET }}
           SNAP_REFRESH_TOKEN: ${{ secrets.SNAP_REFRESH_TOKEN }}

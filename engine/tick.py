@@ -28,8 +28,16 @@ def allowed(m, s, now, slot):
     return s.get('if_no_review') == 'auto' and now >= slot
 
 
-def linked_for_slot(st, slot):
-    linked = (st.get('connected') or {}).get('snap')
+def linked_at(st, s):
+    conn = st.get('connected') or {}
+    if s.get('snap_provider') == 'bulkpublish':
+        if str(s.get('bp_channel')) not in st.get('bp_channels',{}): return None
+        return max(conn['bulkpublish'], s.get('bp_since') or '') if conn.get('bulkpublish') else None
+    return conn.get('snap')
+
+
+def linked_for_slot(st, slot, s):
+    linked = linked_at(st, s)
     if not linked: return False
     # Linking at night must not send an earlier missed ad.
     return datetime.datetime.fromisoformat(linked.replace('Z','+00:00')) <= slot
@@ -38,7 +46,7 @@ def linked_for_slot(st, slot):
 def can_publish(m, s, st, key, slot, now):
     return (not s.get('paused') and not m.get('deleted') and
             st['slots'].get(key) == m.get('id') and m.get('slot') == key and
-            slot <= now < slot + GRACE and linked_for_slot(st, slot) and
+            slot <= now < slot + GRACE and linked_for_slot(st, slot, s) and
             allowed(m, s, now, slot))
 
 

@@ -428,7 +428,7 @@ def prepare(key, _arg=''):
     skipped = set()
     while q['items'] and not aid:                     # links you pasted / products you picked go first
         cand = q['items'].pop(0); m = store.meta(cand)
-        if not m or m.get('deleted'): continue
+        if not m or m.get('deleted') or m.get('bp_job'): continue
         if m.get('status') in ('ready', 'approved'):
             aid = cand
         elif m.get('status') in ('new', 'failed'):
@@ -467,7 +467,14 @@ def publish(aid, key=''):
     if not os.path.exists(video): raise RuntimeError('ملف الفيديو مفقود، أعد صنع الإعلان')
     m['status'] = 'publishing'; store.save_meta(aid, m)
     progress.phase('publish')
-    res = snap.publish(video, m.get('caption') or m['product']['name'], s)
+    caption = m.get('caption') or m['product']['name']
+    if s.get('snap_provider') == 'bulkpublish':
+        from engine import bulkpublish
+        res = bulkpublish.publish(video, caption, s, m)
+    elif m.get('bp_job'):
+        raise RuntimeError('راجع المنشور السابق في BulkPublish قبل تبديل طريقة النشر')
+    else:
+        res = snap.publish(video, caption, s)
     m = store.meta(aid); m.update(status='published', snap=res, published=store.now_iso()); store.save_meta(aid, m)
     q = store.queue()
     if aid in q['items']:
@@ -484,7 +491,8 @@ def remind(aid, key):
     st = store.state(); m = store.meta(aid)
     if m.get('deleted') or m.get('published') or key in st.get('reminded',{}): return
     st.setdefault('reminded', {})[key] = store.now_iso(); store.save_state(st)
-    if not (st.get('connected') or {}).get('snap'):
+    from engine.tick import linked_at
+    if not linked_at(st,store.settings()):
         notify('سناب غير مربوط', 'الإعلان جاهز. اربط سناب من الإعدادات ثم افتح الإعلان للنشر اليدوي.', click=link(aid), tags='alarm_clock')
         return
     notify('حان موعد النشر ⏰', f"إعلان {m['product']['name'][:50]} بانتظار موافقتك، ويُنشر فور الموافقة خلال ٣ ساعات.",
@@ -540,7 +548,13 @@ def push_test(*_):
     notify('إشعار تجريبي ✓', 'الإشعارات تعمل على جهازك، وستصلك هنا تنبيهات الإعلانات الجاهزة وعمليات النشر.')
 
 
-ACTIONS = {'revoice': revoice, 'voices': voices, 'add_text': add_text, 'diag': diag, 'lib_index': lib_index, 'remix': remix, 'oauth': oauth, 'push_setup': push_setup, 'push_test': push_test, 'sync': sync, 'make_product': make_product, 'add_url': add_url, 'make': lambda i, a: make(i, a), 'redo': lambda i, a: redo(i, a),
+def bp_check(*args):
+    from engine import bulkpublish
+    bulkpublish.check()
+    notify('تم فحص BulkPublish','اختر قناة سناب من الإعدادات واحفظ طريقة النشر.')
+
+
+ACTIONS = {'bp_check': bp_check, 'revoice': revoice, 'voices': voices, 'add_text': add_text, 'diag': diag, 'lib_index': lib_index, 'remix': remix, 'oauth': oauth, 'push_setup': push_setup, 'push_test': push_test, 'sync': sync, 'make_product': make_product, 'add_url': add_url, 'make': lambda i, a: make(i, a), 'redo': lambda i, a: redo(i, a),
            'prepare': prepare, 'publish': publish, 'remind': remind, 'expire': expire}
 
 
