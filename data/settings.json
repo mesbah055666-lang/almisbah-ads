@@ -95,5 +95,6 @@
  "snap_provider": "bulkpublish",
  "bp_channel": "25534",
  "bp_since": "2026-12-27T14:14:03Z",
- "require_video_approval": true
+ "require_video_approval": true,
+ "voice_percent": 150
 }
