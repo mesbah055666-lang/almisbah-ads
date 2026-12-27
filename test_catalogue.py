@@ -140,6 +140,16 @@ class CatalogueTests(unittest.TestCase):
         store.save(path,dict(specs=[]))
         self.assertEqual(catalogue.with_features(enriched)['specs'],[])
 
+    def test_card_size(self):
+        from engine import mobile
+        urls=['https://x/b-749.79x1000-same.jpg','https://x/a-374.89x500-same.jpg','https://x/d-300x300-other.jpg']
+        images=mobile.photos(urls)
+        self.assertEqual(images[0],urls[0])
+        self.assertEqual(mobile.card_photo(urls,images),urls[1])
+        urls=['https://x/z-standard.webp','https://x/z-thumbnail.webp']
+        self.assertEqual(mobile.card_photo(urls,mobile.photos(urls)),urls[1])
+        self.assertIsNone(mobile.card_photo([],[]))
+
     def test_mobile_data(self):
         import gzip,json
         from engine import mobile

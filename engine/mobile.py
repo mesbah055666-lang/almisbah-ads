@@ -22,6 +22,20 @@ def photos(urls):
     return sorted([x[1] for x in unique.values()], key=lambda u: not u.startswith('https://cdn.files.salla.network/'))
 
 
+def card_photo(urls, images):
+    """Use a smaller rendition of the same shot, never a different angle."""
+    if not images:
+        return None
+    first = images[0]
+    match = SIZE.search(first)
+    if match:
+        copies = [(float(m[1]),url) for url in urls if isinstance(url,str)
+                  and url.startswith('https://') and (m := SIZE.search(url)) and m[2] == match[2]]
+        return min(copies, key=lambda x: (x[0]<240,abs(x[0]-360)))[1]
+    thumb = first.replace('-standard.', '-thumbnail.')
+    return thumb if thumb in urls else first
+
+
 def compress(name, data):
     path = os.path.join(store.DATA, 'mobile', name + '.gz')
     os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -40,7 +54,7 @@ def build(catalog):
         groups[int(pid) % len(groups)][pid] = {**p, 'images': images}
         rows.append([pid, p.get('name'), p.get('sku'), p.get('brand'), p.get('categories'),
                      p.get('price'), p.get('status'), p.get('quantity'), p.get('unlimited'),
-                     p.get('last_ad'), p.get('last_made'), images[0] if images else None])
+                     p.get('last_ad'), p.get('last_made'), card_photo(p.get("images") or [], images)])
     for idx, group in enumerate(groups):
         compress(str(idx), group)
     compress('list', dict(categories=catalog['categories'], synced=catalog.get('synced'), rows=rows))
