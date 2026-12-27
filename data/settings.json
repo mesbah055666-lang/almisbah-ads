@@ -17,7 +17,7 @@
  "prep_hours": 3,
  "mode": "approve",
  "if_no_review": "skip",
- "snap_post": "spotlight",
+ "snap_post": "both",
  "spotlight_locale": "ar_SA",
  "categories": [
   "1094969790"
