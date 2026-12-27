@@ -147,7 +147,7 @@ def make(aid, note='', verified=None):
         raise
     m = store.meta(aid)
     m.update(script=script, caption=script.get('caption', '')[:160], total=info['total'], voice=info.get('voice'),
-             music_used=info.get('music'), music_stem=True, mix_volume=s.get('music_volume', .22), sfx=info.get('sfx', 0), sfx_pack=info.get('sfx_pack'), recipe=script.get('recipe'), scenes=info.get('scenes'), template=tpl or 'compose', seed=seed,
+             voice_percent=s.get("voice_percent",100), music_used=info.get('music'), music_stem=True, mix_volume=s.get('music_volume', .22), sfx=info.get('sfx', 0), sfx_pack=info.get('sfx_pack'), recipe=script.get('recipe'), scenes=info.get('scenes'), template=tpl or 'compose', seed=seed,
              composition=compose.summary(rec, tpl) if (rec or tpl) else None, compose_why=why, pace=render.LAST_PACE, speech_speed=round(render.LAST_VOICE.get('speed', 1), 2), logo=render.LAST_LOGO[0], speaker=voice_mod.voice_label(s, render.LAST_VOICE, info.get('voice')),
              version=m.get('version', 0) + 1, status='approved' if s.get('mode') == 'auto' else 'ready',
              approved=s.get('mode') == 'auto', cost=round(writer.USAGE['cost'], 5), warnings=warnings_of(s))
@@ -227,6 +227,7 @@ def warnings_of(s):
 def diag(*_):
     """Checks every paid service with a tiny request and writes data/diagnostics.json (never the keys themselves)."""
     import requests, time
+    from engine import usage
     s = store.settings(); res = {'time': store.now_iso(), 'checks': []}
     def add(name, ok, msg): res['checks'].append({'name': name, 'ok': ok, 'msg': msg}); print(name, ok, msg)
     k = os.environ.get('ANTHROPIC_API_KEY', '').strip()
@@ -235,6 +236,7 @@ def diag(*_):
         try:
             r = requests.post('https://api.anthropic.com/v1/messages', timeout=60, headers={'x-api-key': k, 'anthropic-version': '2023-06-01', 'content-type': 'application/json'},
                               json={'model': s.get('claude_model') or 'claude-haiku-5-5', 'max_tokens': 16, 'messages': [{'role': 'user', 'content': 'قل: تم'}]})
+            if r.ok: usage.claude(r.json())
             add('Claude', r.ok, 'يعمل ✓ (' + (s.get('claude_model') or '') + ')' if r.ok else f'HTTP {r.status_code}: {r.text[:300]}')
         except Exception as e: add('Claude', False, str(e)[:300])
     k = os.environ.get('ELEVEN_API_KEY', '').strip()
@@ -252,12 +254,14 @@ def diag(*_):
             try:
                 r = requests.post(f'https://api.elevenlabs.io/v1/text-to-speech/{vid}', headers={**h, 'Content-Type': 'application/json'}, timeout=60,
                                   json={'text': 'هلا', 'model_id': s.get('eleven_model') or 'eleven_multilingual_v2'})
+                if r.ok: usage.eleven(r,chars=3)
                 add(f'ElevenLabs: الصوت {vid}', r.ok, 'يعمل ✓' if r.ok else f'HTTP {r.status_code}: {r.text[:300]}')
             except Exception as e: add(f'ElevenLabs: الصوت {vid}', False, str(e)[:300])
         if s.get('music_mode') in ('ai', 'auto', 'random'):
             try:
                 r = requests.post('https://api.elevenlabs.io/v1/music', headers={**h, 'Content-Type': 'application/json'}, timeout=180,
                                   json={'prompt': 'short upbeat instrumental', 'music_length_ms': 3000, 'force_instrumental': True})
+                if r.ok: usage.eleven(r,music_ms=3000)
                 add('ElevenLabs: الموسيقى', r.ok, 'تعمل ✓' if r.ok else f'HTTP {r.status_code}: {r.text[:300]}')
             except Exception as e: add('ElevenLabs: الموسيقى', False, str(e)[:300])
     if (store.state().get('connected') or {}).get('salla') or os.environ.get('SALLA_CLIENT_SECRET'):
@@ -341,7 +345,7 @@ def remix(aid, track=''):
     scenes = m.get('scenes') or {'price': [max(0, float(m.get('total') or 15) - 7), 3]}
     music_file, used = render.make_music(choice, scenes, float(m.get('total') or 15), work, s, (m.get('script') or {}).get('music', ''), seed=random.randint(1, 10**6))
     audio = os.path.join(d, 'mix.m4a')
-    render.final_mix(vo, fx if s.get('sfx', True) else None, music_file, float(m.get('total') or 15), audio, float(s.get('music_volume', 0.22)))
+    render.final_mix(vo, fx if s.get('sfx', True) else None, music_file, float(m.get('total') or 15), audio, float(s.get('music_volume', 0.22)), m.get('voice_percent',100))
     render.save_music(music_file, d, float(m['total']))
     render.remux(video, audio, video); os.remove(audio)
     m = store.meta(aid); m.update(music=track or 'none', music_used=used, music_stem=True, mix_volume=s.get('music_volume', .22), version=m.get('version', 0) + 1)
@@ -351,6 +355,36 @@ def remix(aid, track=''):
     if m.get('status') == 'failed' and m.get('failed_action') == 'remix': m['status'] = 'ready'
     store.save_meta(aid, m); store.media_commit()
     notify('تم تغيير الموسيقى ✓', m['product']['name'][:60], click=link(aid), tags='musical_note')
+
+
+def voice_level(aid, arg=''):
+    """Mix from the original voice stem each time; never regenerate speech or frames."""
+    import tempfile
+    from engine import render
+    m = store.meta(aid)
+    data = json.loads(arg)
+    level = data.get('percent')
+    if type(level) is not int or not 50 <= level <= 250:
+        raise ValueError('اختر مستوى بين ٥٠٪ و٢٥٠٪')
+    if (m.get('status') not in ('ready','approved') or m.get('published') or m.get('bp_job')
+            or m.get('deleted') or m.get('version') != data.get('version')):
+        raise RuntimeError('تغيّرت النسخة أو لم تعد متاحة للتعديل')
+    if m.get('voice_percent',100) == level: return
+    video = store.media_path(aid,'ad.mp4')
+    folder = os.path.dirname(video)
+    vo, fx, music = [os.path.join(folder, k+'.m4a') for k in ('vo','fx','music')]
+    if not all(os.path.isfile(p) for p in (video,vo,fx)) or (m.get('music_used') and not os.path.isfile(music)):
+        raise RuntimeError('مسارات الصوت الأصلية غير مكتملة. لم يتم تغيير الفيديو.')
+    progress.phase('mix')
+    with tempfile.TemporaryDirectory() as tmp:
+        audio = render.final_mix(vo,fx,music if m.get('music_used') else None,float(m['total']),
+                                 os.path.join(tmp,'mix.m4a'),float(m.get('mix_volume',.22)),level)
+        render.remux(video,audio,video)
+    m.update(voice_percent=level,version=m.get('version',0)+1,approved=False,status='ready')
+    m.pop('approved_version',None)
+    store.save_meta(aid,m)
+    store.media_commit()
+    notify('تعدّل مستوى المتحدثة', 'راجع الفيديو ووافق على النسخة الجديدة قبل النشر.',click=link(aid))
 
 
 def revoice(aid, arg=''):
@@ -405,7 +439,7 @@ def revoice(aid, arg=''):
         if not clips: raise RuntimeError('لا يوجد تعليق صوتي')
         progress.phase('mix')
         vo = render.voice_track(m['scenes'], clips, total, os.path.join(work, 'vo.wav'))
-        audio = render.final_mix(vo, fx, music, total, os.path.join(work, 'mix.m4a'), float(m.get('mix_volume', s.get('music_volume', .22))))
+        audio = render.final_mix(vo, fx, music, total, os.path.join(work, 'mix.m4a'), float(m.get('mix_volume', s.get('music_volume', .22))), m.get('voice_percent',100))
         subprocess.run(['ffmpeg','-y','-loglevel','error','-i',vo,'-c:a','aac','-b:a','192k',os.path.join(folder,'vo.m4a')], check=True)
         render.remux(video, audio, video)
     store.media_commit()
@@ -564,13 +598,13 @@ def bp_check(*args):
     notify('تم فحص BulkPublish','اختر قناة سناب من الإعدادات واحفظ طريقة النشر.')
 
 
-ACTIONS = {'bp_check': bp_check, 'revoice': revoice, 'voices': voices, 'add_text': add_text, 'diag': diag, 'lib_index': lib_index, 'remix': remix, 'oauth': oauth, 'push_setup': push_setup, 'push_test': push_test, 'sync': sync, 'make_product': make_product, 'add_url': add_url, 'make': lambda i, a: make(i, a), 'redo': lambda i, a: redo(i, a),
+ACTIONS = {'voice_level': voice_level, 'bp_check': bp_check, 'revoice': revoice, 'voices': voices, 'add_text': add_text, 'diag': diag, 'lib_index': lib_index, 'remix': remix, 'oauth': oauth, 'push_setup': push_setup, 'push_test': push_test, 'sync': sync, 'make_product': make_product, 'add_url': add_url, 'make': lambda i, a: make(i, a), 'redo': lambda i, a: redo(i, a),
            'prepare': prepare, 'publish': publish, 'remind': remind, 'expire': expire}
 
 
 def main():
     action, aid, arg = (sys.argv[1:] + ['', '', ''])[:3]
-    if action in ('revoice', 'make', 'redo', 'prepare', 'add_url', 'add_text', 'make_product', 'publish', 'remix', 'sync'): progress.start()
+    if action in ('voice_level', 'revoice', 'make', 'redo', 'prepare', 'add_url', 'add_text', 'make_product', 'publish', 'remix', 'sync'): progress.start()
     try:
         ACTIONS[action](aid, arg)
         progress.stop(False)
@@ -581,7 +615,7 @@ def main():
         if action == 'publish' and store.meta(aid).get('published'):
             notify('تم إرسال الإعلان إلى سناب', 'تعذر تحديث بعض بيانات المتابعة. لا تُعد الإرسال.', click=link(aid), tags='warning')
             sys.exit(1)
-        if action != 'revoice' and aid and store.meta(aid):
+        if action not in ('revoice','voice_level') and aid and store.meta(aid):
             m = store.meta(aid)
             m.update(status='failed', error=msg, failed_action=action, retries=m.get('retries', 0) + (1 if action == 'publish' else 0))
             store.save_meta(aid, m)

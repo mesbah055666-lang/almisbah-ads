@@ -198,12 +198,14 @@ def voice_track(scenes, clips, total, out):
     return out
 
 
-def final_mix(vo, fx, music, total, out, music_volume=0.22):
+def final_mix(vo, fx, music, total, out, music_volume=0.22, voice_percent=100):
     """voice + effects + your music. The music dips under the voice (ducking) and fades in/out."""
     if not fx:
         fx = out + '.silent.wav'; voice.silence(fx, total)
     inputs = ['-i', vo, '-i', fx]
-    f = ['[0:a]aformat=sample_rates=44100:channel_layouts=stereo,asplit=2[v][key]',
+    gain = max(50, min(250, int(voice_percent))) / 100
+    f = ['[0:a]aformat=sample_rates=44100:channel_layouts=stereo,asplit=2[dry][key]',
+         f'[dry]volume={gain:.2f}[v]',
          '[1:a]aformat=sample_rates=44100:channel_layouts=stereo[x]']
     mix = '[v][x]'
     n = 2
@@ -238,6 +240,8 @@ def make_music(choice, scenes, total, work, s, prompt='', seed=1, style=None):
                 if r.status_code in (429, 500, 502, 503) and attempt < 3: time.sleep(15 * (attempt + 1)); continue
                 break
             r.raise_for_status()
+            from engine import usage
+            usage.eleven(r,music_ms=body['music_length_ms'])
             out = os.path.join(work, 'music_ai.mp3'); open(out, 'wb').write(r.content)
             if voice.duration(out) > 3: return out, 'ai'
         except Exception as e:
@@ -360,7 +364,7 @@ def build(product, script, s, out_mp4, stills=None, work=None, music=None, templ
     progress.phase('music')
     music_file, music_used = make_music(music, scenes, total, work, s, script.get('music', ''), seed=seed, style=(plan or {}).get('music'))
     progress.phase('mix')
-    final_mix(vo, fx, music_file, total, audio, float(s.get('music_volume', 0.22)))
+    final_mix(vo, fx, music_file, total, audio, float(s.get('music_volume', 0.22)), s.get('voice_percent',100))
     save_music(music_file, stems, total)
     remux(silent, audio, out_mp4)
     fxinfo = getattr(_film, 'fx', {})

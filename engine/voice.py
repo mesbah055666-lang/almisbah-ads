@@ -80,6 +80,9 @@ def _eleven(text, out, s, v):
                               headers={'xi-api-key': key, 'Content-Type': 'application/json'},
                               json={'text': text, 'model_id': s.get('eleven_model') or 'eleven_multilingual_v2'})
         r.raise_for_status(); break
+    r.raise_for_status()
+    from engine import usage
+    usage.eleven(r,chars=len(text))
     open(out, 'wb').write(r.content)
 
 

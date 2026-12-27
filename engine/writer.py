@@ -138,6 +138,8 @@ def _claude(product, settings, note, recent, rng, recipe):
         if r.status_code in (429, 500, 503, 529): time.sleep(10 * (attempt + 1)); continue
         r.raise_for_status(); break
     j = r.json(); u = j.get('usage') or {}
+    from engine import usage
+    usage.claude(j)
     if j.get('stop_reason') == 'max_tokens': print('writer: Claude reply was cut at max_tokens')
     p = PRICES.get(model, (0, 0))
     USAGE['in'] += u.get('input_tokens', 0); USAGE['out'] += u.get('output_tokens', 0)

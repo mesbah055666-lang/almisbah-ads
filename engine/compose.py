@@ -105,7 +105,10 @@ def ai_pick(product, script, ind, tags, rng, recent, s):
         r = requests.post('https://api.anthropic.com/v1/messages', timeout=90, headers={'x-api-key': key, 'anthropic-version': '2023-06-01', 'content-type': 'application/json'},
                           json={'model': s.get('compose_model') or 'claude-haiku-5-5', 'max_tokens': 1200, 'temperature': 1.0, 'messages': [{'role': 'user', 'content': prompt}]})
         r.raise_for_status()
-        txt = ''.join(b.get('text', '') for b in r.json()['content'] if b.get('type') == 'text')
+        from engine import usage
+        response = r.json()
+        usage.claude(response)
+        txt = ''.join(b.get('text', '') for b in response['content'] if b.get('type') == 'text')
         m = re.search(r'\{.*\}', txt, re.S)
         return json.loads(m.group(0)) if m else None
     except Exception as e:
