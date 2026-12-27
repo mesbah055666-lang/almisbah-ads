@@ -5,7 +5,8 @@
   "2026-12-25 21:00": "missed",
   "2026-12-26 18:00": "missed",
   "2026-12-27 18:00": "20261226-602e18",
-  "2026-12-27 20:09": "20261227-6ce6a5"
+  "2026-12-27 20:09": "20261227-6ce6a5",
+  "2026-12-28 20:09": "20261227-bb0e96"
  },
  "history": {
   "9157870": "2026-12-27T14:36:07Z"
@@ -19,16 +20,6 @@
   "studio"
  ],
  "recent_lines": [
-  "اطلب منصتك",
-  "١٠٠ مل غموض هادئ",
-  "الأناقة الهادئة ما تحتاج صوت",
-  "[calm] مية مل. وهذي نهاية القصة: موظف يدخل مكتبه، وحضوره هادي، وفيه غموض ما تشبع منه. خلنا نرجع للبداية.",
-  "البداية كانت زجاجة. ريفيل فيكتور نوار. لمسات ذهبية وتفاصيل دقيقة، كأنها قطعة فنية على مكتبك.",
-  "السبب الأول: مية مل بين يديك. الثاني: زجاجة بلمسات ذهبية تليق بذوقك. [whispers] والثالث، وهو الأقوى: تركيبة فاخرة تعطيك سكينة وفخامة، وروح غموض جذاب.",
-  "وكل هذا بثلاثة وعشرين ريال بس. [excited] وفي المخزون قطعة وحدة.",
-  "ضغطة وحدة تكمل الطلب، ويطرق بابك المندوب. والأناقة الهادئة، ما تحتاج صوت.",
-  "ثلاثة أسباب",
-  "وكل هذا بـ",
   "خذ عطرك",
   "كنت أغلط كل صباح",
   "أول ملعقة وتفهم السر",
@@ -58,18 +49,19 @@
   "افتح الرابط، وسجّل طلبك بخطوة، ويوصلك لين الباب. من المصباح الأزرق.",
   "كل اللي بداخله",
   "سعر الهدية",
-  "اطلبها هدية"
+  "اطلبها هدية",
+  "٣ أسباب وأحلاها آخر",
+  "لونه؟ برتقالي هذا جواب السؤال",
+  "ثلاث أسباب، وأحلاها في الأخير. سلمان تعب من رسالة «المساحة ممتلئة».",
+  "فجاب ريدمي سبعة عشر. [excited] السبب الأول: خمسة جي.",
+  "الثاني: أربعة جيجا رام، ومئة وثمانية وعشرين جيجا تخزين. والثالث، أحلاها... وش لونه تتوقع؟",
+  "[excited] برتقالي! وبثمانمية وستين ريال. والمتوفر قطعة وحدة.",
+  "اضغط اطلب، والتوصيل علينا لين بابك. من المصباح الأزرق.",
+  "ثلاث أسباب",
+  "سعره",
+  "اطلب جوالك"
  ],
  "recent_recipes": [
-  {
-   "hook": "bold",
-   "body": "gift",
-   "cta": "urgency",
-   "tone": "حماسي وسريع",
-   "voice_of": "راوي قصة",
-   "twist": "",
-   "segment": ""
-  },
   {
    "hook": "usthem",
    "body": "asmr",
@@ -132,32 +124,18 @@
    "voice_of": "عميل جرّبه",
    "twist": "خلّ جزء المواصفات بدون كلام والموسيقى تتكلم",
    "segment": "يحب التوفير"
+  },
+  {
+   "hook": "countdown",
+   "body": "story",
+   "cta": "easy",
+   "tone": "حماسي وسريع",
+   "voice_of": "راوي قصة",
+   "twist": "استخدم سؤال في النص الصوتي وجوابه على الشاشة",
+   "segment": ""
   }
  ],
  "recent_parts": [
-  "tr-flare",
-  "tr-whip",
-  "sc-hook-cine",
-  "tx-wave",
-  "pr-dolly",
-  "sc-hero-podium",
-  "tx-fade",
-  "pr-orbit",
-  "sc-specs-stack",
-  "tx-underline",
-  "pr-swing",
-  "sc-price-plaque",
-  "tx-rise",
-  "pr-drop",
-  "sc-cta-delivery",
-  "tx-cinema",
-  "pr-popspin",
-  "bg-palette-grid",
-  "fr-letterbox",
-  "ov-gold",
-  "tr-slices",
-  "tr-doors",
-  "tr-split",
   "tr-flare",
   "sc-hook-cine",
   "tx-stamp",
@@ -194,18 +172,40 @@
   "pr-spin3d",
   "sc-cta-ticket",
   "tx-rise",
-  "pr-push"
+  "pr-push",
+  "bg-palette",
+  "fr-soft",
+  "ov-gold",
+  "ov-leak",
+  "tr-ink",
+  "tr-curtain",
+  "tr-burn",
+  "tr-flare",
+  "sc-hook-big",
+  "tx-blur",
+  "pr-flip",
+  "sc-hero-podium",
+  "tx-cinema",
+  "pr-jelly",
+  "sc-specs-chips",
+  "tx-fade",
+  "pr-tilt",
+  "sc-price-plaque",
+  "tx-spin",
+  "pr-push",
+  "sc-cta-cine",
+  "tx-cinema",
+  "pr-dolly"
  ],
  "recent_ads": [
-  "ad-estate-lux",
   "ad-modern-pop",
   "ad-tech-studio",
   "ad-food-dates",
   "ad-cine-gold",
-  "ad-estate-plan"
+  "ad-estate-plan",
+  "ad-brand-perfume"
  ],
  "recent_collections": [
-  "col-coffee",
   "col-cherry",
   "col-berry",
   "mi-nt",
@@ -214,10 +214,10 @@
   "hallo-ween",
   "col-sunset",
   "col-pastel",
-  "col-mono-light"
+  "col-mono-light",
+  "col-misbah-blue"
  ],
  "recent_fontsets": [
-  "fs-sport",
   "fs-playful",
   "fs-brand",
   "fs-sale",
@@ -226,7 +226,8 @@
   "fs-modern",
   "fs-kids",
   "fs-food",
-  "fs-sport"
+  "fs-sport",
+  "fs-brand"
  ],
  "connected": {
   "salla": "2026-12-21T16:57:29Z",

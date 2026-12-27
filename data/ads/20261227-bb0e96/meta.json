@@ -1,0 +1,250 @@
+{
+ "id": "20261227-bb0e96",
+ "created": "2026-12-27T17:37:14Z",
+ "status": "ready",
+ "source": "catalog",
+ "product": {
+  "id": "205847708",
+  "name": "REDMI17 5G 4+128GB ORANGE",
+  "url": "https://bluem.co/ar/gylDXWd",
+  "price": 860.0,
+  "regular_price": null,
+  "currency": "SAR",
+  "images": [
+   "https://cdn.salla.sa/dPNRyP/94ec74fc-9d69-46a2-a84d-19a317493575-1000x1000-RUQ5KO3wRJ162cQVM4vh6YOGOQ6tCrgnsTqcpTP2.jpg",
+   "https://cdn.salla.sa/dPNRyP/e0a2e621-de9f-4b17-99c7-cd01d7ee4eea-500x1000-4x00vC1zRTOEXLLqz4PVDOnAMnG7nVycAMjbT4u4.webp",
+   "https://cdn.salla.sa/dPNRyP/e503f27c-6f61-433f-b39a-fa3beda89441-500x1000-rZYGYNJcD5ohNlxPWTQLACrbBagURPDcbfKgGyGB.webp",
+   "https://cdn.files.salla.network/products/1303026490/3de32f2e-cde8-4bf2-aa86-52d255fe3bd7-original.webp"
+  ],
+  "description": "",
+  "quantity": 1,
+  "unlimited": false,
+  "status": "sale",
+  "categories": [
+   "534055542",
+   "1094969790",
+   "1986637892"
+  ],
+  "brand": null,
+  "subtitle": "",
+  "promotion": "",
+  "options": [],
+  "weight": 0.5,
+  "sku": "6939093008607",
+  "specs": [],
+  "last_ad": null,
+  "ads": 0,
+  "checked": "2026-12-27T17:37:13Z",
+  "store_specs": [],
+  "manual_specs": [],
+  "feature_text": ""
+ },
+ "note": "",
+ "updated": "2026-12-27T17:40:31Z",
+ "slot": "2026-12-28 20:09",
+ "script": {
+  "hook": [
+   "*٣* أسباب",
+   "وأحلاها آخر"
+  ],
+  "words": [
+   "تصوير",
+   "ألعاب",
+   "سناب",
+   "يوتيوب",
+   "تصفح",
+   "مكالمات",
+   "تطبيقات",
+   "فيديوهات",
+   "صور",
+   "ملفات"
+  ],
+  "title": "REDMI 17 5G",
+  "subtitle": "برتقالي 4+128GB",
+  "specs": [
+   {
+    "value": "5G",
+    "label": "شبكة"
+   },
+   {
+    "value": "4GB",
+    "label": "رام"
+   },
+   {
+    "value": "128GB",
+    "label": "تخزين"
+   },
+   {
+    "value": "برتقالي",
+    "label": "اللون"
+   }
+  ],
+  "labels": {
+   "specs_title": "ثلاث أسباب",
+   "price_title": "سعره",
+   "price_note": "ريال سعودي",
+   "installment": "",
+   "limited": "قطعة وحدة فقط",
+   "cta": "اطلب جوالك"
+  },
+  "end": [
+   "لونه؟ *برتقالي*",
+   "هذا جواب السؤال"
+  ],
+  "vo": {
+   "hook": "ثلاث أسباب، وأحلاها في الأخير. سلمان تعب من رسالة «المساحة ممتلئة».",
+   "hero": "فجاب ريدمي سبعة عشر. [excited] السبب الأول: خمسة جي.",
+   "specs": "الثاني: أربعة جيجا رام، ومئة وثمانية وعشرين جيجا تخزين. والثالث، أحلاها... وش لونه تتوقع؟",
+   "price": "[excited] برتقالي! وبثمانمية وستين ريال. والمتوفر قطعة وحدة.",
+   "cta": "اضغط اطلب، والتوصيل علينا لين بابك. من المصباح الأزرق."
+  },
+  "caption": "ريدمي 17 5G برتقالي، رام 4 وتخزين 128. قطعة وحدة بس عند المصباح الأزرق #ريدمي #جوالات #المصباح_الأزرق",
+  "template": "impact",
+  "music": "Upbeat energetic electronic pop instrumental, fast tempo around 125 BPM, with a short countdown-style percussion build-up at the start, punchy synth stabs, bright plucks and a driving bassline, playful and modern, ending with a clean confident hit",
+  "angle": "عد تنازلي + قصة قصيرة",
+  "tone": "حماسي وسريع",
+  "recipe": {
+   "hook": "countdown",
+   "body": "story",
+   "cta": "easy",
+   "tone": "حماسي وسريع",
+   "voice_of": "راوي قصة",
+   "twist": "استخدم سؤال في النص الصوتي وجوابه على الشاشة",
+   "segment": ""
+  }
+ },
+ "caption": "ريدمي 17 5G برتقالي، رام 4 وتخزين 128. قطعة وحدة بس عند المصباح الأزرق #ريدمي #جوالات #المصباح_الأزرق",
+ "total": 28.22,
+ "voice": "eleven",
+ "voice_percent": 150,
+ "music_used": "ai",
+ "music_stem": true,
+ "mix_volume": 0.13,
+ "sfx": 16,
+ "sfx_pack": "soft",
+ "recipe": {
+  "hook": "countdown",
+  "body": "story",
+  "cta": "easy",
+  "tone": "حماسي وسريع",
+  "voice_of": "راوي قصة",
+  "twist": "استخدم سؤال في النص الصوتي وجوابه على الشاشة",
+  "segment": ""
+ },
+ "scenes": {
+  "hook": [
+   0.0,
+   5.662
+  ],
+  "hero": [
+   5.662,
+   4.596
+  ],
+  "specs": [
+   10.258,
+   7.838
+  ],
+  "price": [
+   18.096,
+   4.432
+  ],
+  "cta": [
+   22.527,
+   5.096
+  ]
+ },
+ "template": "compose",
+ "seed": 392966,
+ "composition": {
+  "base": "ad-brand-perfume",
+  "base_name": "عطر ساحر",
+  "mode": "mix",
+  "industry": "electronics",
+  "scenes": {
+   "hook": {
+    "scene": "sc-hook-big",
+    "text_fx": "tx-blur",
+    "product_fx": "pr-flip"
+   },
+   "hero": {
+    "scene": "sc-hero-podium",
+    "text_fx": "tx-cinema",
+    "product_fx": "pr-jelly"
+   },
+   "specs": {
+    "scene": "sc-specs-chips",
+    "text_fx": "tx-fade",
+    "product_fx": "pr-tilt"
+   },
+   "price": {
+    "scene": "sc-price-plaque",
+    "text_fx": "tx-spin",
+    "product_fx": "pr-push"
+   },
+   "cta": {
+    "scene": "sc-cta-cine",
+    "text_fx": "tx-cinema",
+    "product_fx": "pr-dolly"
+   }
+  },
+  "bg": "bg-palette",
+  "frame": "fr-soft",
+  "overlays": [
+   "ov-gold",
+   "ov-leak"
+  ],
+  "transitions": [
+   "tr-ink",
+   "tr-curtain",
+   "tr-burn",
+   "tr-flare"
+  ],
+  "fonts": {
+   "head": "font-almarai",
+   "body": "font-almarai"
+  },
+  "palette": {
+   "acc": "#3120ff",
+   "acc2": "#4fe3ff",
+   "head": "#4fe3ff",
+   "card": "#ffffff",
+   "card_ink": "#2015a6",
+   "tx": [
+    "#3120ff",
+    "#4fe3ff"
+   ],
+   "fixed": true,
+   "bg": "#1b128c",
+   "bg2": "#271acc"
+  },
+  "sounds": [
+   "snd-pack-soft",
+   "snd-glass",
+   "snd-zap"
+  ],
+  "music": "lofi",
+  "collection": "col-misbah-blue",
+  "collection_name": "أزرق المصباح",
+  "fontset": "fs-brand",
+  "fontset_name": "علامة تجارية"
+ },
+ "compose_why": "mix: عطر ساحر",
+ "pace": "fixed",
+ "speech_speed": 1.35,
+ "logo": "logo-classic",
+ "speaker": {
+  "provider": "ElevenLabs",
+  "id": "JIAxGmc1VaVSBIoJ66Ck",
+  "name": "JIAxGmc1VaVSBIoJ66Ck"
+ },
+ "version": 1,
+ "approved": false,
+ "cost": 0.03874,
+ "warnings": [],
+ "log": [
+  {
+   "t": "2026-12-27T17:40:31Z",
+   "msg": "الإعلان جاهز"
+  }
+ ]
+}

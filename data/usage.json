@@ -2,18 +2,18 @@
  "since": "2026-12-27",
  "days": {
   "2026-12-27": {
-   "claude_calls": 2,
-   "inputs": 8090,
-   "outputs": 4903,
+   "claude_calls": 4,
+   "inputs": 15717,
+   "outputs": 9390,
    "cached": 0,
    "cache_writes": 0,
-   "chars": 391,
-   "voice_calls": 4,
-   "credits": 157,
-   "metered_calls": 4,
-   "music_ms": 35173,
-   "music_calls": 1
+   "chars": 713,
+   "voice_calls": 9,
+   "credits": 287,
+   "metered_calls": 9,
+   "music_ms": 64396,
+   "music_calls": 2
   }
  },
- "updated": "2026-12-27T17:03:11Z"
+ "updated": "2026-12-27T17:40:28Z"
 }
