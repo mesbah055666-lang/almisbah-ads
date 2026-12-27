@@ -1,7 +1,7 @@
 {
  "id": "20261227-6ce6a5",
  "created": "2026-12-27T17:00:53Z",
- "status": "approved",
+ "status": "failed",
  "source": "picked",
  "product": {
   "id": "420087915",
@@ -53,7 +53,7 @@
   "feature_text": ""
  },
  "note": "",
- "updated": "2026-12-27T17:20:29Z",
+ "updated": "2026-12-27T17:36:13Z",
  "script": {
   "hook": [
    "هدية *سرية*",
@@ -257,5 +257,14 @@
   }
  ],
  "approved_version": 1,
- "slot": "2026-12-27 20:09"
+ "slot": "2026-12-27 20:09",
+ "bp_job": {
+  "channel": "25534",
+  "target": "both",
+  "posts": {},
+  "media": 248307
+ },
+ "error": "BulkPublish (403) · تحقق من صلاحية النشر وحدود الباقة",
+ "failed_action": "publish",
+ "retries": 1
 }
