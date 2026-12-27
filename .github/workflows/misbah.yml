@@ -88,6 +88,7 @@ jobs:
           ACTION: ${{ needs.decide.outputs.action }}
           AD_ID: ${{ needs.decide.outputs.id }}
         run: |
+          python -m engine.ad_index || echo "::warning::Could not refresh ad list cache"
           git add -A data
           git diff --cached --quiet && exit 0
           git commit -q -m "misbah: $ACTION $AD_ID"
