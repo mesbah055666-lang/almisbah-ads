@@ -53,7 +53,7 @@
   "feature_text": ""
  },
  "note": "",
- "updated": "2026-12-27T17:03:14Z",
+ "updated": "2026-12-27T17:20:29Z",
  "script": {
   "hook": [
    "هدية *سرية*",
@@ -256,5 +256,6 @@
    "msg": "الإعلان جاهز"
   }
  ],
- "approved_version": 1
+ "approved_version": 1,
+ "slot": "2026-12-27 20:09"
 }
