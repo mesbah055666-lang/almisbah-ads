@@ -151,6 +151,7 @@ def make(aid, note='', verified=None):
              composition=compose.summary(rec, tpl) if (rec or tpl) else None, compose_why=why, pace=render.LAST_PACE, speech_speed=round(render.LAST_VOICE.get('speed', 1), 2), logo=render.LAST_LOGO[0], speaker=voice_mod.voice_label(s, render.LAST_VOICE, info.get('voice')),
              version=m.get('version', 0) + 1, status='approved' if s.get('mode') == 'auto' else 'ready',
              approved=s.get('mode') == 'auto', cost=round(writer.USAGE['cost'], 5), warnings=warnings_of(s))
+    m.pop('approved_version', None)
     store.save_meta(aid, m); store.log(aid, 'الإعلان جاهز')
     st = store.state()                                   # remember what was said, so the next ads say something else
     st['recent_lines'] = (st.get('recent_lines', []) + writer.lines_of(script))[-40:]
@@ -344,6 +345,9 @@ def remix(aid, track=''):
     render.save_music(music_file, d, float(m['total']))
     render.remux(video, audio, video); os.remove(audio)
     m = store.meta(aid); m.update(music=track or 'none', music_used=used, music_stem=True, mix_volume=s.get('music_volume', .22), version=m.get('version', 0) + 1)
+    if s.get('require_video_approval') and not m.get('published'):
+        m.update(approved=False, status='ready')
+        m.pop('approved_version', None)
     if m.get('status') == 'failed' and m.get('failed_action') == 'remix': m['status'] = 'ready'
     store.save_meta(aid, m); store.media_commit()
     notify('تم تغيير الموسيقى ✓', m['product']['name'][:60], click=link(aid), tags='musical_note')
@@ -450,6 +454,8 @@ def prepare(key, _arg=''):
     st['slots'][key] = aid; store.save_state(st)
     if m.get('status') not in ('ready', 'approved'):
         make(aid, verified=verified)
+    elif s.get('require_video_approval') and not m.get('approved'):
+        notify('فيديو بانتظار موافقتك', m['product']['name'][:60] + ' · راجعه قبل موعد ' + key[-5:], click=link(aid), tags='eyes')
 
 
 def publish(aid, key=''):
@@ -457,9 +463,13 @@ def publish(aid, key=''):
     s = store.settings(); m = store.meta(aid)
     if m.get('deleted') or m.get('published') or m.get('status') in ('published','publishing'): return
     if m.get('status') not in ('ready','approved') and not (m.get('status')=='failed' and m.get('failed_action')=='publish'): return
+    from engine import tick
+    if s.get('require_video_approval') and not tick.reviewed(m):
+        if not key:
+            notify('الموافقة مطلوبة', 'افتح الفيديو ووافق على النسخة الحالية قبل النشر.', click=link(aid))
+        return
     if key:
         # An Android check and cron may have both queued work before the first finished.
-        from engine import tick
         now = datetime.datetime.now(ZoneInfo(s.get('timezone','Asia/Riyadh')))
         slot = dict(tick.slots(s,now)).get(key)
         if not slot or not tick.can_publish(m,s,store.state(),key,slot,now): return
@@ -531,7 +541,7 @@ def oauth(provider, arg):
     if provider == 'snap' and not (st2.get('connected') or {}).get('snap'):
         path = os.path.join(store.DATA, 'settings.json')
         config = store.load(path, {})
-        if config.pop('auto_on_snap_link', True):
+        if config.pop('auto_on_snap_link', True) and not config.get('require_video_approval'):
             config['mode'] = 'auto'
         else:
             config.update(mode='approve', if_no_review='skip')

@@ -22,7 +22,13 @@ def slots(s, now):
     return out
 
 
+def reviewed(m):
+    return (m.get('approved') is True and m.get('version') is not None
+            and m.get('approved_version') == m['version'])
+
+
 def allowed(m, s, now, slot):
+    if s.get('require_video_approval'): return reviewed(m)
     if m.get('approved'): return True
     if s.get('mode') == 'auto': return True
     return s.get('if_no_review') == 'auto' and now >= slot

@@ -75,7 +75,10 @@ def save(path, obj):
 
 
 def settings():
-    s = dict(DEFAULT_SETTINGS); s.update(load(_p('settings.json'), {}) or {}); return s
+    s = dict(DEFAULT_SETTINGS); s.update(load(_p('settings.json'), {}) or {})
+    if s.get('require_video_approval'):
+        s.update(mode='approve', if_no_review='skip')
+    return s
 
 
 def queue():

@@ -72,3 +72,19 @@ class ScheduleTests(unittest.TestCase):
             main.publish(self.aid,self.key)
             main.publish(self.aid)
             send.assert_called_once()
+
+    def test_required_review_blocks_all_routes_until_same_version_approved(self):
+        from engine import snap
+        store.save(self.settings,dict(self.s,mode='auto',if_no_review='auto',require_video_approval=True))
+        self.assertEqual(store.settings()['mode'],'approve')
+        with patch.object(main,'notify'),patch.object(store,'media_path',return_value=self.settings),patch.object(snap,'publish',return_value={}) as send:
+            for status in ['ready','approved','failed']:
+                m=dict(self.m,status=status,version=2,approved=status!='ready',approved_version=1,failed_action='publish')
+                store.save_meta(self.aid,m)
+                self.assertNotEqual(tick.decide(self.now)[0],'publish')
+                main.publish(self.aid)
+                send.assert_not_called()
+            store.save_meta(self.aid,dict(self.m,status='approved',approved=True,version=2,approved_version=2))
+            self.assertEqual(tick.decide(self.now)[0],'publish')
+            main.publish(self.aid)
+            send.assert_called_once()
