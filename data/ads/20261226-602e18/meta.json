@@ -1,13 +1,13 @@
 {
  "id": "20261226-602e18",
  "created": "2026-12-26T23:04:30Z",
- "status": "ready",
+ "status": "approved",
  "source": "picked",
  "product": {
   "id": "9157870",
   "name": "سماعه ايربود GUESS BLAK",
   "url": "https://bluem.co/ar/ZqZrYlp",
-  "price": 96.0,
+  "price": 96,
   "regular_price": null,
   "currency": "SAR",
   "images": [
@@ -124,7 +124,7 @@
  },
  "scenes": {
   "hook": [
-   0.0,
+   0,
    7.995
   ],
   "hero": [
@@ -224,7 +224,7 @@
   "name": "JIAxGmc1VaVSBIoJ66Ck"
  },
  "version": 1,
- "approved": false,
+ "approved": true,
  "cost": 0.0324,
  "warnings": [],
  "log": [
