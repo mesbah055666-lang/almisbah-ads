@@ -7,7 +7,7 @@
   "id": "6563977",
   "name": "عطر فيكتور نوير 100 مل",
   "url": "https://bluem.co/ar/pAzBpjN",
-  "price": 23.0,
+  "price": 23,
   "regular_price": null,
   "currency": "SAR",
   "images": [
@@ -124,7 +124,7 @@
  },
  "scenes": {
   "hook": [
-   0.0,
+   0,
    10.016
   ],
   "hero": [
@@ -234,5 +234,6 @@
    "t": "2026-12-26T22:44:49Z",
    "msg": "الإعلان جاهز"
   }
- ]
+ ],
+ "deleted": true
 }

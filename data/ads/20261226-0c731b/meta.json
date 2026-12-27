@@ -7,7 +7,7 @@
   "id": "1270004217",
   "name": "عسل طبيعي المراعي 500مل*",
   "url": "https://bluem.co/ar/oZxyPyO",
-  "price": 40.0,
+  "price": 40,
   "regular_price": null,
   "currency": "SAR",
   "images": [
@@ -35,5 +35,6 @@
   "feature_text": ""
  },
  "note": "",
- "updated": "2026-12-26T22:53:25Z"
+ "updated": "2026-12-26T22:53:25Z",
+ "deleted": true
 }

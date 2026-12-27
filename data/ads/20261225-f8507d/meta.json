@@ -7,8 +7,8 @@
   "id": "128152593",
   "name": "قلاية متعددة الاستخدامات كبيرة 8 لتر DLC-37892",
   "url": "https://bluem.co/ar/RvBrllP",
-  "price": 205.0,
-  "regular_price": 255.0,
+  "price": 205,
+  "regular_price": 255,
   "currency": "SAR",
   "images": [
    "https://cdn.files.salla.network/products/1303026490/405e9cd6-b84c-4c95-ba99-ed481d6d1edb-thumbnail.webp",
@@ -162,7 +162,7 @@
  },
  "scenes": {
   "hook": [
-   0.0,
+   0,
    7.009
   ],
   "hero": [
@@ -274,5 +274,6 @@
    "t": "2026-12-25T04:38:06Z",
    "msg": "الإعلان جاهز"
   }
- ]
+ ],
+ "deleted": true
 }

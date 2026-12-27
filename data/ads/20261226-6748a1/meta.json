@@ -7,7 +7,7 @@
   "id": "694868",
   "name": "منصة شحن متعدد KOVOL-120W",
   "url": "https://bluem.co/ar/dbyRblX",
-  "price": 17.0,
+  "price": 17,
   "regular_price": null,
   "currency": "SAR",
   "images": [
@@ -121,7 +121,7 @@
  },
  "scenes": {
   "hook": [
-   0.0,
+   0,
    7.058
   ],
   "hero": [
@@ -231,5 +231,6 @@
    "t": "2026-12-26T22:32:19Z",
    "msg": "الإعلان جاهز"
   }
- ]
+ ],
+ "deleted": true
 }

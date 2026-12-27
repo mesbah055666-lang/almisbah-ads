@@ -7,7 +7,7 @@
   "id": "3606084",
   "name": "عصير الربيع توت مشكل 330م*",
   "url": "https://bluem.co/ar/VDleXVl",
-  "price": 3.0,
+  "price": 3,
   "regular_price": null,
   "currency": "SAR",
   "images": [
@@ -126,7 +126,7 @@
  },
  "scenes": {
   "hook": [
-   0.0,
+   0,
    2.094
   ],
   "hero": [
@@ -238,5 +238,6 @@
    "t": "2026-12-26T18:48:57Z",
    "msg": "الإعلان جاهز"
   }
- ]
+ ],
+ "deleted": true
 }
