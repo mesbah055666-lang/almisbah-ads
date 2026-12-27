@@ -1,0 +1,32 @@
+name: Check publishing limits
+on: workflow_dispatch
+permissions: {}
+jobs:
+  limits:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Check for quota blocks without publishing
+        env:
+          BULKPUBLISH_API_KEY: ${{ secrets.BULKPUBLISH_API_KEY }}
+        run: |
+          python - <<'PY'
+          import json,os,urllib.request,urllib.error
+          for path in ('quotas/usage','api-keys/usage'):
+              req=urllib.request.Request('https://app.bulkpublish.com/api/'+path,headers={'Authorization':'Bearer '+os.environ['BULKPUBLISH_API_KEY']})
+              try:
+                  with urllib.request.urlopen(req,timeout=15) as r:
+                      d=json.load(r)
+              except urllib.error.HTTPError as e:
+                  print('check',path,e.code)
+                  continue
+              print('check',path,'ok')
+              for a,b in [('postsToday','postsPerDay'),('postsThisMonth','postsPerMonth'),('scheduledToday','scheduledPerDay')]:
+                  u,l=d.get('usage',{}),d.get('limits',{})
+                  if isinstance(u,dict) and a in u and isinstance(l.get(b),int):
+                      print('check',b,'reached' if u[a]>=l[b]>=0 else 'available')
+              for a in ('today','used','requestsToday','todayCount','count','usage'):
+                  for b in ('limit','dailyLimit','requestsPerDay'):
+                      if isinstance(d.get(a),int) and isinstance(d.get(b),int):
+                          print('check','api limit','reached' if d[a]>=d[b]>=0 else 'available')
+          PY
