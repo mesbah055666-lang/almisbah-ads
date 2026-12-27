@@ -1,13 +1,13 @@
 {
  "id": "20261227-6ce6a5",
  "created": "2026-12-27T17:00:53Z",
- "status": "ready",
+ "status": "approved",
  "source": "picked",
  "product": {
   "id": "420087915",
   "name": "جراب آيباد مع كيبورد مزدوج متوافق 11/10 إنش - حماية وكتابة لاسلكية",
   "url": "https://bluem.co/ar/RvaoDjP",
-  "price": 119.0,
+  "price": 119,
   "regular_price": null,
   "currency": "SAR",
   "images": [
@@ -145,7 +145,7 @@
  },
  "scenes": {
   "hook": [
-   0.0,
+   0,
    5.126
   ],
   "hero": [
@@ -247,7 +247,7 @@
   "name": "JIAxGmc1VaVSBIoJ66Ck"
  },
  "version": 1,
- "approved": false,
+ "approved": true,
  "cost": 0.04391,
  "warnings": [],
  "log": [
@@ -255,5 +255,6 @@
    "t": "2026-12-27T17:03:14Z",
    "msg": "الإعلان جاهز"
   }
- ]
+ ],
+ "approved_version": 1
 }
