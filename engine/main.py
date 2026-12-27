@@ -459,9 +459,30 @@ def redo(aid, note=''):
     return make(aid, note)
 
 
+def reschedule(*_):
+    from engine.tick import stale_slots
+    s,st,q=store.settings(),store.state(),store.queue()
+    moved=[]
+    for key,aid in stale_slots(s,st):
+        m=store.meta(aid)
+        m.pop('slot',None)
+        store.save_meta(aid,m)
+        del st['slots'][key]
+        st.get('reminded',{}).pop(key,None)
+        moved.append(aid)
+    if moved:
+        q['items']=list(dict.fromkeys(moved+q['items']))
+        store.save_queue(q)
+        store.save_state(st)
+
+
 def prepare(key, _arg=''):
     s, st = store.settings(), store.state()
     if st['slots'].get(key): return
+    if len(key)==16:
+        slot=datetime.datetime.strptime(key,'%Y-%m-%d %H:%M').replace(tzinfo=ZoneInfo(s.get('timezone','Asia/Riyadh')))
+        if key[-5:] not in s.get('publish_times',['18:00']) or slot.weekday() not in (s.get('days') or range(7)): return
+        if s.get('schedule_since') and slot < datetime.datetime.fromisoformat(s['schedule_since'].replace('Z','+00:00')): return
     q = store.queue(); aid = verified = None
     skipped = set()
     while q['items'] and not aid:                     # links you pasted / products you picked go first
@@ -598,7 +619,7 @@ def bp_check(*args):
     notify('تم فحص BulkPublish','اختر قناة سناب من الإعدادات واحفظ طريقة النشر.')
 
 
-ACTIONS = {'voice_level': voice_level, 'bp_check': bp_check, 'revoice': revoice, 'voices': voices, 'add_text': add_text, 'diag': diag, 'lib_index': lib_index, 'remix': remix, 'oauth': oauth, 'push_setup': push_setup, 'push_test': push_test, 'sync': sync, 'make_product': make_product, 'add_url': add_url, 'make': lambda i, a: make(i, a), 'redo': lambda i, a: redo(i, a),
+ACTIONS = {'reschedule': reschedule, 'voice_level': voice_level, 'bp_check': bp_check, 'revoice': revoice, 'voices': voices, 'add_text': add_text, 'diag': diag, 'lib_index': lib_index, 'remix': remix, 'oauth': oauth, 'push_setup': push_setup, 'push_test': push_test, 'sync': sync, 'make_product': make_product, 'add_url': add_url, 'make': lambda i, a: make(i, a), 'redo': lambda i, a: redo(i, a),
            'prepare': prepare, 'publish': publish, 'remind': remind, 'expire': expire}
 
 
@@ -617,6 +638,8 @@ def main():
             sys.exit(1)
         if action not in ('revoice','voice_level') and aid and store.meta(aid):
             m = store.meta(aid)
+            if action=='publish':
+                m['publish_blocked']=any(code in msg for code in ('BulkPublish (403)','BulkPublish (429)','BulkPublish (401)'))
             m.update(status='failed', error=msg, failed_action=action, retries=m.get('retries', 0) + (1 if action == 'publish' else 0))
             store.save_meta(aid, m)
         notify('حدث خطأ في المصباح إعلانات', f'{action}: {msg}', click=link(aid) if aid else None, tags='x', priority='high')

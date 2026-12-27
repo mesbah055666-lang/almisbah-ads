@@ -17,6 +17,19 @@ def request(method, path, **kw):
         if not 200 <= r.status_code < 300:
             reason = {401:'تحقق من المفتاح',403:'تحقق من صلاحية النشر وحدود الباقة',
                       400:'راجع صيغة الفيديو ومدته وحالة المنشور',429:'تجاوزت حد الطلبات'}.get(r.status_code,'تعذر إتمام الطلب')
+            try:
+                raw=r.json()
+                error=raw.get('error')
+                info=error if isinstance(error,dict) else raw
+                code=info.get('code')
+                reason={'QUOTA_EXCEEDED':'وصلت حد الباقة','FEATURE_DISABLED':'الميزة غير متاحة في الباقة',
+                        'PLATFORM_DISABLED':'المنصة متوقفة','FORBIDDEN':'الصلاحيات غير كافية',
+                        'APPROVAL_REQUIRED':'تحتاج موافقة داخل BulkPublish'}.get(code,reason)
+                resource=info.get('resource')
+                if resource in ('postsPerDay','postsPerMonth','apiRequestsPerDay','storage','postsToday'):
+                    reason+=' · '+resource
+            except (ValueError,AttributeError,TypeError):
+                pass
             raise RuntimeError(f'BulkPublish ({r.status_code}) · {reason}')
         return r.json() if r.content else {}
     except (requests.RequestException, ValueError):

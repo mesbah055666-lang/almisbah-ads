@@ -88,3 +88,24 @@ class ScheduleTests(unittest.TestCase):
             self.assertEqual(tick.decide(self.now)[0],'publish')
             main.publish(self.aid)
             send.assert_called_once()
+
+    def test_reschedule_and_no_backfill(self):
+        from engine import monitor
+        future='2026-12-25 18:00'
+        store.save_meta(self.aid,dict(self.m,slot=future,approved=True,version=1,approved_version=1))
+        store.save_state(dict(slots={future:self.aid}))
+        now=self.now.replace(hour=20,minute=45)
+        s=dict(self.s,publish_times=['20:00','21:00'],schedule_since=now.isoformat())
+        store.save(self.settings,s)
+        self.assertEqual(tick.decide(now)[0],'reschedule')
+        main.reschedule()
+        self.assertEqual(store.queue()['items'],[self.aid])
+        self.assertEqual(tick.decide(now)[:2],('prepare','2026-12-24 21:00'))
+        main.prepare('2026-12-24 21:00')
+        self.assertEqual(store.meta(self.aid)['slot'],'2026-12-24 21:00')
+        self.assertTrue(tick.reviewed(store.meta(self.aid)))
+        self.assertLessEqual(monitor.delay(s,now.replace(minute=59),store.state()),30)
+
+    def test_blocked_no_retry(self):
+        store.save_meta(self.aid,dict(self.m,status='failed',failed_action='publish',approved=True,publish_blocked=True))
+        self.assertEqual(tick.decide(self.now)[0],'')

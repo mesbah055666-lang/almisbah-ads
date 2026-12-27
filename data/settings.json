@@ -3,7 +3,8 @@
  "store_url": "bluem.co",
  "timezone": "Asia/Riyadh",
  "publish_times": [
-  "20:09"
+  "20:00",
+  "21:00"
  ],
  "days": [
   0,
@@ -96,5 +97,6 @@
  "bp_channel": "25534",
  "bp_since": "2026-12-27T14:14:03Z",
  "require_video_approval": true,
- "voice_percent": 150
+ "voice_percent": 150,
+ "schedule_since": "2026-12-27T17:43:24Z"
 }

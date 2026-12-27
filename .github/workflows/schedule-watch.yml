@@ -1,0 +1,33 @@
+name: Schedule monitor
+run-name: schedule monitor
+on:
+  push:
+    branches: [main]
+    paths: [data/settings.json]
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: write
+concurrency:
+  group: schedule-monitor
+  cancel-in-progress: true
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            engine
+            data/ads
+            data/settings.json
+            data/state.json
+          sparse-checkout-cone-mode: false
+      - name: Monitor upcoming slots
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -u -m engine.monitor

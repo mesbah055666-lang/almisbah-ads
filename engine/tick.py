@@ -56,6 +56,19 @@ def can_publish(m, s, st, key, slot, now):
             allowed(m, s, now, slot))
 
 
+def stale_slots(s, st):
+    """Only unposted, unsubmitted ads can move when a schedule changes."""
+    for key, aid in sorted(st['slots'].items()):
+        if not aid or aid in ('missed','none'): continue
+        when = datetime.datetime.strptime(key,'%Y-%m-%d %H:%M')
+        if (when.weekday() in (s.get('days') or range(7)) and
+                key[-5:] in (s.get('publish_times') or ['18:00'])): continue
+        m=store.meta(aid)
+        if (m.get('slot')==key and m.get('status') in ('approved','ready')
+                and not m.get('deleted') and not m.get('published') and not m.get('bp_job')):
+            yield key,aid
+
+
 def decide(now=None):
     s, st = store.settings(), store.state()
     tz = ZoneInfo(s.get('timezone', 'Asia/Riyadh'))
@@ -63,9 +76,12 @@ def decide(now=None):
     prep = datetime.timedelta(hours=min(12, max(0.5, float(s.get('prep_hours', 3)))))
     if os.path.exists(os.path.join(store.DATA, 'diag_request.json')): return 'diag', '', ''
     if s.get('paused'): return '', '', ''
+    if any(stale_slots(s, st)): return 'reschedule', '', ''
     for key, slot in slots(s, now):
         aid = st['slots'].get(key)
         if not aid:
+            if s.get('schedule_since') and slot < datetime.datetime.fromisoformat(s['schedule_since'].replace('Z','+00:00')):
+                continue
             if slot - prep <= now < slot + datetime.timedelta(minutes=45):
                 return 'prepare', key, ''
             continue
@@ -78,7 +94,7 @@ def decide(now=None):
                 return 'expire', aid, key
             if key not in (st.get('reminded') or {}):
                 return 'remind', aid, key
-        if status == 'failed' and m.get('failed_action') == 'publish' and m.get('retries', 0) < 2 and can_publish(m,s,st,key,slot,now):
+        if status == 'failed' and m.get('failed_action') == 'publish' and not m.get('publish_blocked') and m.get('retries', 0) < 2 and can_publish(m,s,st,key,slot,now):
             return 'publish', aid, key
     return '', '', ''
 
