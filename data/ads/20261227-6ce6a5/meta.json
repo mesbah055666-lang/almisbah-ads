@@ -1,0 +1,259 @@
+{
+ "id": "20261227-6ce6a5",
+ "created": "2026-12-27T17:00:53Z",
+ "status": "ready",
+ "source": "picked",
+ "product": {
+  "id": "420087915",
+  "name": "جراب آيباد مع كيبورد مزدوج متوافق 11/10 إنش - حماية وكتابة لاسلكية",
+  "url": "https://bluem.co/ar/RvaoDjP",
+  "price": 119.0,
+  "regular_price": null,
+  "currency": "SAR",
+  "images": [
+   "https://cdn.salla.sa/dPNRyP/be2f84da-7858-41b0-b64e-142f0f6547f0-500x495.24564183835-dJ4i33KJYJsRwWmy2Pzw1I8JCl2v3JinM9hooZHy.png",
+   "https://cdn.salla.sa/dPNRyP/9ddc899f-c6fb-4828-9c8f-82389cf68c02-1000x990.4912836767-dJ4i33KJYJsRwWmy2Pzw1I8JCl2v3JinM9hooZHy.png"
+  ],
+  "description": "حوّل جهازك اللوحي إلى محطة عمل متكاملة بفضل هذا الجراب المزود بلوحة مفاتيح.\n توفر الحماية الفائقة لجهازك من الخدوش والصدمات أثناء الاستخدام اليومي.\n متوافقة تماماً مع أجهزة آيباد الجيل السابع والثامن والتاسع وأجهزة أندرويد.\n تعمل عبر تقنية البلوتوث V5.0 لضمان اتصال مستقر وسريع وموفر للطاقة.\n تصميم ذكي يتيح لك الكتابة والإنتاجية في أي مكان بسهولة.\n يضمن التوافق الواسع مع معظم الأجهزة اللوحية التي تعمل بنظام أندرويد.\n الباركود: 6982458224662.\n السعر المعروض يشمل ضريبة القيمة المضافة.\n يتضمن الجهاز لوحة مفاتيح لاسلكية لحفظ مساحة المكتب.\n يدعم حجمين مختلفين من الأجهزة (11 و 10 إنش).",
+  "quantity": 3,
+  "unlimited": false,
+  "status": "sale",
+  "categories": [
+   "1747909798",
+   "595917911"
+  ],
+  "brand": null,
+  "subtitle": "",
+  "promotion": "",
+  "options": [],
+  "weight": 1,
+  "sku": "6982458224662",
+  "specs": [
+   {
+    "label": "الباركود",
+    "value": "6982458224662."
+   },
+   {
+    "label": "",
+    "value": "يدعم حجمين مختلفين من الأجهزة (11 و 10 إنش)."
+   }
+  ],
+  "checked": "2026-12-27T17:00:52Z",
+  "store_specs": [
+   {
+    "label": "الباركود",
+    "value": "6982458224662."
+   },
+   {
+    "label": "",
+    "value": "يدعم حجمين مختلفين من الأجهزة (11 و 10 إنش)."
+   }
+  ],
+  "manual_specs": [],
+  "feature_text": ""
+ },
+ "note": "",
+ "updated": "2026-12-27T17:03:14Z",
+ "script": {
+  "hook": [
+   "هدية *سرية*",
+   "شف وش فيها"
+  ],
+  "words": [
+   "كتابة",
+   "دراسة",
+   "واجبات",
+   "تقارير",
+   "محاضرات",
+   "ملاحظات",
+   "شغل",
+   "سفر",
+   "إنتاجية",
+   "حماية"
+  ],
+  "title": "جراب آيباد بكيبورد",
+  "subtitle": "حماية وكتابة لاسلكية",
+  "specs": [
+   {
+    "value": "V5.0",
+    "label": "بلوتوث"
+   },
+   {
+    "value": "11 / 10",
+    "label": "إنش"
+   },
+   {
+    "value": "لاسلكي",
+    "label": "كيبورد"
+   },
+   {
+    "value": "7 · 8 · 9",
+    "label": "جيل آيباد"
+   }
+  ],
+  "labels": {
+   "specs_title": "كل اللي بداخله",
+   "price_title": "سعر الهدية",
+   "price_note": "شامل الضريبة",
+   "installment": "",
+   "limited": "باقي ثلاث قطع",
+   "cta": "اطلبها هدية"
+  },
+  "end": [
+   "هدية *تنفع* وتفرّح",
+   "من المصباح الأزرق"
+  ],
+  "vo": {
+   "hook": "[whispers] تدوّر هدية لصاحبك اللي عنده آيباد؟ عندي لك شي ما يتوقعه... تبي تعرف وش هو؟",
+   "hero": "جراب آيباد، وداخله كيبورد لاسلكي. جرّبته، وجهازي صار محطة شغل. يحميه من الخدوش والصدمات، ويناسب الجيل السابع والثامن والتاسع، وحتى أجهزة أندرويد.",
+   "specs": "",
+   "price": "ومئة وتسعة عشر ريال بس، شامل الضريبة. هدية ما تكسر الميزانية. [excited] والمتوفر ثلاث قطع فقط.",
+   "cta": "افتح الرابط، وسجّل طلبك بخطوة، ويوصلك لين الباب. من المصباح الأزرق."
+  },
+  "caption": "هدية تحوّل الآيباد لمحطة شغل ⌨️ ١١٩ ريال شامل الضريبة #آيباد #هدايا #المصباح_الأزرق",
+  "template": "impact",
+  "music": "Upbeat playful tech-pop instrumental, around 112 BPM, bright synth plucks, punchy claps, soft keyboard-click style percussion, a mysterious muted intro that opens into a fun energetic groove, with a clear melodic instrumental section in the middle that carries the specs part without voice, youthful and gift-giving vibe, clean modern mix",
+  "angle": "فجوة فضول + هدية",
+  "tone": "شبابي",
+  "recipe": {
+   "hook": "curiosity",
+   "body": "gift",
+   "cta": "easy",
+   "tone": "شبابي",
+   "voice_of": "عميل جرّبه",
+   "twist": "خلّ جزء المواصفات بدون كلام والموسيقى تتكلم",
+   "segment": "يحب التوفير"
+  }
+ },
+ "caption": "هدية تحوّل الآيباد لمحطة شغل ⌨️ ١١٩ ريال شامل الضريبة #آيباد #هدايا #المصباح_الأزرق",
+ "total": 34.17,
+ "voice": "eleven",
+ "voice_percent": 150,
+ "music_used": "ai",
+ "music_stem": true,
+ "mix_volume": 0.13,
+ "sfx": 21,
+ "sfx_pack": "soft",
+ "recipe": {
+  "hook": "curiosity",
+  "body": "gift",
+  "cta": "easy",
+  "tone": "شبابي",
+  "voice_of": "عميل جرّبه",
+  "twist": "خلّ جزء المواصفات بدون كلام والموسيقى تتكلم",
+  "segment": "يحب التوفير"
+ },
+ "scenes": {
+  "hook": [
+   0.0,
+   5.126
+  ],
+  "hero": [
+   5.126,
+   13.062
+  ],
+  "specs": [
+   18.189,
+   2.197
+  ],
+  "price": [
+   20.386,
+   7.501
+  ],
+  "cta": [
+   27.887,
+   5.687
+  ]
+ },
+ "template": "compose",
+ "seed": 926482,
+ "composition": {
+  "base": "ad-estate-plan",
+  "base_name": "مخطط الوحدة",
+  "mode": "mix",
+  "industry": "electronics",
+  "scenes": {
+   "hook": {
+    "scene": "sc-hook-big",
+    "text_fx": "tx-glitch",
+    "product_fx": "pr-wipe"
+   },
+   "hero": {
+    "scene": "sc-hero-side",
+    "text_fx": "tx-pop",
+    "product_fx": "pr-push"
+   },
+   "specs": {
+    "scene": "sc-specs-bars",
+    "text_fx": "tx-slide-r",
+    "product_fx": "pr-push"
+   },
+   "price": {
+    "scene": "sc-price-card",
+    "text_fx": "tx-zoom-out",
+    "product_fx": "pr-spin3d"
+   },
+   "cta": {
+    "scene": "sc-cta-ticket",
+    "text_fx": "tx-rise",
+    "product_fx": "pr-push"
+   }
+  },
+  "bg": "bg-palette-split",
+  "frame": "fr-corners",
+  "overlays": [],
+  "transitions": [
+   "tr-blinds",
+   "tr-blinds",
+   "tr-halftone",
+   "tr-bubbles"
+  ],
+  "fonts": {
+   "head": "font-changa",
+   "body": "font-mada"
+  },
+  "palette": {
+   "acc": "#111111",
+   "acc2": "#3a86ff",
+   "head": "#111111",
+   "card": "#ffffff",
+   "card_ink": "#080808",
+   "tx": [
+    "#111111",
+    "#3a86ff"
+   ],
+   "fixed": true,
+   "bg": "#d4e4ff",
+   "bg2": "#9cc2ff"
+  },
+  "sounds": [
+   "snd-pack-soft",
+   "snd-blip",
+   "snd-swish"
+  ],
+  "music": "house",
+  "collection": "col-mono-light",
+  "collection_name": "استوديو أبيض",
+  "fontset": "fs-sport",
+  "fontset_name": "رياضي"
+ },
+ "compose_why": "mix: مخطط الوحدة",
+ "pace": "fixed",
+ "speech_speed": 1.35,
+ "logo": "logo-classic",
+ "speaker": {
+  "provider": "ElevenLabs",
+  "id": "JIAxGmc1VaVSBIoJ66Ck",
+  "name": "JIAxGmc1VaVSBIoJ66Ck"
+ },
+ "version": 1,
+ "approved": false,
+ "cost": 0.04391,
+ "warnings": [],
+ "log": [
+  {
+   "t": "2026-12-27T17:03:14Z",
+   "msg": "الإعلان جاهز"
+  }
+ ]
+}

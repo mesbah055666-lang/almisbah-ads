@@ -18,15 +18,6 @@
   "studio"
  ],
  "recent_lines": [
-  "٣... ٢... ١ المفاجأة بالأخير",
-  "شوف بنفسك اشحن وانطلق",
-  "[excited] ثلاثة... اثنين... واحد. افتح الصندوق معي. وفي الآخر، شي حلو وعدتك فيه.",
-  "وش عندنا هنا؟ منصة شحن متعدد من كوفول. [whispers] كأن شنطة السفر لقت لها بيت.",
-  "مكتوب عليها مية وعشرين واط. وشحن متعدد، يعني أجهزتك كلها في مكان واحد، بدون ما تدوّر على فيشة لكل جهاز.",
-  "والشي اللي وعدتك فيه؟ سعرها. سبعة عشر ريال بس. [excited] والكمية؟ قطعة وحدة.",
-  "افتح الصفحة وشوفها بنفسك، وتعرف ليش تستاهل مكان في الشنطة. اشحن وانطلق.",
-  "وش داخل الصندوق",
-  "الوعد اللي وعدتك",
   "اطلب منصتك",
   "١٠٠ مل غموض هادئ",
   "الأناقة الهادئة ما تحتاج صوت",
@@ -57,18 +48,18 @@
   "[excited] إذا القطعة الأخيرة من نصيبك، اضغط وسجّلها باسمك. من المصباح الأزرق. زمان سلك، والحين لمعة.",
   "وش داخل اللمعة؟",
   "جرّب تلقى أحسن",
-  "سجّلها باسمك"
+  "سجّلها باسمك",
+  "هدية سرية شف وش فيها",
+  "هدية تنفع وتفرّح من المصباح الأزرق",
+  "[whispers] تدوّر هدية لصاحبك اللي عنده آيباد؟ عندي لك شي ما يتوقعه... تبي تعرف وش هو؟",
+  "جراب آيباد، وداخله كيبورد لاسلكي. جرّبته، وجهازي صار محطة شغل. يحميه من الخدوش والصدمات، ويناسب الجيل السابع والثامن والتاسع، وحتى أجهزة أندرويد.",
+  "ومئة وتسعة عشر ريال بس، شامل الضريبة. هدية ما تكسر الميزانية. [excited] والمتوفر ثلاث قطع فقط.",
+  "افتح الرابط، وسجّل طلبك بخطوة، ويوصلك لين الباب. من المصباح الأزرق.",
+  "كل اللي بداخله",
+  "سعر الهدية",
+  "اطلبها هدية"
  ],
  "recent_recipes": [
-  {
-   "hook": "oldnew",
-   "body": "three",
-   "cta": "benefit",
-   "tone": "عملي ومباشر",
-   "voice_of": "عميل جرّبه",
-   "twist": "اختم بجملة قصيرة جداً من كلمتين",
-   "segment": "محب للفخامة"
-  },
   {
    "hook": "bold",
    "body": "gift",
@@ -131,30 +122,18 @@
    "voice_of": "راوي قصة",
    "twist": "",
    "segment": ""
+  },
+  {
+   "hook": "curiosity",
+   "body": "gift",
+   "cta": "easy",
+   "tone": "شبابي",
+   "voice_of": "عميل جرّبه",
+   "twist": "خلّ جزء المواصفات بدون كلام والموسيقى تتكلم",
+   "segment": "يحب التوفير"
   }
  ],
  "recent_parts": [
-  "tr-pixels",
-  "sc-hook-cine",
-  "tx-mask-up",
-  "pr-drop",
-  "sc-hero-plate",
-  "tx-mask-up",
-  "pr-slide",
-  "sc-specs-chips",
-  "tx-mask-up",
-  "pr-float",
-  "sc-price-burst",
-  "tx-mask-up",
-  "pr-pulse",
-  "sc-cta-mini",
-  "tx-mask-up",
-  "pr-lift",
-  "bg-palette-split",
-  "fr-gold",
-  "ov-leak",
-  "tr-split",
-  "tr-zoomblur",
   "tr-flare",
   "tr-whip",
   "sc-hook-cine",
@@ -193,18 +172,38 @@
   "pr-flip",
   "sc-cta-cine",
   "tx-flip",
-  "pr-dolly"
+  "pr-dolly",
+  "bg-palette-split",
+  "fr-corners",
+  "tr-blinds",
+  "tr-blinds",
+  "tr-halftone",
+  "tr-bubbles",
+  "sc-hook-big",
+  "tx-glitch",
+  "pr-wipe",
+  "sc-hero-side",
+  "tx-pop",
+  "pr-push",
+  "sc-specs-bars",
+  "tx-slide-r",
+  "pr-push",
+  "sc-price-card",
+  "tx-zoom-out",
+  "pr-spin3d",
+  "sc-cta-ticket",
+  "tx-rise",
+  "pr-push"
  ],
  "recent_ads": [
-  "ad-food-paper",
   "ad-estate-lux",
   "ad-modern-pop",
   "ad-tech-studio",
   "ad-food-dates",
-  "ad-cine-gold"
+  "ad-cine-gold",
+  "ad-estate-plan"
  ],
  "recent_collections": [
-  "col-mint",
   "col-coffee",
   "col-cherry",
   "col-berry",
@@ -213,10 +212,10 @@
   "ki-ds",
   "hallo-ween",
   "col-sunset",
-  "col-pastel"
+  "col-pastel",
+  "col-mono-light"
  ],
  "recent_fontsets": [
-  "fs-classic",
   "fs-sport",
   "fs-playful",
   "fs-brand",
@@ -225,7 +224,8 @@
   "fs-tech",
   "fs-modern",
   "fs-kids",
-  "fs-food"
+  "fs-food",
+  "fs-sport"
  ],
  "connected": {
   "salla": "2026-12-21T16:57:29Z",
