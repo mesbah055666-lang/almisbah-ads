@@ -24,6 +24,8 @@ DEFAULT_SETTINGS = {
     "llm_provider": "claude",             # claude | none
     "claude_model": "claude-haiku-5-5",
     "voice_provider": "elevenlabs",       # elevenlabs | lahajati | edge | none
+    "frame_originals": False,
+    "eleven_rotation_ids": [],
     "eleven_voice_id": "",
     "eleven_voice_ids": [],               # more voices: the app rotates between them
     "lahajati_voice_ids": [],

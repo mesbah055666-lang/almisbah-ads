@@ -24,7 +24,18 @@ def choose(s, rng):
     speed = max(.8, min(1.8, speed))
     rotate = bool(s.get('voice_rotate'))           # off: always your default voice. on: a different one of your list each ad
     one = lambda k, many: (s.get(k) or '').strip() or (pool(k, many) or [''])[0]
-    return {'eleven': rng.choice(pool('eleven_voice_id', 'eleven_voice_ids') or ['']) if rotate else one('eleven_voice_id', 'eleven_voice_ids'),
+    eleven = one('eleven_voice_id', 'eleven_voice_ids')
+    if rotate:
+        available = list(dict.fromkeys(pool('eleven_voice_id', 'eleven_voice_ids')))
+        selected = s.get('eleven_rotation_ids') or available
+        candidates = [v for v in available if v in selected] or available
+        recent = s.get('_recent_eleven') or []
+        fresh = [v for v in candidates if v not in recent]
+        if fresh:
+            eleven = rng.choice(fresh)
+        elif candidates:
+            eleven = next(v for v in recent if v in candidates)
+    return {'eleven': eleven,
             'lahajati': rng.choice(pool('lahajati_voice_id', 'lahajati_voice_ids') or ['']) if rotate else one('lahajati_voice_id', 'lahajati_voice_ids'),
             'edge': rng.choice(s.get('edge_voices') or ['ar-SA-HamedNeural']) if rotate else (s.get('edge_voice') or 'ar-SA-HamedNeural'),
             'stability': rng.uniform(.3, .55), 'style': rng.uniform(.3, .7), 'speed': speed, 'pace': pace, 'vary': vary}

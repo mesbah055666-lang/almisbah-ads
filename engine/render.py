@@ -18,7 +18,8 @@ ORDER = ['hook', 'hero', 'specs', 'price', 'cta']
 def fetch_image(url, out):
     r = requests.get(url, timeout=60, headers={'User-Agent': 'Mozilla/5.0'}); r.raise_for_status()
     from PIL import Image
-    im = Image.open(io.BytesIO(r.content)).convert('RGBA')
+    from PIL import ImageOps
+    im = ImageOps.exif_transpose(Image.open(io.BytesIO(r.content))).convert('RGBA')
     im.save(out); return out
 
 
@@ -104,17 +105,26 @@ def _save_piece(rgb, a, out):
 
 def _photo_card(rgb, out):
     """Keep the original uncropped when there is no credible foreground."""
-    from PIL import Image, ImageDraw
-    photo = Image.fromarray(rgb[:, :, ::-1])
-    photo.thumbnail((1400, 1400))
+    from PIL import Image
+    return frame_original(Image.fromarray(rgb[:, :, ::-1]), out)
+
+
+def frame_original(source, out):
+    """Contain the entire photo inside a pearl mat with a blue gradient rim."""
+    from PIL import Image, ImageDraw, ImageOps
+    photo = ImageOps.exif_transpose(source).convert('RGBA')
+    photo.thumbnail((1400, 1400), Image.Resampling.LANCZOS)
     pad = max(10, round(max(photo.size) * .05))
     w, h = photo.width + 2 * pad, photo.height + 2 * pad
-    card = Image.new('RGBA', (w, h))
-    draw = ImageDraw.Draw(card)
-    draw.rounded_rectangle((0, 0, w-1, h-1), pad, fill='#3120ff')
-    inset = round(pad * .24)
-    draw.rounded_rectangle((inset, inset, w-1-inset, h-1-inset), pad-inset, fill='#f8faff')
-    card.paste(photo, (pad, pad))
+    ramp = Image.new('RGB', (2, 2))
+    ramp.putdata([(52, 66, 224), (106, 222, 250), (91, 193, 247), (31, 45, 135)])
+    card = ramp.resize((w, h), Image.Resampling.BILINEAR)
+    mask = Image.new('L', card.size)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, w-1, h-1), pad, fill=255)
+    card.putalpha(mask)
+    inset = max(2, round(pad * .18))
+    ImageDraw.Draw(card).rounded_rectangle((inset, inset, w-1-inset, h-1-inset), pad-inset, fill='#f8faff')
+    card.alpha_composite(photo, (pad, pad))
     card.save(out)
     return out
 
@@ -187,7 +197,7 @@ def _product_contrast(plan, paths):
                 break
 
 
-def prepared_images(product, work):
+def prepared_images(product, work, framed=False):
     from engine.catalogue import artwork
     from PIL import Image
     prefs = artwork(product.get('id'))
@@ -200,11 +210,27 @@ def prepared_images(product, work):
         raise ValueError('لا توجد صور معتمدة لهذا المنتج. راجع خيارات الصور.')
     paths = []
     for i, frame in enumerate(frames[:4]):
-        raw = base64.b64decode(frame['image'].split(',', 1)[1], validate=True)
+        path = os.path.join(work, f'prepared{i}.png')
+        original = frame.get('src') or ''
+        data = frame['image']
+        if framed and frame.get('cut') and original.startswith('data:image/'):
+            data = original
+        elif framed and frame.get('cut') and original.startswith('https://') and original in (product.get('images') or []):
+            try:
+                fetch_image(original, path)
+                with Image.open(path) as source:
+                    photo = source.copy()
+                paths.append(frame_original(photo, path))
+                continue
+            except (OSError, ValueError, requests.RequestException):
+                pass  # offline: retain the saved view
+        raw = base64.b64decode(data.split(',', 1)[1], validate=True)
         with Image.open(io.BytesIO(raw)) as im:
             if max(im.size) > 1600: raise ValueError('الصورة كبيرة جداً')
-            path = os.path.join(work, f'prepared{i}.png')
-            im.convert('RGBA').save(path)
+            if framed and not (frame.get('cut') == 'frame' and data == frame['image']):
+                frame_original(im, path)
+            else:
+                im.convert('RGBA').save(path)
             paths.append(path)
     return paths
 
@@ -226,6 +252,9 @@ def voice_and_timing(script, s, work, seed=1):
         if line and s.get('voice_provider') != 'none':
             path = os.path.join(work, f'vo_{k}.mp3')
             used = voice.speak(line, path, s, voice.line_voice(pick, rng)) or used
+            if used == 'edge' and s.get('voice_provider') == 'elevenlabs' and s.get('voice_rotate'):
+                # Keep a single speaker even if the provider fails midway.
+                return voice_and_timing(script, dict(s, voice_provider='edge'), work, seed)
             d = voice.duration(path); clips[k] = path
         pc = voice.PACES.get(pick.get('pace')) or voice.PACES['medium']
         dur = max(MIN[k] * pc['min'] * rng.uniform(.92, 1.1), d + rng.uniform(*pc['pad']))   # fast ads cut quicker, calm ones breathe
@@ -362,7 +391,8 @@ def build(product, script, s, out_mp4, stills=None, work=None, music=None, templ
     work = work or tempfile.mkdtemp(); os.makedirs(work, exist_ok=True)
     from engine import progress
     progress.phase('images')
-    imgs = prepared_images(product, work)
+    framed = s.get('frame_originals', False)
+    imgs = prepared_images(product, work, framed)
     from engine.mobile import photos
     sources = product.get('images') or []
     if str(product.get('id')).isdigit():
@@ -370,12 +400,18 @@ def build(product, script, s, out_mp4, stills=None, work=None, music=None, templ
     for i, url in enumerate([] if imgs else sources):
         try:
             raw = fetch_image(url, os.path.join(work, f'raw{i}.png')) if url.startswith('http') else url
-            imgs.extend(cutout(raw, os.path.join(work, f'img{i}.png')))
+            dest = os.path.join(work, f'img{i}.png')
+            if framed:
+                from PIL import Image
+                with Image.open(raw) as photo:
+                    imgs.append(frame_original(photo, dest))
+            else:
+                imgs.extend(cutout(raw, dest))
         except Exception as e:
             print('picture skipped', url, e)
         if len(imgs) >= 4: imgs = imgs[:4]; break
     if not imgs: raise RuntimeError('المنتج ما له صور أقدر أستخدمها')
-    if plan and plan.get('calm'):
+    if not framed and plan and plan.get('calm'):
         _product_contrast(plan, imgs)
     progress.phase('voice')
     scenes, clips, total, used = voice_and_timing(script, s, work, seed)

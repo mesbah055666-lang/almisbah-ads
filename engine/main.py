@@ -142,6 +142,7 @@ def make(aid, note='', verified=None):
         progress.phase('compose')
         rec, tpl, why, plan = compose_ad(s, m, script, st)
         seed = random.randint(1, 10**6)
+        s['_recent_eleven'] = st.get('recent_eleven', [])
         info = render.build(m['product'], script, s, out, music=music, template=tpl or 'compose', seed=seed, plan=plan)
     except Exception as e:
         m = store.meta(aid); m.update(status='failed', error=str(e)[:400], failed_action='make'); store.save_meta(aid, m)
@@ -155,6 +156,9 @@ def make(aid, note='', verified=None):
     m.pop('approved_version', None)
     store.save_meta(aid, m); store.log(aid, 'الإعلان جاهز')
     st = store.state()                                   # remember what was said, so the next ads say something else
+    if info.get('voice') == 'eleven' and render.LAST_VOICE.get('eleven'):
+        vid = render.LAST_VOICE['eleven']
+        st['recent_eleven'] = [v for v in st.get('recent_eleven', []) if v != vid][-99:] + [vid]
     st['recent_lines'] = (st.get('recent_lines', []) + writer.lines_of(script))[-96:]
     st['recent_recipes'] = (st.get('recent_recipes', []) + [script.get('recipe') or {}])[-120:]
     if rec:

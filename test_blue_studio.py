@@ -111,3 +111,44 @@ class ProductPresentation(unittest.TestCase):
         self.assertIn('متر واحد', script['vo']['specs'])
         self.assertIn('70', script['vo']['price'])
         self.assertEqual(script['labels']['cta'], 'أضفه للسلة')
+
+    def test_full_photo_skips_segmentation(self):
+        with tempfile.TemporaryDirectory() as folder:
+            src = Path(folder) / 'product.png'
+            pic = Image.new('RGB', (300, 200), 'red')
+            ImageDraw.Draw(pic).rectangle((150, 0, 299, 199), fill='navy')
+            pic.save(src)
+            with patch('engine.progress.phase'), patch.object(render, 'cutout') as cut, \
+                    patch.object(render, 'voice_and_timing', side_effect=StopIteration):
+                with self.assertRaises(StopIteration):
+                    render.build({'images':[str(src)]}, {}, {'frame_originals':True}, '', work=folder)
+                cut.assert_not_called()
+            with Image.open(Path(folder) / 'img0.png') as card:
+                self.assertEqual(card.crop((15, 15, 315, 215)).convert('RGB').tobytes(), pic.tobytes())
+                self.assertEqual(card.getpixel((0, 0))[3], 0)
+
+    def test_saved_upload_uses_original(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / 'full.png'
+            Image.new('RGB', (200, 100), 'red').save(path)
+            src = render.data_url(path)
+            Image.new('RGB', (50, 50), 'blue').save(path)
+            prefs = {'frames':[dict(src=src, image=render.data_url(path), cut='ai')]}
+            with patch('engine.catalogue.artwork', return_value=prefs):
+                out = render.prepared_images({'id':'4'}, folder, True)
+            with Image.open(out[0]) as im:
+                self.assertEqual(im.size, (220,120))
+                self.assertEqual(im.getpixel((10,10)), (255,0,0,255))
+
+    def test_voice_rotation(self):
+        s = dict(eleven_voice_id='d', eleven_voice_ids=list('abcd'), voice_rotate=True,
+                 eleven_rotation_ids=list('abc'))
+        history = []
+        for i in range(12):
+            s['_recent_eleven'] = list(dict.fromkeys(reversed(history)))[::-1]
+            pick = render.voice.choose(s, random.Random(i))
+            self.assertNotIn(pick['eleven'], history[-2:])
+            self.assertIn(pick['eleven'], 'abc')
+            history.append(pick['eleven'])
+        s['voice_rotate'] = False
+        self.assertEqual(render.voice.choose(s, random.Random(0))['eleven'], 'd')
