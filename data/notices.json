@@ -1,12 +1,5 @@
 [
  {
-  "id": "20261225013844366544",
-  "t": "2026-12-25T01:38:44Z",
-  "title": "فحص الخدمات: كل شيء يعمل ✓",
-  "body": "Claude: يعمل ✓ (claude-sonnet-5-5)\nElevenLabs: الاشتراك: المفتاح لا يملك صلاحية قراءة الحساب، وهذا لا يؤثر على الصوت أو الموسيقى ✓\nElevenLabs: الصوت JIAxGmc1VaVSBIoJ66Ck: يعمل ✓\nElevenLabs: الصوت qIEmD8sfi4dghtzs0qfd: يعمل ✓\nElevenLabs: الصوت DOgkJZvyheHnj1tX3CoK: يعمل ✓\nElevenLabs: الصوت LYrMhu3Gk4GkcHRl2Eoa: يعمل ✓\nElevenLabs: الصوت 5HAezIQAaoSgJypcI0NP: يعمل ✓\nElevenLabs: الموسيقى: تعمل ✓\nسلة: ",
-  "hash": ""
- },
- {
   "id": "20261225015304044580",
   "t": "2026-12-25T01:53:04Z",
   "title": "إعلان جاهز للمراجعة",
@@ -207,6 +200,13 @@
   "t": "2026-12-28T17:00:53Z",
   "title": "حان موعد النشر ⏰",
   "body": "إعلان REDMI17 5G 4+128GB ORANGE بانتظار موافقتك، ويُنشر فور الموافقة خلال ٣ ساعات.",
+  "hash": "#ad/20261227-bb0e96"
+ },
+ {
+  "id": "20261228180050514261",
+  "t": "2026-12-28T18:00:50Z",
+  "title": "حدث خطأ في المصباح إعلانات",
+  "body": "publish: BulkPublish (403) · وصلت حد الباقة",
   "hash": "#ad/20261227-bb0e96"
  }
 ]

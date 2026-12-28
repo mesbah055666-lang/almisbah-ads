@@ -1,7 +1,7 @@
 {
  "id": "20261227-bb0e96",
  "created": "2026-12-27T17:37:14Z",
- "status": "approved",
+ "status": "failed",
  "source": "catalog",
  "product": {
   "id": "205847708",
@@ -40,7 +40,7 @@
   "feature_text": ""
  },
  "note": "",
- "updated": "2026-12-28T14:03:40Z",
+ "updated": "2026-12-28T18:00:50Z",
  "script": {
   "hook": [
    "*٣* أسباب",
@@ -247,5 +247,20 @@
   }
  ],
  "slot": "2026-12-28 20:00",
- "approved_version": 1
+ "approved_version": 1,
+ "bp_job": {
+  "channel": "25534",
+  "target": "both",
+  "posts": {
+   "story": {
+    "id": 222793,
+    "status": "draft"
+   }
+  },
+  "media": 255488
+ },
+ "publish_blocked": true,
+ "error": "BulkPublish (403) · وصلت حد الباقة",
+ "failed_action": "publish",
+ "retries": 1
 }
