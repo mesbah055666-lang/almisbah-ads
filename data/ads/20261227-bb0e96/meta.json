@@ -1,13 +1,13 @@
 {
  "id": "20261227-bb0e96",
  "created": "2026-12-27T17:37:14Z",
- "status": "ready",
+ "status": "approved",
  "source": "catalog",
  "product": {
   "id": "205847708",
   "name": "REDMI17 5G 4+128GB ORANGE",
   "url": "https://bluem.co/ar/gylDXWd",
-  "price": 860.0,
+  "price": 860,
   "regular_price": null,
   "currency": "SAR",
   "images": [
@@ -132,7 +132,7 @@
  },
  "scenes": {
   "hook": [
-   0.0,
+   0,
    5.662
   ],
   "hero": [
@@ -237,7 +237,7 @@
   "name": "JIAxGmc1VaVSBIoJ66Ck"
  },
  "version": 1,
- "approved": false,
+ "approved": true,
  "cost": 0.03874,
  "warnings": [],
  "log": [
@@ -246,5 +246,6 @@
    "msg": "الإعلان جاهز"
   }
  ],
- "slot": "2026-12-28 20:00"
+ "slot": "2026-12-28 20:00",
+ "approved_version": 1
 }
