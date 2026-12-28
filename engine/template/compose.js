@@ -108,7 +108,7 @@
       if (pal.fixed) {   // a colour collection: everything drawn must come from its colours and stay readable
         const lum = c => { const v = [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16) / 255).map(x => x <= .03928 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4); return .2126 * v[0] + .7152 * v[1] + .0722 * v[2]; };
         const con = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05); };
-        const hx = c => /^#[0-9a-f]{6}$/i.test(c || ''), on = c => lum(c) > .4 ? '#16161d' : '#ffffff';
+        const hx = c => /^#[0-9a-f]{6}$/i.test(c || ''), on = c => con(c, '#16161d') > con(c, '#ffffff') ? '#16161d' : '#ffffff';
         const mix = (a, b, t) => '#' + [1, 3, 5].map(i => Math.round(parseInt(a.slice(i, i + 2), 16) * (1 - t) + parseInt(b.slice(i, i + 2), 16) * t).toString(16).padStart(2, '0')).join('');
         if (hx(pal.acc)) r.setProperty('--acc-ink', on(pal.acc)); if (hx(pal.acc2)) r.setProperty('--acc2-ink', on(pal.acc2));
         const card = hx(pal.card) ? pal.card : '#ffffff', cink = hx(pal.card_ink) && con(pal.card_ink, card) >= 3.5 ? pal.card_ink : on(card);

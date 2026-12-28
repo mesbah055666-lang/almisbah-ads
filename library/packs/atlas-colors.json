@@ -1,0 +1,2007 @@
+{
+ "format": "misbah-pack",
+ "version": 1,
+ "name": "رباعيات اللون",
+ "items": [
+  {
+   "id": "col-atlas-01",
+   "type": "collection",
+   "name": "حبر المحيط",
+   "colors": {
+    "bg": "#0B163C",
+    "bg2": "#11265f",
+    "acc": "#2457CE",
+    "acc2": "#7DDCFF",
+    "ink": "#EDF8FF",
+    "head": "#7DDCFF",
+    "card": "#EDF8FF",
+    "card_ink": "#0B163C",
+    "tx": [
+     "#2457CE",
+     "#7DDCFF"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "أزرق",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-02",
+   "type": "collection",
+   "name": "نافذة بحرية",
+   "colors": {
+    "bg": "#E5F9FC",
+    "bg2": "#c9f3f5",
+    "acc": "#03658A",
+    "acc2": "#71DFDF",
+    "ink": "#102441",
+    "head": "#03658A",
+    "card": "#E5F9FC",
+    "card_ink": "#102441",
+    "tx": [
+     "#03658A",
+     "#71DFDF"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "أزرق",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-03",
+   "type": "collection",
+   "name": "ليلة ياقوت",
+   "colors": {
+    "bg": "#17133E",
+    "bg2": "#211a5c",
+    "acc": "#4232BC",
+    "acc2": "#B4B8FF",
+    "ink": "#F1F1FF",
+    "head": "#B4B8FF",
+    "card": "#F1F1FF",
+    "card_ink": "#17133E",
+    "tx": [
+     "#4232BC",
+     "#B4B8FF"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "أزرق",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-04",
+   "type": "collection",
+   "name": "رياح الشمال",
+   "colors": {
+    "bg": "#E7F3FB",
+    "bg2": "#d4ebfb",
+    "acc": "#126089",
+    "acc2": "#97D3FA",
+    "ink": "#0D2230",
+    "head": "#126089",
+    "card": "#E7F3FB",
+    "card_ink": "#0D2230",
+    "tx": [
+     "#126089",
+     "#97D3FA"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "أزرق",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-05",
+   "type": "collection",
+   "name": "أفق مشمس",
+   "colors": {
+    "bg": "#102654",
+    "bg2": "#142f69",
+    "acc": "#224CAA",
+    "acc2": "#FFCE69",
+    "ink": "#FFF5DD",
+    "head": "#FFCE69",
+    "card": "#FFF5DD",
+    "card_ink": "#102654",
+    "tx": [
+     "#224CAA",
+     "#FFCE69"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "أزرق",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-06",
+   "type": "collection",
+   "name": "شراع مرجاني",
+   "colors": {
+    "bg": "#FFF2EF",
+    "bg2": "#ffe0da",
+    "acc": "#344FA2",
+    "acc2": "#FFA998",
+    "ink": "#17234B",
+    "head": "#344FA2",
+    "card": "#FFF2EF",
+    "card_ink": "#17234B",
+    "tx": [
+     "#344FA2",
+     "#FFA998"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "أزرق",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-07",
+   "type": "collection",
+   "name": "موجة كهربائية",
+   "colors": {
+    "bg": "#091731",
+    "bg2": "#0b2253",
+    "acc": "#1145C0",
+    "acc2": "#52F4CF",
+    "ink": "#E6FFF7",
+    "head": "#52F4CF",
+    "card": "#E6FFF7",
+    "card_ink": "#091731",
+    "tx": [
+     "#1145C0",
+     "#52F4CF"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "أزرق",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-08",
+   "type": "collection",
+   "name": "صيف ساحلي",
+   "colors": {
+    "bg": "#FFF5DA",
+    "bg2": "#e8f0e3",
+    "acc": "#275E91",
+    "acc2": "#9EE0FF",
+    "ink": "#162549",
+    "head": "#275E91",
+    "card": "#FFF5DA",
+    "card_ink": "#162549",
+    "tx": [
+     "#275E91",
+     "#9EE0FF"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "أزرق",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-09",
+   "type": "collection",
+   "name": "بوصلة الليل",
+   "colors": {
+    "bg": "#081D36",
+    "bg2": "#0f2745",
+    "acc": "#254775",
+    "acc2": "#A7BDEB",
+    "ink": "#F1F5FF",
+    "head": "#A7BDEB",
+    "card": "#F1F5FF",
+    "card_ink": "#081D36",
+    "tx": [
+     "#254775",
+     "#A7BDEB"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "أزرق",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-10",
+   "type": "collection",
+   "name": "مسبح سماوي",
+   "colors": {
+    "bg": "#E6FBFA",
+    "bg2": "#cdf7fb",
+    "acc": "#036473",
+    "acc2": "#7CEBFF",
+    "ink": "#072A38",
+    "head": "#036473",
+    "card": "#E6FBFA",
+    "card_ink": "#072A38",
+    "tx": [
+     "#036473",
+     "#7CEBFF"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "أزرق",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-11",
+   "type": "collection",
+   "name": "ليل السوسن",
+   "colors": {
+    "bg": "#241442",
+    "bg2": "#331a5d",
+    "acc": "#622EB1",
+    "acc2": "#D6B3FF",
+    "ink": "#F9F0FF",
+    "head": "#D6B3FF",
+    "card": "#F9F0FF",
+    "card_ink": "#241442",
+    "tx": [
+     "#622EB1",
+     "#D6B3FF"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "بنفسجي",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-12",
+   "type": "collection",
+   "name": "هالة قمر",
+   "colors": {
+    "bg": "#EDF6FF",
+    "bg2": "#dfeeff",
+    "acc": "#54329F",
+    "acc2": "#B3D5FF",
+    "ink": "#1F1640",
+    "head": "#54329F",
+    "card": "#EDF6FF",
+    "card_ink": "#1F1640",
+    "tx": [
+     "#54329F",
+     "#B3D5FF"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "بنفسجي",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-13",
+   "type": "collection",
+   "name": "زهرة البرقوق",
+   "colors": {
+    "bg": "#311635",
+    "bg2": "#441b45",
+    "acc": "#812C77",
+    "acc2": "#F3ACDF",
+    "ink": "#FFF0FC",
+    "head": "#F3ACDF",
+    "card": "#FFF0FC",
+    "card_ink": "#311635",
+    "tx": [
+     "#812C77",
+     "#F3ACDF"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "بنفسجي",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-14",
+   "type": "collection",
+   "name": "مجرة ناعمة",
+   "colors": {
+    "bg": "#FFF0F8",
+    "bg2": "#ffe4f1",
+    "acc": "#67429C",
+    "acc2": "#FFBDDC",
+    "ink": "#1C1533",
+    "head": "#67429C",
+    "card": "#FFF0F8",
+    "card_ink": "#1C1533",
+    "tx": [
+     "#67429C",
+     "#FFBDDC"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "بنفسجي",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-15",
+   "type": "collection",
+   "name": "سحابة عنب",
+   "colors": {
+    "bg": "#291542",
+    "bg2": "#371d56",
+    "acc": "#623895",
+    "acc2": "#CEBEF9",
+    "ink": "#F6F0FA",
+    "head": "#CEBEF9",
+    "card": "#F6F0FA",
+    "card_ink": "#291542",
+    "tx": [
+     "#623895",
+     "#CEBEF9"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "بنفسجي",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-16",
+   "type": "collection",
+   "name": "شفق قطبي",
+   "colors": {
+    "bg": "#EFFFF7",
+    "bg2": "#d6fdee",
+    "acc": "#5B319C",
+    "acc2": "#85F6D1",
+    "ink": "#201338",
+    "head": "#5B319C",
+    "card": "#EFFFF7",
+    "card_ink": "#201338",
+    "tx": [
+     "#5B319C",
+     "#85F6D1"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "بنفسجي",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-17",
+   "type": "collection",
+   "name": "زهر الليمون",
+   "colors": {
+    "bg": "#281A41",
+    "bg2": "#342056",
+    "acc": "#59349A",
+    "acc2": "#E8F79D",
+    "ink": "#FCFFE7",
+    "head": "#E8F79D",
+    "card": "#FCFFE7",
+    "card_ink": "#281A41",
+    "tx": [
+     "#59349A",
+     "#E8F79D"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "بنفسجي",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-18",
+   "type": "collection",
+   "name": "مخمل عودي",
+   "colors": {
+    "bg": "#FFF2DD",
+    "bg2": "#ffe7cb",
+    "acc": "#853765",
+    "acc2": "#FFC494",
+    "ink": "#361632",
+    "head": "#853765",
+    "card": "#FFF2DD",
+    "card_ink": "#361632",
+    "tx": [
+     "#853765",
+     "#FFC494"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "بنفسجي",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-19",
+   "type": "collection",
+   "name": "نيزك وردي",
+   "colors": {
+    "bg": "#1C0E38",
+    "bg2": "#2f1458",
+    "acc": "#6B29BF",
+    "acc2": "#FF96D6",
+    "ink": "#FFEFF9",
+    "head": "#FF96D6",
+    "card": "#FFEFF9",
+    "card_ink": "#1C0E38",
+    "tx": [
+     "#6B29BF",
+     "#FF96D6"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "بنفسجي",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-20",
+   "type": "collection",
+   "name": "أمواج ليلكية",
+   "colors": {
+    "bg": "#F7F4FF",
+    "bg2": "#e7e4fe",
+    "acc": "#4E418C",
+    "acc2": "#B6B2F9",
+    "ink": "#271945",
+    "head": "#4E418C",
+    "card": "#F7F4FF",
+    "card_ink": "#271945",
+    "tx": [
+     "#4E418C",
+     "#B6B2F9"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "بنفسجي",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-21",
+   "type": "collection",
+   "name": "غابة المطر",
+   "colors": {
+    "bg": "#07291E",
+    "bg2": "#073727",
+    "acc": "#096544",
+    "acc2": "#86E4AF",
+    "ink": "#EDFFF4",
+    "head": "#86E4AF",
+    "card": "#EDFFF4",
+    "card_ink": "#07291E",
+    "tx": [
+     "#096544",
+     "#86E4AF"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "أخضر",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-22",
+   "type": "collection",
+   "name": "شاي الماتشا",
+   "colors": {
+    "bg": "#F7FAEA",
+    "bg2": "#ebf5d3",
+    "acc": "#3C6427",
+    "acc2": "#C3E48B",
+    "ink": "#1E3019",
+    "head": "#3C6427",
+    "card": "#F7FAEA",
+    "card_ink": "#1E3019",
+    "tx": [
+     "#3C6427",
+     "#C3E48B"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "أخضر",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-23",
+   "type": "collection",
+   "name": "حدائق النعناع",
+   "colors": {
+    "bg": "#082928",
+    "bg2": "#083634",
+    "acc": "#06615B",
+    "acc2": "#94EFDE",
+    "ink": "#E2FCF6",
+    "head": "#94EFDE",
+    "card": "#E2FCF6",
+    "card_ink": "#082928",
+    "tx": [
+     "#06615B",
+     "#94EFDE"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "أخضر",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-24",
+   "type": "collection",
+   "name": "صنوبر ورمل",
+   "colors": {
+    "bg": "#FFF6E3",
+    "bg2": "#faedd1",
+    "acc": "#265D51",
+    "acc2": "#ECD298",
+    "ink": "#102D27",
+    "head": "#265D51",
+    "card": "#FFF6E3",
+    "card_ink": "#102D27",
+    "tx": [
+     "#265D51",
+     "#ECD298"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "أخضر",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-25",
+   "type": "collection",
+   "name": "ياسمين بري",
+   "colors": {
+    "bg": "#142E1D",
+    "bg2": "#193a26",
+    "acc": "#296041",
+    "acc2": "#E7EAAA",
+    "ink": "#FCFBE7",
+    "head": "#E7EAAA",
+    "card": "#FCFBE7",
+    "card_ink": "#142E1D",
+    "tx": [
+     "#296041",
+     "#E7EAAA"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "أخضر",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-26",
+   "type": "collection",
+   "name": "نخيل الواحة",
+   "colors": {
+    "bg": "#FFF2D7",
+    "bg2": "#fde5bf",
+    "acc": "#1B613A",
+    "acc2": "#F6BD72",
+    "ink": "#112B1E",
+    "head": "#1B613A",
+    "card": "#FFF2D7",
+    "card_ink": "#112B1E",
+    "tx": [
+     "#1B613A",
+     "#F6BD72"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "أخضر",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-27",
+   "type": "collection",
+   "name": "فستق وكريمة",
+   "colors": {
+    "bg": "#1B3027",
+    "bg2": "#213c2f",
+    "acc": "#356249",
+    "acc2": "#B4E5A8",
+    "ink": "#F8FBEF",
+    "head": "#B4E5A8",
+    "card": "#F8FBEF",
+    "card_ink": "#1B3027",
+    "tx": [
+     "#356249",
+     "#B4E5A8"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "أخضر",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-28",
+   "type": "collection",
+   "name": "طحلب البحر",
+   "colors": {
+    "bg": "#E6F5EF",
+    "bg2": "#ceece4",
+    "acc": "#145861",
+    "acc2": "#80CEC3",
+    "ink": "#0B282C",
+    "head": "#145861",
+    "card": "#E6F5EF",
+    "card_ink": "#0B282C",
+    "tx": [
+     "#145861",
+     "#80CEC3"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "أخضر",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-29",
+   "type": "collection",
+   "name": "ندى الحديقة",
+   "colors": {
+    "bg": "#102820",
+    "bg2": "#163529",
+    "acc": "#276046",
+    "acc2": "#FFBCAF",
+    "ink": "#FFF2EB",
+    "head": "#FFBCAF",
+    "card": "#FFF2EB",
+    "card_ink": "#102820",
+    "tx": [
+     "#276046",
+     "#FFBCAF"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "أخضر",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-30",
+   "type": "collection",
+   "name": "ظل السرو",
+   "colors": {
+    "bg": "#DCF8F2",
+    "bg2": "#c2f1e5",
+    "acc": "#005C43",
+    "acc2": "#70D9BB",
+    "ink": "#092720",
+    "head": "#005C43",
+    "card": "#DCF8F2",
+    "card_ink": "#092720",
+    "tx": [
+     "#005C43",
+     "#70D9BB"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "أخضر",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-31",
+   "type": "collection",
+   "name": "ميلك شيك",
+   "colors": {
+    "bg": "#39102B",
+    "bg2": "#511535",
+    "acc": "#9D2456",
+    "acc2": "#FFA3C4",
+    "ink": "#FFF0F6",
+    "head": "#FFA3C4",
+    "card": "#FFF0F6",
+    "card_ink": "#39102B",
+    "tx": [
+     "#9D2456",
+     "#FFA3C4"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "وردي",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-32",
+   "type": "collection",
+   "name": "بتلات الكرز",
+   "colors": {
+    "bg": "#FFF2EA",
+    "bg2": "#ffe1dc",
+    "acc": "#A42045",
+    "acc2": "#FFABAE",
+    "ink": "#421627",
+    "head": "#A42045",
+    "card": "#FFF2EA",
+    "card_ink": "#421627",
+    "tx": [
+     "#A42045",
+     "#FFABAE"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "وردي",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-33",
+   "type": "collection",
+   "name": "قطن سكري",
+   "colors": {
+    "bg": "#2E183B",
+    "bg2": "#461e48",
+    "acc": "#903173",
+    "acc2": "#EEB5FF",
+    "ink": "#FEF1FF",
+    "head": "#EEB5FF",
+    "card": "#FEF1FF",
+    "card_ink": "#2E183B",
+    "tx": [
+     "#903173",
+     "#EEB5FF"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "وردي",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-34",
+   "type": "collection",
+   "name": "توت ومشمش",
+   "colors": {
+    "bg": "#FFF5E7",
+    "bg2": "#ffe8d3",
+    "acc": "#982955",
+    "acc2": "#FFBD95",
+    "ink": "#431931",
+    "head": "#982955",
+    "card": "#FFF5E7",
+    "card_ink": "#431931",
+    "tx": [
+     "#982955",
+     "#FFBD95"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "وردي",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-35",
+   "type": "collection",
+   "name": "ورد الطائف",
+   "colors": {
+    "bg": "#341425",
+    "bg2": "#49192e",
+    "acc": "#8B294B",
+    "acc2": "#EFA7B4",
+    "ink": "#FFF3F1",
+    "head": "#EFA7B4",
+    "card": "#FFF3F1",
+    "card_ink": "#341425",
+    "tx": [
+     "#8B294B",
+     "#EFA7B4"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "وردي",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-36",
+   "type": "collection",
+   "name": "بستان الورد",
+   "colors": {
+    "bg": "#EFFFF8",
+    "bg2": "#ddf9ef",
+    "acc": "#9C335A",
+    "acc2": "#A4E6D1",
+    "ink": "#311729",
+    "head": "#9C335A",
+    "card": "#EFFFF8",
+    "card_ink": "#311729",
+    "tx": [
+     "#9C335A",
+     "#A4E6D1"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "وردي",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-37",
+   "type": "collection",
+   "name": "لؤلؤ البحر",
+   "colors": {
+    "bg": "#302038",
+    "bg2": "#412544",
+    "acc": "#783669",
+    "acc2": "#E6BDD8",
+    "ink": "#FCF3F9",
+    "head": "#E6BDD8",
+    "card": "#FCF3F9",
+    "card_ink": "#302038",
+    "tx": [
+     "#783669",
+     "#E6BDD8"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "وردي",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-38",
+   "type": "collection",
+   "name": "زهرة الفلامنغو",
+   "colors": {
+    "bg": "#FFF4E7",
+    "bg2": "#ffdfd9",
+    "acc": "#B21858",
+    "acc2": "#FF9CAC",
+    "ink": "#39152B",
+    "head": "#B21858",
+    "card": "#FFF4E7",
+    "card_ink": "#39152B",
+    "tx": [
+     "#B21858",
+     "#FF9CAC"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "وردي",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-39",
+   "type": "collection",
+   "name": "بريق التوت",
+   "colors": {
+    "bg": "#310C35",
+    "bg2": "#4a1147",
+    "acc": "#981F7F",
+    "acc2": "#EEB0F9",
+    "ink": "#FFF1FD",
+    "head": "#EEB0F9",
+    "card": "#FFF1FD",
+    "card_ink": "#310C35",
+    "tx": [
+     "#981F7F",
+     "#EEB0F9"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "وردي",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-40",
+   "type": "collection",
+   "name": "كرز وثلج",
+   "colors": {
+    "bg": "#F0FAFF",
+    "bg2": "#e1f3ff",
+    "acc": "#953453",
+    "acc2": "#B2DDFF",
+    "ink": "#3C182A",
+    "head": "#953453",
+    "card": "#F0FAFF",
+    "card_ink": "#3C182A",
+    "tx": [
+     "#953453",
+     "#B2DDFF"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "وردي",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-41",
+   "type": "collection",
+   "name": "وهج الغروب",
+   "colors": {
+    "bg": "#401B18",
+    "bg2": "#56221a",
+    "acc": "#9D371F",
+    "acc2": "#FFA161",
+    "ink": "#FFF2D9",
+    "head": "#FFA161",
+    "card": "#FFF2D9",
+    "card_ink": "#401B18",
+    "tx": [
+     "#9D371F",
+     "#FFA161"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "دافئ",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-42",
+   "type": "collection",
+   "name": "كراميل مملح",
+   "colors": {
+    "bg": "#FFF6E6",
+    "bg2": "#fde9ce",
+    "acc": "#86431D",
+    "acc2": "#F7C080",
+    "ink": "#362013",
+    "head": "#86431D",
+    "card": "#FFF6E6",
+    "card_ink": "#362013",
+    "tx": [
+     "#86431D",
+     "#F7C080"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "دافئ",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-43",
+   "type": "collection",
+   "name": "قرفة وتين",
+   "colors": {
+    "bg": "#381A21",
+    "bg2": "#4a2025",
+    "acc": "#833331",
+    "acc2": "#ECAF87",
+    "ink": "#FFEFE2",
+    "head": "#ECAF87",
+    "card": "#FFEFE2",
+    "card_ink": "#381A21",
+    "tx": [
+     "#833331",
+     "#ECAF87"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "دافئ",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-44",
+   "type": "collection",
+   "name": "مشمش ذهبي",
+   "colors": {
+    "bg": "#FFF6DF",
+    "bg2": "#ffe9c4",
+    "acc": "#9F430B",
+    "acc2": "#FFC16D",
+    "ink": "#371D0D",
+    "head": "#9F430B",
+    "card": "#FFF6DF",
+    "card_ink": "#371D0D",
+    "tx": [
+     "#9F430B",
+     "#FFC16D"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "دافئ",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-45",
+   "type": "collection",
+   "name": "فلفل أحمر",
+   "colors": {
+    "bg": "#3F1117",
+    "bg2": "#59131b",
+    "acc": "#AD1926",
+    "acc2": "#FF9C88",
+    "ink": "#FFF0E8",
+    "head": "#FF9C88",
+    "card": "#FFF0E8",
+    "card_ink": "#3F1117",
+    "tx": [
+     "#AD1926",
+     "#FF9C88"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "دافئ",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-46",
+   "type": "collection",
+   "name": "شمس العلا",
+   "colors": {
+    "bg": "#FFF8DA",
+    "bg2": "#fff0c1",
+    "acc": "#963616",
+    "acc2": "#FFD771",
+    "ink": "#381D18",
+    "head": "#963616",
+    "card": "#FFF8DA",
+    "card_ink": "#381D18",
+    "tx": [
+     "#963616",
+     "#FFD771"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "دافئ",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-47",
+   "type": "collection",
+   "name": "طين وسماء",
+   "colors": {
+    "bg": "#361F20",
+    "bg2": "#4d2724",
+    "acc": "#943F32",
+    "acc2": "#9DDDEA",
+    "ink": "#ECFBFC",
+    "head": "#9DDDEA",
+    "card": "#ECFBFC",
+    "card_ink": "#361F20",
+    "tx": [
+     "#943F32",
+     "#9DDDEA"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "دافئ",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-48",
+   "type": "collection",
+   "name": "فانوس نحاسي",
+   "colors": {
+    "bg": "#FFF3E8",
+    "bg2": "#fde2cc",
+    "acc": "#834121",
+    "acc2": "#F5AE75",
+    "ink": "#2C1B19",
+    "head": "#834121",
+    "card": "#FFF3E8",
+    "card_ink": "#2C1B19",
+    "tx": [
+     "#834121",
+     "#F5AE75"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "دافئ",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-49",
+   "type": "collection",
+   "name": "عصير المانجو",
+   "colors": {
+    "bg": "#362115",
+    "bg2": "#4c2c12",
+    "acc": "#90500A",
+    "acc2": "#FFDA64",
+    "ink": "#FFFBE1",
+    "head": "#FFDA64",
+    "card": "#FFFBE1",
+    "card_ink": "#362115",
+    "tx": [
+     "#90500A",
+     "#FFDA64"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "دافئ",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-50",
+   "type": "collection",
+   "name": "شاي الكرك",
+   "colors": {
+    "bg": "#FFF1D8",
+    "bg2": "#fae3c3",
+    "acc": "#793710",
+    "acc2": "#EBB77F",
+    "ink": "#331B12",
+    "head": "#793710",
+    "card": "#FFF1D8",
+    "card_ink": "#331B12",
+    "tx": [
+     "#793710",
+     "#EBB77F"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "دافئ",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-51",
+   "type": "collection",
+   "name": "حجر وكتان",
+   "colors": {
+    "bg": "#24221F",
+    "bg2": "#312e29",
+    "acc": "#595348",
+    "acc2": "#D4C5AC",
+    "ink": "#FAF8F1",
+    "head": "#D4C5AC",
+    "card": "#FAF8F1",
+    "card_ink": "#24221F",
+    "tx": [
+     "#595348",
+     "#D4C5AC"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "محايد",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-52",
+   "type": "collection",
+   "name": "فضة مصقولة",
+   "colors": {
+    "bg": "#F3F6F9",
+    "bg2": "#e5eaf0",
+    "acc": "#414F60",
+    "acc2": "#B7C5D5",
+    "ink": "#161C23",
+    "head": "#414F60",
+    "card": "#F3F6F9",
+    "card_ink": "#161C23",
+    "tx": [
+     "#414F60",
+     "#B7C5D5"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "محايد",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-53",
+   "type": "collection",
+   "name": "حبر وورق",
+   "colors": {
+    "bg": "#141416",
+    "bg2": "#222225",
+    "acc": "#4F4F55",
+    "acc2": "#C1C0C7",
+    "ink": "#F9F9F9",
+    "head": "#C1C0C7",
+    "card": "#F9F9F9",
+    "card_ink": "#141416",
+    "tx": [
+     "#4F4F55",
+     "#C1C0C7"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "محايد",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-54",
+   "type": "collection",
+   "name": "رمال هادئة",
+   "colors": {
+    "bg": "#FBF5EC",
+    "bg2": "#f4eadd",
+    "acc": "#645343",
+    "acc2": "#DDC7AE",
+    "ink": "#29221B",
+    "head": "#645343",
+    "card": "#FBF5EC",
+    "card_ink": "#29221B",
+    "tx": [
+     "#645343",
+     "#DDC7AE"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "محايد",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-55",
+   "type": "collection",
+   "name": "غيم رمادي",
+   "colors": {
+    "bg": "#1A2022",
+    "bg2": "#252e30",
+    "acc": "#46595D",
+    "acc2": "#B9D4D6",
+    "ink": "#F4FAFA",
+    "head": "#B9D4D6",
+    "card": "#F4FAFA",
+    "card_ink": "#1A2022",
+    "tx": [
+     "#46595D",
+     "#B9D4D6"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "محايد",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-56",
+   "type": "collection",
+   "name": "بن محمص",
+   "colors": {
+    "bg": "#FFF7EE",
+    "bg2": "#f7e9dc",
+    "acc": "#603C30",
+    "acc2": "#DFBDA1",
+    "ink": "#2A1914",
+    "head": "#603C30",
+    "card": "#FFF7EE",
+    "card_ink": "#2A1914",
+    "tx": [
+     "#603C30",
+     "#DFBDA1"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "محايد",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-57",
+   "type": "collection",
+   "name": "رخام وردي",
+   "colors": {
+    "bg": "#2A2126",
+    "bg2": "#382b32",
+    "acc": "#654A57",
+    "acc2": "#DFC3CF",
+    "ink": "#FFF6FA",
+    "head": "#DFC3CF",
+    "card": "#FFF6FA",
+    "card_ink": "#2A2126",
+    "tx": [
+     "#654A57",
+     "#DFC3CF"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "محايد",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-58",
+   "type": "collection",
+   "name": "زيتون جاف",
+   "colors": {
+    "bg": "#F3F6ED",
+    "bg2": "#e8ece0",
+    "acc": "#4A5741",
+    "acc2": "#C5CDB7",
+    "ink": "#21251F",
+    "head": "#4A5741",
+    "card": "#F3F6ED",
+    "card_ink": "#21251F",
+    "tx": [
+     "#4A5741",
+     "#C5CDB7"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "محايد",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-59",
+   "type": "collection",
+   "name": "ظل أزرق",
+   "colors": {
+    "bg": "#191E2A",
+    "bg2": "#232a39",
+    "acc": "#444E67",
+    "acc2": "#B8C4DD",
+    "ink": "#F2F5FD",
+    "head": "#B8C4DD",
+    "card": "#F2F5FD",
+    "card_ink": "#191E2A",
+    "tx": [
+     "#444E67",
+     "#B8C4DD"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "محايد",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-60",
+   "type": "collection",
+   "name": "ضباب الخزامى",
+   "colors": {
+    "bg": "#F8F6FC",
+    "bg2": "#eeeaf4",
+    "acc": "#564868",
+    "acc2": "#CFC3DB",
+    "ink": "#251F2E",
+    "head": "#564868",
+    "card": "#F8F6FC",
+    "card_ink": "#251F2E",
+    "tx": [
+     "#564868",
+     "#CFC3DB"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "محايد",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-61",
+   "type": "collection",
+   "name": "ليمون كهربائي",
+   "colors": {
+    "bg": "#121C25",
+    "bg2": "#162737",
+    "acc": "#214B6E",
+    "acc2": "#C8FC47",
+    "ink": "#F7FFE0",
+    "head": "#C8FC47",
+    "card": "#F7FFE0",
+    "card_ink": "#121C25",
+    "tx": [
+     "#214B6E",
+     "#C8FC47"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "حيوي",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-62",
+   "type": "collection",
+   "name": "مانجو وبحر",
+   "colors": {
+    "bg": "#FFF7D6",
+    "bg2": "#ffedb6",
+    "acc": "#005E7C",
+    "acc2": "#FFCE52",
+    "ink": "#0D2937",
+    "head": "#005E7C",
+    "card": "#FFF7D6",
+    "card_ink": "#0D2937",
+    "tx": [
+     "#005E7C",
+     "#FFCE52"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "حيوي",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-63",
+   "type": "collection",
+   "name": "شمس بنفسجية",
+   "colors": {
+    "bg": "#2A1444",
+    "bg2": "#35175d",
+    "acc": "#5821AB",
+    "acc2": "#FFE55B",
+    "ink": "#FFFCE2",
+    "head": "#FFE55B",
+    "card": "#FFFCE2",
+    "card_ink": "#2A1444",
+    "tx": [
+     "#5821AB",
+     "#FFE55B"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "حيوي",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-64",
+   "type": "collection",
+   "name": "سباق ليلي",
+   "colors": {
+    "bg": "#FFF2ED",
+    "bg2": "#ffdbce",
+    "acc": "#334476",
+    "acc2": "#FF946A",
+    "ink": "#101625",
+    "head": "#334476",
+    "card": "#FFF2ED",
+    "card_ink": "#101625",
+    "tx": [
+     "#334476",
+     "#FF946A"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "حيوي",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-65",
+   "type": "collection",
+   "name": "حلوى زرقاء",
+   "colors": {
+    "bg": "#131641",
+    "bg2": "#191f63",
+    "acc": "#2B3ACE",
+    "acc2": "#FF9BDA",
+    "ink": "#FFF0FA",
+    "head": "#FF9BDA",
+    "card": "#FFF0FA",
+    "card_ink": "#131641",
+    "tx": [
+     "#2B3ACE",
+     "#FF9BDA"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "حيوي",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-66",
+   "type": "collection",
+   "name": "مهرجان الربيع",
+   "colors": {
+    "bg": "#FFF1EE",
+    "bg2": "#ffe1e2",
+    "acc": "#056054",
+    "acc2": "#FFADBB",
+    "ink": "#122C29",
+    "head": "#056054",
+    "card": "#FFF1EE",
+    "card_ink": "#122C29",
+    "tx": [
+     "#056054",
+     "#FFADBB"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "حيوي",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-67",
+   "type": "collection",
+   "name": "شعاع أخضر",
+   "colors": {
+    "bg": "#09232D",
+    "bg2": "#0c2d3b",
+    "acc": "#154B67",
+    "acc2": "#58F7A7",
+    "ink": "#E6FFF0",
+    "head": "#58F7A7",
+    "card": "#E6FFF0",
+    "card_ink": "#09232D",
+    "tx": [
+     "#154B67",
+     "#58F7A7"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "حيوي",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-68",
+   "type": "collection",
+   "name": "كرز وليمون",
+   "colors": {
+    "bg": "#F8FFDD",
+    "bg2": "#f2fcc6",
+    "acc": "#A01631",
+    "acc2": "#E0F47C",
+    "ink": "#32121A",
+    "head": "#A01631",
+    "card": "#F8FFDD",
+    "card_ink": "#32121A",
+    "tx": [
+     "#A01631",
+     "#E0F47C"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "حيوي",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-69",
+   "type": "collection",
+   "name": "عنب وفيروز",
+   "colors": {
+    "bg": "#281338",
+    "bg2": "#3a1a4c",
+    "acc": "#71328B",
+    "acc2": "#6DEDE2",
+    "ink": "#E6FFF9",
+    "head": "#6DEDE2",
+    "card": "#E6FFF9",
+    "card_ink": "#281338",
+    "tx": [
+     "#71328B",
+     "#6DEDE2"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "حيوي",
+    "داكن",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-70",
+   "type": "collection",
+   "name": "شروق استوائي",
+   "colors": {
+    "bg": "#ECFFF6",
+    "bg2": "#d4faec",
+    "acc": "#A33713",
+    "acc2": "#87EACB",
+    "ink": "#391F17",
+    "head": "#A33713",
+    "card": "#ECFFF6",
+    "card_ink": "#391F17",
+    "tx": [
+     "#A33713",
+     "#87EACB"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "حيوي",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-71",
+   "type": "collection",
+   "name": "لافندر وحليب",
+   "colors": {
+    "bg": "#F8F5FF",
+    "bg2": "#efeaff",
+    "acc": "#55468B",
+    "acc2": "#D3C7FF",
+    "ink": "#262043",
+    "head": "#55468B",
+    "card": "#F8F5FF",
+    "card_ink": "#262043",
+    "tx": [
+     "#55468B",
+     "#D3C7FF"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "باستيل",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-72",
+   "type": "collection",
+   "name": "نسيم الخوخ",
+   "colors": {
+    "bg": "#FFF6EF",
+    "bg2": "#ffede4",
+    "acc": "#854D55",
+    "acc2": "#FFCFC3",
+    "ink": "#372528",
+    "head": "#854D55",
+    "card": "#FFF6EF",
+    "card_ink": "#372528",
+    "tx": [
+     "#854D55",
+     "#FFCFC3"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "باستيل",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-73",
+   "type": "collection",
+   "name": "ماء الورد",
+   "colors": {
+    "bg": "#FFF6FA",
+    "bg2": "#fdecf6",
+    "acc": "#844367",
+    "acc2": "#F6CCEA",
+    "ink": "#392234",
+    "head": "#844367",
+    "card": "#FFF6FA",
+    "card_ink": "#392234",
+    "tx": [
+     "#844367",
+     "#F6CCEA"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "باستيل",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-74",
+   "type": "collection",
+   "name": "صباح صافي",
+   "colors": {
+    "bg": "#F1FAFF",
+    "bg2": "#e2f4ff",
+    "acc": "#2B5F8D",
+    "acc2": "#B3DFFF",
+    "ink": "#122C46",
+    "head": "#2B5F8D",
+    "card": "#F1FAFF",
+    "card_ink": "#122C46",
+    "tx": [
+     "#2B5F8D",
+     "#B3DFFF"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "باستيل",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-75",
+   "type": "collection",
+   "name": "فانيلا وموز",
+   "colors": {
+    "bg": "#FFF9EA",
+    "bg2": "#fef4d6",
+    "acc": "#75521C",
+    "acc2": "#FBE397",
+    "ink": "#322817",
+    "head": "#75521C",
+    "card": "#FFF9EA",
+    "card_ink": "#322817",
+    "tx": [
+     "#75521C",
+     "#FBE397"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "باستيل",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-76",
+   "type": "collection",
+   "name": "غيمة نعناع",
+   "colors": {
+    "bg": "#F2FCF6",
+    "bg2": "#e5f9ef",
+    "acc": "#296355",
+    "acc2": "#BDF0D8",
+    "ink": "#102C26",
+    "head": "#296355",
+    "card": "#F2FCF6",
+    "card_ink": "#102C26",
+    "tx": [
+     "#296355",
+     "#BDF0D8"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "باستيل",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-77",
+   "type": "collection",
+   "name": "بودرة المشمش",
+   "colors": {
+    "bg": "#FFF6E7",
+    "bg2": "#ffeed7",
+    "acc": "#804522",
+    "acc2": "#FFD4A6",
+    "ink": "#3C2219",
+    "head": "#804522",
+    "card": "#FFF6E7",
+    "card_ink": "#3C2219",
+    "tx": [
+     "#804522",
+     "#FFD4A6"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "باستيل",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-78",
+   "type": "collection",
+   "name": "حديقة ليلك",
+   "colors": {
+    "bg": "#F5FCF8",
+    "bg2": "#e9f8f0",
+    "acc": "#584589",
+    "acc2": "#C4EAD6",
+    "ink": "#26213A",
+    "head": "#584589",
+    "card": "#F5FCF8",
+    "card_ink": "#26213A",
+    "tx": [
+     "#584589",
+     "#C4EAD6"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "باستيل",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-79",
+   "type": "collection",
+   "name": "حلوى القطن",
+   "colors": {
+    "bg": "#FFF7FE",
+    "bg2": "#ffecf8",
+    "acc": "#673884",
+    "acc2": "#FFC8E4",
+    "ink": "#2F2142",
+    "head": "#673884",
+    "card": "#FFF7FE",
+    "card_ink": "#2F2142",
+    "tx": [
+     "#673884",
+     "#FFC8E4"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "باستيل",
+    "فاتح",
+    "رباعية"
+   ]
+  },
+  {
+   "id": "col-atlas-80",
+   "type": "collection",
+   "name": "ثلج وفستق",
+   "colors": {
+    "bg": "#F9FDF1",
+    "bg2": "#f1fae2",
+    "acc": "#305B74",
+    "acc2": "#D8EFB3",
+    "ink": "#182D37",
+    "head": "#305B74",
+    "card": "#F9FDF1",
+    "card_ink": "#182D37",
+    "tx": [
+     "#305B74",
+     "#D8EFB3"
+    ]
+   },
+   "bg_mode": "palette",
+   "tags": [
+    "باستيل",
+    "فاتح",
+    "رباعية"
+   ]
+  }
+ ]
+}

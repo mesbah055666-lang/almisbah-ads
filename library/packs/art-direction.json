@@ -1,0 +1,72 @@
+{
+ "format": "misbah-pack",
+ "version": 1,
+ "name": "المعرض",
+ "items": [
+  {
+   "type": "scene",
+   "roles": [
+    "hero"
+   ],
+   "id": "sc-hero-gallery-0",
+   "name": "رواق الضوء",
+   "code": "const {A,el,s,on,product,text,fit}=api;\nfunction layer(css){const d=el('div','a'); d.style.cssText='position:absolute;box-sizing:border-box;'+css;return d;}\nfunction label(y,content,size,body=false){\n const d=layer('left:80px;width:920px;text-align:center;line-height:1.32;overflow-wrap:anywhere;color:var(--ink);top:'+y+'px;font-family:var('+(body?'--fb':'--fh')+');font-weight:'+(body?700:900));\n text(d,content,{at:s+(body?.52:.18),split:'block'});fit(d,size,body?38:54,body?23:14);\n}\nfunction display(x,y,w,h){product(layer('left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px'),{at:s+.08,lift:29,blur:42,shadowA:.26});}\nfor(let i=0;i<6;i++){\n const d=layer('border:3px solid var(--ink);border-radius:500px 500px 0 0;border-bottom:none;inset:'+(220+32*i)+'px '+(44+31*i)+'px 480px;opacity:'+(0.08+i*.04));\n on((t,u)=>d.style.transform='translateY('+Math.sin(u*1.15+i*.55)*19+'px)');\n}\nlayer('left:80px;right:80px;top:1340px;height:12px;background:linear-gradient(90deg,transparent,var(--ink),transparent);opacity:.35');\ndisplay(154,465,772,840);label(1400,A.title,94);label(1560,A.subtitle,48,true);",
+   "tags": [
+    "استوديو",
+    "هادئ"
+   ]
+  },
+  {
+   "type": "scene",
+   "roles": [
+    "hero"
+   ],
+   "id": "sc-hero-gallery-1",
+   "name": "عدسة زجاجية",
+   "code": "const {A,el,s,on,product,text,fit}=api;\nfunction layer(css){const d=el('div','a'); d.style.cssText='position:absolute;box-sizing:border-box;'+css;return d;}\nfunction label(y,content,size,body=false){\n const d=layer('left:80px;width:920px;text-align:center;line-height:1.32;overflow-wrap:anywhere;color:var(--ink);top:'+y+'px;font-family:var('+(body?'--fb':'--fh')+');font-weight:'+(body?700:900));\n text(d,content,{at:s+(body?.52:.18),split:'block'});fit(d,size,body?38:54,body?23:14);\n}\nfunction display(x,y,w,h){product(layer('left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px'),{at:s+.08,lift:29,blur:42,shadowA:.26});}\nconst lens=layer('left:100px;top:535px;width:880px;height:880px;border-radius:50%;background:linear-gradient(138deg,#ffffff66,transparent 36%,#ffffff05 64%,#ffffff50);box-shadow:inset 8px 12px 14px #ffffff55,inset -22px -30px 75px #12132515,0 35px 65px #10183820;border:2px solid #ffffff60;backdrop-filter:blur(18px)');\non((t,u)=>lens.style.transform='rotate('+u*14+'deg)');\nlayer('left:205px;top:1435px;width:670px;height:60px;background:radial-gradient(ellipse,#09152f35,transparent 67%)');\ndisplay(176,608,728,746);label(266,A.title,98);label(1525,A.subtitle,52,true);",
+   "tags": [
+    "استوديو",
+    "هادئ"
+   ]
+  },
+  {
+   "type": "scene",
+   "roles": [
+    "hero"
+   ],
+   "id": "sc-hero-gallery-2",
+   "name": "صفحة الغلاف",
+   "code": "const {A,el,s,on,product,text,fit}=api;\nfunction layer(css){const d=el('div','a'); d.style.cssText='position:absolute;box-sizing:border-box;'+css;return d;}\nfunction label(y,content,size,body=false){\n const d=layer('left:80px;width:920px;text-align:center;line-height:1.32;overflow-wrap:anywhere;color:var(--ink);top:'+y+'px;font-family:var('+(body?'--fb':'--fh')+');font-weight:'+(body?700:900));\n text(d,content,{at:s+(body?.52:.18),split:'block'});fit(d,size,body?38:54,body?23:14);\n}\nfunction display(x,y,w,h){product(layer('left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px'),{at:s+.08,lift:29,blur:42,shadowA:.26});}\nconst cover=layer('inset:465px 90px 480px;background:var(--acc);border-radius:370px 12px 370px 12px;opacity:.9');\non((t,u)=>cover.style.transform='rotate('+(-3+Math.sin(u*.8)*2)+'deg)');\nfor(const top of [207,1510])layer('height:3px;top:'+top+'px;left:90px;width:900px;background:var(--ink);opacity:.48');\nlabel(262,A.title,104);display(115,538,850,818);label(1545,A.subtitle,48,true);",
+   "tags": [
+    "استوديو",
+    "هادئ"
+   ]
+  },
+  {
+   "type": "scene",
+   "roles": [
+    "hero"
+   ],
+   "id": "sc-hero-gallery-3",
+   "name": "مدار القمر",
+   "code": "const {A,el,s,on,product,text,fit}=api;\nfunction layer(css){const d=el('div','a'); d.style.cssText='position:absolute;box-sizing:border-box;'+css;return d;}\nfunction label(y,content,size,body=false){\n const d=layer('left:80px;width:920px;text-align:center;line-height:1.32;overflow-wrap:anywhere;color:var(--ink);top:'+y+'px;font-family:var('+(body?'--fb':'--fh')+');font-weight:'+(body?700:900));\n text(d,content,{at:s+(body?.52:.18),split:'block'});fit(d,size,body?38:54,body?23:14);\n}\nfunction display(x,y,w,h){product(layer('left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px'),{at:s+.08,lift:29,blur:42,shadowA:.26});}\nfor(let i=0;i<3;i++){\n const orbit=layer('left:-110px;top:720px;width:1300px;height:420px;border:3px solid var(--ink);border-radius:50%;opacity:.36');\n const bead=el('div','a',null,orbit);bead.style.cssText='position:absolute;width:38px;height:38px;border-radius:50%;background:var(--ink)';\n on((t,u)=>{orbit.style.transform='rotate('+(i*32-45+u*3)+'deg)';bead.style.transform='translate('+(630+650*Math.cos(u*.75+i*2))+'px,'+(190+210*Math.sin(u*.75+i*2))+'px)';});\n}\ndisplay(168,485,744,856);label(254,A.title,100);label(1480,A.subtitle,52,true);",
+   "tags": [
+    "استوديو",
+    "هادئ"
+   ]
+  },
+  {
+   "type": "scene",
+   "roles": [
+    "hero"
+   ],
+   "id": "sc-hero-gallery-4",
+   "name": "منصة النحت",
+   "code": "const {A,el,s,on,product,text,fit}=api;\nfunction layer(css){const d=el('div','a'); d.style.cssText='position:absolute;box-sizing:border-box;'+css;return d;}\nfunction label(y,content,size,body=false){\n const d=layer('left:80px;width:920px;text-align:center;line-height:1.32;overflow-wrap:anywhere;color:var(--ink);top:'+y+'px;font-family:var('+(body?'--fb':'--fh')+');font-weight:'+(body?700:900));\n text(d,content,{at:s+(body?.52:.18),split:'block'});fit(d,size,body?38:54,body?23:14);\n}\nfunction display(x,y,w,h){product(layer('left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px'),{at:s+.08,lift:29,blur:42,shadowA:.26});}\nconst wall=layer('inset:0;background:linear-gradient(122deg,transparent 22%,#ffffff27 24%,transparent 46%,#00000013 48%,transparent 80%)');\non((t,u)=>wall.style.transform='translateX('+Math.sin(u*.75)*58+'px)');\nlayer('left:115px;top:1210px;width:850px;height:162px;border-radius:0 0 50% 50%;background:linear-gradient(90deg,var(--acc),var(--acc2) 36%,var(--acc))');\nlayer('left:115px;top:1140px;width:850px;height:154px;border-radius:50%;background:linear-gradient(180deg,var(--acc2),var(--card));box-shadow:0 8px 14px #0002');\ndisplay(175,400,730,832);label(1420,A.title,100);label(1570,A.subtitle,48,true);",
+   "tags": [
+    "استوديو",
+    "هادئ"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4427 @@
+{
+ "format": "misbah-pack",
+ "version": 1,
+ "name": "تصاميم المصباح 4",
+ "items": [
+  {
+   "id": "ad-atlas-19-01",
+   "type": "ad",
+   "name": "لياقة · فانيلا وموز",
+   "industry": [
+    "modern"
+   ],
+   "tags": [
+    "رياضي",
+    "باستيل",
+    "فاتح"
+   ],
+   "desc": "كأنك تشوفه • عنوان خلف المنتج • أشرطة تمتلئ • لوحة أنيقة • منتج صغير ونقطة",
+   "palette": {
+    "bg": "#FFF9EA",
+    "bg2": "#fef4d6",
+    "acc": "#75521C",
+    "acc2": "#FBE397",
+    "ink": "#322817",
+    "head": "#75521C",
+    "card": "#FFF9EA",
+    "card_ink": "#322817",
+    "tx": [
+     "#75521C",
+     "#FBE397"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-fustat",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-palette-atlas-6",
+   "frame": "fr-soft",
+   "overlays": [],
+   "transitions": [
+    "tr-curtain",
+    "tr-tiles",
+    "tr-diag",
+    "tr-rings"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-thud"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-pov",
+     "text_fx": "tx-atlas-2",
+     "product_fx": "pr-slide"
+    },
+    "hero": {
+     "scene": "sc-hero-type",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-rise"
+    },
+    "specs": {
+     "scene": "sc-specs-bars",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-dolly"
+    },
+    "price": {
+     "scene": "sc-price-plaque",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-orbit"
+    },
+    "cta": {
+     "scene": "sc-cta-mini",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-lift"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-19-02",
+   "type": "ad",
+   "name": "لياقة · نافذة بحرية",
+   "industry": [
+    "modern"
+   ],
+   "tags": [
+    "رياضي",
+    "أزرق",
+    "فاتح"
+   ],
+   "desc": "كلمات ضخمة • بطاقة مائلة • بطاقات مواصفات • بطاقة السعر • تذكرة عرض",
+   "palette": {
+    "bg": "#E5F9FC",
+    "bg2": "#c9f3f5",
+    "acc": "#03658A",
+    "acc2": "#71DFDF",
+    "ink": "#102441",
+    "head": "#03658A",
+    "card": "#E5F9FC",
+    "card_ink": "#102441",
+    "tx": [
+     "#03658A",
+     "#71DFDF"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-harmattan",
+    "body": "font-readex-pro"
+   },
+   "bg": "bg-palette-atlas-7",
+   "frame": "fr-corners",
+   "overlays": [],
+   "transitions": [
+    "tr-split",
+    "tr-iris",
+    "tr-doors",
+    "tr-shutter"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-thud"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-big",
+     "text_fx": "tx-atlas-3",
+     "product_fx": "pr-rise"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-3",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-dolly"
+    },
+    "specs": {
+     "scene": "sc-specs-chips",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-orbit"
+    },
+    "price": {
+     "scene": "sc-price-card",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-lift"
+    },
+    "cta": {
+     "scene": "sc-cta-ticket",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-tilt"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-19-03",
+   "type": "ad",
+   "name": "لياقة · بوصلة الليل",
+   "industry": [
+    "modern"
+   ],
+   "tags": [
+    "رياضي",
+    "أزرق",
+    "داكن"
+   ],
+   "desc": "كلمات ضخمة • منتج في الوسط • شبكة بينتو • فاتورة • زر نابض",
+   "palette": {
+    "bg": "#081D36",
+    "bg2": "#0f2745",
+    "acc": "#254775",
+    "acc2": "#A7BDEB",
+    "ink": "#F1F5FF",
+    "head": "#A7BDEB",
+    "card": "#F1F5FF",
+    "card_ink": "#081D36",
+    "tx": [
+     "#254775",
+     "#A7BDEB"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-katibeh",
+    "body": "font-ibm-plex-sans-arabic"
+   },
+   "bg": "bg-palette-atlas-8",
+   "frame": "fr-atlas-0",
+   "overlays": [],
+   "transitions": [
+    "tr-slices",
+    "tr-blinds",
+    "tr-stack",
+    "tr-curtain"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-thud"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-big",
+     "text_fx": "tx-atlas-4",
+     "product_fx": "pr-dolly"
+    },
+    "hero": {
+     "scene": "sc-hero-center",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-orbit"
+    },
+    "specs": {
+     "scene": "sc-specs-bento",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-lift"
+    },
+    "price": {
+     "scene": "sc-price-receipt",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-tilt"
+    },
+    "cta": {
+     "scene": "sc-cta-button",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-push"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-19-04",
+   "type": "ad",
+   "name": "لياقة · شفق قطبي",
+   "industry": [
+    "modern"
+   ],
+   "tags": [
+    "رياضي",
+    "بنفسجي",
+    "فاتح"
+   ],
+   "desc": "كشف من الظلام • بطاقات مروحة • أشرطة تمتلئ • شريط مائل • أسهم للأعلى",
+   "palette": {
+    "bg": "#EFFFF7",
+    "bg2": "#d6fdee",
+    "acc": "#5B319C",
+    "acc2": "#85F6D1",
+    "ink": "#201338",
+    "head": "#5B319C",
+    "card": "#EFFFF7",
+    "card_ink": "#201338",
+    "tx": [
+     "#5B319C",
+     "#85F6D1"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-lateef",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-palette-atlas-9",
+   "frame": "fr-atlas-1",
+   "overlays": [],
+   "transitions": [
+    "tr-tiles",
+    "tr-diag",
+    "tr-rings",
+    "tr-split"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-thud"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-reveal",
+     "text_fx": "tx-atlas-5",
+     "product_fx": "pr-orbit"
+    },
+    "hero": {
+     "scene": "sc-hero-fan",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-lift"
+    },
+    "specs": {
+     "scene": "sc-specs-bars",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-tilt"
+    },
+    "price": {
+     "scene": "sc-price-ribbon",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-push"
+    },
+    "cta": {
+     "scene": "sc-cta-swipe",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-float"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-19-05",
+   "type": "ad",
+   "name": "لياقة · حدائق النعناع",
+   "industry": [
+    "modern"
+   ],
+   "tags": [
+    "رياضي",
+    "أخضر",
+    "داكن"
+   ],
+   "desc": "علامة استفهام • عنوان خلف المنتج • بطاقات مواصفات • بطاقة معلّقة • بطاقة المتجر",
+   "palette": {
+    "bg": "#082928",
+    "bg2": "#083634",
+    "acc": "#06615B",
+    "acc2": "#94EFDE",
+    "ink": "#E2FCF6",
+    "head": "#94EFDE",
+    "card": "#E2FCF6",
+    "card_ink": "#082928",
+    "tx": [
+     "#06615B",
+     "#94EFDE"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-noto-naskh-arabic",
+    "body": "font-almarai"
+   },
+   "bg": "bg-palette-atlas-10",
+   "frame": "fr-atlas-2",
+   "overlays": [],
+   "transitions": [
+    "tr-iris",
+    "tr-doors",
+    "tr-shutter",
+    "tr-slices"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-thud"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-question",
+     "text_fx": "tx-atlas-6",
+     "product_fx": "pr-lift"
+    },
+    "hero": {
+     "scene": "sc-hero-type",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-tilt"
+    },
+    "specs": {
+     "scene": "sc-specs-chips",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-push"
+    },
+    "price": {
+     "scene": "sc-price-tag",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-float"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-slide"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-19-06",
+   "type": "ad",
+   "name": "لياقة · ظل السرو",
+   "industry": [
+    "modern"
+   ],
+   "tags": [
+    "رياضي",
+    "أخضر",
+    "فاتح"
+   ],
+   "desc": "نصفين • بطاقة مائلة • شبكة بينتو • لوحة أنيقة • منتج صغير ونقطة",
+   "palette": {
+    "bg": "#DCF8F2",
+    "bg2": "#c2f1e5",
+    "acc": "#005C43",
+    "acc2": "#70D9BB",
+    "ink": "#092720",
+    "head": "#005C43",
+    "card": "#DCF8F2",
+    "card_ink": "#092720",
+    "tx": [
+     "#005C43",
+     "#70D9BB"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-playpen-sans-arabic",
+    "body": "font-ibm-plex-sans-arabic"
+   },
+   "bg": "bg-palette-atlas-11",
+   "frame": "fr-atlas-3",
+   "overlays": [],
+   "transitions": [
+    "tr-blinds",
+    "tr-stack",
+    "tr-curtain",
+    "tr-tiles"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-thud"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-split",
+     "text_fx": "tx-atlas-7",
+     "product_fx": "pr-tilt"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-3",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-push"
+    },
+    "specs": {
+     "scene": "sc-specs-bento",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-float"
+    },
+    "price": {
+     "scene": "sc-price-plaque",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-slide"
+    },
+    "cta": {
+     "scene": "sc-cta-mini",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-rise"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-19-07",
+   "type": "ad",
+   "name": "لياقة · لؤلؤ البحر",
+   "industry": [
+    "modern"
+   ],
+   "tags": [
+    "رياضي",
+    "وردي",
+    "داكن"
+   ],
+   "desc": "جدار كلمات • منتج في الوسط • أشرطة تمتلئ • بطاقة السعر • تذكرة عرض",
+   "palette": {
+    "bg": "#302038",
+    "bg2": "#412544",
+    "acc": "#783669",
+    "acc2": "#E6BDD8",
+    "ink": "#FCF3F9",
+    "head": "#E6BDD8",
+    "card": "#FCF3F9",
+    "card_ink": "#302038",
+    "tx": [
+     "#783669",
+     "#E6BDD8"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-rubik",
+    "body": "font-noto-sans-arabic"
+   },
+   "bg": "bg-palette-atlas-0",
+   "frame": "fr-atlas-4",
+   "overlays": [],
+   "transitions": [
+    "tr-diag",
+    "tr-rings",
+    "tr-split",
+    "tr-iris"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-thud"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-wall",
+     "text_fx": "tx-atlas-0",
+     "product_fx": "pr-push"
+    },
+    "hero": {
+     "scene": "sc-hero-center",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-float"
+    },
+    "specs": {
+     "scene": "sc-specs-bars",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-slide"
+    },
+    "price": {
+     "scene": "sc-price-card",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-rise"
+    },
+    "cta": {
+     "scene": "sc-cta-ticket",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-dolly"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-19-08",
+   "type": "ad",
+   "name": "لياقة · مشمش ذهبي",
+   "industry": [
+    "modern"
+   ],
+   "tags": [
+    "رياضي",
+    "دافئ",
+    "فاتح"
+   ],
+   "desc": "نفق زوم • بطاقات مروحة • بطاقات مواصفات • فاتورة • زر نابض",
+   "palette": {
+    "bg": "#FFF6DF",
+    "bg2": "#ffe9c4",
+    "acc": "#9F430B",
+    "acc2": "#FFC16D",
+    "ink": "#371D0D",
+    "head": "#9F430B",
+    "card": "#FFF6DF",
+    "card_ink": "#371D0D",
+    "tx": [
+     "#9F430B",
+     "#FFC16D"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-vazirmatn",
+    "body": "font-readex-pro"
+   },
+   "bg": "bg-palette-atlas-1",
+   "frame": "fr-atlas-5",
+   "overlays": [],
+   "transitions": [
+    "tr-doors",
+    "tr-shutter",
+    "tr-slices",
+    "tr-blinds"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-thud"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-tunnel",
+     "text_fx": "tx-atlas-1",
+     "product_fx": "pr-float"
+    },
+    "hero": {
+     "scene": "sc-hero-fan",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-slide"
+    },
+    "specs": {
+     "scene": "sc-specs-chips",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-rise"
+    },
+    "price": {
+     "scene": "sc-price-receipt",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-dolly"
+    },
+    "cta": {
+     "scene": "sc-cta-button",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-orbit"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-19-09",
+   "type": "ad",
+   "name": "لياقة · حجر وكتان",
+   "industry": [
+    "modern"
+   ],
+   "tags": [
+    "رياضي",
+    "محايد",
+    "داكن"
+   ],
+   "desc": "ملصق مائل • عنوان خلف المنتج • شبكة بينتو • شريط مائل • أسهم للأعلى",
+   "palette": {
+    "bg": "#24221F",
+    "bg2": "#312e29",
+    "acc": "#595348",
+    "acc2": "#D4C5AC",
+    "ink": "#FAF8F1",
+    "head": "#D4C5AC",
+    "card": "#FAF8F1",
+    "card_ink": "#24221F",
+    "tx": [
+     "#595348",
+     "#D4C5AC"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-aref-ruqaa-ink",
+    "body": "font-mada"
+   },
+   "bg": "bg-palette-atlas-2",
+   "frame": "fr-stories",
+   "overlays": [],
+   "transitions": [
+    "tr-stack",
+    "tr-curtain",
+    "tr-tiles",
+    "tr-diag"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-thud"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-sticker",
+     "text_fx": "tx-atlas-2",
+     "product_fx": "pr-slide"
+    },
+    "hero": {
+     "scene": "sc-hero-type",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-rise"
+    },
+    "specs": {
+     "scene": "sc-specs-bento",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-dolly"
+    },
+    "price": {
+     "scene": "sc-price-ribbon",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-orbit"
+    },
+    "cta": {
+     "scene": "sc-cta-swipe",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-lift"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-19-10",
+   "type": "ad",
+   "name": "لياقة · زيتون جاف",
+   "industry": [
+    "modern"
+   ],
+   "tags": [
+    "رياضي",
+    "محايد",
+    "فاتح"
+   ],
+   "desc": "عنوان سينمائي • بطاقة مائلة • أشرطة تمتلئ • بطاقة معلّقة • بطاقة المتجر",
+   "palette": {
+    "bg": "#F3F6ED",
+    "bg2": "#e8ece0",
+    "acc": "#4A5741",
+    "acc2": "#C5CDB7",
+    "ink": "#21251F",
+    "head": "#4A5741",
+    "card": "#F3F6ED",
+    "card_ink": "#21251F",
+    "tx": [
+     "#4A5741",
+     "#C5CDB7"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-beiruti",
+    "body": "font-noto-sans-arabic"
+   },
+   "bg": "bg-palette-atlas-3",
+   "frame": null,
+   "overlays": [],
+   "transitions": [
+    "tr-rings",
+    "tr-split",
+    "tr-iris",
+    "tr-doors"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-thud"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-cine",
+     "text_fx": "tx-atlas-3",
+     "product_fx": "pr-rise"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-3",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-dolly"
+    },
+    "specs": {
+     "scene": "sc-specs-bars",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-orbit"
+    },
+    "price": {
+     "scene": "sc-price-tag",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-lift"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-tilt"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-20-01",
+   "type": "ad",
+   "name": "واجهة العروض · صيف ساحلي",
+   "industry": [
+    "sale"
+   ],
+   "tags": [
+    "حماسي",
+    "أزرق",
+    "فاتح"
+   ],
+   "desc": "كلمات ضخمة • بطاقات مروحة • بطاقات تتراكم • فاتورة • تذكرة عرض",
+   "palette": {
+    "bg": "#FFF5DA",
+    "bg2": "#e8f0e3",
+    "acc": "#275E91",
+    "acc2": "#9EE0FF",
+    "ink": "#162549",
+    "head": "#275E91",
+    "card": "#FFF5DA",
+    "card_ink": "#162549",
+    "tx": [
+     "#275E91",
+     "#9EE0FF"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-handjet",
+    "body": "font-almarai"
+   },
+   "bg": "bg-palette-atlas-7",
+   "frame": "fr-soft",
+   "overlays": [],
+   "transitions": [
+    "tr-split",
+    "tr-iris",
+    "tr-doors",
+    "tr-shutter"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-cash"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-big",
+     "text_fx": "tx-atlas-3",
+     "product_fx": "pr-dolly"
+    },
+    "hero": {
+     "scene": "sc-hero-fan",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-orbit"
+    },
+    "specs": {
+     "scene": "sc-specs-stack",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-lift"
+    },
+    "price": {
+     "scene": "sc-price-receipt",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-tilt"
+    },
+    "cta": {
+     "scene": "sc-cta-ticket",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-push"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-20-02",
+   "type": "ad",
+   "name": "واجهة العروض · سحابة عنب",
+   "industry": [
+    "sale"
+   ],
+   "tags": [
+    "حماسي",
+    "بنفسجي",
+    "داكن"
+   ],
+   "desc": "كلمات ضخمة • بطاقة مائلة • أشرطة تمتلئ • شطب السعر • زر نابض",
+   "palette": {
+    "bg": "#291542",
+    "bg2": "#371d56",
+    "acc": "#623895",
+    "acc2": "#CEBEF9",
+    "ink": "#F6F0FA",
+    "head": "#CEBEF9",
+    "card": "#F6F0FA",
+    "card_ink": "#291542",
+    "tx": [
+     "#623895",
+     "#CEBEF9"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-jomhuria",
+    "body": "font-mada"
+   },
+   "bg": "bg-palette-atlas-8",
+   "frame": "fr-corners",
+   "overlays": [],
+   "transitions": [
+    "tr-slices",
+    "tr-blinds",
+    "tr-stack",
+    "tr-curtain"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-cash"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-big",
+     "text_fx": "tx-atlas-4",
+     "product_fx": "pr-orbit"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-3",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-lift"
+    },
+    "specs": {
+     "scene": "sc-specs-bars",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-tilt"
+    },
+    "price": {
+     "scene": "sc-price-slash",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-push"
+    },
+    "cta": {
+     "scene": "sc-cta-button",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-float"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-20-03",
+   "type": "ad",
+   "name": "واجهة العروض · شاي الماتشا",
+   "industry": [
+    "sale"
+   ],
+   "tags": [
+    "حماسي",
+    "أخضر",
+    "فاتح"
+   ],
+   "desc": "كشف من الظلام • منتج في الوسط • بطاقات مواصفات • بطاقة معلّقة • أسهم للأعلى",
+   "palette": {
+    "bg": "#F7FAEA",
+    "bg2": "#ebf5d3",
+    "acc": "#3C6427",
+    "acc2": "#C3E48B",
+    "ink": "#1E3019",
+    "head": "#3C6427",
+    "card": "#F7FAEA",
+    "card_ink": "#1E3019",
+    "tx": [
+     "#3C6427",
+     "#C3E48B"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-kufam",
+    "body": "font-noto-sans-arabic"
+   },
+   "bg": "bg-palette-atlas-9",
+   "frame": "fr-atlas-0",
+   "overlays": [],
+   "transitions": [
+    "tr-tiles",
+    "tr-diag",
+    "tr-rings",
+    "tr-split"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-cash"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-reveal",
+     "text_fx": "tx-atlas-5",
+     "product_fx": "pr-lift"
+    },
+    "hero": {
+     "scene": "sc-hero-center",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-tilt"
+    },
+    "specs": {
+     "scene": "sc-specs-chips",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-push"
+    },
+    "price": {
+     "scene": "sc-price-tag",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-float"
+    },
+    "cta": {
+     "scene": "sc-cta-swipe",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-slide"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-20-04",
+   "type": "ad",
+   "name": "واجهة العروض · ندى الحديقة",
+   "industry": [
+    "sale"
+   ],
+   "tags": [
+    "حماسي",
+    "أخضر",
+    "داكن"
+   ],
+   "desc": "علامة استفهام • عنوان خلف المنتج • بطاقات تتراكم • نجمة سعر • بطاقة المتجر",
+   "palette": {
+    "bg": "#102820",
+    "bg2": "#163529",
+    "acc": "#276046",
+    "acc2": "#FFBCAF",
+    "ink": "#FFF2EB",
+    "head": "#FFBCAF",
+    "card": "#FFF2EB",
+    "card_ink": "#102820",
+    "tx": [
+     "#276046",
+     "#FFBCAF"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-mirza",
+    "body": "font-vazirmatn"
+   },
+   "bg": "bg-palette-atlas-10",
+   "frame": "fr-atlas-1",
+   "overlays": [],
+   "transitions": [
+    "tr-iris",
+    "tr-doors",
+    "tr-shutter",
+    "tr-slices"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-cash"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-question",
+     "text_fx": "tx-atlas-6",
+     "product_fx": "pr-tilt"
+    },
+    "hero": {
+     "scene": "sc-hero-type",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-push"
+    },
+    "specs": {
+     "scene": "sc-specs-stack",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-float"
+    },
+    "price": {
+     "scene": "sc-price-burst",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-slide"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-rise"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-20-05",
+   "type": "ad",
+   "name": "واجهة العروض · بستان الورد",
+   "industry": [
+    "sale"
+   ],
+   "tags": [
+    "حماسي",
+    "وردي",
+    "فاتح"
+   ],
+   "desc": "نصفين • بطاقات مروحة • أشرطة تمتلئ • شريط مائل • منتج صغير ونقطة",
+   "palette": {
+    "bg": "#EFFFF8",
+    "bg2": "#ddf9ef",
+    "acc": "#9C335A",
+    "acc2": "#A4E6D1",
+    "ink": "#311729",
+    "head": "#9C335A",
+    "card": "#EFFFF8",
+    "card_ink": "#311729",
+    "tx": [
+     "#9C335A",
+     "#A4E6D1"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-noto-sans-arabic",
+    "body": "font-mada"
+   },
+   "bg": "bg-palette-atlas-11",
+   "frame": "fr-atlas-2",
+   "overlays": [],
+   "transitions": [
+    "tr-blinds",
+    "tr-stack",
+    "tr-curtain",
+    "tr-tiles"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-cash"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-split",
+     "text_fx": "tx-atlas-7",
+     "product_fx": "pr-push"
+    },
+    "hero": {
+     "scene": "sc-hero-fan",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-float"
+    },
+    "specs": {
+     "scene": "sc-specs-bars",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-slide"
+    },
+    "price": {
+     "scene": "sc-price-ribbon",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-rise"
+    },
+    "cta": {
+     "scene": "sc-cta-mini",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-dolly"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-20-06",
+   "type": "ad",
+   "name": "واجهة العروض · قرفة وتين",
+   "industry": [
+    "sale"
+   ],
+   "tags": [
+    "حماسي",
+    "دافئ",
+    "داكن"
+   ],
+   "desc": "جدار كلمات • بطاقة مائلة • بطاقات مواصفات • فاتورة • تذكرة عرض",
+   "palette": {
+    "bg": "#381A21",
+    "bg2": "#4a2025",
+    "acc": "#833331",
+    "acc2": "#ECAF87",
+    "ink": "#FFEFE2",
+    "head": "#ECAF87",
+    "card": "#FFEFE2",
+    "card_ink": "#381A21",
+    "tx": [
+     "#833331",
+     "#ECAF87"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-reem-kufi-fun",
+    "body": "font-fustat"
+   },
+   "bg": "bg-palette-atlas-0",
+   "frame": "fr-atlas-3",
+   "overlays": [],
+   "transitions": [
+    "tr-diag",
+    "tr-rings",
+    "tr-split",
+    "tr-iris"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-cash"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-wall",
+     "text_fx": "tx-atlas-0",
+     "product_fx": "pr-float"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-3",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-slide"
+    },
+    "specs": {
+     "scene": "sc-specs-chips",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-rise"
+    },
+    "price": {
+     "scene": "sc-price-receipt",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-dolly"
+    },
+    "cta": {
+     "scene": "sc-cta-ticket",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-orbit"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-20-07",
+   "type": "ad",
+   "name": "واجهة العروض · شاي الكرك",
+   "industry": [
+    "sale"
+   ],
+   "tags": [
+    "حماسي",
+    "دافئ",
+    "فاتح"
+   ],
+   "desc": "نفق زوم • منتج في الوسط • بطاقات تتراكم • شطب السعر • زر نابض",
+   "palette": {
+    "bg": "#FFF1D8",
+    "bg2": "#fae3c3",
+    "acc": "#793710",
+    "acc2": "#EBB77F",
+    "ink": "#331B12",
+    "head": "#793710",
+    "card": "#FFF1D8",
+    "card_ink": "#331B12",
+    "tx": [
+     "#793710",
+     "#EBB77F"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-scheherazade-new",
+    "body": "font-vazirmatn"
+   },
+   "bg": "bg-palette-atlas-1",
+   "frame": "fr-atlas-4",
+   "overlays": [],
+   "transitions": [
+    "tr-doors",
+    "tr-shutter",
+    "tr-slices",
+    "tr-blinds"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-cash"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-tunnel",
+     "text_fx": "tx-atlas-1",
+     "product_fx": "pr-slide"
+    },
+    "hero": {
+     "scene": "sc-hero-center",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-rise"
+    },
+    "specs": {
+     "scene": "sc-specs-stack",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-dolly"
+    },
+    "price": {
+     "scene": "sc-price-slash",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-orbit"
+    },
+    "cta": {
+     "scene": "sc-cta-button",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-lift"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-20-08",
+   "type": "ad",
+   "name": "واجهة العروض · رخام وردي",
+   "industry": [
+    "sale"
+   ],
+   "tags": [
+    "حماسي",
+    "محايد",
+    "داكن"
+   ],
+   "desc": "ملصق مائل • عنوان خلف المنتج • أشرطة تمتلئ • بطاقة معلّقة • أسهم للأعلى",
+   "palette": {
+    "bg": "#2A2126",
+    "bg2": "#382b32",
+    "acc": "#654A57",
+    "acc2": "#DFC3CF",
+    "ink": "#FFF6FA",
+    "head": "#DFC3CF",
+    "card": "#FFF6FA",
+    "card_ink": "#2A2126",
+    "tx": [
+     "#654A57",
+     "#DFC3CF"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-zain",
+    "body": "font-readex-pro"
+   },
+   "bg": "bg-palette-atlas-2",
+   "frame": "fr-atlas-5",
+   "overlays": [],
+   "transitions": [
+    "tr-stack",
+    "tr-curtain",
+    "tr-tiles",
+    "tr-diag"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-cash"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-sticker",
+     "text_fx": "tx-atlas-2",
+     "product_fx": "pr-rise"
+    },
+    "hero": {
+     "scene": "sc-hero-type",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-dolly"
+    },
+    "specs": {
+     "scene": "sc-specs-bars",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-orbit"
+    },
+    "price": {
+     "scene": "sc-price-tag",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-lift"
+    },
+    "cta": {
+     "scene": "sc-cta-swipe",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-tilt"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-20-09",
+   "type": "ad",
+   "name": "واجهة العروض · سباق ليلي",
+   "industry": [
+    "sale"
+   ],
+   "tags": [
+    "حماسي",
+    "حيوي",
+    "فاتح"
+   ],
+   "desc": "عنوان سينمائي • بطاقات مروحة • بطاقات مواصفات • نجمة سعر • بطاقة المتجر",
+   "palette": {
+    "bg": "#FFF2ED",
+    "bg2": "#ffdbce",
+    "acc": "#334476",
+    "acc2": "#FF946A",
+    "ink": "#101625",
+    "head": "#334476",
+    "card": "#FFF2ED",
+    "card_ink": "#101625",
+    "tx": [
+     "#334476",
+     "#FF946A"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-alexandria",
+    "body": "font-fustat"
+   },
+   "bg": "bg-palette-atlas-3",
+   "frame": "fr-stories",
+   "overlays": [],
+   "transitions": [
+    "tr-rings",
+    "tr-split",
+    "tr-iris",
+    "tr-doors"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-cash"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-cine",
+     "text_fx": "tx-atlas-3",
+     "product_fx": "pr-dolly"
+    },
+    "hero": {
+     "scene": "sc-hero-fan",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-orbit"
+    },
+    "specs": {
+     "scene": "sc-specs-chips",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-lift"
+    },
+    "price": {
+     "scene": "sc-price-burst",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-tilt"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-push"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-20-10",
+   "type": "ad",
+   "name": "واجهة العروض · لافندر وحليب",
+   "industry": [
+    "sale"
+   ],
+   "tags": [
+    "حماسي",
+    "باستيل",
+    "فاتح"
+   ],
+   "desc": "كأنك تشوفه • بطاقة مائلة • بطاقات تتراكم • شريط مائل • منتج صغير ونقطة",
+   "palette": {
+    "bg": "#F8F5FF",
+    "bg2": "#efeaff",
+    "acc": "#55468B",
+    "acc2": "#D3C7FF",
+    "ink": "#262043",
+    "head": "#55468B",
+    "card": "#F8F5FF",
+    "card_ink": "#262043",
+    "tx": [
+     "#55468B",
+     "#D3C7FF"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-fustat",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-palette-atlas-4",
+   "frame": null,
+   "overlays": [],
+   "transitions": [
+    "tr-shutter",
+    "tr-slices",
+    "tr-blinds",
+    "tr-stack"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-cash"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-pov",
+     "text_fx": "tx-atlas-4",
+     "product_fx": "pr-orbit"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-3",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-lift"
+    },
+    "specs": {
+     "scene": "sc-specs-stack",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-tilt"
+    },
+    "price": {
+     "scene": "sc-price-ribbon",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-push"
+    },
+    "cta": {
+     "scene": "sc-cta-mini",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-float"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-21-01",
+   "type": "ad",
+   "name": "بطاقة التسوق · غابة المطر",
+   "industry": [
+    "sale"
+   ],
+   "tags": [
+    "جريء",
+    "أخضر",
+    "داكن"
+   ],
+   "desc": "كلمات ضخمة • بطاقة مائلة • فقاعات طائرة • نجمة سعر • زر نابض",
+   "palette": {
+    "bg": "#07291E",
+    "bg2": "#073727",
+    "acc": "#096544",
+    "acc2": "#86E4AF",
+    "ink": "#EDFFF4",
+    "head": "#86E4AF",
+    "card": "#EDFFF4",
+    "card_ink": "#07291E",
+    "tx": [
+     "#096544",
+     "#86E4AF"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-ibm-plex-sans-arabic",
+    "body": "font-readex-pro"
+   },
+   "bg": "bg-palette-atlas-8",
+   "frame": "fr-soft",
+   "overlays": [],
+   "transitions": [
+    "tr-slices",
+    "tr-blinds",
+    "tr-stack",
+    "tr-curtain"
+   ],
+   "sounds": [
+    "snd-pack-punchy"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-big",
+     "text_fx": "tx-atlas-4",
+     "product_fx": "pr-lift"
+    },
+    "hero": {
+     "scene": "sc-hero-card",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-tilt"
+    },
+    "specs": {
+     "scene": "sc-specs-bubbles",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-push"
+    },
+    "price": {
+     "scene": "sc-price-burst",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-float"
+    },
+    "cta": {
+     "scene": "sc-cta-button",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-slide"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-21-02",
+   "type": "ad",
+   "name": "بطاقة التسوق · طحلب البحر",
+   "industry": [
+    "sale"
+   ],
+   "tags": [
+    "جريء",
+    "أخضر",
+    "فاتح"
+   ],
+   "desc": "كشف من الظلام • صندوق العرض • قائمة بأيقونات • شريط مائل • أسهم للأعلى",
+   "palette": {
+    "bg": "#E6F5EF",
+    "bg2": "#ceece4",
+    "acc": "#145861",
+    "acc2": "#80CEC3",
+    "ink": "#0B282C",
+    "head": "#145861",
+    "card": "#E6F5EF",
+    "card_ink": "#0B282C",
+    "tx": [
+     "#145861",
+     "#80CEC3"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-katibeh",
+    "body": "font-fustat"
+   },
+   "bg": "bg-palette-atlas-9",
+   "frame": "fr-corners",
+   "overlays": [],
+   "transitions": [
+    "tr-tiles",
+    "tr-diag",
+    "tr-rings",
+    "tr-split"
+   ],
+   "sounds": [
+    "snd-pack-punchy"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-reveal",
+     "text_fx": "tx-atlas-5",
+     "product_fx": "pr-tilt"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-2",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-push"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-float"
+    },
+    "price": {
+     "scene": "sc-price-ribbon",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-slide"
+    },
+    "cta": {
+     "scene": "sc-cta-swipe",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-rise"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-21-03",
+   "type": "ad",
+   "name": "بطاقة التسوق · ورد الطائف",
+   "industry": [
+    "sale"
+   ],
+   "tags": [
+    "جريء",
+    "وردي",
+    "داكن"
+   ],
+   "desc": "علامة استفهام • منتج جانبي • ميزة ميزة كبيرة • فاتورة • بطاقة المتجر",
+   "palette": {
+    "bg": "#341425",
+    "bg2": "#49192e",
+    "acc": "#8B294B",
+    "acc2": "#EFA7B4",
+    "ink": "#FFF3F1",
+    "head": "#EFA7B4",
+    "card": "#FFF3F1",
+    "card_ink": "#341425",
+    "tx": [
+     "#8B294B",
+     "#EFA7B4"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-markazi-text",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-palette-atlas-10",
+   "frame": "fr-atlas-0",
+   "overlays": [],
+   "transitions": [
+    "tr-iris",
+    "tr-doors",
+    "tr-shutter",
+    "tr-slices"
+   ],
+   "sounds": [
+    "snd-pack-punchy"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-question",
+     "text_fx": "tx-atlas-6",
+     "product_fx": "pr-push"
+    },
+    "hero": {
+     "scene": "sc-hero-side",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-float"
+    },
+    "specs": {
+     "scene": "sc-specs-one",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-slide"
+    },
+    "price": {
+     "scene": "sc-price-receipt",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-rise"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-dolly"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-21-04",
+   "type": "ad",
+   "name": "بطاقة التسوق · كراميل مملح",
+   "industry": [
+    "sale"
+   ],
+   "tags": [
+    "جريء",
+    "دافئ",
+    "فاتح"
+   ],
+   "desc": "نصفين • دائرة وحلقة • فقاعات طائرة • شطب السعر • منتج صغير ونقطة",
+   "palette": {
+    "bg": "#FFF6E6",
+    "bg2": "#fde9ce",
+    "acc": "#86431D",
+    "acc2": "#F7C080",
+    "ink": "#362013",
+    "head": "#86431D",
+    "card": "#FFF6E6",
+    "card_ink": "#362013",
+    "tx": [
+     "#86431D",
+     "#F7C080"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-noto-naskh-arabic",
+    "body": "font-readex-pro"
+   },
+   "bg": "bg-palette-atlas-11",
+   "frame": "fr-atlas-1",
+   "overlays": [],
+   "transitions": [
+    "tr-blinds",
+    "tr-stack",
+    "tr-curtain",
+    "tr-tiles"
+   ],
+   "sounds": [
+    "snd-pack-punchy"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-split",
+     "text_fx": "tx-atlas-7",
+     "product_fx": "pr-float"
+    },
+    "hero": {
+     "scene": "sc-hero-circle",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-slide"
+    },
+    "specs": {
+     "scene": "sc-specs-bubbles",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-rise"
+    },
+    "price": {
+     "scene": "sc-price-slash",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-dolly"
+    },
+    "cta": {
+     "scene": "sc-cta-mini",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-orbit"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-21-05",
+   "type": "ad",
+   "name": "بطاقة التسوق · عصير المانجو",
+   "industry": [
+    "sale"
+   ],
+   "tags": [
+    "جريء",
+    "دافئ",
+    "داكن"
+   ],
+   "desc": "جدار كلمات • بطاقة مائلة • قائمة بأيقونات • بطاقة معلّقة • تذكرة عرض",
+   "palette": {
+    "bg": "#362115",
+    "bg2": "#4c2c12",
+    "acc": "#90500A",
+    "acc2": "#FFDA64",
+    "ink": "#FFFBE1",
+    "head": "#FFDA64",
+    "card": "#FFFBE1",
+    "card_ink": "#362115",
+    "tx": [
+     "#90500A",
+     "#FFDA64"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-qahiri",
+    "body": "font-ibm-plex-sans-arabic"
+   },
+   "bg": "bg-palette-atlas-0",
+   "frame": "fr-atlas-2",
+   "overlays": [],
+   "transitions": [
+    "tr-diag",
+    "tr-rings",
+    "tr-split",
+    "tr-iris"
+   ],
+   "sounds": [
+    "snd-pack-punchy"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-wall",
+     "text_fx": "tx-atlas-0",
+     "product_fx": "pr-slide"
+    },
+    "hero": {
+     "scene": "sc-hero-card",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-rise"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-dolly"
+    },
+    "price": {
+     "scene": "sc-price-tag",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-orbit"
+    },
+    "cta": {
+     "scene": "sc-cta-ticket",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-lift"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-21-06",
+   "type": "ad",
+   "name": "بطاقة التسوق · بن محمص",
+   "industry": [
+    "sale"
+   ],
+   "tags": [
+    "جريء",
+    "محايد",
+    "فاتح"
+   ],
+   "desc": "نفق زوم • صندوق العرض • ميزة ميزة كبيرة • نجمة سعر • زر نابض",
+   "palette": {
+    "bg": "#FFF7EE",
+    "bg2": "#f7e9dc",
+    "acc": "#603C30",
+    "acc2": "#DFBDA1",
+    "ink": "#2A1914",
+    "head": "#603C30",
+    "card": "#FFF7EE",
+    "card_ink": "#2A1914",
+    "tx": [
+     "#603C30",
+     "#DFBDA1"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-rubik",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-palette-atlas-1",
+   "frame": "fr-atlas-3",
+   "overlays": [],
+   "transitions": [
+    "tr-doors",
+    "tr-shutter",
+    "tr-slices",
+    "tr-blinds"
+   ],
+   "sounds": [
+    "snd-pack-punchy"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-tunnel",
+     "text_fx": "tx-atlas-1",
+     "product_fx": "pr-rise"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-2",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-dolly"
+    },
+    "specs": {
+     "scene": "sc-specs-one",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-orbit"
+    },
+    "price": {
+     "scene": "sc-price-burst",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-lift"
+    },
+    "cta": {
+     "scene": "sc-cta-button",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-tilt"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-21-07",
+   "type": "ad",
+   "name": "بطاقة التسوق · شمس بنفسجية",
+   "industry": [
+    "sale"
+   ],
+   "tags": [
+    "جريء",
+    "حيوي",
+    "داكن"
+   ],
+   "desc": "ملصق مائل • منتج جانبي • فقاعات طائرة • شريط مائل • أسهم للأعلى",
+   "palette": {
+    "bg": "#2A1444",
+    "bg2": "#35175d",
+    "acc": "#5821AB",
+    "acc2": "#FFE55B",
+    "ink": "#FFFCE2",
+    "head": "#FFE55B",
+    "card": "#FFFCE2",
+    "card_ink": "#2A1444",
+    "tx": [
+     "#5821AB",
+     "#FFE55B"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-vibes",
+    "body": "font-almarai"
+   },
+   "bg": "bg-palette-atlas-2",
+   "frame": "fr-atlas-4",
+   "overlays": [],
+   "transitions": [
+    "tr-stack",
+    "tr-curtain",
+    "tr-tiles",
+    "tr-diag"
+   ],
+   "sounds": [
+    "snd-pack-punchy"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-sticker",
+     "text_fx": "tx-atlas-2",
+     "product_fx": "pr-dolly"
+    },
+    "hero": {
+     "scene": "sc-hero-side",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-orbit"
+    },
+    "specs": {
+     "scene": "sc-specs-bubbles",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-lift"
+    },
+    "price": {
+     "scene": "sc-price-ribbon",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-tilt"
+    },
+    "cta": {
+     "scene": "sc-cta-swipe",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-push"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-21-08",
+   "type": "ad",
+   "name": "بطاقة التسوق · شروق استوائي",
+   "industry": [
+    "sale"
+   ],
+   "tags": [
+    "جريء",
+    "حيوي",
+    "فاتح"
+   ],
+   "desc": "عنوان سينمائي • دائرة وحلقة • قائمة بأيقونات • فاتورة • بطاقة المتجر",
+   "palette": {
+    "bg": "#ECFFF6",
+    "bg2": "#d4faec",
+    "acc": "#A33713",
+    "acc2": "#87EACB",
+    "ink": "#391F17",
+    "head": "#A33713",
+    "card": "#ECFFF6",
+    "card_ink": "#391F17",
+    "tx": [
+     "#A33713",
+     "#87EACB"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-aref-ruqaa-ink",
+    "body": "font-ibm-plex-sans-arabic"
+   },
+   "bg": "bg-palette-atlas-3",
+   "frame": "fr-atlas-5",
+   "overlays": [],
+   "transitions": [
+    "tr-rings",
+    "tr-split",
+    "tr-iris",
+    "tr-doors"
+   ],
+   "sounds": [
+    "snd-pack-punchy"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-cine",
+     "text_fx": "tx-atlas-3",
+     "product_fx": "pr-orbit"
+    },
+    "hero": {
+     "scene": "sc-hero-circle",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-lift"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-tilt"
+    },
+    "price": {
+     "scene": "sc-price-receipt",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-push"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-float"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-21-09",
+   "type": "ad",
+   "name": "بطاقة التسوق · بودرة المشمش",
+   "industry": [
+    "sale"
+   ],
+   "tags": [
+    "جريء",
+    "باستيل",
+    "فاتح"
+   ],
+   "desc": "كأنك تشوفه • بطاقة مائلة • ميزة ميزة كبيرة • شطب السعر • منتج صغير ونقطة",
+   "palette": {
+    "bg": "#FFF6E7",
+    "bg2": "#ffeed7",
+    "acc": "#804522",
+    "acc2": "#FFD4A6",
+    "ink": "#3C2219",
+    "head": "#804522",
+    "card": "#FFF6E7",
+    "card_ink": "#3C2219",
+    "tx": [
+     "#804522",
+     "#FFD4A6"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-cairo-play",
+    "body": "font-noto-sans-arabic"
+   },
+   "bg": "bg-palette-atlas-4",
+   "frame": "fr-stories",
+   "overlays": [],
+   "transitions": [
+    "tr-shutter",
+    "tr-slices",
+    "tr-blinds",
+    "tr-stack"
+   ],
+   "sounds": [
+    "snd-pack-punchy"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-pov",
+     "text_fx": "tx-atlas-4",
+     "product_fx": "pr-lift"
+    },
+    "hero": {
+     "scene": "sc-hero-card",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-tilt"
+    },
+    "specs": {
+     "scene": "sc-specs-one",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-push"
+    },
+    "price": {
+     "scene": "sc-price-slash",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-float"
+    },
+    "cta": {
+     "scene": "sc-cta-mini",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-slide"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-21-10",
+   "type": "ad",
+   "name": "بطاقة التسوق · رياح الشمال",
+   "industry": [
+    "sale"
+   ],
+   "tags": [
+    "جريء",
+    "أزرق",
+    "فاتح"
+   ],
+   "desc": "كلمات ضخمة • صندوق العرض • فقاعات طائرة • بطاقة معلّقة • تذكرة عرض",
+   "palette": {
+    "bg": "#E7F3FB",
+    "bg2": "#d4ebfb",
+    "acc": "#126089",
+    "acc2": "#97D3FA",
+    "ink": "#0D2230",
+    "head": "#126089",
+    "card": "#E7F3FB",
+    "card_ink": "#0D2230",
+    "tx": [
+     "#126089",
+     "#97D3FA"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-handjet",
+    "body": "font-almarai"
+   },
+   "bg": "bg-palette-atlas-5",
+   "frame": null,
+   "overlays": [],
+   "transitions": [
+    "tr-curtain",
+    "tr-tiles",
+    "tr-diag",
+    "tr-rings"
+   ],
+   "sounds": [
+    "snd-pack-punchy"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-big",
+     "text_fx": "tx-atlas-5",
+     "product_fx": "pr-tilt"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-2",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-push"
+    },
+    "specs": {
+     "scene": "sc-specs-bubbles",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-float"
+    },
+    "price": {
+     "scene": "sc-price-tag",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-slide"
+    },
+    "cta": {
+     "scene": "sc-cta-ticket",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-rise"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-22-01",
+   "type": "ad",
+   "name": "منازل · توت ومشمش",
+   "industry": [
+    "realestate"
+   ],
+   "tags": [
+    "هندسي",
+    "وردي",
+    "فاتح"
+   ],
+   "desc": "كشف من الظلام • بطاقة مائلة • شبكة بينتو • بطاقة معلّقة • أسهم للأعلى",
+   "palette": {
+    "bg": "#FFF5E7",
+    "bg2": "#ffe8d3",
+    "acc": "#982955",
+    "acc2": "#FFBD95",
+    "ink": "#431931",
+    "head": "#982955",
+    "card": "#FFF5E7",
+    "card_ink": "#431931",
+    "tx": [
+     "#982955",
+     "#FFBD95"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-jomhuria",
+    "body": "font-ibm-plex-sans-arabic"
+   },
+   "bg": "bg-palette-atlas-9",
+   "frame": "fr-soft",
+   "overlays": [],
+   "transitions": [
+    "tr-tiles",
+    "tr-diag",
+    "tr-rings",
+    "tr-split"
+   ],
+   "sounds": [
+    "snd-pack-soft"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-reveal",
+     "text_fx": "tx-atlas-5",
+     "product_fx": "pr-push"
+    },
+    "hero": {
+     "scene": "sc-hero-card",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-float"
+    },
+    "specs": {
+     "scene": "sc-specs-bento",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-slide"
+    },
+    "price": {
+     "scene": "sc-price-tag",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-rise"
+    },
+    "cta": {
+     "scene": "sc-cta-swipe",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-dolly"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-22-02",
+   "type": "ad",
+   "name": "منازل · وهج الغروب",
+   "industry": [
+    "realestate"
+   ],
+   "tags": [
+    "هندسي",
+    "دافئ",
+    "داكن"
+   ],
+   "desc": "علامة استفهام • قوس المعرض • قائمة بأيقونات • لوحة أنيقة • بطاقة المتجر",
+   "palette": {
+    "bg": "#401B18",
+    "bg2": "#56221a",
+    "acc": "#9D371F",
+    "acc2": "#FFA161",
+    "ink": "#FFF2D9",
+    "head": "#FFA161",
+    "card": "#FFF2D9",
+    "card_ink": "#401B18",
+    "tx": [
+     "#9D371F",
+     "#FFA161"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-lateef",
+    "body": "font-noto-sans-arabic"
+   },
+   "bg": "bg-palette-atlas-10",
+   "frame": "fr-corners",
+   "overlays": [],
+   "transitions": [
+    "tr-iris",
+    "tr-doors",
+    "tr-shutter",
+    "tr-slices"
+   ],
+   "sounds": [
+    "snd-pack-soft"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-question",
+     "text_fx": "tx-atlas-6",
+     "product_fx": "pr-float"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-0",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-slide"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-rise"
+    },
+    "price": {
+     "scene": "sc-price-plaque",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-dolly"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-orbit"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-22-03",
+   "type": "ad",
+   "name": "منازل · فانوس نحاسي",
+   "industry": [
+    "realestate"
+   ],
+   "tags": [
+    "هندسي",
+    "دافئ",
+    "فاتح"
+   ],
+   "desc": "كلمات ضخمة • منتج جانبي • خطوط تشير للمنتج • بطاقة السعر • منتج صغير ونقطة",
+   "palette": {
+    "bg": "#FFF3E8",
+    "bg2": "#fde2cc",
+    "acc": "#834121",
+    "acc2": "#F5AE75",
+    "ink": "#2C1B19",
+    "head": "#834121",
+    "card": "#FFF3E8",
+    "card_ink": "#2C1B19",
+    "tx": [
+     "#834121",
+     "#F5AE75"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-mirza",
+    "body": "font-almarai"
+   },
+   "bg": "bg-palette-atlas-11",
+   "frame": "fr-atlas-0",
+   "overlays": [],
+   "transitions": [
+    "tr-blinds",
+    "tr-stack",
+    "tr-curtain",
+    "tr-tiles"
+   ],
+   "sounds": [
+    "snd-pack-soft"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-big",
+     "text_fx": "tx-atlas-7",
+     "product_fx": "pr-slide"
+    },
+    "hero": {
+     "scene": "sc-hero-side",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-rise"
+    },
+    "specs": {
+     "scene": "sc-specs-callouts",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-dolly"
+    },
+    "price": {
+     "scene": "sc-price-card",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-orbit"
+    },
+    "cta": {
+     "scene": "sc-cta-mini",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-lift"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-22-04",
+   "type": "ad",
+   "name": "منازل · غيم رمادي",
+   "industry": [
+    "realestate"
+   ],
+   "tags": [
+    "هندسي",
+    "محايد",
+    "داكن"
+   ],
+   "desc": "جدار كلمات • لقطة مقرّبة • شبكة بينتو • فاتورة • تذكرة عرض",
+   "palette": {
+    "bg": "#1A2022",
+    "bg2": "#252e30",
+    "acc": "#46595D",
+    "acc2": "#B9D4D6",
+    "ink": "#F4FAFA",
+    "head": "#B9D4D6",
+    "card": "#F4FAFA",
+    "card_ink": "#1A2022",
+    "tx": [
+     "#46595D",
+     "#B9D4D6"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-playpen-sans-arabic",
+    "body": "font-mada"
+   },
+   "bg": "bg-palette-atlas-0",
+   "frame": "fr-atlas-1",
+   "overlays": [],
+   "transitions": [
+    "tr-diag",
+    "tr-rings",
+    "tr-split",
+    "tr-iris"
+   ],
+   "sounds": [
+    "snd-pack-soft"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-wall",
+     "text_fx": "tx-atlas-0",
+     "product_fx": "pr-rise"
+    },
+    "hero": {
+     "scene": "sc-hero-closeup",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-dolly"
+    },
+    "specs": {
+     "scene": "sc-specs-bento",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-orbit"
+    },
+    "price": {
+     "scene": "sc-price-receipt",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-lift"
+    },
+    "cta": {
+     "scene": "sc-cta-ticket",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-tilt"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-22-05",
+   "type": "ad",
+   "name": "منازل · مانجو وبحر",
+   "industry": [
+    "realestate"
+   ],
+   "tags": [
+    "هندسي",
+    "حيوي",
+    "فاتح"
+   ],
+   "desc": "نفق زوم • بطاقة مائلة • قائمة بأيقونات • شريط مائل • زر نابض",
+   "palette": {
+    "bg": "#FFF7D6",
+    "bg2": "#ffedb6",
+    "acc": "#005E7C",
+    "acc2": "#FFCE52",
+    "ink": "#0D2937",
+    "head": "#005E7C",
+    "card": "#FFF7D6",
+    "card_ink": "#0D2937",
+    "tx": [
+     "#005E7C",
+     "#FFCE52"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-reem-kufi-fun",
+    "body": "font-noto-sans-arabic"
+   },
+   "bg": "bg-palette-atlas-1",
+   "frame": "fr-atlas-2",
+   "overlays": [],
+   "transitions": [
+    "tr-doors",
+    "tr-shutter",
+    "tr-slices",
+    "tr-blinds"
+   ],
+   "sounds": [
+    "snd-pack-soft"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-tunnel",
+     "text_fx": "tx-atlas-1",
+     "product_fx": "pr-dolly"
+    },
+    "hero": {
+     "scene": "sc-hero-card",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-orbit"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-lift"
+    },
+    "price": {
+     "scene": "sc-price-ribbon",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-tilt"
+    },
+    "cta": {
+     "scene": "sc-cta-button",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-push"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-22-06",
+   "type": "ad",
+   "name": "منازل · عنب وفيروز",
+   "industry": [
+    "realestate"
+   ],
+   "tags": [
+    "هندسي",
+    "حيوي",
+    "داكن"
+   ],
+   "desc": "ملصق مائل • قوس المعرض • خطوط تشير للمنتج • بطاقة معلّقة • أسهم للأعلى",
+   "palette": {
+    "bg": "#281338",
+    "bg2": "#3a1a4c",
+    "acc": "#71328B",
+    "acc2": "#6DEDE2",
+    "ink": "#E6FFF9",
+    "head": "#6DEDE2",
+    "card": "#E6FFF9",
+    "card_ink": "#281338",
+    "tx": [
+     "#71328B",
+     "#6DEDE2"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-vazirmatn",
+    "body": "font-almarai"
+   },
+   "bg": "bg-palette-atlas-2",
+   "frame": "fr-atlas-3",
+   "overlays": [],
+   "transitions": [
+    "tr-stack",
+    "tr-curtain",
+    "tr-tiles",
+    "tr-diag"
+   ],
+   "sounds": [
+    "snd-pack-soft"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-sticker",
+     "text_fx": "tx-atlas-2",
+     "product_fx": "pr-orbit"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-0",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-lift"
+    },
+    "specs": {
+     "scene": "sc-specs-callouts",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-tilt"
+    },
+    "price": {
+     "scene": "sc-price-tag",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-push"
+    },
+    "cta": {
+     "scene": "sc-cta-swipe",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-float"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-22-07",
+   "type": "ad",
+   "name": "منازل · غيمة نعناع",
+   "industry": [
+    "realestate"
+   ],
+   "tags": [
+    "هندسي",
+    "باستيل",
+    "فاتح"
+   ],
+   "desc": "عنوان سينمائي • منتج جانبي • شبكة بينتو • لوحة أنيقة • بطاقة المتجر",
+   "palette": {
+    "bg": "#F2FCF6",
+    "bg2": "#e5f9ef",
+    "acc": "#296355",
+    "acc2": "#BDF0D8",
+    "ink": "#102C26",
+    "head": "#296355",
+    "card": "#F2FCF6",
+    "card_ink": "#102C26",
+    "tx": [
+     "#296355",
+     "#BDF0D8"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-zain",
+    "body": "font-mada"
+   },
+   "bg": "bg-palette-atlas-3",
+   "frame": "fr-atlas-4",
+   "overlays": [],
+   "transitions": [
+    "tr-rings",
+    "tr-split",
+    "tr-iris",
+    "tr-doors"
+   ],
+   "sounds": [
+    "snd-pack-soft"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-cine",
+     "text_fx": "tx-atlas-3",
+     "product_fx": "pr-lift"
+    },
+    "hero": {
+     "scene": "sc-hero-side",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-tilt"
+    },
+    "specs": {
+     "scene": "sc-specs-bento",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-push"
+    },
+    "price": {
+     "scene": "sc-price-plaque",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-float"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-slide"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-22-08",
+   "type": "ad",
+   "name": "منازل · ليلة ياقوت",
+   "industry": [
+    "realestate"
+   ],
+   "tags": [
+    "هندسي",
+    "أزرق",
+    "داكن"
+   ],
+   "desc": "كأنك تشوفه • لقطة مقرّبة • قائمة بأيقونات • بطاقة السعر • منتج صغير ونقطة",
+   "palette": {
+    "bg": "#17133E",
+    "bg2": "#211a5c",
+    "acc": "#4232BC",
+    "acc2": "#B4B8FF",
+    "ink": "#F1F1FF",
+    "head": "#B4B8FF",
+    "card": "#F1F1FF",
+    "card_ink": "#17133E",
+    "tx": [
+     "#4232BC",
+     "#B4B8FF"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-beiruti",
+    "body": "font-fustat"
+   },
+   "bg": "bg-palette-atlas-4",
+   "frame": "fr-atlas-5",
+   "overlays": [],
+   "transitions": [
+    "tr-shutter",
+    "tr-slices",
+    "tr-blinds",
+    "tr-stack"
+   ],
+   "sounds": [
+    "snd-pack-soft"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-pov",
+     "text_fx": "tx-atlas-4",
+     "product_fx": "pr-tilt"
+    },
+    "hero": {
+     "scene": "sc-hero-closeup",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-push"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-float"
+    },
+    "price": {
+     "scene": "sc-price-card",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-slide"
+    },
+    "cta": {
+     "scene": "sc-cta-mini",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-rise"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-22-09",
+   "type": "ad",
+   "name": "منازل · مسبح سماوي",
+   "industry": [
+    "realestate"
+   ],
+   "tags": [
+    "هندسي",
+    "أزرق",
+    "فاتح"
+   ],
+   "desc": "كلمات ضخمة • بطاقة مائلة • خطوط تشير للمنتج • فاتورة • تذكرة عرض",
+   "palette": {
+    "bg": "#E6FBFA",
+    "bg2": "#cdf7fb",
+    "acc": "#036473",
+    "acc2": "#7CEBFF",
+    "ink": "#072A38",
+    "head": "#036473",
+    "card": "#E6FBFA",
+    "card_ink": "#072A38",
+    "tx": [
+     "#036473",
+     "#7CEBFF"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-fustat",
+    "body": "font-vazirmatn"
+   },
+   "bg": "bg-palette-atlas-5",
+   "frame": "fr-stories",
+   "overlays": [],
+   "transitions": [
+    "tr-curtain",
+    "tr-tiles",
+    "tr-diag",
+    "tr-rings"
+   ],
+   "sounds": [
+    "snd-pack-soft"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-big",
+     "text_fx": "tx-atlas-5",
+     "product_fx": "pr-push"
+    },
+    "hero": {
+     "scene": "sc-hero-card",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-float"
+    },
+    "specs": {
+     "scene": "sc-specs-callouts",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-slide"
+    },
+    "price": {
+     "scene": "sc-price-receipt",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-rise"
+    },
+    "cta": {
+     "scene": "sc-cta-ticket",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-dolly"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-22-10",
+   "type": "ad",
+   "name": "منازل · زهر الليمون",
+   "industry": [
+    "realestate"
+   ],
+   "tags": [
+    "هندسي",
+    "بنفسجي",
+    "داكن"
+   ],
+   "desc": "كلمات ضخمة • قوس المعرض • شبكة بينتو • شريط مائل • زر نابض",
+   "palette": {
+    "bg": "#281A41",
+    "bg2": "#342056",
+    "acc": "#59349A",
+    "acc2": "#E8F79D",
+    "ink": "#FCFFE7",
+    "head": "#E8F79D",
+    "card": "#FCFFE7",
+    "card_ink": "#281A41",
+    "tx": [
+     "#59349A",
+     "#E8F79D"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-ibm-plex-sans-arabic",
+    "body": "font-readex-pro"
+   },
+   "bg": "bg-palette-atlas-6",
+   "frame": null,
+   "overlays": [],
+   "transitions": [
+    "tr-split",
+    "tr-iris",
+    "tr-doors",
+    "tr-shutter"
+   ],
+   "sounds": [
+    "snd-pack-soft"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-big",
+     "text_fx": "tx-atlas-6",
+     "product_fx": "pr-float"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-0",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-slide"
+    },
+    "specs": {
+     "scene": "sc-specs-bento",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-rise"
+    },
+    "price": {
+     "scene": "sc-price-ribbon",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-dolly"
+    },
+    "cta": {
+     "scene": "sc-cta-button",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-orbit"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-23-01",
+   "type": "ad",
+   "name": "مخططات · طين وسماء",
+   "industry": [
+    "realestate"
+   ],
+   "tags": [
+    "هندسي",
+    "دافئ",
+    "داكن"
+   ],
+   "desc": "علامة استفهام • صورة بمقاسات • أشرطة تمتلئ • فاتورة • بطاقة المتجر",
+   "palette": {
+    "bg": "#361F20",
+    "bg2": "#4d2724",
+    "acc": "#943F32",
+    "acc2": "#9DDDEA",
+    "ink": "#ECFBFC",
+    "head": "#9DDDEA",
+    "card": "#ECFBFC",
+    "card_ink": "#361F20",
+    "tx": [
+     "#943F32",
+     "#9DDDEA"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-kufam",
+    "body": "font-fustat"
+   },
+   "bg": "bg-palette-atlas-10",
+   "frame": "fr-soft",
+   "overlays": [],
+   "transitions": [
+    "tr-iris",
+    "tr-doors",
+    "tr-shutter",
+    "tr-slices"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-blip"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-question",
+     "text_fx": "tx-atlas-6",
+     "product_fx": "pr-slide"
+    },
+    "hero": {
+     "scene": "sc-hero-blueprint",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-rise"
+    },
+    "specs": {
+     "scene": "sc-specs-bars",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-dolly"
+    },
+    "price": {
+     "scene": "sc-price-receipt",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-orbit"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-lift"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-23-02",
+   "type": "ad",
+   "name": "مخططات · رمال هادئة",
+   "industry": [
+    "realestate"
+   ],
+   "tags": [
+    "هندسي",
+    "محايد",
+    "فاتح"
+   ],
+   "desc": "نصفين • صندوق العرض • قائمة بأيقونات • شريط مائل • منتج صغير ونقطة",
+   "palette": {
+    "bg": "#FBF5EC",
+    "bg2": "#f4eadd",
+    "acc": "#645343",
+    "acc2": "#DDC7AE",
+    "ink": "#29221B",
+    "head": "#645343",
+    "card": "#FBF5EC",
+    "card_ink": "#29221B",
+    "tx": [
+     "#645343",
+     "#DDC7AE"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-markazi-text",
+    "body": "font-vazirmatn"
+   },
+   "bg": "bg-palette-atlas-11",
+   "frame": "fr-corners",
+   "overlays": [],
+   "transitions": [
+    "tr-blinds",
+    "tr-stack",
+    "tr-curtain",
+    "tr-tiles"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-blip"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-split",
+     "text_fx": "tx-atlas-7",
+     "product_fx": "pr-rise"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-2",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-dolly"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-orbit"
+    },
+    "price": {
+     "scene": "sc-price-ribbon",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-lift"
+    },
+    "cta": {
+     "scene": "sc-cta-mini",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-tilt"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-23-03",
+   "type": "ad",
+   "name": "مخططات · ليمون كهربائي",
+   "industry": [
+    "realestate"
+   ],
+   "tags": [
+    "هندسي",
+    "حيوي",
+    "داكن"
+   ],
+   "desc": "جدار كلمات • بطاقة مائلة • خطوط تشير للمنتج • بطاقة معلّقة • تذكرة عرض",
+   "palette": {
+    "bg": "#121C25",
+    "bg2": "#162737",
+    "acc": "#214B6E",
+    "acc2": "#C8FC47",
+    "ink": "#F7FFE0",
+    "head": "#C8FC47",
+    "card": "#F7FFE0",
+    "card_ink": "#121C25",
+    "tx": [
+     "#214B6E",
+     "#C8FC47"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-noto-sans-arabic",
+    "body": "font-readex-pro"
+   },
+   "bg": "bg-palette-atlas-0",
+   "frame": "fr-atlas-0",
+   "overlays": [],
+   "transitions": [
+    "tr-diag",
+    "tr-rings",
+    "tr-split",
+    "tr-iris"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-blip"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-wall",
+     "text_fx": "tx-atlas-0",
+     "product_fx": "pr-dolly"
+    },
+    "hero": {
+     "scene": "sc-hero-card",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-orbit"
+    },
+    "specs": {
+     "scene": "sc-specs-callouts",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-lift"
+    },
+    "price": {
+     "scene": "sc-price-tag",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-tilt"
+    },
+    "cta": {
+     "scene": "sc-cta-ticket",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-push"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-23-04",
+   "type": "ad",
+   "name": "مخططات · كرز وليمون",
+   "industry": [
+    "realestate"
+   ],
+   "tags": [
+    "هندسي",
+    "حيوي",
+    "فاتح"
+   ],
+   "desc": "نفق زوم • منتج جانبي • أشرطة تمتلئ • لوحة أنيقة • زر نابض",
+   "palette": {
+    "bg": "#F8FFDD",
+    "bg2": "#f2fcc6",
+    "acc": "#A01631",
+    "acc2": "#E0F47C",
+    "ink": "#32121A",
+    "head": "#A01631",
+    "card": "#F8FFDD",
+    "card_ink": "#32121A",
+    "tx": [
+     "#A01631",
+     "#E0F47C"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-qahiri",
+    "body": "font-fustat"
+   },
+   "bg": "bg-palette-atlas-1",
+   "frame": "fr-atlas-1",
+   "overlays": [],
+   "transitions": [
+    "tr-doors",
+    "tr-shutter",
+    "tr-slices",
+    "tr-blinds"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-blip"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-tunnel",
+     "text_fx": "tx-atlas-1",
+     "product_fx": "pr-orbit"
+    },
+    "hero": {
+     "scene": "sc-hero-side",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-lift"
+    },
+    "specs": {
+     "scene": "sc-specs-bars",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-tilt"
+    },
+    "price": {
+     "scene": "sc-price-plaque",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-push"
+    },
+    "cta": {
+     "scene": "sc-cta-button",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-float"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-23-05",
+   "type": "ad",
+   "name": "مخططات · فانيلا وموز",
+   "industry": [
+    "realestate"
+   ],
+   "tags": [
+    "هندسي",
+    "باستيل",
+    "فاتح"
+   ],
+   "desc": "ملصق مائل • صورة بمقاسات • قائمة بأيقونات • بطاقة السعر • أسهم للأعلى",
+   "palette": {
+    "bg": "#FFF9EA",
+    "bg2": "#fef4d6",
+    "acc": "#75521C",
+    "acc2": "#FBE397",
+    "ink": "#322817",
+    "head": "#75521C",
+    "card": "#FFF9EA",
+    "card_ink": "#322817",
+    "tx": [
+     "#75521C",
+     "#FBE397"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-scheherazade-new",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-palette-atlas-2",
+   "frame": "fr-atlas-2",
+   "overlays": [],
+   "transitions": [
+    "tr-stack",
+    "tr-curtain",
+    "tr-tiles",
+    "tr-diag"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-blip"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-sticker",
+     "text_fx": "tx-atlas-2",
+     "product_fx": "pr-lift"
+    },
+    "hero": {
+     "scene": "sc-hero-blueprint",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-tilt"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-push"
+    },
+    "price": {
+     "scene": "sc-price-card",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-float"
+    },
+    "cta": {
+     "scene": "sc-cta-swipe",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-slide"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-23-06",
+   "type": "ad",
+   "name": "مخططات · نافذة بحرية",
+   "industry": [
+    "realestate"
+   ],
+   "tags": [
+    "هندسي",
+    "أزرق",
+    "فاتح"
+   ],
+   "desc": "عنوان سينمائي • صندوق العرض • خطوط تشير للمنتج • فاتورة • بطاقة المتجر",
+   "palette": {
+    "bg": "#E5F9FC",
+    "bg2": "#c9f3f5",
+    "acc": "#03658A",
+    "acc2": "#71DFDF",
+    "ink": "#102441",
+    "head": "#03658A",
+    "card": "#E5F9FC",
+    "card_ink": "#102441",
+    "tx": [
+     "#03658A",
+     "#71DFDF"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-vibes",
+    "body": "font-readex-pro"
+   },
+   "bg": "bg-palette-atlas-3",
+   "frame": "fr-atlas-3",
+   "overlays": [],
+   "transitions": [
+    "tr-rings",
+    "tr-split",
+    "tr-iris",
+    "tr-doors"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-blip"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-cine",
+     "text_fx": "tx-atlas-3",
+     "product_fx": "pr-tilt"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-2",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-push"
+    },
+    "specs": {
+     "scene": "sc-specs-callouts",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-float"
+    },
+    "price": {
+     "scene": "sc-price-receipt",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-slide"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-rise"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-23-07",
+   "type": "ad",
+   "name": "مخططات · بوصلة الليل",
+   "industry": [
+    "realestate"
+   ],
+   "tags": [
+    "هندسي",
+    "أزرق",
+    "داكن"
+   ],
+   "desc": "كأنك تشوفه • بطاقة مائلة • أشرطة تمتلئ • شريط مائل • منتج صغير ونقطة",
+   "palette": {
+    "bg": "#081D36",
+    "bg2": "#0f2745",
+    "acc": "#254775",
+    "acc2": "#A7BDEB",
+    "ink": "#F1F5FF",
+    "head": "#A7BDEB",
+    "card": "#F1F5FF",
+    "card_ink": "#081D36",
+    "tx": [
+     "#254775",
+     "#A7BDEB"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-alexandria",
+    "body": "font-ibm-plex-sans-arabic"
+   },
+   "bg": "bg-palette-atlas-4",
+   "frame": "fr-atlas-4",
+   "overlays": [],
+   "transitions": [
+    "tr-shutter",
+    "tr-slices",
+    "tr-blinds",
+    "tr-stack"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-blip"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-pov",
+     "text_fx": "tx-atlas-4",
+     "product_fx": "pr-push"
+    },
+    "hero": {
+     "scene": "sc-hero-card",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-float"
+    },
+    "specs": {
+     "scene": "sc-specs-bars",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-slide"
+    },
+    "price": {
+     "scene": "sc-price-ribbon",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-rise"
+    },
+    "cta": {
+     "scene": "sc-cta-mini",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-dolly"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-23-08",
+   "type": "ad",
+   "name": "مخططات · شفق قطبي",
+   "industry": [
+    "realestate"
+   ],
+   "tags": [
+    "هندسي",
+    "بنفسجي",
+    "فاتح"
+   ],
+   "desc": "كلمات ضخمة • منتج جانبي • قائمة بأيقونات • بطاقة معلّقة • تذكرة عرض",
+   "palette": {
+    "bg": "#EFFFF7",
+    "bg2": "#d6fdee",
+    "acc": "#5B319C",
+    "acc2": "#85F6D1",
+    "ink": "#201338",
+    "head": "#5B319C",
+    "card": "#EFFFF7",
+    "card_ink": "#201338",
+    "tx": [
+     "#5B319C",
+     "#85F6D1"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-cairo-play",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-palette-atlas-5",
+   "frame": "fr-atlas-5",
+   "overlays": [],
+   "transitions": [
+    "tr-curtain",
+    "tr-tiles",
+    "tr-diag",
+    "tr-rings"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-blip"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-big",
+     "text_fx": "tx-atlas-5",
+     "product_fx": "pr-float"
+    },
+    "hero": {
+     "scene": "sc-hero-side",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-slide"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-rise"
+    },
+    "price": {
+     "scene": "sc-price-tag",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-dolly"
+    },
+    "cta": {
+     "scene": "sc-cta-ticket",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-orbit"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-23-09",
+   "type": "ad",
+   "name": "مخططات · حدائق النعناع",
+   "industry": [
+    "realestate"
+   ],
+   "tags": [
+    "هندسي",
+    "أخضر",
+    "داكن"
+   ],
+   "desc": "كلمات ضخمة • صورة بمقاسات • خطوط تشير للمنتج • لوحة أنيقة • زر نابض",
+   "palette": {
+    "bg": "#082928",
+    "bg2": "#083634",
+    "acc": "#06615B",
+    "acc2": "#94EFDE",
+    "ink": "#E2FCF6",
+    "head": "#94EFDE",
+    "card": "#E2FCF6",
+    "card_ink": "#082928",
+    "tx": [
+     "#06615B",
+     "#94EFDE"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-harmattan",
+    "body": "font-almarai"
+   },
+   "bg": "bg-palette-atlas-6",
+   "frame": "fr-stories",
+   "overlays": [],
+   "transitions": [
+    "tr-split",
+    "tr-iris",
+    "tr-doors",
+    "tr-shutter"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-blip"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-big",
+     "text_fx": "tx-atlas-6",
+     "product_fx": "pr-slide"
+    },
+    "hero": {
+     "scene": "sc-hero-blueprint",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-rise"
+    },
+    "specs": {
+     "scene": "sc-specs-callouts",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-dolly"
+    },
+    "price": {
+     "scene": "sc-price-plaque",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-orbit"
+    },
+    "cta": {
+     "scene": "sc-cta-button",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-lift"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-23-10",
+   "type": "ad",
+   "name": "مخططات · ظل السرو",
+   "industry": [
+    "realestate"
+   ],
+   "tags": [
+    "هندسي",
+    "أخضر",
+    "فاتح"
+   ],
+   "desc": "كشف من الظلام • صندوق العرض • أشرطة تمتلئ • بطاقة السعر • أسهم للأعلى",
+   "palette": {
+    "bg": "#DCF8F2",
+    "bg2": "#c2f1e5",
+    "acc": "#005C43",
+    "acc2": "#70D9BB",
+    "ink": "#092720",
+    "head": "#005C43",
+    "card": "#DCF8F2",
+    "card_ink": "#092720",
+    "tx": [
+     "#005C43",
+     "#70D9BB"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-jomhuria",
+    "body": "font-ibm-plex-sans-arabic"
+   },
+   "bg": "bg-palette-atlas-7",
+   "frame": null,
+   "overlays": [],
+   "transitions": [
+    "tr-slices",
+    "tr-blinds",
+    "tr-stack",
+    "tr-curtain"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-blip"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-reveal",
+     "text_fx": "tx-atlas-7",
+     "product_fx": "pr-rise"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-2",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-dolly"
+    },
+    "specs": {
+     "scene": "sc-specs-bars",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-orbit"
+    },
+    "price": {
+     "scene": "sc-price-card",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-lift"
+    },
+    "cta": {
+     "scene": "sc-cta-swipe",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-tilt"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-24-01",
+   "type": "ad",
+   "name": "مشهد ليلي · ضباب الخزامى",
+   "industry": [
+    "cinematic"
+   ],
+   "tags": [
+    "سينمائي",
+    "محايد",
+    "فاتح"
+   ],
+   "desc": "نصفين • لقطة مقرّبة • قائمة بأيقونات • لوحة أنيقة • منتج صغير ونقطة",
+   "palette": {
+    "bg": "#F8F6FC",
+    "bg2": "#eeeaf4",
+    "acc": "#564868",
+    "acc2": "#CFC3DB",
+    "ink": "#251F2E",
+    "head": "#564868",
+    "card": "#F8F6FC",
+    "card_ink": "#251F2E",
+    "tx": [
+     "#564868",
+     "#CFC3DB"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-lateef",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-palette-atlas-11",
+   "frame": "fr-soft",
+   "overlays": [],
+   "transitions": [
+    "tr-blinds",
+    "tr-stack",
+    "tr-curtain",
+    "tr-tiles"
+   ],
+   "sounds": [
+    "snd-pack-cinematic",
+    "snd-thud"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-split",
+     "text_fx": "tx-atlas-7",
+     "product_fx": "pr-dolly"
+    },
+    "hero": {
+     "scene": "sc-hero-closeup",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-orbit"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-lift"
+    },
+    "price": {
+     "scene": "sc-price-plaque",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-tilt"
+    },
+    "cta": {
+     "scene": "sc-cta-mini",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-push"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-24-02",
+   "type": "ad",
+   "name": "مشهد ليلي · شعاع أخضر",
+   "industry": [
+    "cinematic"
+   ],
+   "tags": [
+    "سينمائي",
+    "حيوي",
+    "داكن"
+   ],
+   "desc": "جدار كلمات • ملصق دائري • بطاقات تتراكم • بطاقة السعر • تذكرة عرض",
+   "palette": {
+    "bg": "#09232D",
+    "bg2": "#0c2d3b",
+    "acc": "#154B67",
+    "acc2": "#58F7A7",
+    "ink": "#E6FFF0",
+    "head": "#58F7A7",
+    "card": "#E6FFF0",
+    "card_ink": "#09232D",
+    "tx": [
+     "#154B67",
+     "#58F7A7"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-noto-naskh-arabic",
+    "body": "font-almarai"
+   },
+   "bg": "bg-palette-atlas-0",
+   "frame": "fr-corners",
+   "overlays": [],
+   "transitions": [
+    "tr-diag",
+    "tr-rings",
+    "tr-split",
+    "tr-iris"
+   ],
+   "sounds": [
+    "snd-pack-cinematic",
+    "snd-thud"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-wall",
+     "text_fx": "tx-atlas-0",
+     "product_fx": "pr-orbit"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-1",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-lift"
+    },
+    "specs": {
+     "scene": "sc-specs-stack",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-tilt"
+    },
+    "price": {
+     "scene": "sc-price-card",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-push"
+    },
+    "cta": {
+     "scene": "sc-cta-ticket",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-float"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-24-03",
+   "type": "ad",
+   "name": "مشهد ليلي · صباح صافي",
+   "industry": [
+    "cinematic"
+   ],
+   "tags": [
+    "سينمائي",
+    "باستيل",
+    "فاتح"
+   ],
+   "desc": "نفق زوم • منصة عرض • ميزة ميزة كبيرة • فاتورة • زر نابض",
+   "palette": {
+    "bg": "#F1FAFF",
+    "bg2": "#e2f4ff",
+    "acc": "#2B5F8D",
+    "acc2": "#B3DFFF",
+    "ink": "#122C46",
+    "head": "#2B5F8D",
+    "card": "#F1FAFF",
+    "card_ink": "#122C46",
+    "tx": [
+     "#2B5F8D",
+     "#B3DFFF"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-playpen-sans-arabic",
+    "body": "font-ibm-plex-sans-arabic"
+   },
+   "bg": "bg-palette-atlas-1",
+   "frame": "fr-atlas-0",
+   "overlays": [],
+   "transitions": [
+    "tr-doors",
+    "tr-shutter",
+    "tr-slices",
+    "tr-blinds"
+   ],
+   "sounds": [
+    "snd-pack-cinematic",
+    "snd-thud"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-tunnel",
+     "text_fx": "tx-atlas-1",
+     "product_fx": "pr-lift"
+    },
+    "hero": {
+     "scene": "sc-hero-podium",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-tilt"
+    },
+    "specs": {
+     "scene": "sc-specs-one",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-push"
+    },
+    "price": {
+     "scene": "sc-price-receipt",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-float"
+    },
+    "cta": {
+     "scene": "sc-cta-button",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-slide"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-24-04",
+   "type": "ad",
+   "name": "مشهد ليلي · حبر المحيط",
+   "industry": [
+    "cinematic"
+   ],
+   "tags": [
+    "سينمائي",
+    "أزرق",
+    "داكن"
+   ],
+   "desc": "ملصق مائل • منتج في الوسط • قائمة بأيقونات • شريط مائل • أسهم للأعلى",
+   "palette": {
+    "bg": "#0B163C",
+    "bg2": "#11265f",
+    "acc": "#2457CE",
+    "acc2": "#7DDCFF",
+    "ink": "#EDF8FF",
+    "head": "#7DDCFF",
+    "card": "#EDF8FF",
+    "card_ink": "#0B163C",
+    "tx": [
+     "#2457CE",
+     "#7DDCFF"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-rubik",
+    "body": "font-noto-sans-arabic"
+   },
+   "bg": "bg-palette-atlas-2",
+   "frame": "fr-atlas-1",
+   "overlays": [],
+   "transitions": [
+    "tr-stack",
+    "tr-curtain",
+    "tr-tiles",
+    "tr-diag"
+   ],
+   "sounds": [
+    "snd-pack-cinematic",
+    "snd-thud"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-sticker",
+     "text_fx": "tx-atlas-2",
+     "product_fx": "pr-tilt"
+    },
+    "hero": {
+     "scene": "sc-hero-center",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-push"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-float"
+    },
+    "price": {
+     "scene": "sc-price-ribbon",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-slide"
+    },
+    "cta": {
+     "scene": "sc-cta-swipe",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-rise"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-24-05",
+   "type": "ad",
+   "name": "مشهد ليلي · صيف ساحلي",
+   "industry": [
+    "cinematic"
+   ],
+   "tags": [
+    "سينمائي",
+    "أزرق",
+    "فاتح"
+   ],
+   "desc": "عنوان سينمائي • لقطة مقرّبة • بطاقات تتراكم • بطاقة معلّقة • بطاقة المتجر",
+   "palette": {
+    "bg": "#FFF5DA",
+    "bg2": "#e8f0e3",
+    "acc": "#275E91",
+    "acc2": "#9EE0FF",
+    "ink": "#162549",
+    "head": "#275E91",
+    "card": "#FFF5DA",
+    "card_ink": "#162549",
+    "tx": [
+     "#275E91",
+     "#9EE0FF"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-vazirmatn",
+    "body": "font-readex-pro"
+   },
+   "bg": "bg-palette-atlas-3",
+   "frame": "fr-atlas-2",
+   "overlays": [],
+   "transitions": [
+    "tr-rings",
+    "tr-split",
+    "tr-iris",
+    "tr-doors"
+   ],
+   "sounds": [
+    "snd-pack-cinematic",
+    "snd-thud"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-cine",
+     "text_fx": "tx-atlas-3",
+     "product_fx": "pr-push"
+    },
+    "hero": {
+     "scene": "sc-hero-closeup",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-float"
+    },
+    "specs": {
+     "scene": "sc-specs-stack",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-slide"
+    },
+    "price": {
+     "scene": "sc-price-tag",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-rise"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-dolly"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-24-06",
+   "type": "ad",
+   "name": "مشهد ليلي · سحابة عنب",
+   "industry": [
+    "cinematic"
+   ],
+   "tags": [
+    "سينمائي",
+    "بنفسجي",
+    "داكن"
+   ],
+   "desc": "كأنك تشوفه • ملصق دائري • ميزة ميزة كبيرة • لوحة أنيقة • منتج صغير ونقطة",
+   "palette": {
+    "bg": "#291542",
+    "bg2": "#371d56",
+    "acc": "#623895",
+    "acc2": "#CEBEF9",
+    "ink": "#F6F0FA",
+    "head": "#CEBEF9",
+    "card": "#F6F0FA",
+    "card_ink": "#291542",
+    "tx": [
+     "#623895",
+     "#CEBEF9"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-aref-ruqaa-ink",
+    "body": "font-mada"
+   },
+   "bg": "bg-palette-atlas-4",
+   "frame": "fr-atlas-3",
+   "overlays": [],
+   "transitions": [
+    "tr-shutter",
+    "tr-slices",
+    "tr-blinds",
+    "tr-stack"
+   ],
+   "sounds": [
+    "snd-pack-cinematic",
+    "snd-thud"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-pov",
+     "text_fx": "tx-atlas-4",
+     "product_fx": "pr-float"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-1",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-slide"
+    },
+    "specs": {
+     "scene": "sc-specs-one",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-rise"
+    },
+    "price": {
+     "scene": "sc-price-plaque",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-dolly"
+    },
+    "cta": {
+     "scene": "sc-cta-mini",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-orbit"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-24-07",
+   "type": "ad",
+   "name": "مشهد ليلي · شاي الماتشا",
+   "industry": [
+    "cinematic"
+   ],
+   "tags": [
+    "سينمائي",
+    "أخضر",
+    "فاتح"
+   ],
+   "desc": "كلمات ضخمة • منصة عرض • قائمة بأيقونات • بطاقة السعر • تذكرة عرض",
+   "palette": {
+    "bg": "#F7FAEA",
+    "bg2": "#ebf5d3",
+    "acc": "#3C6427",
+    "acc2": "#C3E48B",
+    "ink": "#1E3019",
+    "head": "#3C6427",
+    "card": "#F7FAEA",
+    "card_ink": "#1E3019",
+    "tx": [
+     "#3C6427",
+     "#C3E48B"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-beiruti",
+    "body": "font-noto-sans-arabic"
+   },
+   "bg": "bg-palette-atlas-5",
+   "frame": "fr-atlas-4",
+   "overlays": [],
+   "transitions": [
+    "tr-curtain",
+    "tr-tiles",
+    "tr-diag",
+    "tr-rings"
+   ],
+   "sounds": [
+    "snd-pack-cinematic",
+    "snd-thud"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-big",
+     "text_fx": "tx-atlas-5",
+     "product_fx": "pr-slide"
+    },
+    "hero": {
+     "scene": "sc-hero-podium",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-rise"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-dolly"
+    },
+    "price": {
+     "scene": "sc-price-card",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-orbit"
+    },
+    "cta": {
+     "scene": "sc-cta-ticket",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-lift"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-24-08",
+   "type": "ad",
+   "name": "مشهد ليلي · ندى الحديقة",
+   "industry": [
+    "cinematic"
+   ],
+   "tags": [
+    "سينمائي",
+    "أخضر",
+    "داكن"
+   ],
+   "desc": "كلمات ضخمة • منتج في الوسط • بطاقات تتراكم • فاتورة • زر نابض",
+   "palette": {
+    "bg": "#102820",
+    "bg2": "#163529",
+    "acc": "#276046",
+    "acc2": "#FFBCAF",
+    "ink": "#FFF2EB",
+    "head": "#FFBCAF",
+    "card": "#FFF2EB",
+    "card_ink": "#102820",
+    "tx": [
+     "#276046",
+     "#FFBCAF"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-handjet",
+    "body": "font-vazirmatn"
+   },
+   "bg": "bg-palette-atlas-6",
+   "frame": "fr-atlas-5",
+   "overlays": [],
+   "transitions": [
+    "tr-split",
+    "tr-iris",
+    "tr-doors",
+    "tr-shutter"
+   ],
+   "sounds": [
+    "snd-pack-cinematic",
+    "snd-thud"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-big",
+     "text_fx": "tx-atlas-6",
+     "product_fx": "pr-rise"
+    },
+    "hero": {
+     "scene": "sc-hero-center",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-dolly"
+    },
+    "specs": {
+     "scene": "sc-specs-stack",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-orbit"
+    },
+    "price": {
+     "scene": "sc-price-receipt",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-lift"
+    },
+    "cta": {
+     "scene": "sc-cta-button",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-tilt"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-24-09",
+   "type": "ad",
+   "name": "مشهد ليلي · بستان الورد",
+   "industry": [
+    "cinematic"
+   ],
+   "tags": [
+    "سينمائي",
+    "وردي",
+    "فاتح"
+   ],
+   "desc": "كشف من الظلام • لقطة مقرّبة • ميزة ميزة كبيرة • شريط مائل • أسهم للأعلى",
+   "palette": {
+    "bg": "#EFFFF8",
+    "bg2": "#ddf9ef",
+    "acc": "#9C335A",
+    "acc2": "#A4E6D1",
+    "ink": "#311729",
+    "head": "#9C335A",
+    "card": "#EFFFF8",
+    "card_ink": "#311729",
+    "tx": [
+     "#9C335A",
+     "#A4E6D1"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-ibm-plex-sans-arabic",
+    "body": "font-mada"
+   },
+   "bg": "bg-palette-atlas-7",
+   "frame": "fr-stories",
+   "overlays": [],
+   "transitions": [
+    "tr-slices",
+    "tr-blinds",
+    "tr-stack",
+    "tr-curtain"
+   ],
+   "sounds": [
+    "snd-pack-cinematic",
+    "snd-thud"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-reveal",
+     "text_fx": "tx-atlas-7",
+     "product_fx": "pr-dolly"
+    },
+    "hero": {
+     "scene": "sc-hero-closeup",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-orbit"
+    },
+    "specs": {
+     "scene": "sc-specs-one",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-lift"
+    },
+    "price": {
+     "scene": "sc-price-ribbon",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-tilt"
+    },
+    "cta": {
+     "scene": "sc-cta-swipe",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-push"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-24-10",
+   "type": "ad",
+   "name": "مشهد ليلي · قرفة وتين",
+   "industry": [
+    "cinematic"
+   ],
+   "tags": [
+    "سينمائي",
+    "دافئ",
+    "داكن"
+   ],
+   "desc": "علامة استفهام • ملصق دائري • قائمة بأيقونات • بطاقة معلّقة • بطاقة المتجر",
+   "palette": {
+    "bg": "#381A21",
+    "bg2": "#4a2025",
+    "acc": "#833331",
+    "acc2": "#ECAF87",
+    "ink": "#FFEFE2",
+    "head": "#ECAF87",
+    "card": "#FFEFE2",
+    "card_ink": "#381A21",
+    "tx": [
+     "#833331",
+     "#ECAF87"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-kufam",
+    "body": "font-fustat"
+   },
+   "bg": "bg-palette-atlas-8",
+   "frame": null,
+   "overlays": [],
+   "transitions": [
+    "tr-tiles",
+    "tr-diag",
+    "tr-rings",
+    "tr-split"
+   ],
+   "sounds": [
+    "snd-pack-cinematic",
+    "snd-thud"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-question",
+     "text_fx": "tx-atlas-0",
+     "product_fx": "pr-orbit"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-1",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-lift"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-tilt"
+    },
+    "price": {
+     "scene": "sc-price-tag",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-push"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-float"
+    }
+   }
+  }
+ ]
+}

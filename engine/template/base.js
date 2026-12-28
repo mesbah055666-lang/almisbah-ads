@@ -42,6 +42,11 @@ window.setup = async ad => {
   } else if (ad.logo !== false) el('div', 'a', '<img src="logo.png">').id = 'logo';
   el('div', 'a', null).id = 'fx'; $('fx').style.inset = '0'; $('fx').style.zIndex = 30;
   await T.setup(ad);
+  if (ad.plan && ad.plan.calm) {
+    B.shakes.length = B.flashes.length = 0;
+    B.impacts.forEach(({r, ds}) => { r.hidden = true; ds.forEach(([d]) => d.hidden = true); });
+    B.impacts.length = 0;
+  }
   if (ad.transitions !== false) { B.flashes.length = 0; setupFx(ad); }
   document.body.appendChild(Object.assign(document.createElement('div'), { id: 'flash', className: 'a' }));
   window.SFX = B.sfx.filter(e => e[0] >= 0).sort((a, b) => a[0] - b[0]);

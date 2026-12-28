@@ -72,7 +72,7 @@
   "magazine",
   "gallery"
  ],
- "compose_mode": "mix",
+ "compose_mode": "editions",
  "palette_mode": "collection",
  "mix_rate": 0.45,
  "legacy_share": 0.1,

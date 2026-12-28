@@ -9,30 +9,42 @@ USAGE = {'in': 0, 'out': 0, 'cost': 0.0}
 IDEAS = json.load(open(os.path.join(os.path.dirname(__file__), 'ideas.json'), encoding='utf-8'))
 
 
-def pick_recipe(rng, recent_recipes=()):
-    """A random mix of hook move × body structure × CTA × tone × voice × twist, never the same hook or body as the last ads."""
-    used_h = {r.get('hook') for r in recent_recipes[-4:]}; used_b = {r.get('body') for r in recent_recipes[-3:]}
-    hooks = [h for h in IDEAS['hooks'] if h['id'] not in used_h] or IDEAS['hooks']
-    bodies = [b for b in IDEAS['bodies'] if b['id'] not in used_b] or IDEAS['bodies']
-    h, b, c = rng.choice(hooks), rng.choice(bodies), rng.choice(IDEAS['ctas'])
-    return {'hook': h['id'], 'body': b['id'], 'cta': c['id'], 'tone': rng.choice(IDEAS['tones']), 'voice_of': rng.choice(IDEAS['voices_of']),
-            'twist': rng.choice(IDEAS['twists']) if rng.random() < .6 else '', 'segment': rng.choice(IDEAS['segments']) if rng.random() < .5 else '',
-            '_h': h, '_b': b, '_c': c}
+def pick_recipe(rng, recent_recipes=(), product=None, forced=None):
+    """Rotate relevant, authored openings independently of story and ending."""
+    from engine import library
+    product = product or {}
+    specs = product.get('manual_specs') or product.get('specs') or _specs_from_name(product.get('name', ''))
+    price = product.get('price')
+    facts = ' '.join(str(product.get(k) or '') for k in ('name', 'subtitle', 'manual_specs', 'specs')).casefold()
+    allowed = {'عام'}
+    if price: allowed.add('سعر')
+    if specs or product.get('feature_text'): allowed.add('مواصفة')
+    if price and (product.get('regular_price') or 0) > price: allowed.add('خصم')
+    def fits(item):
+        return (item.get('requires', 'عام') in allowed and
+                (not item.get('keywords') or any(str(word).casefold() in facts for word in item['keywords'])))
+    def fresh(pool, field, length):
+        used = {r.get(field): i for i, r in enumerate(recent_recipes[-length:])}
+        age = min(used.get(x['id'], -1) for x in pool)
+        return [x for x in pool if used.get(x['id'], -1) == age]
+    ideas = [x for x in library.of('idea') if x.get('desc') and fits(x)]
+    if forced and not any(x['id'] == forced for x in ideas):
+        raise ValueError('الفكرة المختارة لا تطابق مواصفات المنتج أو شروط السعر. اختر فكرة أخرى.')
+    if ideas and product.get('kind') != 'text':
+        choice = fresh(ideas, 'hook', 120)
+        idea = next((x for x in ideas if x['id'] == forced), None)
+        if not idea:
+            idea = rng.choices(choice, [5 if x.get('keywords') else 1 for x in choice])[0]
+        h = dict(id=idea['id'], name=idea['name'], how=idea['desc'], authored=True)
+    else:
+        h = rng.choice(fresh(IDEAS['hooks'], 'hook', 6))
+    b = rng.choice(fresh(IDEAS['bodies'], 'body', 18))
+    c = rng.choice(fresh(IDEAS['ctas'], 'cta', 20))
+    tones = [t for t in IDEAS['tones'] if t not in [r.get('tone') for r in recent_recipes[-6:]]]
+    return {'hook': h['id'], 'body': b['id'], 'cta': c['id'], 'tone': rng.choice(tones),
+            'voice_of': rng.choice(IDEAS['voices_of']), 'twist': rng.choice(IDEAS['twists']),
+            'segment': '', '_h': h, '_b': b, '_c': c}
 
-
-ANGLES = [
-    ('سؤال', 'ابدأ بسؤال يلمس حاجة حقيقية عند المشتري، وبعدها المنتج هو الجواب'),
-    ('مشكلة وحل', 'ابدأ بمشكلة يومية قصيرة يعرفها الناس، وبعدها المنتج يحلها'),
-    ('مقارنة بالسعر', 'ركّز إن اللي يحصله المشتري أكثر من اللي يدفعه، بدون ذكر منافسين'),
-    ('قصة ثانية', 'موقف قصير جداً من الحياة (سطرين) يوصل للمنتج بشكل طبيعي'),
-    ('استعجال', 'نبرة لحّق قبل يخلص، لكن بدون كذب: الاستعجال فقط لو الكمية قليلة أو فيه خصم'),
-    ('اكتشاف', 'كأنك تكشف شي حلو لقيته: "شوفوا وش لقيت"'),
-    ('مخاطبة مباشرة', 'كلّم شخص محدد: الطالب، الأم، الموظف، اللاعب.. حسب المنتج'),
-    ('هدية', 'المنتج كهدية مناسبة لشخص تحبه'),
-    ('أرقام', 'خلّ المواصفات والأرقام هي البطل، جمل قصيرة سريعة'),
-    ('هادئ وفخم', 'نبرة هادئة وواثقة وجمل قليلة، بدون صراخ'),
-]
-TONES = ['حماسي وسريع', 'ودود وخفيف دم', 'واثق وهادئ', 'شبابي', 'عملي ومباشر']
 
 SYSTEM = """أنت كاتب إعلانات قصيرة لسناب شات لمتجر سعودي. تكتب إعلان فيديو عمودي مدته 15 إلى 25 ثانية لمنتج واحد.
 القواعد:
@@ -80,16 +92,44 @@ def tamara_ok(product, settings):
 WARN = []                     # why the paid writer was skipped (shown on the ad in the app)
 
 
-def write(product, settings, note='', recent=None, rng=None, recent_recipes=()):
+def write(product, settings, note='', recent=None, rng=None, recent_recipes=(), idea_id=None):
     rng = rng or random.Random()
-    recipe = pick_recipe(rng, list(recent_recipes))
+    recipe = pick_recipe(rng, list(recent_recipes), product, idea_id)
     if settings.get('llm_provider') == 'claude' and os.environ.get('ANTHROPIC_API_KEY'):
         try:
             return _claude(product, settings, note, recent or [], rng, recipe)
         except Exception as e:
             print('writer: Claude failed, using the phrase banks:', e)
             WARN.append(f'Claude: {str(e)[:300]}')
-    out = simple(product, settings, rng, recent or []); out['recipe'] = {k: v for k, v in recipe.items() if not k.startswith('_')}
+    out = simple(product, settings, rng, recent or [])
+    if product.get('kind') != 'text' and recipe['_h'].get('authored'):
+        idea = recipe['_h']
+        words = idea['name'].split()
+        out['hook'] = [' '.join(words[:-1]), '*' + words[-1] + '*'] if len(words) > 1 else [idea['name']]
+        out['vo']['hook'] = idea['how']
+        out['vo']['cta'] = recipe['_c']['how']
+        out['angle'] = idea['name']
+        out['tone'] = recipe['tone']
+        # Give spoken specifications their units. Leave merchant text intact.
+        if not (product.get('manual_specs') or product.get('feature_text')):
+            specs = [spec for spec in out['specs'] if spec.get('label') != 'المنتج']
+            if specs:
+                focus = int(recipe['body'].split('-')[-1]) % len(specs)
+                ordered = (specs[focus:] + specs[:focus])[:2]
+                lines = []
+                for spec in ordered:
+                    value = re.sub(r'(?<=\d)\s*GB\b', ' جيجابايت', spec['value'], flags=re.I)
+                    value = re.sub(r'(?<=\d)\s*TB\b', ' تيرابايت', value, flags=re.I)
+                    value = re.sub(r'(?<=\d)\s*MP\b', ' ميجابكسل', value, flags=re.I)
+                    label = spec.get('label', '')
+                    lines.append((label + ' ' + value).strip())
+                out['vo']['specs'] = '، و'.join(lines) + '.'
+                detail = ordered[0]
+                out['subtitle'] = (detail.get('label', '')+' '+detail['value']).strip()[:36]
+        if product.get('price') and (product.get('regular_price') or 0) > product['price']:
+            before, now = product['regular_price'], product['price']
+            out['vo']['price'] = f'كان بـ {before:g} ريال، والحين بـ {now:g} ريال. الفرق {before-now:g} ريال.'
+    out['recipe'] = {k: v for k, v in recipe.items() if not k.startswith('_')}
     return out
 
 
@@ -112,6 +152,7 @@ def _claude(product, settings, note, recent, rng, recipe):
              f"- بناء الإعلان: {b['name']} — {b['how']}",
              f"- الختام: {c['how']}",
              f"- النبرة: {recipe['tone']}، والمتكلم كأنه: {recipe['voice_of']}"]
+    extra.append('اعتبر الافتتاحية فكرة للمشهد وصغها حسب المنتج. لا تدّعي تجربة شخصية أو نتيجة اختبار. لا تستخدم قصة عميل حقيقية أو مقارنة بمنافس. إذا نقصت البيانات اختصر الكلام. التزم بتسلسل المشاهد وتجنب تكرار الجملة بين الصوت والشاشة.')
     if recipe['segment']: extra.append(f"- كلّم بالذات: {recipe['segment']} (لو يناسب المنتج، وإلا اختر الفئة الأنسب)")
     if recipe['twist']: extra.append(f"- لمسة مفاجئة: {recipe['twist']}")
     extra.append('القاعدة الأهم: صدق المعلومات. لا تخترع تقييمات أو أعداد عملاء أو آراء ناس. لا تفترض الضمان أو الأصالة أو الضريبة أو سرعة التوصيل. اذكر مواصفة موثقة بلغة محكية وتجنب المبالغة وتكرار العنوان في الصوت.')

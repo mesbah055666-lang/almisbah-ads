@@ -123,7 +123,7 @@ def mark_used(pid):
 
 # ---------------------------------------------------------------- making the ad
 def make(aid, note='', verified=None):
-    from engine import writer, render, compose
+    from engine import writer, render, compose, library
     from engine import voice as voice_mod
     s = store.settings(); m = store.meta(aid)
     if note: m['note'] = note
@@ -133,7 +133,8 @@ def make(aid, note='', verified=None):
         progress.phase('product')
         m['product'] = catalogue.with_features(verified or enrich(m['product'])); store.save_meta(aid, m)
         progress.phase('script')
-        script = writer.write(m['product'], s, m.get('note', ''), recent=st.get('recent_lines', []), rng=rng, recent_recipes=st.get('recent_recipes', []))
+        idea = next((key for key in m.get('force_parts') or [] if (library.get(key) or {}).get('type') == 'idea'), None)
+        script = writer.write(m['product'], s, m.get('note', ''), recent=st.get('recent_lines', []), rng=rng, recent_recipes=st.get('recent_recipes', []), idea_id=idea)
         if m['product'].get('manual_specs'):
             script['specs'] = m['product']['manual_specs']
         out = store.media_path(aid, 'ad.mp4')
@@ -155,12 +156,13 @@ def make(aid, note='', verified=None):
     store.save_meta(aid, m); store.log(aid, 'الإعلان جاهز')
     st = store.state()                                   # remember what was said, so the next ads say something else
     st['recent_lines'] = (st.get('recent_lines', []) + writer.lines_of(script))[-96:]
-    st['recent_recipes'] = (st.get('recent_recipes', []) + [script.get('recipe') or {}])[-8:]
+    st['recent_recipes'] = (st.get('recent_recipes', []) + [script.get('recipe') or {}])[-120:]
     if rec:
         st['recent_parts'] = (st.get('recent_parts', []) + compose.parts_of(rec))[-60:]
-        if rec.get('base'): st['recent_ads'] = (st.get('recent_ads', []) + [rec['base']])[-6:]
-        if rec.get('fontset'): st['recent_fontsets'] = (st.get('recent_fontsets', []) + [rec['fontset']])[-10:]
-        if rec.get('collection'): st['recent_collections'] = (st.get('recent_collections', []) + [rec['collection']])[-10:]
+        if rec.get('edition'): st['recent_editions'] = (st.get('recent_editions', []) + [rec['edition']])[-32:]
+        if rec.get('base'): st['recent_ads'] = (st.get('recent_ads', []) + [rec['base']])[-24:]
+        if rec.get('fontset'): st['recent_fontsets'] = (st.get('recent_fontsets', []) + [rec['fontset']])[-32:]
+        if rec.get('collection'): st['recent_collections'] = (st.get('recent_collections', []) + [rec['collection']])[-60:]
     if tpl: st['recent_templates'] = (st.get('recent_templates', []) + [tpl])[-6:]
     store.save_state(st)
     store.media_commit()

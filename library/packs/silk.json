@@ -1,0 +1,189 @@
+{
+ "format": "misbah-pack",
+ "version": 1,
+ "name": "حرير",
+ "items": [
+  {
+   "type": "transition",
+   "id": "tr-silk-00",
+   "name": "بؤبؤ اللؤلؤ",
+   "code": "const {el}=api;\nconst box=el('div','a');\nObject.assign(box.style,{inset:0,overflow:'hidden'});\nconst shape=(css)=>{const n=el('div','a',null,box);n.style.cssText='position:absolute;background:'+col+';'+css;return n;};\nconst d=shape('inset:0;background:radial-gradient(circle at 50% 48%,var(--bg),'+col+');');\nreturn t=>{\n const u=(t-c)/.39;\n box.hidden=Math.abs(u)>=1;\n if(box.hidden)return;\n const k=eio(cl((1-Math.abs(u))*1.08));\n d.style.clipPath='circle('+(k*2250)+'px at 50% 48%)';\n};",
+   "sound": null,
+   "tags": [
+    "هادئ",
+    "انسيابي"
+   ]
+  },
+  {
+   "type": "transition",
+   "id": "tr-silk-01",
+   "name": "شروق من الزاوية",
+   "code": "const {el}=api;\nconst box=el('div','a');\nObject.assign(box.style,{inset:0,overflow:'hidden'});\nconst shape=(css)=>{const n=el('div','a',null,box);n.style.cssText='position:absolute;background:'+col+';'+css;return n;};\nconst d=shape('inset:0;background:radial-gradient(circle at 8% 94%,var(--bg),'+col+');');\nreturn t=>{\n const u=(t-c)/.39;\n box.hidden=Math.abs(u)>=1;\n if(box.hidden)return;\n const k=eio(cl((1-Math.abs(u))*1.08));\n d.style.clipPath='circle('+(k*2250)+'px at 8% 94%)';\n};",
+   "sound": null,
+   "tags": [
+    "هادئ",
+    "انسيابي"
+   ]
+  },
+  {
+   "type": "transition",
+   "id": "tr-silk-02",
+   "name": "قمر جانبي",
+   "code": "const {el}=api;\nconst box=el('div','a');\nObject.assign(box.style,{inset:0,overflow:'hidden'});\nconst shape=(css)=>{const n=el('div','a',null,box);n.style.cssText='position:absolute;background:'+col+';'+css;return n;};\nconst d=shape('inset:0;background:radial-gradient(circle at 100% 45%,var(--bg),'+col+');');\nreturn t=>{\n const u=(t-c)/.39;\n box.hidden=Math.abs(u)>=1;\n if(box.hidden)return;\n const k=eio(cl((1-Math.abs(u))*1.08));\n d.style.clipPath='circle('+(k*2250)+'px at 100% 45%)';\n};",
+   "sound": null,
+   "tags": [
+    "هادئ",
+    "انسيابي"
+   ]
+  },
+  {
+   "type": "transition",
+   "id": "tr-silk-03",
+   "name": "قوسان",
+   "code": "const {el}=api;\nconst box=el('div','a');\nObject.assign(box.style,{inset:0,overflow:'hidden'});\nconst shape=(css)=>{const n=el('div','a',null,box);n.style.cssText='position:absolute;background:'+col+';'+css;return n;};\nconst panels=[0,1].map(()=>shape('inset:-60%;border-radius:50%;'));\nreturn t=>{\n const u=(t-c)/.39;\n box.hidden=Math.abs(u)>=1;\n if(box.hidden)return;\n const k=eio(cl((1-Math.abs(u))*1.08));\n panels.forEach((n,i)=>n.style.transform='translateX('+(i?1:-1)*(1-k)*82+'%)');\n};",
+   "sound": null,
+   "tags": [
+    "هادئ",
+    "انسيابي"
+   ]
+  },
+  {
+   "type": "transition",
+   "id": "tr-silk-04",
+   "name": "صفحتان",
+   "code": "const {el}=api;\nconst box=el('div','a');\nObject.assign(box.style,{inset:0,overflow:'hidden'});\nconst shape=(css)=>{const n=el('div','a',null,box);n.style.cssText='position:absolute;background:'+col+';'+css;return n;};\nconst panels=[0,1].map(()=>shape('inset:-60%;border-radius:14%;'));\nreturn t=>{\n const u=(t-c)/.39;\n box.hidden=Math.abs(u)>=1;\n if(box.hidden)return;\n const k=eio(cl((1-Math.abs(u))*1.08));\n panels.forEach((n,i)=>n.style.transform='translateY('+(i?1:-1)*(1-k)*82+'%)');\n};",
+   "sound": null,
+   "tags": [
+    "هادئ",
+    "انسيابي"
+   ]
+  },
+  {
+   "type": "transition",
+   "id": "tr-silk-05",
+   "name": "ستارة زجاجية",
+   "code": "const {el}=api;\nconst box=el('div','a');\nObject.assign(box.style,{inset:0,overflow:'hidden'});\nconst shape=(css)=>{const n=el('div','a',null,box);n.style.cssText='position:absolute;background:'+col+';'+css;return n;};\nconst panels=[0,1].map(()=>shape('inset:-60%;background:linear-gradient(100deg,var(--bg),var(--acc),var(--bg2));'));\nreturn t=>{\n const u=(t-c)/.39;\n box.hidden=Math.abs(u)>=1;\n if(box.hidden)return;\n const k=eio(cl((1-Math.abs(u))*1.08));\n panels.forEach((n,i)=>n.style.transform='translateX('+(i?1:-1)*(1-k)*82+'%)');\n};",
+   "sound": null,
+   "tags": [
+    "هادئ",
+    "انسيابي"
+   ]
+  },
+  {
+   "type": "transition",
+   "id": "tr-silk-06",
+   "name": "شرائح الحرير",
+   "code": "const {el}=api;\nconst box=el('div','a');\nObject.assign(box.style,{inset:0,overflow:'hidden'});\nconst shape=(css)=>{const n=el('div','a',null,box);n.style.cssText='position:absolute;background:'+col+';'+css;return n;};\nconst N=6;const strips=Array.from({length:N},(_,i)=>shape('height:100%;width:'+(1080/N+2)+'px;left:'+i*1080/N+'px;background:linear-gradient(145deg,'+col+',var(--bg2));'));\nreturn t=>{\n const u=(t-c)/.39;\n box.hidden=Math.abs(u)>=1;\n if(box.hidden)return;\n const k=eio(cl((1-Math.abs(u))*1.08));\n strips.forEach((d,i)=>{const h=eio(cl((1-Math.abs(u)-i*.024)*1.35));d.style.transform='translateY('+(i%2?1:-1)*(1-h)*101+'%)';});\n};",
+   "sound": null,
+   "tags": [
+    "هادئ",
+    "انسيابي"
+   ]
+  },
+  {
+   "type": "transition",
+   "id": "tr-silk-07",
+   "name": "درجات الماء",
+   "code": "const {el}=api;\nconst box=el('div','a');\nObject.assign(box.style,{inset:0,overflow:'hidden'});\nconst shape=(css)=>{const n=el('div','a',null,box);n.style.cssText='position:absolute;background:'+col+';'+css;return n;};\nconst N=8;const strips=Array.from({length:N},(_,i)=>shape('width:100%;height:'+ (1920/N+2)+'px;top:'+i*1920/N+'px;background:linear-gradient(145deg,'+col+',var(--bg2));'));\nreturn t=>{\n const u=(t-c)/.39;\n box.hidden=Math.abs(u)>=1;\n if(box.hidden)return;\n const k=eio(cl((1-Math.abs(u))*1.08));\n strips.forEach((d,i)=>{const h=eio(cl((1-Math.abs(u)-i*.024)*1.35));d.style.transform='translateX('+(i%2?1:-1)*(1-h)*101+'%)';});\n};",
+   "sound": null,
+   "tags": [
+    "هادئ",
+    "انسيابي"
+   ]
+  },
+  {
+   "type": "transition",
+   "id": "tr-silk-08",
+   "name": "بوابات متقابلة",
+   "code": "const {el}=api;\nconst box=el('div','a');\nObject.assign(box.style,{inset:0,overflow:'hidden'});\nconst shape=(css)=>{const n=el('div','a',null,box);n.style.cssText='position:absolute;background:'+col+';'+css;return n;};\nconst N=4;const strips=Array.from({length:N},(_,i)=>shape('height:100%;width:'+(1080/N+2)+'px;left:'+i*1080/N+'px;background:linear-gradient(145deg,'+col+',var(--bg2));'));\nreturn t=>{\n const u=(t-c)/.39;\n box.hidden=Math.abs(u)>=1;\n if(box.hidden)return;\n const k=eio(cl((1-Math.abs(u))*1.08));\n strips.forEach((d,i)=>{const h=eio(cl((1-Math.abs(u)-i*.024)*1.35));d.style.transform='translateY('+(i%2?1:-1)*(1-h)*101+'%)';});\n};",
+   "sound": null,
+   "tags": [
+    "هادئ",
+    "انسيابي"
+   ]
+  },
+  {
+   "type": "transition",
+   "id": "tr-silk-09",
+   "name": "موجة بحرية",
+   "code": "const {el}=api;\nconst box=el('div','a');\nObject.assign(box.style,{inset:0,overflow:'hidden'});\nconst shape=(css)=>{const n=el('div','a',null,box);n.style.cssText='position:absolute;background:'+col+';'+css;return n;};\nconst d=shape('inset:0;background:linear-gradient(90deg,var(--bg2),'+col+');');\nreturn t=>{\n const u=(t-c)/.39;\n box.hidden=Math.abs(u)>=1;\n if(box.hidden)return;\n const k=eio(cl((1-Math.abs(u))*1.08));\n const points=['0 0'];\n for(let y=0;y<=1920;y+=32) points.push((-320+1720*k+Math.sin(y*.007+u*3)*86)+'px '+y+'px');\n points.push('0 100%'); d.style.clipPath='polygon('+points.join(',')+')';\n};",
+   "sound": null,
+   "tags": [
+    "هادئ",
+    "انسيابي"
+   ]
+  },
+  {
+   "type": "transition",
+   "id": "tr-silk-10",
+   "name": "طية ورق",
+   "code": "const {el}=api;\nconst box=el('div','a');\nObject.assign(box.style,{inset:0,overflow:'hidden'});\nconst shape=(css)=>{const n=el('div','a',null,box);n.style.cssText='position:absolute;background:'+col+';'+css;return n;};\nconst d=shape('inset:0;background:linear-gradient(90deg,var(--bg2),'+col+');');\nreturn t=>{\n const u=(t-c)/.39;\n box.hidden=Math.abs(u)>=1;\n if(box.hidden)return;\n const k=eio(cl((1-Math.abs(u))*1.08));\n const points=['0 0'];\n for(let y=0;y<=1920;y+=32) points.push((-320+1720*k+Math.abs(y-960)*.32-150)+'px '+y+'px');\n points.push('0 100%'); d.style.clipPath='polygon('+points.join(',')+')';\n};",
+   "sound": null,
+   "tags": [
+    "هادئ",
+    "انسيابي"
+   ]
+  },
+  {
+   "type": "transition",
+   "id": "tr-silk-11",
+   "name": "قوس رملي",
+   "code": "const {el}=api;\nconst box=el('div','a');\nObject.assign(box.style,{inset:0,overflow:'hidden'});\nconst shape=(css)=>{const n=el('div','a',null,box);n.style.cssText='position:absolute;background:'+col+';'+css;return n;};\nconst d=shape('inset:0;background:linear-gradient(90deg,var(--bg2),'+col+');');\nreturn t=>{\n const u=(t-c)/.39;\n box.hidden=Math.abs(u)>=1;\n if(box.hidden)return;\n const k=eio(cl((1-Math.abs(u))*1.08));\n const points=['0 0'];\n for(let y=0;y<=1920;y+=32) points.push((-320+1720*k+Math.cos((y-960)*.002)*190)+'px '+y+'px');\n points.push('0 100%'); d.style.clipPath='polygon('+points.join(',')+')';\n};",
+   "sound": null,
+   "tags": [
+    "هادئ",
+    "انسيابي"
+   ]
+  },
+  {
+   "type": "product_fx",
+   "id": "pr-silk-0",
+   "name": "انزلاق العدسة",
+   "tags": [
+    "هادئ",
+    "انسيابي"
+   ],
+   "code": "const h=eo(q),z=1-h;S(n,h*(1-x),`translateX(${65*z}px) scale(${.94+.06*h})`);"
+  },
+  {
+   "type": "product_fx",
+   "id": "pr-silk-1",
+   "name": "طفو بطيء",
+   "tags": [
+    "هادئ",
+    "انسيابي"
+   ],
+   "code": "const h=eo(q),z=1-h;S(n,h*(1-x),`translateY(${50*z+Math.sin(lt*1.2)*9}px)`);"
+  },
+  {
+   "type": "product_fx",
+   "id": "pr-silk-2",
+   "name": "قوس خفيف",
+   "tags": [
+    "هادئ",
+    "انسيابي"
+   ],
+   "code": "const h=eo(q),z=1-h;S(n,h*(1-x),`translate(${-72*z}px,${26*z}px) rotate(${-3*z}deg)`);"
+  },
+  {
+   "type": "product_fx",
+   "id": "pr-silk-3",
+   "name": "تقريب هادئ",
+   "tags": [
+    "هادئ",
+    "انسيابي"
+   ],
+   "code": "const h=eo(q),z=1-h;S(n,h*(1-x),`scale(${.88+.12*h+.022*Math.sin(lt*.8)})`);"
+  },
+  {
+   "type": "product_fx",
+   "id": "pr-silk-4",
+   "name": "جولة الاستوديو",
+   "tags": [
+    "هادئ",
+    "انسيابي"
+   ],
+   "code": "const h=eo(q),z=1-h;S(n,h*(1-x),`perspective(1800px) rotateY(${-14*z+Math.sin(lt)*3}deg) translateX(${-38*z}px)`);"
+  }
+ ]
+}

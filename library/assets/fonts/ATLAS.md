@@ -1,0 +1,28 @@
+# Arabic fonts · Atlas
+
+Unmodified WOFF2 subsets from Fontsource (SIL OFL 1.1). Each family has its own copyright and license file.
+
+- [Alexandria](https://fontsource.org/fonts/alexandria) · [license](OFL-alexandria.txt)
+- [Beiruti](https://fontsource.org/fonts/beiruti) · [license](OFL-beiruti.txt)
+- [Cairo Play](https://fontsource.org/fonts/cairo-play) · [license](OFL-cairo-play.txt)
+- [Fustat](https://fontsource.org/fonts/fustat) · [license](OFL-fustat.txt)
+- [Handjet](https://fontsource.org/fonts/handjet) · [license](OFL-handjet.txt)
+- [Harmattan](https://fontsource.org/fonts/harmattan) · [license](OFL-harmattan.txt)
+- [IBM Plex Sans Arabic](https://fontsource.org/fonts/ibm-plex-sans-arabic) · [license](OFL-ibm-plex-sans-arabic.txt)
+- [Jomhuria](https://fontsource.org/fonts/jomhuria) · [license](OFL-jomhuria.txt)
+- [Katibeh](https://fontsource.org/fonts/katibeh) · [license](OFL-katibeh.txt)
+- [Kufam](https://fontsource.org/fonts/kufam) · [license](OFL-kufam.txt)
+- [Lateef](https://fontsource.org/fonts/lateef) · [license](OFL-lateef.txt)
+- [Markazi Text](https://fontsource.org/fonts/markazi-text) · [license](OFL-markazi-text.txt)
+- [Mirza](https://fontsource.org/fonts/mirza) · [license](OFL-mirza.txt)
+- [Noto Naskh Arabic](https://fontsource.org/fonts/noto-naskh-arabic) · [license](OFL-noto-naskh-arabic.txt)
+- [Noto Sans Arabic](https://fontsource.org/fonts/noto-sans-arabic) · [license](OFL-noto-sans-arabic.txt)
+- [Playpen Sans Arabic](https://fontsource.org/fonts/playpen-sans-arabic) · [license](OFL-playpen-sans-arabic.txt)
+- [Qahiri](https://fontsource.org/fonts/qahiri) · [license](OFL-qahiri.txt)
+- [Reem Kufi Fun](https://fontsource.org/fonts/reem-kufi-fun) · [license](OFL-reem-kufi-fun.txt)
+- [Rubik](https://fontsource.org/fonts/rubik) · [license](OFL-rubik.txt)
+- [Scheherazade New](https://fontsource.org/fonts/scheherazade-new) · [license](OFL-scheherazade-new.txt)
+- [Vazirmatn](https://fontsource.org/fonts/vazirmatn) · [license](OFL-vazirmatn.txt)
+- [Vibes](https://fontsource.org/fonts/vibes) · [license](OFL-vibes.txt)
+- [Zain](https://fontsource.org/fonts/zain) · [license](OFL-zain.txt)
+- [Aref Ruqaa Ink](https://fontsource.org/fonts/aref-ruqaa-ink) · [license](OFL-aref-ruqaa-ink.txt)

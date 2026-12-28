@@ -12,7 +12,7 @@ import glob, json, os, time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LIB = os.path.join(ROOT, 'library')
-TYPES = ['ad', 'scene', 'text_fx', 'product_fx', 'transition', 'background', 'frame', 'overlay', 'sound', 'font', 'icon', 'graphic', 'collection', 'fontset', 'logo']
+TYPES = ['ad', 'idea', 'scene', 'text_fx', 'product_fx', 'transition', 'background', 'frame', 'overlay', 'sound', 'font', 'icon', 'graphic', 'collection', 'fontset', 'logo']
 META_KEYS = ['id', 'type', 'name', 'name_en', 'colors', 'fonts', 'suits', 'file', 'tags', 'industry', 'roles', 'desc', 'legacy', 'kind', 'keywords', 'family', 'disabled', 'author', 'updated']
 _cache = None
 

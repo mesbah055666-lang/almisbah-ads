@@ -1,0 +1,4467 @@
+{
+ "format": "misbah-pack",
+ "version": 1,
+ "name": "تصاميم المصباح 2",
+ "items": [
+  {
+   "id": "ad-atlas-07-01",
+   "type": "ad",
+   "name": "حلا الضيافة · حلوى القطن",
+   "industry": [
+    "food"
+   ],
+   "tags": [
+    "دافئ",
+    "باستيل",
+    "فاتح"
+   ],
+   "desc": "ملصق مائل • قوس المعرض • قائمة بأيقونات • بطاقة معلّقة • أسهم للأعلى",
+   "palette": {
+    "bg": "#FFF7FE",
+    "bg2": "#ffecf8",
+    "acc": "#673884",
+    "acc2": "#FFC8E4",
+    "ink": "#2F2142",
+    "head": "#673884",
+    "card": "#FFF7FE",
+    "card_ink": "#2F2142",
+    "tx": [
+     "#673884",
+     "#FFC8E4"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-kufam",
+    "body": "font-fustat"
+   },
+   "bg": "bg-palette-atlas-6",
+   "frame": "fr-soft",
+   "overlays": [],
+   "transitions": [
+    "tr-shutter",
+    "tr-slices",
+    "tr-blinds",
+    "tr-stack"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-glass",
+    "snd-pluck"
+   ],
+   "music": "khaleeji",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-sticker",
+     "text_fx": "tx-atlas-6",
+     "product_fx": "pr-slide"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-0",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-rise"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-dolly"
+    },
+    "price": {
+     "scene": "sc-price-tag",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-orbit"
+    },
+    "cta": {
+     "scene": "sc-cta-swipe",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-lift"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-07-02",
+   "type": "ad",
+   "name": "حلا الضيافة · شراع مرجاني",
+   "industry": [
+    "food"
+   ],
+   "tags": [
+    "دافئ",
+    "أزرق",
+    "فاتح"
+   ],
+   "desc": "عنوان سينمائي • منصة عرض • بطاقات مواصفات • لوحة أنيقة • بطاقة المتجر",
+   "palette": {
+    "bg": "#FFF2EF",
+    "bg2": "#ffe0da",
+    "acc": "#344FA2",
+    "acc2": "#FFA998",
+    "ink": "#17234B",
+    "head": "#344FA2",
+    "card": "#FFF2EF",
+    "card_ink": "#17234B",
+    "tx": [
+     "#344FA2",
+     "#FFA998"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-markazi-text",
+    "body": "font-vazirmatn"
+   },
+   "bg": "bg-palette-atlas-7",
+   "frame": "fr-corners",
+   "overlays": [],
+   "transitions": [
+    "tr-curtain",
+    "tr-tiles",
+    "tr-diag",
+    "tr-rings"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-glass",
+    "snd-pluck"
+   ],
+   "music": "khaleeji",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-cine",
+     "text_fx": "tx-atlas-7",
+     "product_fx": "pr-rise"
+    },
+    "hero": {
+     "scene": "sc-hero-podium",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-dolly"
+    },
+    "specs": {
+     "scene": "sc-specs-chips",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-orbit"
+    },
+    "price": {
+     "scene": "sc-price-plaque",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-lift"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-tilt"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-07-03",
+   "type": "ad",
+   "name": "حلا الضيافة · زهرة البرقوق",
+   "industry": [
+    "food"
+   ],
+   "tags": [
+    "دافئ",
+    "بنفسجي",
+    "داكن"
+   ],
+   "desc": "كأنك تشوفه • طبق مع بخار • بطاقات تتراكم • بطاقة السعر • منتج صغير ونقطة",
+   "palette": {
+    "bg": "#311635",
+    "bg2": "#441b45",
+    "acc": "#812C77",
+    "acc2": "#F3ACDF",
+    "ink": "#FFF0FC",
+    "head": "#F3ACDF",
+    "card": "#FFF0FC",
+    "card_ink": "#311635",
+    "tx": [
+     "#812C77",
+     "#F3ACDF"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-noto-sans-arabic",
+    "body": "font-readex-pro"
+   },
+   "bg": "bg-palette-atlas-8",
+   "frame": "fr-atlas-0",
+   "overlays": [],
+   "transitions": [
+    "tr-split",
+    "tr-iris",
+    "tr-doors",
+    "tr-shutter"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-glass",
+    "snd-pluck"
+   ],
+   "music": "khaleeji",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-pov",
+     "text_fx": "tx-atlas-0",
+     "product_fx": "pr-dolly"
+    },
+    "hero": {
+     "scene": "sc-hero-plate",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-orbit"
+    },
+    "specs": {
+     "scene": "sc-specs-stack",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-lift"
+    },
+    "price": {
+     "scene": "sc-price-card",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-tilt"
+    },
+    "cta": {
+     "scene": "sc-cta-mini",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-push"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-07-04",
+   "type": "ad",
+   "name": "حلا الضيافة · أمواج ليلكية",
+   "industry": [
+    "food"
+   ],
+   "tags": [
+    "دافئ",
+    "بنفسجي",
+    "فاتح"
+   ],
+   "desc": "كلمات ضخمة • بطاقة مائلة • قائمة بأيقونات • فاتورة • تذكرة عرض",
+   "palette": {
+    "bg": "#F7F4FF",
+    "bg2": "#e7e4fe",
+    "acc": "#4E418C",
+    "acc2": "#B6B2F9",
+    "ink": "#271945",
+    "head": "#4E418C",
+    "card": "#F7F4FF",
+    "card_ink": "#271945",
+    "tx": [
+     "#4E418C",
+     "#B6B2F9"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-qahiri",
+    "body": "font-fustat"
+   },
+   "bg": "bg-palette-atlas-9",
+   "frame": "fr-atlas-1",
+   "overlays": [],
+   "transitions": [
+    "tr-slices",
+    "tr-blinds",
+    "tr-stack",
+    "tr-curtain"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-glass",
+    "snd-pluck"
+   ],
+   "music": "khaleeji",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-big",
+     "text_fx": "tx-atlas-1",
+     "product_fx": "pr-orbit"
+    },
+    "hero": {
+     "scene": "sc-hero-card",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-lift"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-tilt"
+    },
+    "price": {
+     "scene": "sc-price-receipt",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-push"
+    },
+    "cta": {
+     "scene": "sc-cta-ticket",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-float"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-07-05",
+   "type": "ad",
+   "name": "حلا الضيافة · فستق وكريمة",
+   "industry": [
+    "food"
+   ],
+   "tags": [
+    "دافئ",
+    "أخضر",
+    "داكن"
+   ],
+   "desc": "كلمات ضخمة • قوس المعرض • بطاقات مواصفات • شريط مائل • زر نابض",
+   "palette": {
+    "bg": "#1B3027",
+    "bg2": "#213c2f",
+    "acc": "#356249",
+    "acc2": "#B4E5A8",
+    "ink": "#F8FBEF",
+    "head": "#B4E5A8",
+    "card": "#F8FBEF",
+    "card_ink": "#1B3027",
+    "tx": [
+     "#356249",
+     "#B4E5A8"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-scheherazade-new",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-palette-atlas-10",
+   "frame": "fr-atlas-2",
+   "overlays": [],
+   "transitions": [
+    "tr-tiles",
+    "tr-diag",
+    "tr-rings",
+    "tr-split"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-glass",
+    "snd-pluck"
+   ],
+   "music": "khaleeji",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-big",
+     "text_fx": "tx-atlas-2",
+     "product_fx": "pr-lift"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-0",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-tilt"
+    },
+    "specs": {
+     "scene": "sc-specs-chips",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-push"
+    },
+    "price": {
+     "scene": "sc-price-ribbon",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-float"
+    },
+    "cta": {
+     "scene": "sc-cta-button",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-slide"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-07-06",
+   "type": "ad",
+   "name": "حلا الضيافة · توت ومشمش",
+   "industry": [
+    "food"
+   ],
+   "tags": [
+    "دافئ",
+    "وردي",
+    "فاتح"
+   ],
+   "desc": "كشف من الظلام • منصة عرض • بطاقات تتراكم • بطاقة معلّقة • أسهم للأعلى",
+   "palette": {
+    "bg": "#FFF5E7",
+    "bg2": "#ffe8d3",
+    "acc": "#982955",
+    "acc2": "#FFBD95",
+    "ink": "#431931",
+    "head": "#982955",
+    "card": "#FFF5E7",
+    "card_ink": "#431931",
+    "tx": [
+     "#982955",
+     "#FFBD95"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-vibes",
+    "body": "font-readex-pro"
+   },
+   "bg": "bg-palette-atlas-11",
+   "frame": "fr-atlas-3",
+   "overlays": [],
+   "transitions": [
+    "tr-iris",
+    "tr-doors",
+    "tr-shutter",
+    "tr-slices"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-glass",
+    "snd-pluck"
+   ],
+   "music": "khaleeji",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-reveal",
+     "text_fx": "tx-atlas-3",
+     "product_fx": "pr-tilt"
+    },
+    "hero": {
+     "scene": "sc-hero-podium",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-push"
+    },
+    "specs": {
+     "scene": "sc-specs-stack",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-float"
+    },
+    "price": {
+     "scene": "sc-price-tag",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-slide"
+    },
+    "cta": {
+     "scene": "sc-cta-swipe",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-rise"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-07-07",
+   "type": "ad",
+   "name": "حلا الضيافة · وهج الغروب",
+   "industry": [
+    "food"
+   ],
+   "tags": [
+    "دافئ",
+    "دافئ",
+    "داكن"
+   ],
+   "desc": "علامة استفهام • طبق مع بخار • قائمة بأيقونات • لوحة أنيقة • بطاقة المتجر",
+   "palette": {
+    "bg": "#401B18",
+    "bg2": "#56221a",
+    "acc": "#9D371F",
+    "acc2": "#FFA161",
+    "ink": "#FFF2D9",
+    "head": "#FFA161",
+    "card": "#FFF2D9",
+    "card_ink": "#401B18",
+    "tx": [
+     "#9D371F",
+     "#FFA161"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-alexandria",
+    "body": "font-ibm-plex-sans-arabic"
+   },
+   "bg": "bg-palette-atlas-0",
+   "frame": "fr-atlas-4",
+   "overlays": [],
+   "transitions": [
+    "tr-blinds",
+    "tr-stack",
+    "tr-curtain",
+    "tr-tiles"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-glass",
+    "snd-pluck"
+   ],
+   "music": "khaleeji",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-question",
+     "text_fx": "tx-atlas-4",
+     "product_fx": "pr-push"
+    },
+    "hero": {
+     "scene": "sc-hero-plate",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-float"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-slide"
+    },
+    "price": {
+     "scene": "sc-price-plaque",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-rise"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-dolly"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-07-08",
+   "type": "ad",
+   "name": "حلا الضيافة · فانوس نحاسي",
+   "industry": [
+    "food"
+   ],
+   "tags": [
+    "دافئ",
+    "دافئ",
+    "فاتح"
+   ],
+   "desc": "نصفين • بطاقة مائلة • بطاقات مواصفات • بطاقة السعر • منتج صغير ونقطة",
+   "palette": {
+    "bg": "#FFF3E8",
+    "bg2": "#fde2cc",
+    "acc": "#834121",
+    "acc2": "#F5AE75",
+    "ink": "#2C1B19",
+    "head": "#834121",
+    "card": "#FFF3E8",
+    "card_ink": "#2C1B19",
+    "tx": [
+     "#834121",
+     "#F5AE75"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-cairo-play",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-palette-atlas-1",
+   "frame": "fr-atlas-5",
+   "overlays": [],
+   "transitions": [
+    "tr-diag",
+    "tr-rings",
+    "tr-split",
+    "tr-iris"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-glass",
+    "snd-pluck"
+   ],
+   "music": "khaleeji",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-split",
+     "text_fx": "tx-atlas-5",
+     "product_fx": "pr-float"
+    },
+    "hero": {
+     "scene": "sc-hero-card",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-slide"
+    },
+    "specs": {
+     "scene": "sc-specs-chips",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-rise"
+    },
+    "price": {
+     "scene": "sc-price-card",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-dolly"
+    },
+    "cta": {
+     "scene": "sc-cta-mini",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-orbit"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-07-09",
+   "type": "ad",
+   "name": "حلا الضيافة · غيم رمادي",
+   "industry": [
+    "food"
+   ],
+   "tags": [
+    "دافئ",
+    "محايد",
+    "داكن"
+   ],
+   "desc": "جدار كلمات • قوس المعرض • بطاقات تتراكم • فاتورة • تذكرة عرض",
+   "palette": {
+    "bg": "#1A2022",
+    "bg2": "#252e30",
+    "acc": "#46595D",
+    "acc2": "#B9D4D6",
+    "ink": "#F4FAFA",
+    "head": "#B9D4D6",
+    "card": "#F4FAFA",
+    "card_ink": "#1A2022",
+    "tx": [
+     "#46595D",
+     "#B9D4D6"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-harmattan",
+    "body": "font-almarai"
+   },
+   "bg": "bg-palette-atlas-2",
+   "frame": "fr-stories",
+   "overlays": [],
+   "transitions": [
+    "tr-doors",
+    "tr-shutter",
+    "tr-slices",
+    "tr-blinds"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-glass",
+    "snd-pluck"
+   ],
+   "music": "khaleeji",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-wall",
+     "text_fx": "tx-atlas-6",
+     "product_fx": "pr-slide"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-0",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-rise"
+    },
+    "specs": {
+     "scene": "sc-specs-stack",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-dolly"
+    },
+    "price": {
+     "scene": "sc-price-receipt",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-orbit"
+    },
+    "cta": {
+     "scene": "sc-cta-ticket",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-lift"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-07-10",
+   "type": "ad",
+   "name": "حلا الضيافة · مانجو وبحر",
+   "industry": [
+    "food"
+   ],
+   "tags": [
+    "دافئ",
+    "حيوي",
+    "فاتح"
+   ],
+   "desc": "نفق زوم • منصة عرض • قائمة بأيقونات • شريط مائل • زر نابض",
+   "palette": {
+    "bg": "#FFF7D6",
+    "bg2": "#ffedb6",
+    "acc": "#005E7C",
+    "acc2": "#FFCE52",
+    "ink": "#0D2937",
+    "head": "#005E7C",
+    "card": "#FFF7D6",
+    "card_ink": "#0D2937",
+    "tx": [
+     "#005E7C",
+     "#FFCE52"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-jomhuria",
+    "body": "font-ibm-plex-sans-arabic"
+   },
+   "bg": "bg-palette-atlas-3",
+   "frame": null,
+   "overlays": [],
+   "transitions": [
+    "tr-stack",
+    "tr-curtain",
+    "tr-tiles",
+    "tr-diag"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-glass",
+    "snd-pluck"
+   ],
+   "music": "khaleeji",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-tunnel",
+     "text_fx": "tx-atlas-7",
+     "product_fx": "pr-rise"
+    },
+    "hero": {
+     "scene": "sc-hero-podium",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-dolly"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-orbit"
+    },
+    "price": {
+     "scene": "sc-price-ribbon",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-lift"
+    },
+    "cta": {
+     "scene": "sc-cta-button",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-tilt"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-08-01",
+   "type": "ad",
+   "name": "مشروبات · هالة قمر",
+   "industry": [
+    "food"
+   ],
+   "tags": [
+    "منعش",
+    "بنفسجي",
+    "فاتح"
+   ],
+   "desc": "عنوان سينمائي • بطاقات مروحة • ميزة ميزة كبيرة • فاتورة • بطاقة المتجر",
+   "palette": {
+    "bg": "#EDF6FF",
+    "bg2": "#dfeeff",
+    "acc": "#54329F",
+    "acc2": "#B3D5FF",
+    "ink": "#1F1640",
+    "head": "#54329F",
+    "card": "#EDF6FF",
+    "card_ink": "#1F1640",
+    "tx": [
+     "#54329F",
+     "#B3D5FF"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-lateef",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-palette-atlas-7",
+   "frame": "fr-soft",
+   "overlays": [],
+   "transitions": [
+    "tr-curtain",
+    "tr-tiles",
+    "tr-diag",
+    "tr-rings"
+   ],
+   "sounds": [
+    "snd-bubble",
+    "snd-pack-soft"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-cine",
+     "text_fx": "tx-atlas-7",
+     "product_fx": "pr-dolly"
+    },
+    "hero": {
+     "scene": "sc-hero-fan",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-orbit"
+    },
+    "specs": {
+     "scene": "sc-specs-one",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-lift"
+    },
+    "price": {
+     "scene": "sc-price-receipt",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-tilt"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-push"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-08-02",
+   "type": "ad",
+   "name": "مشروبات · نيزك وردي",
+   "industry": [
+    "food"
+   ],
+   "tags": [
+    "منعش",
+    "بنفسجي",
+    "داكن"
+   ],
+   "desc": "كأنك تشوفه • طبق مع بخار • قائمة بأيقونات • شريط مائل • منتج صغير ونقطة",
+   "palette": {
+    "bg": "#1C0E38",
+    "bg2": "#2f1458",
+    "acc": "#6B29BF",
+    "acc2": "#FF96D6",
+    "ink": "#FFEFF9",
+    "head": "#FF96D6",
+    "card": "#FFEFF9",
+    "card_ink": "#1C0E38",
+    "tx": [
+     "#6B29BF",
+     "#FF96D6"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-noto-naskh-arabic",
+    "body": "font-almarai"
+   },
+   "bg": "bg-palette-atlas-8",
+   "frame": "fr-corners",
+   "overlays": [],
+   "transitions": [
+    "tr-split",
+    "tr-iris",
+    "tr-doors",
+    "tr-shutter"
+   ],
+   "sounds": [
+    "snd-bubble",
+    "snd-pack-soft"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-pov",
+     "text_fx": "tx-atlas-0",
+     "product_fx": "pr-orbit"
+    },
+    "hero": {
+     "scene": "sc-hero-plate",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-lift"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-tilt"
+    },
+    "price": {
+     "scene": "sc-price-ribbon",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-push"
+    },
+    "cta": {
+     "scene": "sc-cta-mini",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-float"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-08-03",
+   "type": "ad",
+   "name": "مشروبات · نخيل الواحة",
+   "industry": [
+    "food"
+   ],
+   "tags": [
+    "منعش",
+    "أخضر",
+    "فاتح"
+   ],
+   "desc": "كلمات ضخمة • بطاقة مائلة • فقاعات طائرة • بطاقة معلّقة • تذكرة عرض",
+   "palette": {
+    "bg": "#FFF2D7",
+    "bg2": "#fde5bf",
+    "acc": "#1B613A",
+    "acc2": "#F6BD72",
+    "ink": "#112B1E",
+    "head": "#1B613A",
+    "card": "#FFF2D7",
+    "card_ink": "#112B1E",
+    "tx": [
+     "#1B613A",
+     "#F6BD72"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-playpen-sans-arabic",
+    "body": "font-ibm-plex-sans-arabic"
+   },
+   "bg": "bg-palette-atlas-9",
+   "frame": "fr-atlas-0",
+   "overlays": [],
+   "transitions": [
+    "tr-slices",
+    "tr-blinds",
+    "tr-stack",
+    "tr-curtain"
+   ],
+   "sounds": [
+    "snd-bubble",
+    "snd-pack-soft"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-big",
+     "text_fx": "tx-atlas-1",
+     "product_fx": "pr-lift"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-3",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-tilt"
+    },
+    "specs": {
+     "scene": "sc-specs-bubbles",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-push"
+    },
+    "price": {
+     "scene": "sc-price-tag",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-float"
+    },
+    "cta": {
+     "scene": "sc-cta-ticket",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-slide"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-08-04",
+   "type": "ad",
+   "name": "مشروبات · قطن سكري",
+   "industry": [
+    "food"
+   ],
+   "tags": [
+    "منعش",
+    "وردي",
+    "داكن"
+   ],
+   "desc": "كلمات ضخمة • عنوان خلف المنتج • ميزة ميزة كبيرة • لوحة أنيقة • زر نابض",
+   "palette": {
+    "bg": "#2E183B",
+    "bg2": "#461e48",
+    "acc": "#903173",
+    "acc2": "#EEB5FF",
+    "ink": "#FEF1FF",
+    "head": "#EEB5FF",
+    "card": "#FEF1FF",
+    "card_ink": "#2E183B",
+    "tx": [
+     "#903173",
+     "#EEB5FF"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-rubik",
+    "body": "font-noto-sans-arabic"
+   },
+   "bg": "bg-palette-atlas-10",
+   "frame": "fr-atlas-1",
+   "overlays": [],
+   "transitions": [
+    "tr-tiles",
+    "tr-diag",
+    "tr-rings",
+    "tr-split"
+   ],
+   "sounds": [
+    "snd-bubble",
+    "snd-pack-soft"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-big",
+     "text_fx": "tx-atlas-2",
+     "product_fx": "pr-tilt"
+    },
+    "hero": {
+     "scene": "sc-hero-type",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-push"
+    },
+    "specs": {
+     "scene": "sc-specs-one",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-float"
+    },
+    "price": {
+     "scene": "sc-price-plaque",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-slide"
+    },
+    "cta": {
+     "scene": "sc-cta-button",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-rise"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-08-05",
+   "type": "ad",
+   "name": "مشروبات · كرز وثلج",
+   "industry": [
+    "food"
+   ],
+   "tags": [
+    "منعش",
+    "وردي",
+    "فاتح"
+   ],
+   "desc": "كشف من الظلام • بطاقات مروحة • قائمة بأيقونات • بطاقة السعر • أسهم للأعلى",
+   "palette": {
+    "bg": "#F0FAFF",
+    "bg2": "#e1f3ff",
+    "acc": "#953453",
+    "acc2": "#B2DDFF",
+    "ink": "#3C182A",
+    "head": "#953453",
+    "card": "#F0FAFF",
+    "card_ink": "#3C182A",
+    "tx": [
+     "#953453",
+     "#B2DDFF"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-vazirmatn",
+    "body": "font-readex-pro"
+   },
+   "bg": "bg-palette-atlas-11",
+   "frame": "fr-atlas-2",
+   "overlays": [],
+   "transitions": [
+    "tr-iris",
+    "tr-doors",
+    "tr-shutter",
+    "tr-slices"
+   ],
+   "sounds": [
+    "snd-bubble",
+    "snd-pack-soft"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-reveal",
+     "text_fx": "tx-atlas-3",
+     "product_fx": "pr-push"
+    },
+    "hero": {
+     "scene": "sc-hero-fan",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-float"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-slide"
+    },
+    "price": {
+     "scene": "sc-price-card",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-rise"
+    },
+    "cta": {
+     "scene": "sc-cta-swipe",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-dolly"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-08-06",
+   "type": "ad",
+   "name": "مشروبات · طين وسماء",
+   "industry": [
+    "food"
+   ],
+   "tags": [
+    "منعش",
+    "دافئ",
+    "داكن"
+   ],
+   "desc": "علامة استفهام • طبق مع بخار • فقاعات طائرة • فاتورة • بطاقة المتجر",
+   "palette": {
+    "bg": "#361F20",
+    "bg2": "#4d2724",
+    "acc": "#943F32",
+    "acc2": "#9DDDEA",
+    "ink": "#ECFBFC",
+    "head": "#9DDDEA",
+    "card": "#ECFBFC",
+    "card_ink": "#361F20",
+    "tx": [
+     "#943F32",
+     "#9DDDEA"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-aref-ruqaa-ink",
+    "body": "font-mada"
+   },
+   "bg": "bg-palette-atlas-0",
+   "frame": "fr-atlas-3",
+   "overlays": [],
+   "transitions": [
+    "tr-blinds",
+    "tr-stack",
+    "tr-curtain",
+    "tr-tiles"
+   ],
+   "sounds": [
+    "snd-bubble",
+    "snd-pack-soft"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-question",
+     "text_fx": "tx-atlas-4",
+     "product_fx": "pr-float"
+    },
+    "hero": {
+     "scene": "sc-hero-plate",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-slide"
+    },
+    "specs": {
+     "scene": "sc-specs-bubbles",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-rise"
+    },
+    "price": {
+     "scene": "sc-price-receipt",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-dolly"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-orbit"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-08-07",
+   "type": "ad",
+   "name": "مشروبات · رمال هادئة",
+   "industry": [
+    "food"
+   ],
+   "tags": [
+    "منعش",
+    "محايد",
+    "فاتح"
+   ],
+   "desc": "نصفين • بطاقة مائلة • ميزة ميزة كبيرة • شريط مائل • منتج صغير ونقطة",
+   "palette": {
+    "bg": "#FBF5EC",
+    "bg2": "#f4eadd",
+    "acc": "#645343",
+    "acc2": "#DDC7AE",
+    "ink": "#29221B",
+    "head": "#645343",
+    "card": "#FBF5EC",
+    "card_ink": "#29221B",
+    "tx": [
+     "#645343",
+     "#DDC7AE"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-beiruti",
+    "body": "font-noto-sans-arabic"
+   },
+   "bg": "bg-palette-atlas-1",
+   "frame": "fr-atlas-4",
+   "overlays": [],
+   "transitions": [
+    "tr-diag",
+    "tr-rings",
+    "tr-split",
+    "tr-iris"
+   ],
+   "sounds": [
+    "snd-bubble",
+    "snd-pack-soft"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-split",
+     "text_fx": "tx-atlas-5",
+     "product_fx": "pr-slide"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-3",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-rise"
+    },
+    "specs": {
+     "scene": "sc-specs-one",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-dolly"
+    },
+    "price": {
+     "scene": "sc-price-ribbon",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-orbit"
+    },
+    "cta": {
+     "scene": "sc-cta-mini",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-lift"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-08-08",
+   "type": "ad",
+   "name": "مشروبات · ليمون كهربائي",
+   "industry": [
+    "food"
+   ],
+   "tags": [
+    "منعش",
+    "حيوي",
+    "داكن"
+   ],
+   "desc": "جدار كلمات • عنوان خلف المنتج • قائمة بأيقونات • بطاقة معلّقة • تذكرة عرض",
+   "palette": {
+    "bg": "#121C25",
+    "bg2": "#162737",
+    "acc": "#214B6E",
+    "acc2": "#C8FC47",
+    "ink": "#F7FFE0",
+    "head": "#C8FC47",
+    "card": "#F7FFE0",
+    "card_ink": "#121C25",
+    "tx": [
+     "#214B6E",
+     "#C8FC47"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-handjet",
+    "body": "font-vazirmatn"
+   },
+   "bg": "bg-palette-atlas-2",
+   "frame": "fr-atlas-5",
+   "overlays": [],
+   "transitions": [
+    "tr-doors",
+    "tr-shutter",
+    "tr-slices",
+    "tr-blinds"
+   ],
+   "sounds": [
+    "snd-bubble",
+    "snd-pack-soft"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-wall",
+     "text_fx": "tx-atlas-6",
+     "product_fx": "pr-rise"
+    },
+    "hero": {
+     "scene": "sc-hero-type",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-dolly"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-orbit"
+    },
+    "price": {
+     "scene": "sc-price-tag",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-lift"
+    },
+    "cta": {
+     "scene": "sc-cta-ticket",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-tilt"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-08-09",
+   "type": "ad",
+   "name": "مشروبات · كرز وليمون",
+   "industry": [
+    "food"
+   ],
+   "tags": [
+    "منعش",
+    "حيوي",
+    "فاتح"
+   ],
+   "desc": "نفق زوم • بطاقات مروحة • فقاعات طائرة • لوحة أنيقة • زر نابض",
+   "palette": {
+    "bg": "#F8FFDD",
+    "bg2": "#f2fcc6",
+    "acc": "#A01631",
+    "acc2": "#E0F47C",
+    "ink": "#32121A",
+    "head": "#A01631",
+    "card": "#F8FFDD",
+    "card_ink": "#32121A",
+    "tx": [
+     "#A01631",
+     "#E0F47C"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-ibm-plex-sans-arabic",
+    "body": "font-mada"
+   },
+   "bg": "bg-palette-atlas-3",
+   "frame": "fr-stories",
+   "overlays": [],
+   "transitions": [
+    "tr-stack",
+    "tr-curtain",
+    "tr-tiles",
+    "tr-diag"
+   ],
+   "sounds": [
+    "snd-bubble",
+    "snd-pack-soft"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-tunnel",
+     "text_fx": "tx-atlas-7",
+     "product_fx": "pr-dolly"
+    },
+    "hero": {
+     "scene": "sc-hero-fan",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-orbit"
+    },
+    "specs": {
+     "scene": "sc-specs-bubbles",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-lift"
+    },
+    "price": {
+     "scene": "sc-price-plaque",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-tilt"
+    },
+    "cta": {
+     "scene": "sc-cta-button",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-push"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-08-10",
+   "type": "ad",
+   "name": "مشروبات · فانيلا وموز",
+   "industry": [
+    "food"
+   ],
+   "tags": [
+    "منعش",
+    "باستيل",
+    "فاتح"
+   ],
+   "desc": "ملصق مائل • طبق مع بخار • ميزة ميزة كبيرة • بطاقة السعر • أسهم للأعلى",
+   "palette": {
+    "bg": "#FFF9EA",
+    "bg2": "#fef4d6",
+    "acc": "#75521C",
+    "acc2": "#FBE397",
+    "ink": "#322817",
+    "head": "#75521C",
+    "card": "#FFF9EA",
+    "card_ink": "#322817",
+    "tx": [
+     "#75521C",
+     "#FBE397"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-kufam",
+    "body": "font-fustat"
+   },
+   "bg": "bg-palette-atlas-4",
+   "frame": null,
+   "overlays": [],
+   "transitions": [
+    "tr-rings",
+    "tr-split",
+    "tr-iris",
+    "tr-doors"
+   ],
+   "sounds": [
+    "snd-bubble",
+    "snd-pack-soft"
+   ],
+   "music": "house",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-sticker",
+     "text_fx": "tx-atlas-0",
+     "product_fx": "pr-orbit"
+    },
+    "hero": {
+     "scene": "sc-hero-plate",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-lift"
+    },
+    "specs": {
+     "scene": "sc-specs-one",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-tilt"
+    },
+    "price": {
+     "scene": "sc-price-card",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-push"
+    },
+    "cta": {
+     "scene": "sc-cta-swipe",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-float"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-09-01",
+   "type": "ad",
+   "name": "مائدة اليوم · ياسمين بري",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "دافئ",
+    "أخضر",
+    "داكن"
+   ],
+   "desc": "كأنك تشوفه • طبق مع بخار • ميزة ميزة كبيرة • لوحة أنيقة • منتج صغير ونقطة",
+   "palette": {
+    "bg": "#142E1D",
+    "bg2": "#193a26",
+    "acc": "#296041",
+    "acc2": "#E7EAAA",
+    "ink": "#FCFBE7",
+    "head": "#E7EAAA",
+    "card": "#FCFBE7",
+    "card_ink": "#142E1D",
+    "tx": [
+     "#296041",
+     "#E7EAAA"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-mirza",
+    "body": "font-vazirmatn"
+   },
+   "bg": "bg-palette-atlas-8",
+   "frame": "fr-soft",
+   "overlays": [],
+   "transitions": [
+    "tr-split",
+    "tr-iris",
+    "tr-doors",
+    "tr-shutter"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-sizzle"
+   ],
+   "music": "khaleeji",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-pov",
+     "text_fx": "tx-atlas-0",
+     "product_fx": "pr-lift"
+    },
+    "hero": {
+     "scene": "sc-hero-plate",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-tilt"
+    },
+    "specs": {
+     "scene": "sc-specs-one",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-push"
+    },
+    "price": {
+     "scene": "sc-price-plaque",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-float"
+    },
+    "cta": {
+     "scene": "sc-cta-mini",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-slide"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-09-02",
+   "type": "ad",
+   "name": "مائدة اليوم · بتلات الكرز",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "دافئ",
+    "وردي",
+    "فاتح"
+   ],
+   "desc": "كلمات ضخمة • بطاقة مائلة • قائمة بأيقونات • بطاقة السعر • تذكرة عرض",
+   "palette": {
+    "bg": "#FFF2EA",
+    "bg2": "#ffe1dc",
+    "acc": "#A42045",
+    "acc2": "#FFABAE",
+    "ink": "#421627",
+    "head": "#A42045",
+    "card": "#FFF2EA",
+    "card_ink": "#421627",
+    "tx": [
+     "#A42045",
+     "#FFABAE"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-noto-sans-arabic",
+    "body": "font-mada"
+   },
+   "bg": "bg-palette-atlas-9",
+   "frame": "fr-corners",
+   "overlays": [],
+   "transitions": [
+    "tr-slices",
+    "tr-blinds",
+    "tr-stack",
+    "tr-curtain"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-sizzle"
+   ],
+   "music": "khaleeji",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-big",
+     "text_fx": "tx-atlas-1",
+     "product_fx": "pr-tilt"
+    },
+    "hero": {
+     "scene": "sc-hero-card",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-push"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-float"
+    },
+    "price": {
+     "scene": "sc-price-card",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-slide"
+    },
+    "cta": {
+     "scene": "sc-cta-ticket",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-rise"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-09-03",
+   "type": "ad",
+   "name": "مائدة اليوم · بريق التوت",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "دافئ",
+    "وردي",
+    "داكن"
+   ],
+   "desc": "كلمات ضخمة • لقطة مقرّبة • بطاقات مواصفات • فاتورة • زر نابض",
+   "palette": {
+    "bg": "#310C35",
+    "bg2": "#4a1147",
+    "acc": "#981F7F",
+    "acc2": "#EEB0F9",
+    "ink": "#FFF1FD",
+    "head": "#EEB0F9",
+    "card": "#FFF1FD",
+    "card_ink": "#310C35",
+    "tx": [
+     "#981F7F",
+     "#EEB0F9"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-reem-kufi-fun",
+    "body": "font-fustat"
+   },
+   "bg": "bg-palette-atlas-10",
+   "frame": "fr-atlas-0",
+   "overlays": [],
+   "transitions": [
+    "tr-tiles",
+    "tr-diag",
+    "tr-rings",
+    "tr-split"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-sizzle"
+   ],
+   "music": "khaleeji",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-big",
+     "text_fx": "tx-atlas-2",
+     "product_fx": "pr-push"
+    },
+    "hero": {
+     "scene": "sc-hero-closeup",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-float"
+    },
+    "specs": {
+     "scene": "sc-specs-chips",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-slide"
+    },
+    "price": {
+     "scene": "sc-price-receipt",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-rise"
+    },
+    "cta": {
+     "scene": "sc-cta-button",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-dolly"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-09-04",
+   "type": "ad",
+   "name": "مائدة اليوم · شمس العلا",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "دافئ",
+    "دافئ",
+    "فاتح"
+   ],
+   "desc": "كشف من الظلام • ملصق دائري • ميزة ميزة كبيرة • شريط مائل • أسهم للأعلى",
+   "palette": {
+    "bg": "#FFF8DA",
+    "bg2": "#fff0c1",
+    "acc": "#963616",
+    "acc2": "#FFD771",
+    "ink": "#381D18",
+    "head": "#963616",
+    "card": "#FFF8DA",
+    "card_ink": "#381D18",
+    "tx": [
+     "#963616",
+     "#FFD771"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-scheherazade-new",
+    "body": "font-vazirmatn"
+   },
+   "bg": "bg-palette-atlas-11",
+   "frame": "fr-atlas-1",
+   "overlays": [],
+   "transitions": [
+    "tr-iris",
+    "tr-doors",
+    "tr-shutter",
+    "tr-slices"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-sizzle"
+   ],
+   "music": "khaleeji",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-reveal",
+     "text_fx": "tx-atlas-3",
+     "product_fx": "pr-float"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-1",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-slide"
+    },
+    "specs": {
+     "scene": "sc-specs-one",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-rise"
+    },
+    "price": {
+     "scene": "sc-price-ribbon",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-dolly"
+    },
+    "cta": {
+     "scene": "sc-cta-swipe",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-orbit"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-09-05",
+   "type": "ad",
+   "name": "مائدة اليوم · حبر وورق",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "دافئ",
+    "محايد",
+    "داكن"
+   ],
+   "desc": "علامة استفهام • طبق مع بخار • قائمة بأيقونات • بطاقة معلّقة • بطاقة المتجر",
+   "palette": {
+    "bg": "#141416",
+    "bg2": "#222225",
+    "acc": "#4F4F55",
+    "acc2": "#C1C0C7",
+    "ink": "#F9F9F9",
+    "head": "#C1C0C7",
+    "card": "#F9F9F9",
+    "card_ink": "#141416",
+    "tx": [
+     "#4F4F55",
+     "#C1C0C7"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-zain",
+    "body": "font-readex-pro"
+   },
+   "bg": "bg-palette-atlas-0",
+   "frame": "fr-atlas-2",
+   "overlays": [],
+   "transitions": [
+    "tr-blinds",
+    "tr-stack",
+    "tr-curtain",
+    "tr-tiles"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-sizzle"
+   ],
+   "music": "khaleeji",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-question",
+     "text_fx": "tx-atlas-4",
+     "product_fx": "pr-slide"
+    },
+    "hero": {
+     "scene": "sc-hero-plate",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-rise"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-dolly"
+    },
+    "price": {
+     "scene": "sc-price-tag",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-orbit"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-lift"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-09-06",
+   "type": "ad",
+   "name": "مائدة اليوم · ضباب الخزامى",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "دافئ",
+    "محايد",
+    "فاتح"
+   ],
+   "desc": "نصفين • بطاقة مائلة • بطاقات مواصفات • لوحة أنيقة • منتج صغير ونقطة",
+   "palette": {
+    "bg": "#F8F6FC",
+    "bg2": "#eeeaf4",
+    "acc": "#564868",
+    "acc2": "#CFC3DB",
+    "ink": "#251F2E",
+    "head": "#564868",
+    "card": "#F8F6FC",
+    "card_ink": "#251F2E",
+    "tx": [
+     "#564868",
+     "#CFC3DB"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-alexandria",
+    "body": "font-fustat"
+   },
+   "bg": "bg-palette-atlas-1",
+   "frame": "fr-atlas-3",
+   "overlays": [],
+   "transitions": [
+    "tr-diag",
+    "tr-rings",
+    "tr-split",
+    "tr-iris"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-sizzle"
+   ],
+   "music": "khaleeji",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-split",
+     "text_fx": "tx-atlas-5",
+     "product_fx": "pr-rise"
+    },
+    "hero": {
+     "scene": "sc-hero-card",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-dolly"
+    },
+    "specs": {
+     "scene": "sc-specs-chips",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-orbit"
+    },
+    "price": {
+     "scene": "sc-price-plaque",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-lift"
+    },
+    "cta": {
+     "scene": "sc-cta-mini",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-tilt"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-09-07",
+   "type": "ad",
+   "name": "مائدة اليوم · شعاع أخضر",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "دافئ",
+    "حيوي",
+    "داكن"
+   ],
+   "desc": "جدار كلمات • لقطة مقرّبة • ميزة ميزة كبيرة • بطاقة السعر • تذكرة عرض",
+   "palette": {
+    "bg": "#09232D",
+    "bg2": "#0c2d3b",
+    "acc": "#154B67",
+    "acc2": "#58F7A7",
+    "ink": "#E6FFF0",
+    "head": "#58F7A7",
+    "card": "#E6FFF0",
+    "card_ink": "#09232D",
+    "tx": [
+     "#154B67",
+     "#58F7A7"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-fustat",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-palette-atlas-2",
+   "frame": "fr-atlas-4",
+   "overlays": [],
+   "transitions": [
+    "tr-doors",
+    "tr-shutter",
+    "tr-slices",
+    "tr-blinds"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-sizzle"
+   ],
+   "music": "khaleeji",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-wall",
+     "text_fx": "tx-atlas-6",
+     "product_fx": "pr-dolly"
+    },
+    "hero": {
+     "scene": "sc-hero-closeup",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-orbit"
+    },
+    "specs": {
+     "scene": "sc-specs-one",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-lift"
+    },
+    "price": {
+     "scene": "sc-price-card",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-tilt"
+    },
+    "cta": {
+     "scene": "sc-cta-ticket",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-push"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-09-08",
+   "type": "ad",
+   "name": "مائدة اليوم · صباح صافي",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "دافئ",
+    "باستيل",
+    "فاتح"
+   ],
+   "desc": "نفق زوم • ملصق دائري • قائمة بأيقونات • فاتورة • زر نابض",
+   "palette": {
+    "bg": "#F1FAFF",
+    "bg2": "#e2f4ff",
+    "acc": "#2B5F8D",
+    "acc2": "#B3DFFF",
+    "ink": "#122C46",
+    "head": "#2B5F8D",
+    "card": "#F1FAFF",
+    "card_ink": "#122C46",
+    "tx": [
+     "#2B5F8D",
+     "#B3DFFF"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-harmattan",
+    "body": "font-readex-pro"
+   },
+   "bg": "bg-palette-atlas-3",
+   "frame": "fr-atlas-5",
+   "overlays": [],
+   "transitions": [
+    "tr-stack",
+    "tr-curtain",
+    "tr-tiles",
+    "tr-diag"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-sizzle"
+   ],
+   "music": "khaleeji",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-tunnel",
+     "text_fx": "tx-atlas-7",
+     "product_fx": "pr-orbit"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-1",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-lift"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-tilt"
+    },
+    "price": {
+     "scene": "sc-price-receipt",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-push"
+    },
+    "cta": {
+     "scene": "sc-cta-button",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-float"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-09-09",
+   "type": "ad",
+   "name": "مائدة اليوم · حبر المحيط",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "دافئ",
+    "أزرق",
+    "داكن"
+   ],
+   "desc": "ملصق مائل • طبق مع بخار • بطاقات مواصفات • شريط مائل • أسهم للأعلى",
+   "palette": {
+    "bg": "#0B163C",
+    "bg2": "#11265f",
+    "acc": "#2457CE",
+    "acc2": "#7DDCFF",
+    "ink": "#EDF8FF",
+    "head": "#7DDCFF",
+    "card": "#EDF8FF",
+    "card_ink": "#0B163C",
+    "tx": [
+     "#2457CE",
+     "#7DDCFF"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-katibeh",
+    "body": "font-ibm-plex-sans-arabic"
+   },
+   "bg": "bg-palette-atlas-4",
+   "frame": "fr-stories",
+   "overlays": [],
+   "transitions": [
+    "tr-rings",
+    "tr-split",
+    "tr-iris",
+    "tr-doors"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-sizzle"
+   ],
+   "music": "khaleeji",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-sticker",
+     "text_fx": "tx-atlas-0",
+     "product_fx": "pr-lift"
+    },
+    "hero": {
+     "scene": "sc-hero-plate",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-tilt"
+    },
+    "specs": {
+     "scene": "sc-specs-chips",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-push"
+    },
+    "price": {
+     "scene": "sc-price-ribbon",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-float"
+    },
+    "cta": {
+     "scene": "sc-cta-swipe",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-slide"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-09-10",
+   "type": "ad",
+   "name": "مائدة اليوم · صيف ساحلي",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "دافئ",
+    "أزرق",
+    "فاتح"
+   ],
+   "desc": "عنوان سينمائي • بطاقة مائلة • ميزة ميزة كبيرة • بطاقة معلّقة • بطاقة المتجر",
+   "palette": {
+    "bg": "#FFF5DA",
+    "bg2": "#e8f0e3",
+    "acc": "#275E91",
+    "acc2": "#9EE0FF",
+    "ink": "#162549",
+    "head": "#275E91",
+    "card": "#FFF5DA",
+    "card_ink": "#162549",
+    "tx": [
+     "#275E91",
+     "#9EE0FF"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-lateef",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-palette-atlas-5",
+   "frame": null,
+   "overlays": [],
+   "transitions": [
+    "tr-shutter",
+    "tr-slices",
+    "tr-blinds",
+    "tr-stack"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-sizzle"
+   ],
+   "music": "khaleeji",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-cine",
+     "text_fx": "tx-atlas-1",
+     "product_fx": "pr-tilt"
+    },
+    "hero": {
+     "scene": "sc-hero-card",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-push"
+    },
+    "specs": {
+     "scene": "sc-specs-one",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-float"
+    },
+    "price": {
+     "scene": "sc-price-tag",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-slide"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-rise"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-10-01",
+   "type": "ad",
+   "name": "ركن المقهى · زهرة الفلامنغو",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "هادئ",
+    "وردي",
+    "فاتح"
+   ],
+   "desc": "كلمات ضخمة • قوس المعرض • بطاقات تتراكم • شريط مائل • تذكرة عرض",
+   "palette": {
+    "bg": "#FFF4E7",
+    "bg2": "#ffdfd9",
+    "acc": "#B21858",
+    "acc2": "#FF9CAC",
+    "ink": "#39152B",
+    "head": "#B21858",
+    "card": "#FFF4E7",
+    "card_ink": "#39152B",
+    "tx": [
+     "#B21858",
+     "#FF9CAC"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-noto-naskh-arabic",
+    "body": "font-readex-pro"
+   },
+   "bg": "bg-palette-atlas-9",
+   "frame": "fr-soft",
+   "overlays": [],
+   "transitions": [
+    "tr-slices",
+    "tr-blinds",
+    "tr-stack",
+    "tr-curtain"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-pluck"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-big",
+     "text_fx": "tx-atlas-1",
+     "product_fx": "pr-push"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-0",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-float"
+    },
+    "specs": {
+     "scene": "sc-specs-stack",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-slide"
+    },
+    "price": {
+     "scene": "sc-price-ribbon",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-rise"
+    },
+    "cta": {
+     "scene": "sc-cta-ticket",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-dolly"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-10-02",
+   "type": "ad",
+   "name": "ركن المقهى · فلفل أحمر",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "هادئ",
+    "دافئ",
+    "داكن"
+   ],
+   "desc": "كلمات ضخمة • طبق مع بخار • قائمة بأيقونات • بطاقة معلّقة • زر نابض",
+   "palette": {
+    "bg": "#3F1117",
+    "bg2": "#59131b",
+    "acc": "#AD1926",
+    "acc2": "#FF9C88",
+    "ink": "#FFF0E8",
+    "head": "#FF9C88",
+    "card": "#FFF0E8",
+    "card_ink": "#3F1117",
+    "tx": [
+     "#AD1926",
+     "#FF9C88"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-qahiri",
+    "body": "font-ibm-plex-sans-arabic"
+   },
+   "bg": "bg-palette-atlas-10",
+   "frame": "fr-corners",
+   "overlays": [],
+   "transitions": [
+    "tr-tiles",
+    "tr-diag",
+    "tr-rings",
+    "tr-split"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-pluck"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-big",
+     "text_fx": "tx-atlas-2",
+     "product_fx": "pr-float"
+    },
+    "hero": {
+     "scene": "sc-hero-plate",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-slide"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-rise"
+    },
+    "price": {
+     "scene": "sc-price-tag",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-dolly"
+    },
+    "cta": {
+     "scene": "sc-cta-button",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-orbit"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-10-03",
+   "type": "ad",
+   "name": "ركن المقهى · فضة مصقولة",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "هادئ",
+    "محايد",
+    "فاتح"
+   ],
+   "desc": "كشف من الظلام • منصة عرض • بطاقات مواصفات • لوحة أنيقة • أسهم للأعلى",
+   "palette": {
+    "bg": "#F3F6F9",
+    "bg2": "#e5eaf0",
+    "acc": "#414F60",
+    "acc2": "#B7C5D5",
+    "ink": "#161C23",
+    "head": "#414F60",
+    "card": "#F3F6F9",
+    "card_ink": "#161C23",
+    "tx": [
+     "#414F60",
+     "#B7C5D5"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-rubik",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-palette-atlas-11",
+   "frame": "fr-atlas-0",
+   "overlays": [],
+   "transitions": [
+    "tr-iris",
+    "tr-doors",
+    "tr-shutter",
+    "tr-slices"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-pluck"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-reveal",
+     "text_fx": "tx-atlas-3",
+     "product_fx": "pr-slide"
+    },
+    "hero": {
+     "scene": "sc-hero-podium",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-rise"
+    },
+    "specs": {
+     "scene": "sc-specs-chips",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-dolly"
+    },
+    "price": {
+     "scene": "sc-price-plaque",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-orbit"
+    },
+    "cta": {
+     "scene": "sc-cta-swipe",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-lift"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-10-04",
+   "type": "ad",
+   "name": "ركن المقهى · ظل أزرق",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "هادئ",
+    "محايد",
+    "داكن"
+   ],
+   "desc": "علامة استفهام • منتج جانبي • بطاقات تتراكم • بطاقة السعر • بطاقة المتجر",
+   "palette": {
+    "bg": "#191E2A",
+    "bg2": "#232a39",
+    "acc": "#444E67",
+    "acc2": "#B8C4DD",
+    "ink": "#F2F5FD",
+    "head": "#B8C4DD",
+    "card": "#F2F5FD",
+    "card_ink": "#191E2A",
+    "tx": [
+     "#444E67",
+     "#B8C4DD"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-vibes",
+    "body": "font-almarai"
+   },
+   "bg": "bg-palette-atlas-0",
+   "frame": "fr-atlas-1",
+   "overlays": [],
+   "transitions": [
+    "tr-blinds",
+    "tr-stack",
+    "tr-curtain",
+    "tr-tiles"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-pluck"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-question",
+     "text_fx": "tx-atlas-4",
+     "product_fx": "pr-rise"
+    },
+    "hero": {
+     "scene": "sc-hero-side",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-dolly"
+    },
+    "specs": {
+     "scene": "sc-specs-stack",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-orbit"
+    },
+    "price": {
+     "scene": "sc-price-card",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-lift"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-tilt"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-10-05",
+   "type": "ad",
+   "name": "ركن المقهى · مهرجان الربيع",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "هادئ",
+    "حيوي",
+    "فاتح"
+   ],
+   "desc": "نصفين • قوس المعرض • قائمة بأيقونات • فاتورة • منتج صغير ونقطة",
+   "palette": {
+    "bg": "#FFF1EE",
+    "bg2": "#ffe1e2",
+    "acc": "#056054",
+    "acc2": "#FFADBB",
+    "ink": "#122C29",
+    "head": "#056054",
+    "card": "#FFF1EE",
+    "card_ink": "#122C29",
+    "tx": [
+     "#056054",
+     "#FFADBB"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-aref-ruqaa-ink",
+    "body": "font-ibm-plex-sans-arabic"
+   },
+   "bg": "bg-palette-atlas-1",
+   "frame": "fr-atlas-2",
+   "overlays": [],
+   "transitions": [
+    "tr-diag",
+    "tr-rings",
+    "tr-split",
+    "tr-iris"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-pluck"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-split",
+     "text_fx": "tx-atlas-5",
+     "product_fx": "pr-dolly"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-0",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-orbit"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-lift"
+    },
+    "price": {
+     "scene": "sc-price-receipt",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-tilt"
+    },
+    "cta": {
+     "scene": "sc-cta-mini",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-push"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-10-06",
+   "type": "ad",
+   "name": "ركن المقهى · ماء الورد",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "هادئ",
+    "باستيل",
+    "فاتح"
+   ],
+   "desc": "جدار كلمات • طبق مع بخار • بطاقات مواصفات • شريط مائل • تذكرة عرض",
+   "palette": {
+    "bg": "#FFF6FA",
+    "bg2": "#fdecf6",
+    "acc": "#844367",
+    "acc2": "#F6CCEA",
+    "ink": "#392234",
+    "head": "#844367",
+    "card": "#FFF6FA",
+    "card_ink": "#392234",
+    "tx": [
+     "#844367",
+     "#F6CCEA"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-cairo-play",
+    "body": "font-noto-sans-arabic"
+   },
+   "bg": "bg-palette-atlas-2",
+   "frame": "fr-atlas-3",
+   "overlays": [],
+   "transitions": [
+    "tr-doors",
+    "tr-shutter",
+    "tr-slices",
+    "tr-blinds"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-pluck"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-wall",
+     "text_fx": "tx-atlas-6",
+     "product_fx": "pr-orbit"
+    },
+    "hero": {
+     "scene": "sc-hero-plate",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-lift"
+    },
+    "specs": {
+     "scene": "sc-specs-chips",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-tilt"
+    },
+    "price": {
+     "scene": "sc-price-ribbon",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-push"
+    },
+    "cta": {
+     "scene": "sc-cta-ticket",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-float"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-10-07",
+   "type": "ad",
+   "name": "ركن المقهى · ثلج وفستق",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "هادئ",
+    "باستيل",
+    "فاتح"
+   ],
+   "desc": "نفق زوم • منصة عرض • بطاقات تتراكم • بطاقة معلّقة • زر نابض",
+   "palette": {
+    "bg": "#F9FDF1",
+    "bg2": "#f1fae2",
+    "acc": "#305B74",
+    "acc2": "#D8EFB3",
+    "ink": "#182D37",
+    "head": "#305B74",
+    "card": "#F9FDF1",
+    "card_ink": "#182D37",
+    "tx": [
+     "#305B74",
+     "#D8EFB3"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-handjet",
+    "body": "font-almarai"
+   },
+   "bg": "bg-palette-atlas-3",
+   "frame": "fr-atlas-4",
+   "overlays": [],
+   "transitions": [
+    "tr-stack",
+    "tr-curtain",
+    "tr-tiles",
+    "tr-diag"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-pluck"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-tunnel",
+     "text_fx": "tx-atlas-7",
+     "product_fx": "pr-lift"
+    },
+    "hero": {
+     "scene": "sc-hero-podium",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-tilt"
+    },
+    "specs": {
+     "scene": "sc-specs-stack",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-push"
+    },
+    "price": {
+     "scene": "sc-price-tag",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-float"
+    },
+    "cta": {
+     "scene": "sc-cta-button",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-slide"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-10-08",
+   "type": "ad",
+   "name": "ركن المقهى · موجة كهربائية",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "هادئ",
+    "أزرق",
+    "داكن"
+   ],
+   "desc": "ملصق مائل • منتج جانبي • قائمة بأيقونات • لوحة أنيقة • أسهم للأعلى",
+   "palette": {
+    "bg": "#091731",
+    "bg2": "#0b2253",
+    "acc": "#1145C0",
+    "acc2": "#52F4CF",
+    "ink": "#E6FFF7",
+    "head": "#52F4CF",
+    "card": "#E6FFF7",
+    "card_ink": "#091731",
+    "tx": [
+     "#1145C0",
+     "#52F4CF"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-jomhuria",
+    "body": "font-mada"
+   },
+   "bg": "bg-palette-atlas-4",
+   "frame": "fr-atlas-5",
+   "overlays": [],
+   "transitions": [
+    "tr-rings",
+    "tr-split",
+    "tr-iris",
+    "tr-doors"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-pluck"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-sticker",
+     "text_fx": "tx-atlas-0",
+     "product_fx": "pr-tilt"
+    },
+    "hero": {
+     "scene": "sc-hero-side",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-push"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-float"
+    },
+    "price": {
+     "scene": "sc-price-plaque",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-slide"
+    },
+    "cta": {
+     "scene": "sc-cta-swipe",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-rise"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-10-09",
+   "type": "ad",
+   "name": "ركن المقهى · مجرة ناعمة",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "هادئ",
+    "بنفسجي",
+    "فاتح"
+   ],
+   "desc": "عنوان سينمائي • قوس المعرض • بطاقات مواصفات • بطاقة السعر • بطاقة المتجر",
+   "palette": {
+    "bg": "#FFF0F8",
+    "bg2": "#ffe4f1",
+    "acc": "#67429C",
+    "acc2": "#FFBDDC",
+    "ink": "#1C1533",
+    "head": "#67429C",
+    "card": "#FFF0F8",
+    "card_ink": "#1C1533",
+    "tx": [
+     "#67429C",
+     "#FFBDDC"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-kufam",
+    "body": "font-noto-sans-arabic"
+   },
+   "bg": "bg-palette-atlas-5",
+   "frame": "fr-stories",
+   "overlays": [],
+   "transitions": [
+    "tr-shutter",
+    "tr-slices",
+    "tr-blinds",
+    "tr-stack"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-pluck"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-cine",
+     "text_fx": "tx-atlas-1",
+     "product_fx": "pr-push"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-0",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-float"
+    },
+    "specs": {
+     "scene": "sc-specs-chips",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-slide"
+    },
+    "price": {
+     "scene": "sc-price-card",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-rise"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-dolly"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-10-10",
+   "type": "ad",
+   "name": "ركن المقهى · غابة المطر",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "هادئ",
+    "أخضر",
+    "داكن"
+   ],
+   "desc": "كأنك تشوفه • طبق مع بخار • بطاقات تتراكم • فاتورة • منتج صغير ونقطة",
+   "palette": {
+    "bg": "#07291E",
+    "bg2": "#073727",
+    "acc": "#096544",
+    "acc2": "#86E4AF",
+    "ink": "#EDFFF4",
+    "head": "#86E4AF",
+    "card": "#EDFFF4",
+    "card_ink": "#07291E",
+    "tx": [
+     "#096544",
+     "#86E4AF"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-mirza",
+    "body": "font-vazirmatn"
+   },
+   "bg": "bg-palette-atlas-6",
+   "frame": null,
+   "overlays": [],
+   "transitions": [
+    "tr-curtain",
+    "tr-tiles",
+    "tr-diag",
+    "tr-rings"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-pluck"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-pov",
+     "text_fx": "tx-atlas-2",
+     "product_fx": "pr-float"
+    },
+    "hero": {
+     "scene": "sc-hero-plate",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-slide"
+    },
+    "specs": {
+     "scene": "sc-specs-stack",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-rise"
+    },
+    "price": {
+     "scene": "sc-price-receipt",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-dolly"
+    },
+    "cta": {
+     "scene": "sc-cta-mini",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-orbit"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-11-01",
+   "type": "ad",
+   "name": "وجبة سريعة · حجر وكتان",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "مرح",
+    "محايد",
+    "داكن"
+   ],
+   "desc": "كلمات ضخمة • دائرة وحلقة • شبكة بينتو • بطاقة السعر • زر نابض",
+   "palette": {
+    "bg": "#24221F",
+    "bg2": "#312e29",
+    "acc": "#595348",
+    "acc2": "#D4C5AC",
+    "ink": "#FAF8F1",
+    "head": "#D4C5AC",
+    "card": "#FAF8F1",
+    "card_ink": "#24221F",
+    "tx": [
+     "#595348",
+     "#D4C5AC"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-playpen-sans-arabic",
+    "body": "font-mada"
+   },
+   "bg": "bg-palette-atlas-10",
+   "frame": "fr-soft",
+   "overlays": [],
+   "transitions": [
+    "tr-tiles",
+    "tr-diag",
+    "tr-rings",
+    "tr-split"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-sizzle",
+    "snd-clap"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-big",
+     "text_fx": "tx-atlas-2",
+     "product_fx": "pr-slide"
+    },
+    "hero": {
+     "scene": "sc-hero-circle",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-rise"
+    },
+    "specs": {
+     "scene": "sc-specs-bento",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-dolly"
+    },
+    "price": {
+     "scene": "sc-price-card",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-orbit"
+    },
+    "cta": {
+     "scene": "sc-cta-button",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-lift"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-11-02",
+   "type": "ad",
+   "name": "وجبة سريعة · زيتون جاف",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "مرح",
+    "محايد",
+    "فاتح"
+   ],
+   "desc": "كشف من الظلام • بطاقات مروحة • ميزة ميزة كبيرة • فاتورة • أسهم للأعلى",
+   "palette": {
+    "bg": "#F3F6ED",
+    "bg2": "#e8ece0",
+    "acc": "#4A5741",
+    "acc2": "#C5CDB7",
+    "ink": "#21251F",
+    "head": "#4A5741",
+    "card": "#F3F6ED",
+    "card_ink": "#21251F",
+    "tx": [
+     "#4A5741",
+     "#C5CDB7"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-reem-kufi-fun",
+    "body": "font-noto-sans-arabic"
+   },
+   "bg": "bg-palette-atlas-11",
+   "frame": "fr-corners",
+   "overlays": [],
+   "transitions": [
+    "tr-iris",
+    "tr-doors",
+    "tr-shutter",
+    "tr-slices"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-sizzle",
+    "snd-clap"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-reveal",
+     "text_fx": "tx-atlas-3",
+     "product_fx": "pr-rise"
+    },
+    "hero": {
+     "scene": "sc-hero-fan",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-dolly"
+    },
+    "specs": {
+     "scene": "sc-specs-one",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-orbit"
+    },
+    "price": {
+     "scene": "sc-price-receipt",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-lift"
+    },
+    "cta": {
+     "scene": "sc-cta-swipe",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-tilt"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-11-03",
+   "type": "ad",
+   "name": "وجبة سريعة · حلوى زرقاء",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "مرح",
+    "حيوي",
+    "داكن"
+   ],
+   "desc": "علامة استفهام • صندوق العرض • بطاقات مواصفات • شريط مائل • بطاقة المتجر",
+   "palette": {
+    "bg": "#131641",
+    "bg2": "#191f63",
+    "acc": "#2B3ACE",
+    "acc2": "#FF9BDA",
+    "ink": "#FFF0FA",
+    "head": "#FF9BDA",
+    "card": "#FFF0FA",
+    "card_ink": "#131641",
+    "tx": [
+     "#2B3ACE",
+     "#FF9BDA"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-vazirmatn",
+    "body": "font-almarai"
+   },
+   "bg": "bg-palette-atlas-0",
+   "frame": "fr-atlas-0",
+   "overlays": [],
+   "transitions": [
+    "tr-blinds",
+    "tr-stack",
+    "tr-curtain",
+    "tr-tiles"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-sizzle",
+    "snd-clap"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-question",
+     "text_fx": "tx-atlas-4",
+     "product_fx": "pr-dolly"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-2",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-orbit"
+    },
+    "specs": {
+     "scene": "sc-specs-chips",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-lift"
+    },
+    "price": {
+     "scene": "sc-price-ribbon",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-tilt"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-push"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-11-04",
+   "type": "ad",
+   "name": "وجبة سريعة · نسيم الخوخ",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "مرح",
+    "باستيل",
+    "فاتح"
+   ],
+   "desc": "نصفين • طبق مع بخار • شبكة بينتو • بطاقة معلّقة • منتج صغير ونقطة",
+   "palette": {
+    "bg": "#FFF6EF",
+    "bg2": "#ffede4",
+    "acc": "#854D55",
+    "acc2": "#FFCFC3",
+    "ink": "#372528",
+    "head": "#854D55",
+    "card": "#FFF6EF",
+    "card_ink": "#372528",
+    "tx": [
+     "#854D55",
+     "#FFCFC3"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-zain",
+    "body": "font-mada"
+   },
+   "bg": "bg-palette-atlas-1",
+   "frame": "fr-atlas-1",
+   "overlays": [],
+   "transitions": [
+    "tr-diag",
+    "tr-rings",
+    "tr-split",
+    "tr-iris"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-sizzle",
+    "snd-clap"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-split",
+     "text_fx": "tx-atlas-5",
+     "product_fx": "pr-orbit"
+    },
+    "hero": {
+     "scene": "sc-hero-plate",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-lift"
+    },
+    "specs": {
+     "scene": "sc-specs-bento",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-tilt"
+    },
+    "price": {
+     "scene": "sc-price-tag",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-push"
+    },
+    "cta": {
+     "scene": "sc-cta-mini",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-float"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-11-05",
+   "type": "ad",
+   "name": "وجبة سريعة · حلوى القطن",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "مرح",
+    "باستيل",
+    "فاتح"
+   ],
+   "desc": "كلمات ضخمة • دائرة وحلقة • ميزة ميزة كبيرة • لوحة أنيقة • تذكرة عرض",
+   "palette": {
+    "bg": "#FFF7FE",
+    "bg2": "#ffecf8",
+    "acc": "#673884",
+    "acc2": "#FFC8E4",
+    "ink": "#2F2142",
+    "head": "#673884",
+    "card": "#FFF7FE",
+    "card_ink": "#2F2142",
+    "tx": [
+     "#673884",
+     "#FFC8E4"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-beiruti",
+    "body": "font-fustat"
+   },
+   "bg": "bg-palette-atlas-2",
+   "frame": "fr-atlas-2",
+   "overlays": [],
+   "transitions": [
+    "tr-doors",
+    "tr-shutter",
+    "tr-slices",
+    "tr-blinds"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-sizzle",
+    "snd-clap"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-big",
+     "text_fx": "tx-atlas-6",
+     "product_fx": "pr-lift"
+    },
+    "hero": {
+     "scene": "sc-hero-circle",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-tilt"
+    },
+    "specs": {
+     "scene": "sc-specs-one",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-push"
+    },
+    "price": {
+     "scene": "sc-price-plaque",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-float"
+    },
+    "cta": {
+     "scene": "sc-cta-ticket",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-slide"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-11-06",
+   "type": "ad",
+   "name": "وجبة سريعة · شراع مرجاني",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "مرح",
+    "أزرق",
+    "فاتح"
+   ],
+   "desc": "نفق زوم • بطاقات مروحة • بطاقات مواصفات • بطاقة السعر • زر نابض",
+   "palette": {
+    "bg": "#FFF2EF",
+    "bg2": "#ffe0da",
+    "acc": "#344FA2",
+    "acc2": "#FFA998",
+    "ink": "#17234B",
+    "head": "#344FA2",
+    "card": "#FFF2EF",
+    "card_ink": "#17234B",
+    "tx": [
+     "#344FA2",
+     "#FFA998"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-fustat",
+    "body": "font-vazirmatn"
+   },
+   "bg": "bg-palette-atlas-3",
+   "frame": "fr-atlas-3",
+   "overlays": [],
+   "transitions": [
+    "tr-stack",
+    "tr-curtain",
+    "tr-tiles",
+    "tr-diag"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-sizzle",
+    "snd-clap"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-tunnel",
+     "text_fx": "tx-atlas-7",
+     "product_fx": "pr-tilt"
+    },
+    "hero": {
+     "scene": "sc-hero-fan",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-push"
+    },
+    "specs": {
+     "scene": "sc-specs-chips",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-float"
+    },
+    "price": {
+     "scene": "sc-price-card",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-slide"
+    },
+    "cta": {
+     "scene": "sc-cta-button",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-rise"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-11-07",
+   "type": "ad",
+   "name": "وجبة سريعة · زهرة البرقوق",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "مرح",
+    "بنفسجي",
+    "داكن"
+   ],
+   "desc": "ملصق مائل • صندوق العرض • شبكة بينتو • فاتورة • أسهم للأعلى",
+   "palette": {
+    "bg": "#311635",
+    "bg2": "#441b45",
+    "acc": "#812C77",
+    "acc2": "#F3ACDF",
+    "ink": "#FFF0FC",
+    "head": "#F3ACDF",
+    "card": "#FFF0FC",
+    "card_ink": "#311635",
+    "tx": [
+     "#812C77",
+     "#F3ACDF"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-ibm-plex-sans-arabic",
+    "body": "font-readex-pro"
+   },
+   "bg": "bg-palette-atlas-4",
+   "frame": "fr-atlas-4",
+   "overlays": [],
+   "transitions": [
+    "tr-rings",
+    "tr-split",
+    "tr-iris",
+    "tr-doors"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-sizzle",
+    "snd-clap"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-sticker",
+     "text_fx": "tx-atlas-0",
+     "product_fx": "pr-push"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-2",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-float"
+    },
+    "specs": {
+     "scene": "sc-specs-bento",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-slide"
+    },
+    "price": {
+     "scene": "sc-price-receipt",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-rise"
+    },
+    "cta": {
+     "scene": "sc-cta-swipe",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-dolly"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-11-08",
+   "type": "ad",
+   "name": "وجبة سريعة · أمواج ليلكية",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "مرح",
+    "بنفسجي",
+    "فاتح"
+   ],
+   "desc": "عنوان سينمائي • طبق مع بخار • ميزة ميزة كبيرة • شريط مائل • بطاقة المتجر",
+   "palette": {
+    "bg": "#F7F4FF",
+    "bg2": "#e7e4fe",
+    "acc": "#4E418C",
+    "acc2": "#B6B2F9",
+    "ink": "#271945",
+    "head": "#4E418C",
+    "card": "#F7F4FF",
+    "card_ink": "#271945",
+    "tx": [
+     "#4E418C",
+     "#B6B2F9"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-katibeh",
+    "body": "font-fustat"
+   },
+   "bg": "bg-palette-atlas-5",
+   "frame": "fr-atlas-5",
+   "overlays": [],
+   "transitions": [
+    "tr-shutter",
+    "tr-slices",
+    "tr-blinds",
+    "tr-stack"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-sizzle",
+    "snd-clap"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-cine",
+     "text_fx": "tx-atlas-1",
+     "product_fx": "pr-float"
+    },
+    "hero": {
+     "scene": "sc-hero-plate",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-slide"
+    },
+    "specs": {
+     "scene": "sc-specs-one",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-rise"
+    },
+    "price": {
+     "scene": "sc-price-ribbon",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-dolly"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-orbit"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-11-09",
+   "type": "ad",
+   "name": "وجبة سريعة · فستق وكريمة",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "مرح",
+    "أخضر",
+    "داكن"
+   ],
+   "desc": "كأنك تشوفه • دائرة وحلقة • بطاقات مواصفات • بطاقة معلّقة • منتج صغير ونقطة",
+   "palette": {
+    "bg": "#1B3027",
+    "bg2": "#213c2f",
+    "acc": "#356249",
+    "acc2": "#B4E5A8",
+    "ink": "#F8FBEF",
+    "head": "#B4E5A8",
+    "card": "#F8FBEF",
+    "card_ink": "#1B3027",
+    "tx": [
+     "#356249",
+     "#B4E5A8"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-markazi-text",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-palette-atlas-6",
+   "frame": "fr-stories",
+   "overlays": [],
+   "transitions": [
+    "tr-curtain",
+    "tr-tiles",
+    "tr-diag",
+    "tr-rings"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-sizzle",
+    "snd-clap"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-pov",
+     "text_fx": "tx-atlas-2",
+     "product_fx": "pr-slide"
+    },
+    "hero": {
+     "scene": "sc-hero-circle",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-rise"
+    },
+    "specs": {
+     "scene": "sc-specs-chips",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-dolly"
+    },
+    "price": {
+     "scene": "sc-price-tag",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-orbit"
+    },
+    "cta": {
+     "scene": "sc-cta-mini",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-lift"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-11-10",
+   "type": "ad",
+   "name": "وجبة سريعة · توت ومشمش",
+   "industry": [
+    "restaurant"
+   ],
+   "tags": [
+    "مرح",
+    "وردي",
+    "فاتح"
+   ],
+   "desc": "كلمات ضخمة • بطاقات مروحة • شبكة بينتو • لوحة أنيقة • تذكرة عرض",
+   "palette": {
+    "bg": "#FFF5E7",
+    "bg2": "#ffe8d3",
+    "acc": "#982955",
+    "acc2": "#FFBD95",
+    "ink": "#431931",
+    "head": "#982955",
+    "card": "#FFF5E7",
+    "card_ink": "#431931",
+    "tx": [
+     "#982955",
+     "#FFBD95"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-noto-naskh-arabic",
+    "body": "font-readex-pro"
+   },
+   "bg": "bg-palette-atlas-7",
+   "frame": null,
+   "overlays": [],
+   "transitions": [
+    "tr-split",
+    "tr-iris",
+    "tr-doors",
+    "tr-shutter"
+   ],
+   "sounds": [
+    "snd-pack-punchy",
+    "snd-sizzle",
+    "snd-clap"
+   ],
+   "music": "trap",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-big",
+     "text_fx": "tx-atlas-3",
+     "product_fx": "pr-rise"
+    },
+    "hero": {
+     "scene": "sc-hero-fan",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-dolly"
+    },
+    "specs": {
+     "scene": "sc-specs-bento",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-orbit"
+    },
+    "price": {
+     "scene": "sc-price-plaque",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-lift"
+    },
+    "cta": {
+     "scene": "sc-cta-ticket",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-tilt"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-12-01",
+   "type": "ad",
+   "name": "دار العطور · سباق ليلي",
+   "industry": [
+    "brand"
+   ],
+   "tags": [
+    "فخم",
+    "حيوي",
+    "فاتح"
+   ],
+   "desc": "كشف من الظلام • منصة عرض • خطوط تشير للمنتج • بطاقة معلّقة • أسهم للأعلى",
+   "palette": {
+    "bg": "#FFF2ED",
+    "bg2": "#ffdbce",
+    "acc": "#334476",
+    "acc2": "#FF946A",
+    "ink": "#101625",
+    "head": "#334476",
+    "card": "#FFF2ED",
+    "card_ink": "#101625",
+    "tx": [
+     "#334476",
+     "#FF946A"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-qahiri",
+    "body": "font-fustat"
+   },
+   "bg": "bg-palette-atlas-11",
+   "frame": "fr-soft",
+   "overlays": [],
+   "transitions": [
+    "tr-iris",
+    "tr-doors",
+    "tr-shutter",
+    "tr-slices"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-glass"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-reveal",
+     "text_fx": "tx-atlas-3",
+     "product_fx": "pr-dolly"
+    },
+    "hero": {
+     "scene": "sc-hero-podium",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-orbit"
+    },
+    "specs": {
+     "scene": "sc-specs-callouts",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-lift"
+    },
+    "price": {
+     "scene": "sc-price-tag",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-tilt"
+    },
+    "cta": {
+     "scene": "sc-cta-swipe",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-push"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-12-02",
+   "type": "ad",
+   "name": "دار العطور · لافندر وحليب",
+   "industry": [
+    "brand"
+   ],
+   "tags": [
+    "فخم",
+    "باستيل",
+    "فاتح"
+   ],
+   "desc": "علامة استفهام • قوس المعرض • ميزة ميزة كبيرة • لوحة أنيقة • بطاقة المتجر",
+   "palette": {
+    "bg": "#F8F5FF",
+    "bg2": "#efeaff",
+    "acc": "#55468B",
+    "acc2": "#D3C7FF",
+    "ink": "#262043",
+    "head": "#55468B",
+    "card": "#F8F5FF",
+    "card_ink": "#262043",
+    "tx": [
+     "#55468B",
+     "#D3C7FF"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-scheherazade-new",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-palette-atlas-0",
+   "frame": "fr-corners",
+   "overlays": [],
+   "transitions": [
+    "tr-blinds",
+    "tr-stack",
+    "tr-curtain",
+    "tr-tiles"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-glass"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-question",
+     "text_fx": "tx-atlas-4",
+     "product_fx": "pr-orbit"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-0",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-lift"
+    },
+    "specs": {
+     "scene": "sc-specs-one",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-tilt"
+    },
+    "price": {
+     "scene": "sc-price-plaque",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-push"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-float"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-12-03",
+   "type": "ad",
+   "name": "دار العطور · حديقة ليلك",
+   "industry": [
+    "brand"
+   ],
+   "tags": [
+    "فخم",
+    "باستيل",
+    "فاتح"
+   ],
+   "desc": "نصفين • دائرة وحلقة • قائمة بأيقونات • بطاقة السعر • منتج صغير ونقطة",
+   "palette": {
+    "bg": "#F5FCF8",
+    "bg2": "#e9f8f0",
+    "acc": "#584589",
+    "acc2": "#C4EAD6",
+    "ink": "#26213A",
+    "head": "#584589",
+    "card": "#F5FCF8",
+    "card_ink": "#26213A",
+    "tx": [
+     "#584589",
+     "#C4EAD6"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-vibes",
+    "body": "font-readex-pro"
+   },
+   "bg": "bg-palette-atlas-1",
+   "frame": "fr-atlas-0",
+   "overlays": [],
+   "transitions": [
+    "tr-diag",
+    "tr-rings",
+    "tr-split",
+    "tr-iris"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-glass"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-split",
+     "text_fx": "tx-atlas-5",
+     "product_fx": "pr-lift"
+    },
+    "hero": {
+     "scene": "sc-hero-circle",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-tilt"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-push"
+    },
+    "price": {
+     "scene": "sc-price-card",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-float"
+    },
+    "cta": {
+     "scene": "sc-cta-mini",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-slide"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-12-04",
+   "type": "ad",
+   "name": "دار العطور · أفق مشمس",
+   "industry": [
+    "brand"
+   ],
+   "tags": [
+    "فخم",
+    "أزرق",
+    "داكن"
+   ],
+   "desc": "جدار كلمات • لقطة مقرّبة • خطوط تشير للمنتج • فاتورة • تذكرة عرض",
+   "palette": {
+    "bg": "#102654",
+    "bg2": "#142f69",
+    "acc": "#224CAA",
+    "acc2": "#FFCE69",
+    "ink": "#FFF5DD",
+    "head": "#FFCE69",
+    "card": "#FFF5DD",
+    "card_ink": "#102654",
+    "tx": [
+     "#224CAA",
+     "#FFCE69"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-alexandria",
+    "body": "font-ibm-plex-sans-arabic"
+   },
+   "bg": "bg-palette-atlas-2",
+   "frame": "fr-atlas-1",
+   "overlays": [],
+   "transitions": [
+    "tr-doors",
+    "tr-shutter",
+    "tr-slices",
+    "tr-blinds"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-glass"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-wall",
+     "text_fx": "tx-atlas-6",
+     "product_fx": "pr-tilt"
+    },
+    "hero": {
+     "scene": "sc-hero-closeup",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-push"
+    },
+    "specs": {
+     "scene": "sc-specs-callouts",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-float"
+    },
+    "price": {
+     "scene": "sc-price-receipt",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-slide"
+    },
+    "cta": {
+     "scene": "sc-cta-ticket",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-rise"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-12-05",
+   "type": "ad",
+   "name": "دار العطور · هالة قمر",
+   "industry": [
+    "brand"
+   ],
+   "tags": [
+    "فخم",
+    "بنفسجي",
+    "فاتح"
+   ],
+   "desc": "نفق زوم • منصة عرض • ميزة ميزة كبيرة • شريط مائل • زر نابض",
+   "palette": {
+    "bg": "#EDF6FF",
+    "bg2": "#dfeeff",
+    "acc": "#54329F",
+    "acc2": "#B3D5FF",
+    "ink": "#1F1640",
+    "head": "#54329F",
+    "card": "#EDF6FF",
+    "card_ink": "#1F1640",
+    "tx": [
+     "#54329F",
+     "#B3D5FF"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-cairo-play",
+    "body": "font-tajawal"
+   },
+   "bg": "bg-palette-atlas-3",
+   "frame": "fr-atlas-2",
+   "overlays": [],
+   "transitions": [
+    "tr-stack",
+    "tr-curtain",
+    "tr-tiles",
+    "tr-diag"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-glass"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-tunnel",
+     "text_fx": "tx-atlas-7",
+     "product_fx": "pr-push"
+    },
+    "hero": {
+     "scene": "sc-hero-podium",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-float"
+    },
+    "specs": {
+     "scene": "sc-specs-one",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-slide"
+    },
+    "price": {
+     "scene": "sc-price-ribbon",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-rise"
+    },
+    "cta": {
+     "scene": "sc-cta-button",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-dolly"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-12-06",
+   "type": "ad",
+   "name": "دار العطور · نيزك وردي",
+   "industry": [
+    "brand"
+   ],
+   "tags": [
+    "فخم",
+    "بنفسجي",
+    "داكن"
+   ],
+   "desc": "كلمات ضخمة • قوس المعرض • قائمة بأيقونات • بطاقة معلّقة • أسهم للأعلى",
+   "palette": {
+    "bg": "#1C0E38",
+    "bg2": "#2f1458",
+    "acc": "#6B29BF",
+    "acc2": "#FF96D6",
+    "ink": "#FFEFF9",
+    "head": "#FF96D6",
+    "card": "#FFEFF9",
+    "card_ink": "#1C0E38",
+    "tx": [
+     "#6B29BF",
+     "#FF96D6"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-harmattan",
+    "body": "font-almarai"
+   },
+   "bg": "bg-palette-atlas-4",
+   "frame": "fr-atlas-3",
+   "overlays": [],
+   "transitions": [
+    "tr-rings",
+    "tr-split",
+    "tr-iris",
+    "tr-doors"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-glass"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-big",
+     "text_fx": "tx-atlas-0",
+     "product_fx": "pr-float"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-0",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-slide"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-rise"
+    },
+    "price": {
+     "scene": "sc-price-tag",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-dolly"
+    },
+    "cta": {
+     "scene": "sc-cta-swipe",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-orbit"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-12-07",
+   "type": "ad",
+   "name": "دار العطور · نخيل الواحة",
+   "industry": [
+    "brand"
+   ],
+   "tags": [
+    "فخم",
+    "أخضر",
+    "فاتح"
+   ],
+   "desc": "عنوان سينمائي • دائرة وحلقة • خطوط تشير للمنتج • لوحة أنيقة • بطاقة المتجر",
+   "palette": {
+    "bg": "#FFF2D7",
+    "bg2": "#fde5bf",
+    "acc": "#1B613A",
+    "acc2": "#F6BD72",
+    "ink": "#112B1E",
+    "head": "#1B613A",
+    "card": "#FFF2D7",
+    "card_ink": "#112B1E",
+    "tx": [
+     "#1B613A",
+     "#F6BD72"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-jomhuria",
+    "body": "font-ibm-plex-sans-arabic"
+   },
+   "bg": "bg-palette-atlas-5",
+   "frame": "fr-atlas-4",
+   "overlays": [],
+   "transitions": [
+    "tr-shutter",
+    "tr-slices",
+    "tr-blinds",
+    "tr-stack"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-glass"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-cine",
+     "text_fx": "tx-atlas-1",
+     "product_fx": "pr-slide"
+    },
+    "hero": {
+     "scene": "sc-hero-circle",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-rise"
+    },
+    "specs": {
+     "scene": "sc-specs-callouts",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-dolly"
+    },
+    "price": {
+     "scene": "sc-price-plaque",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-orbit"
+    },
+    "cta": {
+     "scene": "sc-cta-card",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-lift"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-12-08",
+   "type": "ad",
+   "name": "دار العطور · قطن سكري",
+   "industry": [
+    "brand"
+   ],
+   "tags": [
+    "فخم",
+    "وردي",
+    "داكن"
+   ],
+   "desc": "كأنك تشوفه • لقطة مقرّبة • ميزة ميزة كبيرة • بطاقة السعر • منتج صغير ونقطة",
+   "palette": {
+    "bg": "#2E183B",
+    "bg2": "#461e48",
+    "acc": "#903173",
+    "acc2": "#EEB5FF",
+    "ink": "#FEF1FF",
+    "head": "#EEB5FF",
+    "card": "#FEF1FF",
+    "card_ink": "#2E183B",
+    "tx": [
+     "#903173",
+     "#EEB5FF"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-lateef",
+    "body": "font-noto-sans-arabic"
+   },
+   "bg": "bg-palette-atlas-6",
+   "frame": "fr-atlas-5",
+   "overlays": [],
+   "transitions": [
+    "tr-curtain",
+    "tr-tiles",
+    "tr-diag",
+    "tr-rings"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-glass"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-pov",
+     "text_fx": "tx-atlas-2",
+     "product_fx": "pr-rise"
+    },
+    "hero": {
+     "scene": "sc-hero-closeup",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-dolly"
+    },
+    "specs": {
+     "scene": "sc-specs-one",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-orbit"
+    },
+    "price": {
+     "scene": "sc-price-card",
+     "text_fx": "tx-blur",
+     "product_fx": "pr-lift"
+    },
+    "cta": {
+     "scene": "sc-cta-mini",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-tilt"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-12-09",
+   "type": "ad",
+   "name": "دار العطور · كرز وثلج",
+   "industry": [
+    "brand"
+   ],
+   "tags": [
+    "فخم",
+    "وردي",
+    "فاتح"
+   ],
+   "desc": "كلمات ضخمة • منصة عرض • قائمة بأيقونات • فاتورة • تذكرة عرض",
+   "palette": {
+    "bg": "#F0FAFF",
+    "bg2": "#e1f3ff",
+    "acc": "#953453",
+    "acc2": "#B2DDFF",
+    "ink": "#3C182A",
+    "head": "#953453",
+    "card": "#F0FAFF",
+    "card_ink": "#3C182A",
+    "tx": [
+     "#953453",
+     "#B2DDFF"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-mirza",
+    "body": "font-almarai"
+   },
+   "bg": "bg-palette-atlas-7",
+   "frame": "fr-stories",
+   "overlays": [],
+   "transitions": [
+    "tr-split",
+    "tr-iris",
+    "tr-doors",
+    "tr-shutter"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-glass"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-big",
+     "text_fx": "tx-atlas-3",
+     "product_fx": "pr-dolly"
+    },
+    "hero": {
+     "scene": "sc-hero-podium",
+     "text_fx": "tx-slide-r",
+     "product_fx": "pr-orbit"
+    },
+    "specs": {
+     "scene": "sc-specs-list",
+     "text_fx": "tx-underline",
+     "product_fx": "pr-lift"
+    },
+    "price": {
+     "scene": "sc-price-receipt",
+     "text_fx": "tx-pop",
+     "product_fx": "pr-tilt"
+    },
+    "cta": {
+     "scene": "sc-cta-ticket",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-push"
+    }
+   }
+  },
+  {
+   "id": "ad-atlas-12-10",
+   "type": "ad",
+   "name": "دار العطور · طين وسماء",
+   "industry": [
+    "brand"
+   ],
+   "tags": [
+    "فخم",
+    "دافئ",
+    "داكن"
+   ],
+   "desc": "كلمات ضخمة • قوس المعرض • خطوط تشير للمنتج • شريط مائل • زر نابض",
+   "palette": {
+    "bg": "#361F20",
+    "bg2": "#4d2724",
+    "acc": "#943F32",
+    "acc2": "#9DDDEA",
+    "ink": "#ECFBFC",
+    "head": "#9DDDEA",
+    "card": "#ECFBFC",
+    "card_ink": "#361F20",
+    "tx": [
+     "#943F32",
+     "#9DDDEA"
+    ],
+    "fixed": true
+   },
+   "fonts": {
+    "head": "font-playpen-sans-arabic",
+    "body": "font-mada"
+   },
+   "bg": "bg-palette-atlas-8",
+   "frame": null,
+   "overlays": [],
+   "transitions": [
+    "tr-slices",
+    "tr-blinds",
+    "tr-stack",
+    "tr-curtain"
+   ],
+   "sounds": [
+    "snd-pack-soft",
+    "snd-glass"
+   ],
+   "music": "lofi",
+   "scenes": {
+    "hook": {
+     "scene": "sc-hook-big",
+     "text_fx": "tx-atlas-4",
+     "product_fx": "pr-orbit"
+    },
+    "hero": {
+     "scene": "sc-hero-atlas-0",
+     "text_fx": "tx-cinema",
+     "product_fx": "pr-lift"
+    },
+    "specs": {
+     "scene": "sc-specs-callouts",
+     "text_fx": "tx-fade",
+     "product_fx": "pr-tilt"
+    },
+    "price": {
+     "scene": "sc-price-ribbon",
+     "text_fx": "tx-mask-up",
+     "product_fx": "pr-push"
+    },
+    "cta": {
+     "scene": "sc-cta-button",
+     "text_fx": "tx-rise",
+     "product_fx": "pr-float"
+    }
+   }
+  }
+ ]
+}

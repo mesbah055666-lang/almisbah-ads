@@ -1,0 +1,1306 @@
+{
+ "format": "misbah-pack",
+ "version": 1,
+ "name": "حروف عربية",
+ "items": [
+  {
+   "id": "font-alexandria",
+   "name": "الإسكندرية",
+   "family": "Alexandria",
+   "name_en": "Alexandria",
+   "type": "font",
+   "tags": [
+    "عصري",
+    "عربي"
+   ],
+   "license": "OFL-1.1",
+   "faces": [
+    {
+     "src": "library/assets/fonts/alexandria-arabic-700-normal.woff2",
+     "weight": 700,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/alexandria-latin-700-normal.woff2",
+     "weight": 700
+    },
+    {
+     "src": "library/assets/fonts/alexandria-arabic-900-normal.woff2",
+     "weight": 900,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/alexandria-latin-900-normal.woff2",
+     "weight": 900
+    }
+   ]
+  },
+  {
+   "id": "font-beiruti",
+   "name": "بيروتي",
+   "family": "Beiruti",
+   "name_en": "Beiruti",
+   "type": "font",
+   "tags": [
+    "عصري",
+    "عربي"
+   ],
+   "license": "OFL-1.1",
+   "faces": [
+    {
+     "src": "library/assets/fonts/beiruti-arabic-700-normal.woff2",
+     "weight": 700,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/beiruti-latin-700-normal.woff2",
+     "weight": 700
+    },
+    {
+     "src": "library/assets/fonts/beiruti-arabic-900-normal.woff2",
+     "weight": 900,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/beiruti-latin-900-normal.woff2",
+     "weight": 900
+    }
+   ]
+  },
+  {
+   "id": "font-cairo-play",
+   "name": "القاهرة بلاي",
+   "family": "Cairo Play",
+   "name_en": "Cairo Play",
+   "type": "font",
+   "tags": [
+    "مرح",
+    "عربي"
+   ],
+   "license": "OFL-1.1",
+   "faces": [
+    {
+     "src": "library/assets/fonts/cairo-play-arabic-700-normal.woff2",
+     "weight": 700,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/cairo-play-latin-700-normal.woff2",
+     "weight": 700
+    },
+    {
+     "src": "library/assets/fonts/cairo-play-arabic-1000-normal.woff2",
+     "weight": 1000,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/cairo-play-latin-1000-normal.woff2",
+     "weight": 1000
+    }
+   ],
+   "display_only": true
+  },
+  {
+   "id": "font-fustat",
+   "name": "الفسطاط",
+   "family": "Fustat",
+   "name_en": "Fustat",
+   "type": "font",
+   "tags": [
+    "عصري",
+    "عربي"
+   ],
+   "license": "OFL-1.1",
+   "faces": [
+    {
+     "src": "library/assets/fonts/fustat-arabic-700-normal.woff2",
+     "weight": 700,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/fustat-latin-700-normal.woff2",
+     "weight": 700
+    },
+    {
+     "src": "library/assets/fonts/fustat-arabic-800-normal.woff2",
+     "weight": 800,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/fustat-latin-800-normal.woff2",
+     "weight": 800
+    }
+   ]
+  },
+  {
+   "id": "font-handjet",
+   "name": "هاندجت",
+   "family": "Handjet",
+   "name_en": "Handjet",
+   "type": "font",
+   "tags": [
+    "مرح",
+    "عربي"
+   ],
+   "license": "OFL-1.1",
+   "faces": [
+    {
+     "src": "library/assets/fonts/handjet-arabic-700-normal.woff2",
+     "weight": 700,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/handjet-latin-700-normal.woff2",
+     "weight": 700
+    },
+    {
+     "src": "library/assets/fonts/handjet-arabic-900-normal.woff2",
+     "weight": 900,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/handjet-latin-900-normal.woff2",
+     "weight": 900
+    }
+   ],
+   "display_only": true
+  },
+  {
+   "id": "font-harmattan",
+   "name": "هرمتان",
+   "family": "Harmattan",
+   "name_en": "Harmattan",
+   "type": "font",
+   "tags": [
+    "عصري",
+    "عربي"
+   ],
+   "license": "OFL-1.1",
+   "faces": [
+    {
+     "src": "library/assets/fonts/harmattan-arabic-700-normal.woff2",
+     "weight": 700,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/harmattan-latin-700-normal.woff2",
+     "weight": 700
+    }
+   ],
+   "display_only": true
+  },
+  {
+   "id": "font-ibm-plex-sans-arabic",
+   "name": "آي بي إم بلكس عربي",
+   "family": "IBM Plex Sans Arabic",
+   "name_en": "IBM Plex Sans Arabic",
+   "type": "font",
+   "tags": [
+    "عصري",
+    "عربي"
+   ],
+   "license": "OFL-1.1",
+   "faces": [
+    {
+     "src": "library/assets/fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2",
+     "weight": 700,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/ibm-plex-sans-arabic-latin-700-normal.woff2",
+     "weight": 700
+    }
+   ]
+  },
+  {
+   "id": "font-jomhuria",
+   "name": "جمهورية",
+   "family": "Jomhuria",
+   "name_en": "Jomhuria",
+   "type": "font",
+   "tags": [
+    "مرح",
+    "عربي"
+   ],
+   "license": "OFL-1.1",
+   "faces": [
+    {
+     "src": "library/assets/fonts/jomhuria-arabic-400-normal.woff2",
+     "weight": 400,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/jomhuria-latin-400-normal.woff2",
+     "weight": 400
+    }
+   ],
+   "display_only": true
+  },
+  {
+   "id": "font-katibeh",
+   "name": "كتيبة",
+   "family": "Katibeh",
+   "name_en": "Katibeh",
+   "type": "font",
+   "tags": [
+    "تراثي",
+    "عربي"
+   ],
+   "license": "OFL-1.1",
+   "faces": [
+    {
+     "src": "library/assets/fonts/katibeh-arabic-400-normal.woff2",
+     "weight": 400,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/katibeh-latin-400-normal.woff2",
+     "weight": 400
+    }
+   ],
+   "display_only": true
+  },
+  {
+   "id": "font-kufam",
+   "name": "كوفام",
+   "family": "Kufam",
+   "name_en": "Kufam",
+   "type": "font",
+   "tags": [
+    "عصري",
+    "عربي"
+   ],
+   "license": "OFL-1.1",
+   "faces": [
+    {
+     "src": "library/assets/fonts/kufam-arabic-700-normal.woff2",
+     "weight": 700,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/kufam-latin-700-normal.woff2",
+     "weight": 700
+    },
+    {
+     "src": "library/assets/fonts/kufam-arabic-900-normal.woff2",
+     "weight": 900,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/kufam-latin-900-normal.woff2",
+     "weight": 900
+    }
+   ],
+   "display_only": true
+  },
+  {
+   "id": "font-lateef",
+   "name": "لطيف",
+   "family": "Lateef",
+   "name_en": "Lateef",
+   "type": "font",
+   "tags": [
+    "تراثي",
+    "عربي"
+   ],
+   "license": "OFL-1.1",
+   "faces": [
+    {
+     "src": "library/assets/fonts/lateef-arabic-700-normal.woff2",
+     "weight": 700,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/lateef-latin-700-normal.woff2",
+     "weight": 700
+    },
+    {
+     "src": "library/assets/fonts/lateef-arabic-800-normal.woff2",
+     "weight": 800,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/lateef-latin-800-normal.woff2",
+     "weight": 800
+    }
+   ],
+   "display_only": true
+  },
+  {
+   "id": "font-markazi-text",
+   "name": "مركزي",
+   "family": "Markazi Text",
+   "name_en": "Markazi Text",
+   "type": "font",
+   "tags": [
+    "تراثي",
+    "عربي"
+   ],
+   "license": "OFL-1.1",
+   "faces": [
+    {
+     "src": "library/assets/fonts/markazi-text-arabic-700-normal.woff2",
+     "weight": 700,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/markazi-text-latin-700-normal.woff2",
+     "weight": 700
+    }
+   ],
+   "display_only": true
+  },
+  {
+   "id": "font-mirza",
+   "name": "ميرزا",
+   "family": "Mirza",
+   "name_en": "Mirza",
+   "type": "font",
+   "tags": [
+    "تراثي",
+    "عربي"
+   ],
+   "license": "OFL-1.1",
+   "faces": [
+    {
+     "src": "library/assets/fonts/mirza-arabic-700-normal.woff2",
+     "weight": 700,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/mirza-latin-700-normal.woff2",
+     "weight": 700
+    }
+   ],
+   "display_only": true
+  },
+  {
+   "id": "font-noto-naskh-arabic",
+   "name": "نوتو نسخ",
+   "family": "Noto Naskh Arabic",
+   "name_en": "Noto Naskh Arabic",
+   "type": "font",
+   "tags": [
+    "تراثي",
+    "عربي"
+   ],
+   "license": "OFL-1.1",
+   "faces": [
+    {
+     "src": "library/assets/fonts/noto-naskh-arabic-arabic-700-normal.woff2",
+     "weight": 700,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/noto-naskh-arabic-latin-700-normal.woff2",
+     "weight": 700
+    }
+   ]
+  },
+  {
+   "id": "font-noto-sans-arabic",
+   "name": "نوتو سانس عربي",
+   "family": "Noto Sans Arabic",
+   "name_en": "Noto Sans Arabic",
+   "type": "font",
+   "tags": [
+    "عصري",
+    "عربي"
+   ],
+   "license": "OFL-1.1",
+   "faces": [
+    {
+     "src": "library/assets/fonts/noto-sans-arabic-arabic-700-normal.woff2",
+     "weight": 700,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/noto-sans-arabic-latin-700-normal.woff2",
+     "weight": 700
+    },
+    {
+     "src": "library/assets/fonts/noto-sans-arabic-arabic-900-normal.woff2",
+     "weight": 900,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/noto-sans-arabic-latin-900-normal.woff2",
+     "weight": 900
+    }
+   ]
+  },
+  {
+   "id": "font-playpen-sans-arabic",
+   "name": "بلاي بن عربي",
+   "family": "Playpen Sans Arabic",
+   "name_en": "Playpen Sans Arabic",
+   "type": "font",
+   "tags": [
+    "مرح",
+    "عربي"
+   ],
+   "license": "OFL-1.1",
+   "faces": [
+    {
+     "src": "library/assets/fonts/playpen-sans-arabic-arabic-700-normal.woff2",
+     "weight": 700,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/playpen-sans-arabic-latin-700-normal.woff2",
+     "weight": 700
+    },
+    {
+     "src": "library/assets/fonts/playpen-sans-arabic-arabic-800-normal.woff2",
+     "weight": 800,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/playpen-sans-arabic-latin-800-normal.woff2",
+     "weight": 800
+    }
+   ],
+   "display_only": true
+  },
+  {
+   "id": "font-qahiri",
+   "name": "قاهري",
+   "family": "Qahiri",
+   "name_en": "Qahiri",
+   "type": "font",
+   "tags": [
+    "عصري",
+    "عربي"
+   ],
+   "license": "OFL-1.1",
+   "faces": [
+    {
+     "src": "library/assets/fonts/qahiri-arabic-400-normal.woff2",
+     "weight": 400,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/qahiri-latin-400-normal.woff2",
+     "weight": 400
+    }
+   ],
+   "display_only": true
+  },
+  {
+   "id": "font-reem-kufi-fun",
+   "name": "ريم كوفي المرح",
+   "family": "Reem Kufi Fun",
+   "name_en": "Reem Kufi Fun",
+   "type": "font",
+   "tags": [
+    "مرح",
+    "عربي"
+   ],
+   "license": "OFL-1.1",
+   "faces": [
+    {
+     "src": "library/assets/fonts/reem-kufi-fun-arabic-700-normal.woff2",
+     "weight": 700,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/reem-kufi-fun-latin-700-normal.woff2",
+     "weight": 700
+    }
+   ],
+   "display_only": true
+  },
+  {
+   "id": "font-rubik",
+   "name": "روبيك",
+   "family": "Rubik",
+   "name_en": "Rubik",
+   "type": "font",
+   "tags": [
+    "عصري",
+    "عربي"
+   ],
+   "license": "OFL-1.1",
+   "faces": [
+    {
+     "src": "library/assets/fonts/rubik-arabic-700-normal.woff2",
+     "weight": 700,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/rubik-latin-700-normal.woff2",
+     "weight": 700
+    },
+    {
+     "src": "library/assets/fonts/rubik-arabic-900-normal.woff2",
+     "weight": 900,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/rubik-latin-900-normal.woff2",
+     "weight": 900
+    }
+   ]
+  },
+  {
+   "id": "font-scheherazade-new",
+   "name": "شهرزاد",
+   "family": "Scheherazade New",
+   "name_en": "Scheherazade New",
+   "type": "font",
+   "tags": [
+    "تراثي",
+    "عربي"
+   ],
+   "license": "OFL-1.1",
+   "faces": [
+    {
+     "src": "library/assets/fonts/scheherazade-new-arabic-700-normal.woff2",
+     "weight": 700,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/scheherazade-new-latin-700-normal.woff2",
+     "weight": 700
+    }
+   ],
+   "display_only": true
+  },
+  {
+   "id": "font-vazirmatn",
+   "name": "وزيرمتن",
+   "family": "Vazirmatn",
+   "name_en": "Vazirmatn",
+   "type": "font",
+   "tags": [
+    "عصري",
+    "عربي"
+   ],
+   "license": "OFL-1.1",
+   "faces": [
+    {
+     "src": "library/assets/fonts/vazirmatn-arabic-700-normal.woff2",
+     "weight": 700,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/vazirmatn-latin-700-normal.woff2",
+     "weight": 700
+    },
+    {
+     "src": "library/assets/fonts/vazirmatn-arabic-900-normal.woff2",
+     "weight": 900,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/vazirmatn-latin-900-normal.woff2",
+     "weight": 900
+    }
+   ]
+  },
+  {
+   "id": "font-vibes",
+   "name": "فايبز",
+   "family": "Vibes",
+   "name_en": "Vibes",
+   "type": "font",
+   "tags": [
+    "مرح",
+    "عربي"
+   ],
+   "license": "OFL-1.1",
+   "faces": [
+    {
+     "src": "library/assets/fonts/vibes-arabic-400-normal.woff2",
+     "weight": 400,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/vibes-latin-400-normal.woff2",
+     "weight": 400
+    }
+   ],
+   "display_only": true
+  },
+  {
+   "id": "font-zain",
+   "name": "زين",
+   "family": "Zain",
+   "name_en": "Zain",
+   "type": "font",
+   "tags": [
+    "عصري",
+    "عربي"
+   ],
+   "license": "OFL-1.1",
+   "faces": [
+    {
+     "src": "library/assets/fonts/zain-arabic-700-normal.woff2",
+     "weight": 700,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/zain-latin-700-normal.woff2",
+     "weight": 700
+    },
+    {
+     "src": "library/assets/fonts/zain-arabic-900-normal.woff2",
+     "weight": 900,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/zain-latin-900-normal.woff2",
+     "weight": 900
+    }
+   ]
+  },
+  {
+   "id": "font-aref-ruqaa-ink",
+   "name": "عارف رقعة بالحبر",
+   "family": "Aref Ruqaa Ink",
+   "name_en": "Aref Ruqaa Ink",
+   "type": "font",
+   "tags": [
+    "تراثي",
+    "عربي"
+   ],
+   "license": "OFL-1.1",
+   "faces": [
+    {
+     "src": "library/assets/fonts/aref-ruqaa-ink-arabic-700-normal.woff2",
+     "weight": 700,
+     "range": "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F"
+    },
+    {
+     "src": "library/assets/fonts/aref-ruqaa-ink-latin-700-normal.woff2",
+     "weight": 700
+    }
+   ],
+   "display_only": true
+  },
+  {
+   "id": "fs-atlas-alexandria-ibm-plex-sans-arabic",
+   "type": "fontset",
+   "name": "الإسكندرية مع آي بي إم بلكس عربي",
+   "fonts": {
+    "head": "font-alexandria",
+    "body": "font-ibm-plex-sans-arabic"
+   },
+   "tags": [
+    "عصري",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-alexandria-fustat",
+   "type": "fontset",
+   "name": "الإسكندرية مع الفسطاط",
+   "fonts": {
+    "head": "font-alexandria",
+    "body": "font-fustat"
+   },
+   "tags": [
+    "عصري",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-beiruti-fustat",
+   "type": "fontset",
+   "name": "بيروتي مع الفسطاط",
+   "fonts": {
+    "head": "font-beiruti",
+    "body": "font-fustat"
+   },
+   "tags": [
+    "عصري",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-beiruti-noto-sans-arabic",
+   "type": "fontset",
+   "name": "بيروتي مع نوتو سانس عربي",
+   "fonts": {
+    "head": "font-beiruti",
+    "body": "font-noto-sans-arabic"
+   },
+   "tags": [
+    "عصري",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-cairo-play-noto-sans-arabic",
+   "type": "fontset",
+   "name": "القاهرة بلاي مع نوتو سانس عربي",
+   "fonts": {
+    "head": "font-cairo-play",
+    "body": "font-noto-sans-arabic"
+   },
+   "tags": [
+    "مرح",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-cairo-play-tajawal",
+   "type": "fontset",
+   "name": "القاهرة بلاي مع Tajawal",
+   "fonts": {
+    "head": "font-cairo-play",
+    "body": "font-tajawal"
+   },
+   "tags": [
+    "مرح",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-fustat-tajawal",
+   "type": "fontset",
+   "name": "الفسطاط مع Tajawal",
+   "fonts": {
+    "head": "font-fustat",
+    "body": "font-tajawal"
+   },
+   "tags": [
+    "عصري",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-fustat-vazirmatn",
+   "type": "fontset",
+   "name": "الفسطاط مع وزيرمتن",
+   "fonts": {
+    "head": "font-fustat",
+    "body": "font-vazirmatn"
+   },
+   "tags": [
+    "عصري",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-handjet-vazirmatn",
+   "type": "fontset",
+   "name": "هاندجت مع وزيرمتن",
+   "fonts": {
+    "head": "font-handjet",
+    "body": "font-vazirmatn"
+   },
+   "tags": [
+    "مرح",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-handjet-almarai",
+   "type": "fontset",
+   "name": "هاندجت مع Almarai",
+   "fonts": {
+    "head": "font-handjet",
+    "body": "font-almarai"
+   },
+   "tags": [
+    "مرح",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-harmattan-almarai",
+   "type": "fontset",
+   "name": "هرمتان مع Almarai",
+   "fonts": {
+    "head": "font-harmattan",
+    "body": "font-almarai"
+   },
+   "tags": [
+    "عصري",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-harmattan-readex-pro",
+   "type": "fontset",
+   "name": "هرمتان مع Readex Pro",
+   "fonts": {
+    "head": "font-harmattan",
+    "body": "font-readex-pro"
+   },
+   "tags": [
+    "عصري",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-ibm-plex-sans-arabic-readex-pro",
+   "type": "fontset",
+   "name": "آي بي إم بلكس عربي مع Readex Pro",
+   "fonts": {
+    "head": "font-ibm-plex-sans-arabic",
+    "body": "font-readex-pro"
+   },
+   "tags": [
+    "عصري",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-ibm-plex-sans-arabic-mada",
+   "type": "fontset",
+   "name": "آي بي إم بلكس عربي مع Mada",
+   "fonts": {
+    "head": "font-ibm-plex-sans-arabic",
+    "body": "font-mada"
+   },
+   "tags": [
+    "عصري",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-jomhuria-mada",
+   "type": "fontset",
+   "name": "جمهورية مع Mada",
+   "fonts": {
+    "head": "font-jomhuria",
+    "body": "font-mada"
+   },
+   "tags": [
+    "مرح",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-jomhuria-ibm-plex-sans-arabic",
+   "type": "fontset",
+   "name": "جمهورية مع آي بي إم بلكس عربي",
+   "fonts": {
+    "head": "font-jomhuria",
+    "body": "font-ibm-plex-sans-arabic"
+   },
+   "tags": [
+    "مرح",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-katibeh-ibm-plex-sans-arabic",
+   "type": "fontset",
+   "name": "كتيبة مع آي بي إم بلكس عربي",
+   "fonts": {
+    "head": "font-katibeh",
+    "body": "font-ibm-plex-sans-arabic"
+   },
+   "tags": [
+    "تراثي",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-katibeh-fustat",
+   "type": "fontset",
+   "name": "كتيبة مع الفسطاط",
+   "fonts": {
+    "head": "font-katibeh",
+    "body": "font-fustat"
+   },
+   "tags": [
+    "تراثي",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-kufam-fustat",
+   "type": "fontset",
+   "name": "كوفام مع الفسطاط",
+   "fonts": {
+    "head": "font-kufam",
+    "body": "font-fustat"
+   },
+   "tags": [
+    "عصري",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-kufam-noto-sans-arabic",
+   "type": "fontset",
+   "name": "كوفام مع نوتو سانس عربي",
+   "fonts": {
+    "head": "font-kufam",
+    "body": "font-noto-sans-arabic"
+   },
+   "tags": [
+    "عصري",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-lateef-noto-sans-arabic",
+   "type": "fontset",
+   "name": "لطيف مع نوتو سانس عربي",
+   "fonts": {
+    "head": "font-lateef",
+    "body": "font-noto-sans-arabic"
+   },
+   "tags": [
+    "تراثي",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-lateef-tajawal",
+   "type": "fontset",
+   "name": "لطيف مع Tajawal",
+   "fonts": {
+    "head": "font-lateef",
+    "body": "font-tajawal"
+   },
+   "tags": [
+    "تراثي",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-markazi-text-tajawal",
+   "type": "fontset",
+   "name": "مركزي مع Tajawal",
+   "fonts": {
+    "head": "font-markazi-text",
+    "body": "font-tajawal"
+   },
+   "tags": [
+    "تراثي",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-markazi-text-vazirmatn",
+   "type": "fontset",
+   "name": "مركزي مع وزيرمتن",
+   "fonts": {
+    "head": "font-markazi-text",
+    "body": "font-vazirmatn"
+   },
+   "tags": [
+    "تراثي",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-mirza-vazirmatn",
+   "type": "fontset",
+   "name": "ميرزا مع وزيرمتن",
+   "fonts": {
+    "head": "font-mirza",
+    "body": "font-vazirmatn"
+   },
+   "tags": [
+    "تراثي",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-mirza-almarai",
+   "type": "fontset",
+   "name": "ميرزا مع Almarai",
+   "fonts": {
+    "head": "font-mirza",
+    "body": "font-almarai"
+   },
+   "tags": [
+    "تراثي",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-noto-naskh-arabic-almarai",
+   "type": "fontset",
+   "name": "نوتو نسخ مع Almarai",
+   "fonts": {
+    "head": "font-noto-naskh-arabic",
+    "body": "font-almarai"
+   },
+   "tags": [
+    "تراثي",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-noto-naskh-arabic-readex-pro",
+   "type": "fontset",
+   "name": "نوتو نسخ مع Readex Pro",
+   "fonts": {
+    "head": "font-noto-naskh-arabic",
+    "body": "font-readex-pro"
+   },
+   "tags": [
+    "تراثي",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-noto-sans-arabic-readex-pro",
+   "type": "fontset",
+   "name": "نوتو سانس عربي مع Readex Pro",
+   "fonts": {
+    "head": "font-noto-sans-arabic",
+    "body": "font-readex-pro"
+   },
+   "tags": [
+    "عصري",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-noto-sans-arabic-mada",
+   "type": "fontset",
+   "name": "نوتو سانس عربي مع Mada",
+   "fonts": {
+    "head": "font-noto-sans-arabic",
+    "body": "font-mada"
+   },
+   "tags": [
+    "عصري",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-playpen-sans-arabic-mada",
+   "type": "fontset",
+   "name": "بلاي بن عربي مع Mada",
+   "fonts": {
+    "head": "font-playpen-sans-arabic",
+    "body": "font-mada"
+   },
+   "tags": [
+    "مرح",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-playpen-sans-arabic-ibm-plex-sans-arabic",
+   "type": "fontset",
+   "name": "بلاي بن عربي مع آي بي إم بلكس عربي",
+   "fonts": {
+    "head": "font-playpen-sans-arabic",
+    "body": "font-ibm-plex-sans-arabic"
+   },
+   "tags": [
+    "مرح",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-qahiri-ibm-plex-sans-arabic",
+   "type": "fontset",
+   "name": "قاهري مع آي بي إم بلكس عربي",
+   "fonts": {
+    "head": "font-qahiri",
+    "body": "font-ibm-plex-sans-arabic"
+   },
+   "tags": [
+    "عصري",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-qahiri-fustat",
+   "type": "fontset",
+   "name": "قاهري مع الفسطاط",
+   "fonts": {
+    "head": "font-qahiri",
+    "body": "font-fustat"
+   },
+   "tags": [
+    "عصري",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-reem-kufi-fun-fustat",
+   "type": "fontset",
+   "name": "ريم كوفي المرح مع الفسطاط",
+   "fonts": {
+    "head": "font-reem-kufi-fun",
+    "body": "font-fustat"
+   },
+   "tags": [
+    "مرح",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-reem-kufi-fun-noto-sans-arabic",
+   "type": "fontset",
+   "name": "ريم كوفي المرح مع نوتو سانس عربي",
+   "fonts": {
+    "head": "font-reem-kufi-fun",
+    "body": "font-noto-sans-arabic"
+   },
+   "tags": [
+    "مرح",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-rubik-noto-sans-arabic",
+   "type": "fontset",
+   "name": "روبيك مع نوتو سانس عربي",
+   "fonts": {
+    "head": "font-rubik",
+    "body": "font-noto-sans-arabic"
+   },
+   "tags": [
+    "عصري",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-rubik-tajawal",
+   "type": "fontset",
+   "name": "روبيك مع Tajawal",
+   "fonts": {
+    "head": "font-rubik",
+    "body": "font-tajawal"
+   },
+   "tags": [
+    "عصري",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-scheherazade-new-tajawal",
+   "type": "fontset",
+   "name": "شهرزاد مع Tajawal",
+   "fonts": {
+    "head": "font-scheherazade-new",
+    "body": "font-tajawal"
+   },
+   "tags": [
+    "تراثي",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-scheherazade-new-vazirmatn",
+   "type": "fontset",
+   "name": "شهرزاد مع وزيرمتن",
+   "fonts": {
+    "head": "font-scheherazade-new",
+    "body": "font-vazirmatn"
+   },
+   "tags": [
+    "تراثي",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-vazirmatn-almarai",
+   "type": "fontset",
+   "name": "وزيرمتن مع Almarai",
+   "fonts": {
+    "head": "font-vazirmatn",
+    "body": "font-almarai"
+   },
+   "tags": [
+    "عصري",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-vazirmatn-readex-pro",
+   "type": "fontset",
+   "name": "وزيرمتن مع Readex Pro",
+   "fonts": {
+    "head": "font-vazirmatn",
+    "body": "font-readex-pro"
+   },
+   "tags": [
+    "عصري",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-vibes-almarai",
+   "type": "fontset",
+   "name": "فايبز مع Almarai",
+   "fonts": {
+    "head": "font-vibes",
+    "body": "font-almarai"
+   },
+   "tags": [
+    "مرح",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-vibes-readex-pro",
+   "type": "fontset",
+   "name": "فايبز مع Readex Pro",
+   "fonts": {
+    "head": "font-vibes",
+    "body": "font-readex-pro"
+   },
+   "tags": [
+    "مرح",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-zain-readex-pro",
+   "type": "fontset",
+   "name": "زين مع Readex Pro",
+   "fonts": {
+    "head": "font-zain",
+    "body": "font-readex-pro"
+   },
+   "tags": [
+    "عصري",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-zain-mada",
+   "type": "fontset",
+   "name": "زين مع Mada",
+   "fonts": {
+    "head": "font-zain",
+    "body": "font-mada"
+   },
+   "tags": [
+    "عصري",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-aref-ruqaa-ink-mada",
+   "type": "fontset",
+   "name": "عارف رقعة بالحبر مع Mada",
+   "fonts": {
+    "head": "font-aref-ruqaa-ink",
+    "body": "font-mada"
+   },
+   "tags": [
+    "تراثي",
+    "عربي"
+   ]
+  },
+  {
+   "id": "fs-atlas-aref-ruqaa-ink-ibm-plex-sans-arabic",
+   "type": "fontset",
+   "name": "عارف رقعة بالحبر مع آي بي إم بلكس عربي",
+   "fonts": {
+    "head": "font-aref-ruqaa-ink",
+    "body": "font-ibm-plex-sans-arabic"
+   },
+   "tags": [
+    "تراثي",
+    "عربي"
+   ]
+  }
+ ]
+}

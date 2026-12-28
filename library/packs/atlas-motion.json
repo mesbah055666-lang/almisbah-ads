@@ -1,0 +1,331 @@
+{
+ "format": "misbah-pack",
+ "version": 1,
+ "name": "تخطيطات وحركات",
+ "items": [
+  {
+   "id": "bg-palette-atlas-0",
+   "type": "background",
+   "name": "أقواس متتابعة",
+   "code": "const {root,el}=api;\nroot.style.background='linear-gradient(155deg,var(--bg),var(--bg2))';\nconst layer=el('div','a');\nObject.assign(layer.style,{inset:'-130px',background:'repeating-radial-gradient(circle at 85% 35%,var(--ink) 0 3px,transparent 4px 68px)',opacity:0.075});\nreturn t=>layer.style.transform='translate('+Math.sin(t*.31)*54+'px,'+Math.cos(t*.4)*70+'px)';",
+   "tags": [
+    "عصري",
+    "عام"
+   ],
+   "palette": true
+  },
+  {
+   "id": "bg-palette-atlas-1",
+   "type": "background",
+   "name": "أشرطة مائلة",
+   "code": "const {root,el}=api;\nroot.style.background='linear-gradient(155deg,var(--bg),var(--bg2))';\nconst layer=el('div','a');\nObject.assign(layer.style,{inset:'-130px',background:'repeating-linear-gradient(125deg,var(--ink) 0 48px,transparent 48px 128px)',opacity:0.075});\nreturn t=>layer.style.transform='translate('+Math.sin(t*.31)*54+'px,'+Math.cos(t*.4)*70+'px)';",
+   "tags": [
+    "عصري",
+    "عام"
+   ],
+   "palette": true
+  },
+  {
+   "id": "bg-palette-atlas-2",
+   "type": "background",
+   "name": "شمس طرفية",
+   "code": "const {root,el}=api;\nroot.style.background='linear-gradient(155deg,var(--bg),var(--bg2))';\nconst layer=el('div','a');\nObject.assign(layer.style,{inset:'-130px',background:'repeating-conic-gradient(from 18deg at 15% 40%,var(--ink) 0 6deg,transparent 6deg 18deg)',opacity:0.075});\nreturn t=>layer.style.transform='translate('+Math.sin(t*.31)*54+'px,'+Math.cos(t*.4)*70+'px)';",
+   "tags": [
+    "عصري",
+    "عام"
+   ],
+   "palette": true
+  },
+  {
+   "id": "bg-palette-atlas-3",
+   "type": "background",
+   "name": "مربعات صغيرة",
+   "code": "const {root,el}=api;\nroot.style.background='linear-gradient(155deg,var(--bg),var(--bg2))';\nconst layer=el('div','a');\nObject.assign(layer.style,{inset:'-130px',background:'repeating-conic-gradient(var(--ink) 0 25%,transparent 0 50%) 0 0/90px 90px',opacity:0.075});\nreturn t=>layer.style.transform='translate('+Math.sin(t*.31)*54+'px,'+Math.cos(t*.4)*70+'px)';",
+   "tags": [
+    "عصري",
+    "عام"
+   ],
+   "palette": true
+  },
+  {
+   "id": "bg-palette-atlas-4",
+   "type": "background",
+   "name": "معينات",
+   "code": "const {root,el}=api;\nroot.style.background='linear-gradient(155deg,var(--bg),var(--bg2))';\nconst layer=el('div','a');\nObject.assign(layer.style,{inset:'-130px',background:'repeating-linear-gradient(45deg,var(--ink) 0 2px,transparent 2px 84px),repeating-linear-gradient(-45deg,var(--ink) 0 2px,transparent 2px 84px)',opacity:0.075});\nreturn t=>layer.style.transform='translate('+Math.sin(t*.31)*54+'px,'+Math.cos(t*.4)*70+'px)';",
+   "tags": [
+    "عصري",
+    "عام"
+   ],
+   "palette": true
+  },
+  {
+   "id": "bg-palette-atlas-5",
+   "type": "background",
+   "name": "طيف قطري",
+   "code": "const {root,el}=api;\nroot.style.background='linear-gradient(155deg,var(--bg),var(--bg2))';\nconst layer=el('div','a');\nObject.assign(layer.style,{inset:'-130px',background:'linear-gradient(140deg,transparent 34%,var(--ink) 35% 54%,transparent 55%)',opacity:0.075});\nreturn t=>layer.style.transform='translate('+Math.sin(t*.31)*54+'px,'+Math.cos(t*.4)*70+'px)';",
+   "tags": [
+    "عصري",
+    "عام"
+   ],
+   "palette": true
+  },
+  {
+   "id": "bg-palette-atlas-6",
+   "type": "background",
+   "name": "مدارات بيضاوية",
+   "code": "const {root,el}=api;\nroot.style.background='linear-gradient(155deg,var(--bg),var(--bg2))';\nconst layer=el('div','a');\nObject.assign(layer.style,{inset:'-130px',background:'repeating-radial-gradient(ellipse 75% 35% at 50% 55%,transparent 0 72px,var(--ink) 73px 79px)',opacity:0.075});\nreturn t=>layer.style.transform='translate('+Math.sin(t*.31)*54+'px,'+Math.cos(t*.4)*70+'px)';",
+   "tags": [
+    "عصري",
+    "عام"
+   ],
+   "palette": true
+  },
+  {
+   "id": "bg-palette-atlas-7",
+   "type": "background",
+   "name": "فقاعات شامية",
+   "code": "const {root,el}=api;\nroot.style.background='linear-gradient(155deg,var(--bg),var(--bg2))';\nconst layer=el('div','a');\nObject.assign(layer.style,{inset:'-130px',background:'radial-gradient(circle,var(--ink) 16%,transparent 17%) 0 0/150px 180px,radial-gradient(circle,var(--ink) 8%,transparent 9%) 75px 90px/150px 180px',opacity:0.075});\nreturn t=>layer.style.transform='translate('+Math.sin(t*.31)*54+'px,'+Math.cos(t*.4)*70+'px)';",
+   "tags": [
+    "عصري",
+    "عام"
+   ],
+   "palette": true
+  },
+  {
+   "id": "bg-palette-atlas-8",
+   "type": "background",
+   "name": "وهج مزدوج",
+   "code": "const {root,el}=api;\nroot.style.background='linear-gradient(155deg,var(--bg),var(--bg2))';\nconst layer=el('div','a');\nObject.assign(layer.style,{inset:'-130px',background:'radial-gradient(closest-side at 22% 28%,var(--ink),transparent),radial-gradient(closest-side at 78% 70%,var(--ink),transparent)',opacity:0.075});\nreturn t=>layer.style.transform='translate('+Math.sin(t*.31)*54+'px,'+Math.cos(t*.4)*70+'px)';",
+   "tags": [
+    "عصري",
+    "عام"
+   ],
+   "palette": true
+  },
+  {
+   "id": "bg-palette-atlas-9",
+   "type": "background",
+   "name": "أعمدة زجاجية",
+   "code": "const {root,el}=api;\nroot.style.background='linear-gradient(155deg,var(--bg),var(--bg2))';\nconst layer=el('div','a');\nObject.assign(layer.style,{inset:'-130px',background:'repeating-linear-gradient(90deg,transparent 0,var(--ink) 84px,transparent 86px)',opacity:0.075});\nreturn t=>layer.style.transform='translate('+Math.sin(t*.31)*54+'px,'+Math.cos(t*.4)*70+'px)';",
+   "tags": [
+    "عصري",
+    "عام"
+   ],
+   "palette": true
+  },
+  {
+   "id": "bg-palette-atlas-10",
+   "type": "background",
+   "name": "قوس المسرح",
+   "code": "const {root,el}=api;\nroot.style.background='linear-gradient(155deg,var(--bg),var(--bg2))';\nconst layer=el('div','a');\nObject.assign(layer.style,{inset:'-130px',background:'radial-gradient(ellipse 47% 46% at 50% 47%,var(--ink) 95%,transparent 96%)',opacity:0.075});\nreturn t=>layer.style.transform='translate('+Math.sin(t*.31)*54+'px,'+Math.cos(t*.4)*70+'px)';",
+   "tags": [
+    "عصري",
+    "عام"
+   ],
+   "palette": true
+  },
+  {
+   "id": "bg-palette-atlas-11",
+   "type": "background",
+   "name": "منحدرات",
+   "code": "const {root,el}=api;\nroot.style.background='linear-gradient(155deg,var(--bg),var(--bg2))';\nconst layer=el('div','a');\nObject.assign(layer.style,{inset:'-130px',background:'linear-gradient(36deg,var(--ink) 27%,transparent 27%),linear-gradient(-32deg,var(--ink) 27%,transparent 27%)',opacity:0.075});\nreturn t=>layer.style.transform='translate('+Math.sin(t*.31)*54+'px,'+Math.cos(t*.4)*70+'px)';",
+   "tags": [
+    "عصري",
+    "عام"
+   ],
+   "palette": true
+  },
+  {
+   "id": "tx-atlas-0",
+   "type": "text_fx",
+   "name": "ارتقاء قطري",
+   "code": "const u=eo(q),z=1-u+x; S(n,u*(1-x),`translate(${-60*z}px,${86*z}px) rotate(${-7*z}deg)`);",
+   "tags": [
+    "عصري",
+    "عام"
+   ]
+  },
+  {
+   "id": "tx-atlas-1",
+   "type": "text_fx",
+   "name": "طية ورقية",
+   "code": "const u=eo(q),z=1-u+x; S(n,u*(1-x),`perspective(850px) rotateX(${80*z}deg)`);",
+   "tags": [
+    "عصري",
+    "عام"
+   ]
+  },
+  {
+   "id": "tx-atlas-2",
+   "type": "text_fx",
+   "name": "تبادل الجانبين",
+   "code": "const u=eo(q),z=1-u+x; S(n,u*(1-x),`translateX(${(i%2?1:-1)*115*z}px)`);",
+   "tags": [
+    "عصري",
+    "عام"
+   ]
+  },
+  {
+   "id": "tx-atlas-3",
+   "type": "text_fx",
+   "name": "توازن",
+   "code": "const u=eo(q),z=1-u+x; S(n,u*(1-x),`rotate(${14*z}deg) scale(${1-.28*z})`);",
+   "tags": [
+    "عصري",
+    "عام"
+   ]
+  },
+  {
+   "id": "tx-atlas-4",
+   "type": "text_fx",
+   "name": "وصول هادئ",
+   "code": "const u=eo(q),z=1-u+x; S(n,u*(1-x),`translateY(${45*z}px) scale(${1+.18*z})`);",
+   "tags": [
+    "عصري",
+    "عام"
+   ]
+  },
+  {
+   "id": "tx-atlas-5",
+   "type": "text_fx",
+   "name": "منظور جانبي",
+   "code": "const u=eo(q),z=1-u+x; S(n,u*(1-x),`perspective(950px) rotateY(${-70*z}deg)`);",
+   "tags": [
+    "عصري",
+    "عام"
+   ]
+  },
+  {
+   "id": "tx-atlas-6",
+   "type": "text_fx",
+   "name": "قوس صاعد",
+   "code": "const u=eo(q),z=1-u+x; S(n,u*(1-x),`translate(${65*z}px,${-Math.sin(z*3.14)*33}px)`);",
+   "tags": [
+    "عصري",
+    "عام"
+   ]
+  },
+  {
+   "id": "tx-atlas-7",
+   "type": "text_fx",
+   "name": "نبضة خطية",
+   "code": "const u=eo(q),z=1-u+x; S(n,u*(1-x),`scale(${1+Math.sin(q*Math.PI)*.10-x*.15})`);",
+   "tags": [
+    "عصري",
+    "عام"
+   ]
+  },
+  {
+   "id": "fr-atlas-0",
+   "type": "frame",
+   "name": "بوابة العرض",
+   "code": "const n=api.el('div','a');n.style.cssText='position:absolute;inset:44px;opacity:.23;border:4px solid var(--ink);border-radius:490px 490px 55px 55px';",
+   "tags": [
+    "عصري",
+    "عام"
+   ]
+  },
+  {
+   "id": "fr-atlas-1",
+   "type": "frame",
+   "name": "ممر متقطع",
+   "code": "const n=api.el('div','a');n.style.cssText='position:absolute;inset:44px;opacity:.23;border:5px dashed var(--ink);border-radius:48px';",
+   "tags": [
+    "عصري",
+    "عام"
+   ]
+  },
+  {
+   "id": "fr-atlas-2",
+   "type": "frame",
+   "name": "هامشان",
+   "code": "const n=api.el('div','a');n.style.cssText='position:absolute;inset:44px;opacity:.23;border-inline:7px double var(--ink)';",
+   "tags": [
+    "عصري",
+    "عام"
+   ]
+  },
+  {
+   "id": "fr-atlas-3",
+   "type": "frame",
+   "name": "شريطان",
+   "code": "const n=api.el('div','a');n.style.cssText='position:absolute;inset:44px;opacity:.23;border-block:12px double var(--ink)';",
+   "tags": [
+    "عصري",
+    "عام"
+   ]
+  },
+  {
+   "id": "fr-atlas-4",
+   "type": "frame",
+   "name": "بطاقة بريدية",
+   "code": "const n=api.el('div','a');n.style.cssText='position:absolute;inset:44px;opacity:.23;border:5px solid var(--ink);outline:2px solid var(--ink);outline-offset:13px;border-radius:32px';",
+   "tags": [
+    "عصري",
+    "عام"
+   ]
+  },
+  {
+   "id": "fr-atlas-5",
+   "type": "frame",
+   "name": "صفحة مطوية",
+   "code": "const n=api.el('div','a');n.style.cssText='position:absolute;inset:44px;opacity:.23;border:5px solid var(--ink);border-radius:130px 0 130px 0';",
+   "tags": [
+    "عصري",
+    "عام"
+   ]
+  },
+  {
+   "id": "sc-hero-atlas-0",
+   "type": "scene",
+   "name": "قوس المعرض",
+   "code": "const {A,el,text,product,s,fit}=api;\nconst panel=el('div','a');\npanel.style.cssText='position:absolute;left:145px;top:525px;width:790px;height:790px;border-radius:430px 430px 42px 42px;opacity:.18;background:var(--acc2)';\nconst box=el('div','a');\nObject.assign(box.style,{left:'180px',width:'720px',top:'555px',height:'730px'});\nproduct(box,{at:s+.12,shadowA:.22,lift:25,blur:32});\nconst title=el('div','a big');\nObject.assign(title.style,{top:'260px',width:'920px',left:'80px',lineHeight:1.3,color:'var(--ink)'});\ntext(title,A.title,{at:s+.24});fit(title,102,54,14);\nconst sub=el('div','a big');\nObject.assign(sub.style,{top:'1400px',left:'90px',width:'900px',fontFamily:'var(--fb)',color:'var(--ink)',fontSize:'55px'});\ntext(sub,A.subtitle || '',{at:s+.5,split:'block'});",
+   "tags": [
+    "عصري",
+    "عام"
+   ],
+   "roles": [
+    "hero"
+   ]
+  },
+  {
+   "id": "sc-hero-atlas-1",
+   "type": "scene",
+   "name": "ملصق دائري",
+   "code": "const {A,el,text,product,s,fit}=api;\nconst panel=el('div','a');\npanel.style.cssText='position:absolute;left:114px;top:402px;width:852px;height:852px;border-radius:50%;opacity:.18;border:30px double var(--ink)';\nconst box=el('div','a');\nObject.assign(box.style,{left:'180px',width:'720px',top:'463px',height:'730px'});\nproduct(box,{at:s+.12,shadowA:.22,lift:25,blur:32});\nconst title=el('div','a big');\nObject.assign(title.style,{top:'1340px',width:'920px',left:'80px',lineHeight:1.3,color:'var(--ink)'});\ntext(title,A.title,{at:s+.24});fit(title,102,54,14);\nconst sub=el('div','a big');\nObject.assign(sub.style,{top:'1550px',left:'90px',width:'900px',fontFamily:'var(--fb)',color:'var(--ink)',fontSize:'55px'});\ntext(sub,A.subtitle || '',{at:s+.5,split:'block'});",
+   "tags": [
+    "عصري",
+    "عام"
+   ],
+   "roles": [
+    "hero"
+   ]
+  },
+  {
+   "id": "sc-hero-atlas-2",
+   "type": "scene",
+   "name": "صندوق العرض",
+   "code": "const {A,el,text,product,s,fit}=api;\nconst panel=el('div','a');\npanel.style.cssText='position:absolute;left:140px;top:512px;width:800px;height:800px;border-radius:84px;opacity:.18;background:var(--ink);box-shadow:36px 36px 0 var(--acc2)';\nconst box=el('div','a');\nObject.assign(box.style,{left:'180px',width:'720px',top:'547px',height:'730px'});\nproduct(box,{at:s+.12,shadowA:.22,lift:25,blur:32});\nconst title=el('div','a big');\nObject.assign(title.style,{top:'260px',width:'920px',left:'80px',lineHeight:1.3,color:'var(--ink)'});\ntext(title,A.title,{at:s+.24});fit(title,102,54,14);\nconst sub=el('div','a big');\nObject.assign(sub.style,{top:'1400px',left:'90px',width:'900px',fontFamily:'var(--fb)',color:'var(--ink)',fontSize:'55px'});\ntext(sub,A.subtitle || '',{at:s+.5,split:'block'});",
+   "tags": [
+    "عصري",
+    "عام"
+   ],
+   "roles": [
+    "hero"
+   ]
+  },
+  {
+   "id": "sc-hero-atlas-3",
+   "type": "scene",
+   "name": "بطاقة مائلة",
+   "code": "const {A,el,text,product,s,fit}=api;\nconst panel=el('div','a');\npanel.style.cssText='position:absolute;left:120px;top:410px;width:840px;height:840px;border-radius:24px;opacity:.18;border:7px solid var(--ink);transform:rotate(-9deg)';\nconst box=el('div','a');\nObject.assign(box.style,{left:'180px',width:'720px',top:'465px',height:'730px'});\nproduct(box,{at:s+.12,shadowA:.22,lift:25,blur:32});\nconst title=el('div','a big');\nObject.assign(title.style,{top:'1340px',width:'920px',left:'80px',lineHeight:1.3,color:'var(--ink)'});\ntext(title,A.title,{at:s+.24});fit(title,102,54,14);\nconst sub=el('div','a big');\nObject.assign(sub.style,{top:'1550px',left:'90px',width:'900px',fontFamily:'var(--fb)',color:'var(--ink)',fontSize:'55px'});\ntext(sub,A.subtitle || '',{at:s+.5,split:'block'});",
+   "tags": [
+    "عصري",
+    "عام"
+   ],
+   "roles": [
+    "hero"
+   ]
+  }
+ ]
+}

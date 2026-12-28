@@ -137,12 +137,20 @@ def decide(product, script, s, st, pin=None, force=()):
     ads = [a for a in library.of('ad') if a['id'] not in disabled]
 
     # 1) your pick for this ad
+    if pin and pin.startswith('edition-') and pin[8:].isdigit():
+        from engine import editions
+        return editions.build(int(pin[8:]), s, text_ad)
     if pin:
         if pin in LEGACY: return None, pin, 'اخترته أنت'
         a = library.get(pin)
         if a and a.get('type') == 'ad':
             if a.get('legacy'): return None, a['legacy'], 'اخترته أنت'
             return _from_ad(a), None, 'اخترته أنت'
+    if mode == 'editions' and not any((library.get(i) or {}).get('type') != 'idea' for i in force):
+        from engine import editions
+        number = editions.choose(ind, st, s, rng)
+        if number:
+            return editions.build(number, s, text_ad)
     if mode == 'legacy' and not text_ad:
         allowed = [t for t in (s.get('templates') or LEGACY) if t in LEGACY] or LEGACY
         fresh = [t for t in allowed if t not in st.get('recent_templates', [])[-2:]] or allowed
@@ -151,7 +159,7 @@ def decide(product, script, s, st, pin=None, force=()):
     legacy_ok = [a for a in ads if a.get('legacy') and a['legacy'] in (s.get('templates') or LEGACY)]
     modern = [a for a in ads if not a.get('legacy')]
     # Explicit pins above always win. Otherwise exhaust fresh choices first.
-    modern = [a for a in modern if a['id'] not in st.get('recent_ads', [])[-6:]] or modern
+    modern = [a for a in modern if a['id'] not in st.get('recent_ads', [])[-24:]] or modern
     legacy_ok = [a for a in legacy_ok if a['legacy'] not in st.get('recent_templates', [])[-2:]] or legacy_ok
     if not modern: return None, rng.choice(LEGACY), 'المكتبة فاضية'
     # the six originals still come up now and then (settings.legacy_share, default 10%)
@@ -294,7 +302,11 @@ def _collection(rec, s, st, rng):
     if not on: return
     if mode == 'mix' and rng.random() < .35: return          # 'mix': now and then keep the template's own colours
     recent = st.get('recent_collections', [])[-max(1, len(on) // 2):]
-    c = library.get(rng.choice([x for x in on if x not in recent] or on))
+    fresh = [x for x in on if x not in recent] or on
+    # Keep the art direction of the chosen design while rotating colours.
+    base_tags = set((library.get(rec.get('base')) or {}).get('tags', []))
+    related = [x for x in fresh if base_tags.intersection(library.get(x).get('tags', []))]
+    c = library.get(rng.choice(related or fresh))
     col = dict(c.get('colors') or {})
     if col.get('acc') and not col.get('bg'):                  # a collection with no background colour gets one from its main colour
         col['bg'], col['bg2'] = _mix(col['acc'], '#000000', .75), _mix(col['acc'], '#000000', .45)
@@ -338,7 +350,15 @@ def _fontset(rec, s, st, rng):
     on = [c for c in library.of('fontset') if c['id'] not in off and ok((c.get('fonts') or {}).get('head')) and ok((c.get('fonts') or {}).get('body'))]
     if not on: return
     recent = st.get('recent_fontsets', [])[-max(1, len(on) // 2):]
-    c = rng.choice([x for x in on if x['id'] not in recent] or on)
+    fresh = [x for x in on if x['id'] not in recent] or on
+    style = set((library.get(rec.get('base')) or {}).get('tags', []))
+    if style & {'تقني', 'نظيف', 'عصري', 'هندسي', 'رياضي'}:
+        style.add('عصري')
+    elif style & {'مرح', 'حماسي'}:
+        style.add('مرح')
+    elif style & {'هادئ', 'فخم', 'تراثي'}:
+        style.update(['تراثي', 'أنيق'])
+    c = rng.choice([x for x in fresh if style.intersection(x.get('tags', []))] or fresh)
     rec['fonts'] = {'head': c['fonts']['head'], 'body': c['fonts']['body']}
     rec['fontset'] = c['id']
 
@@ -411,11 +431,12 @@ def resolve(rec, s, root_prefix='../../'):
     if rec.get('collection'): pass
     elif mode == 'store' or (mode == 'mix' and rng.random() < .35):
         pal.update(acc=s.get('accent') or '#3120ff', acc2=s.get('accent2') or '#4fe3ff')
-    if (plan['bg'] or {}).get('palette') and pal.get('bg') and not rec.get('collection'):
+    if (plan['bg'] or {}).get('palette') and pal.get('bg') and not rec.get('ink'):
         rec = dict(rec, ink=pal.get('ink'), light=_lum(pal['bg']) > .4)
     pal['ink'] = (plan['bg'] or {}).get('ink') or rec.get('ink') or '#ffffff'      # text colour follows the background
     plan['light_bg'] = bool((plan['bg'] or {}).get('ink')) or bool(rec.get('light'))
     plan['palette'] = pal
+    plan['calm'] = bool(rec.get('calm'))
     # icons + graphics travel with the plan (small svg strings)
     assets, keys = {}, []
     for it in library.of('icon') + library.of('graphic'):
@@ -439,7 +460,7 @@ def resolve(rec, s, root_prefix='../../'):
 def summary(rec, legacy=None):
     if legacy: return {'legacy': legacy}
     name = lambda i: (library.get(i) or {}).get('name', i) if i else None
-    return {'base': rec.get('base'), 'base_name': name(rec.get('base')), 'mode': rec.get('mode'), 'industry': rec.get('industry'),
+    return {'edition': rec.get('edition'), 'base': rec.get('base'), 'base_name': name(rec.get('base')), 'mode': rec.get('mode'), 'industry': rec.get('industry'),
             'scenes': {r: {k: v for k, v in (rec['scenes'].get(r) or {}).items()} for r in ROLES},
             'bg': rec.get('bg'), 'frame': rec.get('frame'), 'overlays': rec.get('overlays'), 'transitions': rec.get('transitions'),
             'fonts': rec.get('fonts'), 'palette': rec.get('palette'), 'sounds': rec.get('sounds'), 'music': rec.get('music'),
