@@ -1,0 +1,241 @@
+{
+ "id": "20261228-68d873",
+ "created": "2026-12-28T14:12:34Z",
+ "status": "ready",
+ "source": "picked",
+ "product": {
+  "id": "3973027",
+  "name": "كيبل انكر قماش تايب سي تايب سي متر",
+  "url": "https://bluem.co/ar/zowRvaO",
+  "price": 70.0,
+  "regular_price": null,
+  "currency": "SAR",
+  "images": [
+   "https://cdn.salla.sa/dPNRyP/c516db97-650f-4709-9457-be64f8006122-1000x1000-3sABdh09XMgjlpwIM9cNjnDIHamQcQuyjKAsBpEM.jpg"
+  ],
+  "description": "جاهز",
+  "quantity": 1,
+  "unlimited": false,
+  "status": "sale",
+  "categories": [
+   "1094969790"
+  ],
+  "brand": "ANKER",
+  "subtitle": "",
+  "promotion": "",
+  "options": [],
+  "weight": 1,
+  "sku": "194644115753-1",
+  "specs": [],
+  "last_ad": null,
+  "ads": 0,
+  "checked": "2026-12-28T14:12:33Z",
+  "store_specs": [],
+  "manual_specs": [],
+  "feature_text": ""
+ },
+ "note": "",
+ "updated": "2026-12-28T14:14:58Z",
+ "script": {
+  "hook": [
+   "طالع بمدخلك",
+   "*تايب سي؟*"
+  ],
+  "words": [
+   "شحن الجوال",
+   "باور بانك",
+   "تابلت",
+   "لابتوب",
+   "سماعات",
+   "المكتب",
+   "السيارة",
+   "السفر",
+   "جنب السرير"
+  ],
+  "title": "ANKER USB-C Cable",
+  "subtitle": "قماش بطول متر",
+  "specs": [
+   {
+    "value": "قماش",
+    "label": "الخامة"
+   },
+   {
+    "value": "C ↔ C",
+    "label": "الطرفين"
+   },
+   {
+    "value": "متر",
+    "label": "الطول"
+   },
+   {
+    "value": "ANKER",
+    "label": "الماركة"
+   }
+  ],
+  "labels": {
+   "specs_title": "وش في السلك؟",
+   "price_title": "سعره؟",
+   "price_note": "",
+   "installment": "",
+   "limited": "قطعة وحدة بس",
+   "cta": "ضيفه للسلة"
+  },
+  "end": [
+   "طالع بمدخلك",
+   "وبعدها *اطلب*"
+  ],
+  "vo": {
+   "hook": "[whispers] قبل لا تشتري سلك، طالع في مدخل جهازك. تايب سي؟ إذا إيه، كمّل.",
+   "hero": "كيبل أنكر قماش، تايب سي لتايب سي. ... وأهم شي فيه؟ الطرفين تايب سي، بس كذا.",
+   "specs": "غلاف قماش، وطوله متر. يعني يوصل من الفيش لين مكانك المعتاد، وما تجلس جنب الجدار.",
+   "price": "سبعين ريال. [excited] والمتوفر قطعة وحدة.",
+   "cta": "تأكد إن مدخل جهازك تايب سي، وبعدها ضيفه للسلة. من المصباح الأزرق."
+  },
+  "caption": "كيبل أنكر قماش تايب سي لتايب سي، طول متر. قطعة وحدة بس 🔌 #أنكر #كيبل #المصباح_الأزرق",
+  "template": "impact",
+  "music": "Light modern electronic instrumental, calm and reassuring with a subtle confident build, soft synth pads, clean plucky bass, gentle percussion, around 100 BPM, tech-product vibe, a brief silent beat in the middle",
+  "angle": "طرف السلك + لقطة صامتة",
+  "tone": "مطمئن",
+  "recipe": {
+   "hook": "idea-096",
+   "body": "path-11",
+   "cta": "close-23",
+   "tone": "مطمئن",
+   "voice_of": "راوي مشهد يومي",
+   "twist": "أجب عن السؤال الأول في الجملة التالية",
+   "segment": ""
+  }
+ },
+ "caption": "كيبل أنكر قماش تايب سي لتايب سي، طول متر. قطعة وحدة بس 🔌 #أنكر #كيبل #المصباح_الأزرق",
+ "total": 29.06,
+ "voice": "eleven",
+ "voice_percent": 150,
+ "music_used": "ai",
+ "music_stem": true,
+ "mix_volume": 0.13,
+ "sfx": 12,
+ "sfx_pack": "soft",
+ "recipe": {
+  "hook": "idea-096",
+  "body": "path-11",
+  "cta": "close-23",
+  "tone": "مطمئن",
+  "voice_of": "راوي مشهد يومي",
+  "twist": "أجب عن السؤال الأول في الجملة التالية",
+  "segment": ""
+ },
+ "scenes": {
+  "hook": [
+   0.0,
+   5.021
+  ],
+  "hero": [
+   5.021,
+   8.205
+  ],
+  "specs": [
+   13.225,
+   6.876
+  ],
+  "price": [
+   20.101,
+   2.986
+  ],
+  "cta": [
+   23.087,
+   5.378
+  ]
+ },
+ "template": "compose",
+ "seed": 803170,
+ "composition": {
+  "edition": 1248766,
+  "base": "ad-atlas-05-06",
+  "base_name": "ملحقات ذكية · صيف ساحلي",
+  "mode": "editions",
+  "industry": null,
+  "scenes": {
+   "hook": {
+    "scene": "sc-hook-big",
+    "text_fx": "tx-blur",
+    "product_fx": "pr-silk-0"
+   },
+   "hero": {
+    "scene": "sc-hero-gallery-3",
+    "text_fx": "tx-blur",
+    "product_fx": "pr-silk-0"
+   },
+   "specs": {
+    "scene": "sc-specs-stack",
+    "text_fx": "tx-blur",
+    "product_fx": "pr-silk-0"
+   },
+   "price": {
+    "scene": "sc-price-ribbon",
+    "text_fx": "tx-blur",
+    "product_fx": "pr-silk-0"
+   },
+   "cta": {
+    "scene": "sc-cta-ticket",
+    "text_fx": "tx-blur",
+    "product_fx": "pr-silk-0"
+   }
+  },
+  "bg": "bg-palette-atlas-3",
+  "frame": "fr-atlas-3",
+  "overlays": [],
+  "transitions": [
+   "tr-silk-07",
+   "tr-silk-09",
+   "tr-silk-06",
+   "tr-silk-04"
+  ],
+  "fonts": {
+   "head": "font-rubik",
+   "body": "font-tajawal"
+  },
+  "palette": {
+   "bg": "#361F20",
+   "bg2": "#4d2724",
+   "acc": "#943F32",
+   "acc2": "#9DDDEA",
+   "ink": "#ECFBFC",
+   "head": "#9DDDEA",
+   "card": "#ECFBFC",
+   "card_ink": "#361F20",
+   "tx": [
+    "#943F32",
+    "#9DDDEA"
+   ],
+   "fixed": true
+  },
+  "sounds": [
+   "snd-pack-soft",
+   "snd-blip"
+  ],
+  "music": "house",
+  "collection": "col-atlas-47",
+  "collection_name": "طين وسماء",
+  "fontset": null,
+  "fontset_name": null
+ },
+ "compose_why": "تصميم رقم 1,248,766",
+ "pace": "fixed",
+ "speech_speed": 1.35,
+ "logo": "logo-classic",
+ "speaker": {
+  "provider": "ElevenLabs",
+  "id": "JIAxGmc1VaVSBIoJ66Ck",
+  "name": "JIAxGmc1VaVSBIoJ66Ck"
+ },
+ "version": 1,
+ "approved": false,
+ "cost": 0.02964,
+ "warnings": [],
+ "log": [
+  {
+   "t": "2026-12-28T14:14:58Z",
+   "msg": "الإعلان جاهز"
+  }
+ ]
+}

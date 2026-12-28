@@ -60,7 +60,18 @@
   "اضغط اطلب، والتوصيل علينا لين بابك. من المصباح الأزرق.",
   "ثلاث أسباب",
   "سعره",
-  "اطلب جوالك"
+  "اطلب جوالك",
+  "طالع بمدخلك تايب سي؟",
+  "طالع بمدخلك وبعدها اطلب",
+  "[whispers] قبل لا تشتري سلك، طالع في مدخل جهازك. تايب سي؟ إذا إيه، كمّل.",
+  "كيبل أنكر قماش، تايب سي لتايب سي. ... وأهم شي فيه؟ الطرفين تايب سي، بس كذا.",
+  "غلاف قماش، وطوله متر. يعني يوصل من الفيش لين مكانك المعتاد، وما تجلس جنب الجدار.",
+  "سبعين ريال. [excited] والمتوفر قطعة وحدة.",
+  "تأكد إن مدخل جهازك تايب سي، وبعدها ضيفه للسلة. من المصباح الأزرق.",
+  "قماش بطول متر",
+  "وش في السلك؟",
+  "سعره؟",
+  "ضيفه للسلة"
  ],
  "recent_recipes": [
   {
@@ -134,30 +145,18 @@
    "voice_of": "راوي قصة",
    "twist": "استخدم سؤال في النص الصوتي وجوابه على الشاشة",
    "segment": ""
+  },
+  {
+   "hook": "idea-096",
+   "body": "path-11",
+   "cta": "close-23",
+   "tone": "مطمئن",
+   "voice_of": "راوي مشهد يومي",
+   "twist": "أجب عن السؤال الأول في الجملة التالية",
+   "segment": ""
   }
  ],
  "recent_parts": [
-  "tr-flare",
-  "sc-hook-cine",
-  "tx-stamp",
-  "pr-rise",
-  "sc-hero-podium",
-  "tx-blur",
-  "pr-tilt",
-  "sc-specs-bento",
-  "tx-blur",
-  "pr-drop",
-  "sc-price-plaque",
-  "tx-blur",
-  "pr-flip",
-  "sc-cta-cine",
-  "tx-flip",
-  "pr-dolly",
-  "bg-palette-split",
-  "fr-corners",
-  "tr-blinds",
-  "tr-blinds",
-  "tr-halftone",
   "tr-bubbles",
   "sc-hook-big",
   "tx-glitch",
@@ -196,7 +195,28 @@
   "pr-push",
   "sc-cta-cine",
   "tx-cinema",
-  "pr-dolly"
+  "pr-dolly",
+  "bg-palette-atlas-3",
+  "fr-atlas-3",
+  "tr-silk-07",
+  "tr-silk-09",
+  "tr-silk-06",
+  "tr-silk-04",
+  "sc-hook-big",
+  "tx-blur",
+  "pr-silk-0",
+  "sc-hero-gallery-3",
+  "tx-blur",
+  "pr-silk-0",
+  "sc-specs-stack",
+  "tx-blur",
+  "pr-silk-0",
+  "sc-price-ribbon",
+  "tx-blur",
+  "pr-silk-0",
+  "sc-cta-ticket",
+  "tx-blur",
+  "pr-silk-0"
  ],
  "recent_ads": [
   "ad-modern-pop",
@@ -204,7 +224,8 @@
   "ad-food-dates",
   "ad-cine-gold",
   "ad-estate-plan",
-  "ad-brand-perfume"
+  "ad-brand-perfume",
+  "ad-atlas-05-06"
  ],
  "recent_collections": [
   "col-cherry",
@@ -216,7 +237,8 @@
   "col-sunset",
   "col-pastel",
   "col-mono-light",
-  "col-misbah-blue"
+  "col-misbah-blue",
+  "col-atlas-47"
  ],
  "recent_fontsets": [
   "fs-playful",
@@ -242,5 +264,8 @@
  "bp_channels": {
   "25534": "متجر المصباح الأزرق"
  },
- "bp_checked": "2026-12-27T14:29:40Z"
+ "bp_checked": "2026-12-27T14:29:40Z",
+ "recent_editions": [
+  1248766
+ ]
 }
