@@ -3,7 +3,7 @@ import gzip
 import json
 import os
 import re
-from engine import store
+from engine import store, spec_count
 
 SIZE = re.compile(r'-(?:[0-9.]+)x([0-9.]+)-([^/]+)$')
 
@@ -54,7 +54,7 @@ def build(catalog):
         groups[int(pid) % len(groups)][pid] = {**p, 'images': images}
         rows.append([pid, p.get('name'), p.get('sku'), p.get('brand'), p.get('categories'),
                      p.get('price'), p.get('status'), p.get('quantity'), p.get('unlimited'),
-                     p.get('last_ad'), p.get('last_made'), card_photo(p.get("images") or [], images)])
+                     p.get('last_ad'), p.get('last_made'), card_photo(p.get("images") or [], images), spec_count.count(p)])
     for idx, group in enumerate(groups):
         compress(str(idx), group)
     compress('list', dict(categories=catalog['categories'], synced=catalog.get('synced'), rows=rows))

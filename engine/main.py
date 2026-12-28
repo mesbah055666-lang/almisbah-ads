@@ -61,19 +61,21 @@ def sync(target='', _arg=''):
     print(f"synced {target or 'store'}: {len(c['categories'])} categories, {len(keep)} products")
 
 
-def new_ad(product, source, note=''):
+def new_ad(product, source, note='', collection=None):
     aid = store.new_id()
-    store.save_meta(aid, {'id': aid, 'created': store.now_iso(), 'status': 'new', 'source': source, 'product': product, 'note': note})
+    store.save_meta(aid, {'id': aid, 'created': store.now_iso(), 'status': 'new', 'source': source, 'collection_pick': collection, 'product': product, 'note': note})
     return aid
 
 
 def add_url(_id, url):
     from engine import salla
     url = (url or '').strip()
+    pins = {}
+    url = parse_pins(pins, url)
     if not url.startswith('http'): raise RuntimeError('الرابط غير صحيح')
     p = salla.from_url(url)
     if not p.get('images'): raise RuntimeError('ما لقيت صور المنتج في الصفحة')
-    aid = new_ad(p, 'url')
+    aid = new_ad(p, 'url', collection=pins.get('collection_pick'))
     make(aid)
     q = store.queue(); q['items'].append(aid); store.save_queue(q)
     return aid
@@ -95,7 +97,7 @@ def add_text(_id, arg):
     first = text.split('\n')[0].strip()
     p = {'id': 'text-' + hashlib.sha1(text.encode()).hexdigest()[:8], 'kind': 'text', 'name': first[:60], 'description': text, 'price': None,
          'images': imgs, 'url': store.settings().get('store_url') or '', 'categories': []}
-    aid = new_ad(p, 'text', d.get('note', '')); q = store.queue(); q['items'].insert(0, aid); store.save_queue(q)
+    aid = new_ad(p, 'text', d.get('note', ''), d.get('collection')); q = store.queue(); q['items'].insert(0, aid); store.save_queue(q)
     make(aid)
     return aid
 
@@ -294,11 +296,21 @@ def diag(*_):
 def compose_ad(s, m, script, st):
     """-> (recipe, legacy template or None, why, plan). Library first; if anything about the library breaks, the six originals still work."""
     from engine import compose
+    choice = m.get('collection_pick')
+    if choice:
+        s = dict(s, legacy_share=0, collections=[choice], palette_mode='collection')
+        if s.get('compose_mode') == 'legacy':
+            s['compose_mode'] = 'editions'
     try:
         rec, tpl, why = compose.decide(m['product'], script, s, st, pin=m.get('template_pick'), force=m.get('force_parts') or ())
+        if choice:
+            if tpl:
+                raise ValueError('اختر قالبًا من استوديو المصباح لاستخدام مجموعة ألوان يدوية')
+            compose.pin_collection(rec, choice, s)
         if tpl: return None, tpl, why, None
         return rec, None, why, compose.resolve(rec, s)
     except Exception as e:
+        if choice: raise
         traceback.print_exc(); print('library composer failed, using an original template:', e)
         return None, choose_template(s, m, script), 'احتياطي', None
 
@@ -306,9 +318,10 @@ def compose_ad(s, m, script, st):
 def parse_pins(m, note):
     """'template=ID' and 'part=ID,ID' at the start of a note come from the app (redo sheet / studio 'try it')."""
     words = (note or '').split(' ')
-    while words and ('=' in words[0]) and words[0].split('=', 1)[0] in ('template', 'part'):
+    while words and ('=' in words[0]) and words[0].split('=', 1)[0] in ('template', 'part', 'collection'):
         k, v = words.pop(0).split('=', 1)
         if k == 'template': m['template_pick'] = None if v in ('auto', '') else v
+        elif k == 'collection': m['collection_pick'] = None if v in ('auto', '') else v
         else: m['force_parts'] = [x for x in v.split(',') if x]
     return ' '.join(words).strip()
 
@@ -508,7 +521,7 @@ def prepare(key, _arg=''):
     if not aid:
         p = verified = catalogue.pick(s, skipped)
         if not p:
-            notify('لا توجد منتجات متاحة للإعلان', 'جميع منتجات التصنيفات المختارة أُعلن عنها مؤخراً أو نفدت. أضف تصنيف أو رابط منتج.', tags='warning', priority='high')
+            notify('لا توجد منتجات متاحة للإعلان', 'راجع توفّر المنتجات والتصنيفات وحدّ المواصفات وفترة عدم التكرار، أو اختر منتجًا يدويًا.', tags='warning', priority='high')
             st['slots'][key] = 'none'; store.save_state(st); return
         aid = new_ad(p, 'catalog')
     m = store.meta(aid); m['slot'] = key; store.save_meta(aid, m)

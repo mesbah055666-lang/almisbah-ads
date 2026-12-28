@@ -18,6 +18,7 @@ DEFAULT_SETTINGS = {
     "snap_post": "spotlight",             # spotlight | story | both
     "spotlight_locale": "ar_SA",
     "categories": [],                     # Salla category ids to advertise
+    "min_salla_specs": 0,
     "order": "rotate",                    # rotate | random
     "repeat_after_days": 30,              # don't advertise the same product again before this
     "skip_out_of_stock": True,

@@ -1,0 +1,293 @@
+{
+  "format": "misbah-pack",
+  "version": 1,
+  "name": "استوديو المصباح · أفكار بصرية",
+  "items": [
+    {
+      "id": "sc-visual-hero-0",
+      "name": "واجهة زجاجية",
+      "type": "scene",
+      "roles": [
+        "hero"
+      ],
+      "tags": [
+        "استوديو المصباح",
+        "مشاهد بصرية"
+      ],
+      "code": "const {A,el,s,d,on,product,text,fit}=api;\nfunction box(x,y,w,h,css=''){\n const n=el('div','a');n.style.cssText='left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px;'+css;return n;\n}\nfunction move(n,f){on((t,u)=>{const q=Math.min(1,Math.max(0,u/d));n.style.transform=f(q,1-(1-Math.min(1,q*3))**3)})}\nfunction photo(x,y,w,i=0){const n=box(x,y,w,w);product(n,{at:s+.08,img:i,blur:32,lift:22,shadowA:.22});return n}\nfunction title(y,v=A.title,size=90,w=920,x=(1080-w)/2){\n const n=box(x,y,w,240,'font:900 '+size+'px/1.32 var(--fh);text-align:center;overflow-wrap:anywhere;color:var(--ink)');\n text(n,v,{split:'block',at:s+.14});fit(n,size,43,Math.round(w/size*1.52));return n\n}\nfunction sub(y){const n=title(y,A.subtitle||'',49);n.style.fontFamily='var(--fb)';n.style.fontWeight=700}\nconst glass='border:3px solid color-mix(in srgb,var(--ink) 26%,transparent);background:linear-gradient(135deg,#ffffff35,#ffffff08 48%,#ffffff1a);box-shadow:0 35px 75px #08153629;border-radius:62px;';\nconst accent='background:var(--hi);';\nfor(let i=2;i>=0;i--){\n const pane=box(130,370,820,900,glass);\n move(pane,(q,e)=>'translate('+(i*(28+12*q)*e)+'px,'+(-i*39*e)+'px) rotate('+(i*4*e)+'deg)')\n}\nphoto(192,470,696);title(1370);sub(1540);"
+    },
+    {
+      "id": "sc-visual-hero-1",
+      "name": "عدسة التفاصيل",
+      "type": "scene",
+      "roles": [
+        "hero"
+      ],
+      "tags": [
+        "استوديو المصباح",
+        "مشاهد بصرية"
+      ],
+      "code": "const {A,el,s,d,on,product,text,fit}=api;\nfunction box(x,y,w,h,css=''){\n const n=el('div','a');n.style.cssText='left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px;'+css;return n;\n}\nfunction move(n,f){on((t,u)=>{const q=Math.min(1,Math.max(0,u/d));n.style.transform=f(q,1-(1-Math.min(1,q*3))**3)})}\nfunction photo(x,y,w,i=0){const n=box(x,y,w,w);product(n,{at:s+.08,img:i,blur:32,lift:22,shadowA:.22});return n}\nfunction title(y,v=A.title,size=90,w=920,x=(1080-w)/2){\n const n=box(x,y,w,240,'font:900 '+size+'px/1.32 var(--fh);text-align:center;overflow-wrap:anywhere;color:var(--ink)');\n text(n,v,{split:'block',at:s+.14});fit(n,size,43,Math.round(w/size*1.52));return n\n}\nfunction sub(y){const n=title(y,A.subtitle||'',49);n.style.fontFamily='var(--fb)';n.style.fontWeight=700}\nconst glass='border:3px solid color-mix(in srgb,var(--ink) 26%,transparent);background:linear-gradient(135deg,#ffffff35,#ffffff08 48%,#ffffff1a);box-shadow:0 35px 75px #08153629;border-radius:62px;';\nconst accent='background:var(--hi);';\ntitle(280);sub(450);\nphoto(85,660,730);\nconst lens=box(600,1150,402,402,'background:var(--card,#fff);border:14px solid var(--hi);border-radius:50%;overflow:hidden;box-shadow:0 24px 55px #0004');\nconst zoom=el('img','a',null,lens);zoom.src=api.img(0);zoom.style.cssText='width:1200px;height:1200px;object-fit:contain;top:-450px;left:-440px';\nmove(lens,(q,e)=>'translateY('+(-q*130)+'px) scale('+e+')');\nmove(zoom,q=>'translateY('+q*210+'px)');"
+    },
+    {
+      "id": "sc-visual-hero-2",
+      "name": "منصة من الضوء",
+      "type": "scene",
+      "roles": [
+        "hero"
+      ],
+      "tags": [
+        "استوديو المصباح",
+        "مشاهد بصرية"
+      ],
+      "code": "const {A,el,s,d,on,product,text,fit}=api;\nfunction box(x,y,w,h,css=''){\n const n=el('div','a');n.style.cssText='left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px;'+css;return n;\n}\nfunction move(n,f){on((t,u)=>{const q=Math.min(1,Math.max(0,u/d));n.style.transform=f(q,1-(1-Math.min(1,q*3))**3)})}\nfunction photo(x,y,w,i=0){const n=box(x,y,w,w);product(n,{at:s+.08,img:i,blur:32,lift:22,shadowA:.22});return n}\nfunction title(y,v=A.title,size=90,w=920,x=(1080-w)/2){\n const n=box(x,y,w,240,'font:900 '+size+'px/1.32 var(--fh);text-align:center;overflow-wrap:anywhere;color:var(--ink)');\n text(n,v,{split:'block',at:s+.14});fit(n,size,43,Math.round(w/size*1.52));return n\n}\nfunction sub(y){const n=title(y,A.subtitle||'',49);n.style.fontFamily='var(--fb)';n.style.fontWeight=700}\nconst glass='border:3px solid color-mix(in srgb,var(--ink) 26%,transparent);background:linear-gradient(135deg,#ffffff35,#ffffff08 48%,#ffffff1a);box-shadow:0 35px 75px #08153629;border-radius:62px;';\nconst accent='background:var(--hi);';\ntitle(270);sub(436);\nbox(75,1250,930,245,'background:linear-gradient(90deg,var(--bg),var(--acc),var(--bg));border-radius:50% / 37%;box-shadow:0 64px 75px #0003');\nbox(75,1210,930,194,'border-radius:50%;background:radial-gradient(ellipse,var(--card,#fff),var(--acc2));box-shadow:0 0 85px var(--acc2)');\nfor(let i=0;i<3;i++)move(box(145+i*48,1245+i*10,790-i*96,130-i*20,'border:3px solid #fff9;border-radius:50%'),q=>'scale('+(1-.08*Math.sin(q*5+i))+')');\nphoto(190,560,700);"
+    },
+    {
+      "id": "sc-visual-hero-3",
+      "name": "غلاف مطوي",
+      "type": "scene",
+      "roles": [
+        "hero"
+      ],
+      "tags": [
+        "استوديو المصباح",
+        "مشاهد بصرية"
+      ],
+      "code": "const {A,el,s,d,on,product,text,fit}=api;\nfunction box(x,y,w,h,css=''){\n const n=el('div','a');n.style.cssText='left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px;'+css;return n;\n}\nfunction move(n,f){on((t,u)=>{const q=Math.min(1,Math.max(0,u/d));n.style.transform=f(q,1-(1-Math.min(1,q*3))**3)})}\nfunction photo(x,y,w,i=0){const n=box(x,y,w,w);product(n,{at:s+.08,img:i,blur:32,lift:22,shadowA:.22});return n}\nfunction title(y,v=A.title,size=90,w=920,x=(1080-w)/2){\n const n=box(x,y,w,240,'font:900 '+size+'px/1.32 var(--fh);text-align:center;overflow-wrap:anywhere;color:var(--ink)');\n text(n,v,{split:'block',at:s+.14});fit(n,size,43,Math.round(w/size*1.52));return n\n}\nfunction sub(y){const n=title(y,A.subtitle||'',49);n.style.fontFamily='var(--fb)';n.style.fontWeight=700}\nconst glass='border:3px solid color-mix(in srgb,var(--ink) 26%,transparent);background:linear-gradient(135deg,#ffffff35,#ffffff08 48%,#ffffff1a);box-shadow:0 35px 75px #08153629;border-radius:62px;';\nconst accent='background:var(--hi);';\nconst leaf=box(55,315,970,1060,'background:var(--card,#fff);clip-path:polygon(0 0,78% 0,100% 20%,100% 100%,0 100%);border-radius:42px;opacity:.92');\nbox(810,315,215,212,accent+'clip-path:polygon(0 0,100% 100%,0 100%);border-radius:0 0 0 35px');\nphoto(160,530,760);title(1420);sub(1585);"
+    },
+    {
+      "id": "sc-visual-hero-4",
+      "name": "شريط اللقطات",
+      "type": "scene",
+      "roles": [
+        "hero"
+      ],
+      "tags": [
+        "استوديو المصباح",
+        "مشاهد بصرية"
+      ],
+      "code": "const {A,el,s,d,on,product,text,fit}=api;\nfunction box(x,y,w,h,css=''){\n const n=el('div','a');n.style.cssText='left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px;'+css;return n;\n}\nfunction move(n,f){on((t,u)=>{const q=Math.min(1,Math.max(0,u/d));n.style.transform=f(q,1-(1-Math.min(1,q*3))**3)})}\nfunction photo(x,y,w,i=0){const n=box(x,y,w,w);product(n,{at:s+.08,img:i,blur:32,lift:22,shadowA:.22});return n}\nfunction title(y,v=A.title,size=90,w=920,x=(1080-w)/2){\n const n=box(x,y,w,240,'font:900 '+size+'px/1.32 var(--fh);text-align:center;overflow-wrap:anywhere;color:var(--ink)');\n text(n,v,{split:'block',at:s+.14});fit(n,size,43,Math.round(w/size*1.52));return n\n}\nfunction sub(y){const n=title(y,A.subtitle||'',49);n.style.fontFamily='var(--fb)';n.style.fontWeight=700}\nconst glass='border:3px solid color-mix(in srgb,var(--ink) 26%,transparent);background:linear-gradient(135deg,#ffffff35,#ffffff08 48%,#ffffff1a);box-shadow:0 35px 75px #08153629;border-radius:62px;';\nconst accent='background:var(--hi);';\ntitle(267);sub(436);\nfor(let i=-1;i<=1;i++){\n const x=180+i*790;\n const film=box(x-17,622,754,852,glass+'border-radius:26px');\n for(let k=0;k<2;k++)box(x+13,650+k*770,692,23,'background:repeating-linear-gradient(90deg,var(--ink) 0 28px,transparent 28px 50px);opacity:.45');\n if(i===0)photo(x+22,716,676);\n else {const n=box(x,725,720,640,'opacity:.58;background:center/contain no-repeat');n.style.backgroundImage='url('+api.img(i>0?1:2)+')';move(n,q=>'translateY('+(q-.5)*90+'px)')}\n}"
+    },
+    {
+      "id": "sc-visual-hero-5",
+      "name": "مدارات الكوكب",
+      "type": "scene",
+      "roles": [
+        "hero"
+      ],
+      "tags": [
+        "استوديو المصباح",
+        "مشاهد بصرية"
+      ],
+      "code": "const {A,el,s,d,on,product,text,fit}=api;\nfunction box(x,y,w,h,css=''){\n const n=el('div','a');n.style.cssText='left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px;'+css;return n;\n}\nfunction move(n,f){on((t,u)=>{const q=Math.min(1,Math.max(0,u/d));n.style.transform=f(q,1-(1-Math.min(1,q*3))**3)})}\nfunction photo(x,y,w,i=0){const n=box(x,y,w,w);product(n,{at:s+.08,img:i,blur:32,lift:22,shadowA:.22});return n}\nfunction title(y,v=A.title,size=90,w=920,x=(1080-w)/2){\n const n=box(x,y,w,240,'font:900 '+size+'px/1.32 var(--fh);text-align:center;overflow-wrap:anywhere;color:var(--ink)');\n text(n,v,{split:'block',at:s+.14});fit(n,size,43,Math.round(w/size*1.52));return n\n}\nfunction sub(y){const n=title(y,A.subtitle||'',49);n.style.fontFamily='var(--fb)';n.style.fontWeight=700}\nconst glass='border:3px solid color-mix(in srgb,var(--ink) 26%,transparent);background:linear-gradient(135deg,#ffffff35,#ffffff08 48%,#ffffff1a);box-shadow:0 35px 75px #08153629;border-radius:62px;';\nconst accent='background:var(--hi);';\nfor(let i=0;i<3;i++){\n const ring=box(-30,570,1140,492,'border:3px solid var(--hi);opacity:.52;border-radius:100%');\n const dot=el('div','a',null,ring);dot.style.cssText='top:228px;left:-16px;width:34px;height:34px;border-radius:50%;'+accent;\n move(ring,q=>'rotate('+(i*60+q*28)+'deg)')\n}\nphoto(210,480,660);title(1430);sub(1590);"
+    },
+    {
+      "id": "sc-visual-hero-6",
+      "name": "جناحان متقابلان",
+      "type": "scene",
+      "roles": [
+        "hero"
+      ],
+      "tags": [
+        "استوديو المصباح",
+        "مشاهد بصرية"
+      ],
+      "code": "const {A,el,s,d,on,product,text,fit}=api;\nfunction box(x,y,w,h,css=''){\n const n=el('div','a');n.style.cssText='left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px;'+css;return n;\n}\nfunction move(n,f){on((t,u)=>{const q=Math.min(1,Math.max(0,u/d));n.style.transform=f(q,1-(1-Math.min(1,q*3))**3)})}\nfunction photo(x,y,w,i=0){const n=box(x,y,w,w);product(n,{at:s+.08,img:i,blur:32,lift:22,shadowA:.22});return n}\nfunction title(y,v=A.title,size=90,w=920,x=(1080-w)/2){\n const n=box(x,y,w,240,'font:900 '+size+'px/1.32 var(--fh);text-align:center;overflow-wrap:anywhere;color:var(--ink)');\n text(n,v,{split:'block',at:s+.14});fit(n,size,43,Math.round(w/size*1.52));return n\n}\nfunction sub(y){const n=title(y,A.subtitle||'',49);n.style.fontFamily='var(--fb)';n.style.fontWeight=700}\nconst glass='border:3px solid color-mix(in srgb,var(--ink) 26%,transparent);background:linear-gradient(135deg,#ffffff35,#ffffff08 48%,#ffffff1a);box-shadow:0 35px 75px #08153629;border-radius:62px;';\nconst accent='background:var(--hi);';\ntitle(278);sub(448);\nfor(let i of [-1,1]){\n const wing=box(540+i*410-310,667,620,792,'border-radius:55% 45% 15% 85%;background:linear-gradient(130deg,var(--acc),var(--acc2));opacity:.8');\n move(wing,(q,e)=>'scaleX('+i+') translateX('+(140*(1-e)+q*28)+'px) rotate(-22deg)')\n}\nphoto(162,715,756);"
+    },
+    {
+      "id": "sc-visual-hero-7",
+      "name": "مخطط هندسي",
+      "type": "scene",
+      "roles": [
+        "hero"
+      ],
+      "tags": [
+        "استوديو المصباح",
+        "مشاهد بصرية"
+      ],
+      "code": "const {A,el,s,d,on,product,text,fit}=api;\nfunction box(x,y,w,h,css=''){\n const n=el('div','a');n.style.cssText='left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px;'+css;return n;\n}\nfunction move(n,f){on((t,u)=>{const q=Math.min(1,Math.max(0,u/d));n.style.transform=f(q,1-(1-Math.min(1,q*3))**3)})}\nfunction photo(x,y,w,i=0){const n=box(x,y,w,w);product(n,{at:s+.08,img:i,blur:32,lift:22,shadowA:.22});return n}\nfunction title(y,v=A.title,size=90,w=920,x=(1080-w)/2){\n const n=box(x,y,w,240,'font:900 '+size+'px/1.32 var(--fh);text-align:center;overflow-wrap:anywhere;color:var(--ink)');\n text(n,v,{split:'block',at:s+.14});fit(n,size,43,Math.round(w/size*1.52));return n\n}\nfunction sub(y){const n=title(y,A.subtitle||'',49);n.style.fontFamily='var(--fb)';n.style.fontWeight=700}\nconst glass='border:3px solid color-mix(in srgb,var(--ink) 26%,transparent);background:linear-gradient(135deg,#ffffff35,#ffffff08 48%,#ffffff1a);box-shadow:0 35px 75px #08153629;border-radius:62px;';\nconst accent='background:var(--hi);';\nconst line='border:3px solid var(--ink);opacity:.42;';\nbox(135,405,810,810,line+'border-style:dashed');\nfor(const x of [135,945])for(const y of [405,1215]){\n box(x-42,y,84,3,'background:var(--ink)');box(x,y-42,3,84,'background:var(--ink)')\n}\nconst ruler=box(135,1280,810,30,'background:repeating-linear-gradient(90deg,var(--ink) 0 3px,transparent 3px 27px);opacity:.6;transform-origin:right');\nmove(ruler,(q,e)=>'scaleX('+e+')');photo(190,460,700);title(1410);sub(1570);"
+    },
+    {
+      "id": "sc-visual-hero-8",
+      "name": "بطاقة على شريط",
+      "type": "scene",
+      "roles": [
+        "hero"
+      ],
+      "tags": [
+        "استوديو المصباح",
+        "مشاهد بصرية"
+      ],
+      "code": "const {A,el,s,d,on,product,text,fit}=api;\nfunction box(x,y,w,h,css=''){\n const n=el('div','a');n.style.cssText='left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px;'+css;return n;\n}\nfunction move(n,f){on((t,u)=>{const q=Math.min(1,Math.max(0,u/d));n.style.transform=f(q,1-(1-Math.min(1,q*3))**3)})}\nfunction photo(x,y,w,i=0){const n=box(x,y,w,w);product(n,{at:s+.08,img:i,blur:32,lift:22,shadowA:.22});return n}\nfunction title(y,v=A.title,size=90,w=920,x=(1080-w)/2){\n const n=box(x,y,w,240,'font:900 '+size+'px/1.32 var(--fh);text-align:center;overflow-wrap:anywhere;color:var(--ink)');\n text(n,v,{split:'block',at:s+.14});fit(n,size,43,Math.round(w/size*1.52));return n\n}\nfunction sub(y){const n=title(y,A.subtitle||'',49);n.style.fontFamily='var(--fb)';n.style.fontWeight=700}\nconst glass='border:3px solid color-mix(in srgb,var(--ink) 26%,transparent);background:linear-gradient(135deg,#ffffff35,#ffffff08 48%,#ffffff1a);box-shadow:0 35px 75px #08153629;border-radius:62px;';\nconst accent='background:var(--hi);';\nfor(let i=0;i<2;i++){\n const tape=box(-200,540+i*555,1480,210,'background:var(--acc'+(i?'2':'')+');border-block:5px solid var(--ink);opacity:.82');\n move(tape,q=>'rotate('+((i?1:-1)*(13+6*q))+'deg)')\n}\nbox(155,476,770,770,glass+'transform:rotate(-7deg)');photo(203,522,674);title(1400);sub(1565);"
+    },
+    {
+      "id": "sc-visual-hero-9",
+      "name": "قوس الشروق",
+      "type": "scene",
+      "roles": [
+        "hero"
+      ],
+      "tags": [
+        "استوديو المصباح",
+        "مشاهد بصرية"
+      ],
+      "code": "const {A,el,s,d,on,product,text,fit}=api;\nfunction box(x,y,w,h,css=''){\n const n=el('div','a');n.style.cssText='left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px;'+css;return n;\n}\nfunction move(n,f){on((t,u)=>{const q=Math.min(1,Math.max(0,u/d));n.style.transform=f(q,1-(1-Math.min(1,q*3))**3)})}\nfunction photo(x,y,w,i=0){const n=box(x,y,w,w);product(n,{at:s+.08,img:i,blur:32,lift:22,shadowA:.22});return n}\nfunction title(y,v=A.title,size=90,w=920,x=(1080-w)/2){\n const n=box(x,y,w,240,'font:900 '+size+'px/1.32 var(--fh);text-align:center;overflow-wrap:anywhere;color:var(--ink)');\n text(n,v,{split:'block',at:s+.14});fit(n,size,43,Math.round(w/size*1.52));return n\n}\nfunction sub(y){const n=title(y,A.subtitle||'',49);n.style.fontFamily='var(--fb)';n.style.fontWeight=700}\nconst glass='border:3px solid color-mix(in srgb,var(--ink) 26%,transparent);background:linear-gradient(135deg,#ffffff35,#ffffff08 48%,#ffffff1a);box-shadow:0 35px 75px #08153629;border-radius:62px;';\nconst accent='background:var(--hi);';\ntitle(274);sub(455);\nfor(let i=0;i<5;i++){\n const arch=box(42+i*45,600+i*45,996-90*i,1020-45*i,'border-radius:600px 600px 25px 25px;background:var(--acc2);opacity:.16');\n move(arch,(q,e)=>'translateY('+((1-e)*(i+1)*50)+'px)')\n}\nphoto(195,840,690);"
+    },
+    {
+      "id": "sc-visual-hero-10",
+      "name": "دوائر بتلات",
+      "type": "scene",
+      "roles": [
+        "hero"
+      ],
+      "tags": [
+        "استوديو المصباح",
+        "مشاهد بصرية"
+      ],
+      "code": "const {A,el,s,d,on,product,text,fit}=api;\nfunction box(x,y,w,h,css=''){\n const n=el('div','a');n.style.cssText='left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px;'+css;return n;\n}\nfunction move(n,f){on((t,u)=>{const q=Math.min(1,Math.max(0,u/d));n.style.transform=f(q,1-(1-Math.min(1,q*3))**3)})}\nfunction photo(x,y,w,i=0){const n=box(x,y,w,w);product(n,{at:s+.08,img:i,blur:32,lift:22,shadowA:.22});return n}\nfunction title(y,v=A.title,size=90,w=920,x=(1080-w)/2){\n const n=box(x,y,w,240,'font:900 '+size+'px/1.32 var(--fh);text-align:center;overflow-wrap:anywhere;color:var(--ink)');\n text(n,v,{split:'block',at:s+.14});fit(n,size,43,Math.round(w/size*1.52));return n\n}\nfunction sub(y){const n=title(y,A.subtitle||'',49);n.style.fontFamily='var(--fb)';n.style.fontWeight=700}\nconst glass='border:3px solid color-mix(in srgb,var(--ink) 26%,transparent);background:linear-gradient(135deg,#ffffff35,#ffffff08 48%,#ffffff1a);box-shadow:0 35px 75px #08153629;border-radius:62px;';\nconst accent='background:var(--hi);';\nfor(let i=0;i<10;i++){\n const petal=box(410,285,260,550,'border-radius:100%;transform-origin:center bottom;background:linear-gradient(var(--acc2),transparent);opacity:.55');\n move(petal,(q,e)=>'rotate('+(i*36*e+24*q)+'deg)')\n}\nphoto(230,515,620);title(1440);sub(1600);"
+    },
+    {
+      "id": "sc-visual-hero-11",
+      "name": "لوحة جانبية",
+      "type": "scene",
+      "roles": [
+        "hero"
+      ],
+      "tags": [
+        "استوديو المصباح",
+        "مشاهد بصرية"
+      ],
+      "code": "const {A,el,s,d,on,product,text,fit}=api;\nfunction box(x,y,w,h,css=''){\n const n=el('div','a');n.style.cssText='left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px;'+css;return n;\n}\nfunction move(n,f){on((t,u)=>{const q=Math.min(1,Math.max(0,u/d));n.style.transform=f(q,1-(1-Math.min(1,q*3))**3)})}\nfunction photo(x,y,w,i=0){const n=box(x,y,w,w);product(n,{at:s+.08,img:i,blur:32,lift:22,shadowA:.22});return n}\nfunction title(y,v=A.title,size=90,w=920,x=(1080-w)/2){\n const n=box(x,y,w,240,'font:900 '+size+'px/1.32 var(--fh);text-align:center;overflow-wrap:anywhere;color:var(--ink)');\n text(n,v,{split:'block',at:s+.14});fit(n,size,43,Math.round(w/size*1.52));return n\n}\nfunction sub(y){const n=title(y,A.subtitle||'',49);n.style.fontFamily='var(--fb)';n.style.fontWeight=700}\nconst glass='border:3px solid color-mix(in srgb,var(--ink) 26%,transparent);background:linear-gradient(135deg,#ffffff35,#ffffff08 48%,#ffffff1a);box-shadow:0 35px 75px #08153629;border-radius:62px;';\nconst accent='background:var(--hi);';\nbox(60,310,960,1190,glass);\nbox(65,325,280,1155,'border-radius:56px;background:var(--acc);opacity:.65');\nfor(let i=0;i<4;i++)move(box(92,420+i*198,15,138,'border-radius:12px;'+accent),q=>'scaleY('+(1-.35*Math.sin(q*6+i))+')');\nphoto(185,470,760);title(1288,A.title,79,810,144);sub(1550);"
+    },
+    {
+      "id": "sc-visual-hook-0",
+      "name": "ستارة المسرح",
+      "type": "scene",
+      "roles": [
+        "hook"
+      ],
+      "tags": [
+        "استوديو المصباح",
+        "مشاهد بصرية"
+      ],
+      "code": "const {A,el,s,d,on,product,text,fit}=api;\nfunction box(x,y,w,h,css=''){\n const n=el('div','a');n.style.cssText='left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px;'+css;return n;\n}\nfunction move(n,f){on((t,u)=>{const q=Math.min(1,Math.max(0,u/d));n.style.transform=f(q,1-(1-Math.min(1,q*3))**3)})}\nfunction photo(x,y,w,i=0){const n=box(x,y,w,w);product(n,{at:s+.08,img:i,blur:32,lift:22,shadowA:.22});return n}\nfunction title(y,v=A.title,size=90,w=920,x=(1080-w)/2){\n const n=box(x,y,w,240,'font:900 '+size+'px/1.32 var(--fh);text-align:center;overflow-wrap:anywhere;color:var(--ink)');\n text(n,v,{split:'block',at:s+.14});fit(n,size,43,Math.round(w/size*1.52));return n\n}\nfunction sub(y){const n=title(y,A.subtitle||'',49);n.style.fontFamily='var(--fb)';n.style.fontWeight=700}\nconst glass='border:3px solid color-mix(in srgb,var(--ink) 26%,transparent);background:linear-gradient(135deg,#ffffff35,#ffffff08 48%,#ffffff1a);box-shadow:0 35px 75px #08153629;border-radius:62px;';\nconst accent='background:var(--hi);';\nfor(const i of [-1,1]){\n const curtain=box(i<0?-5:545,0,540,1920,'background:linear-gradient(90deg,var(--acc),var(--bg2));border-radius:110px');\n move(curtain,(q,e)=>'translateX('+(i*488*e)+'px)')\n}\ntitle(370,A.hook,95,870);photo(223,833,634);"
+    },
+    {
+      "id": "sc-visual-hook-1",
+      "name": "الفقاعة العائمة",
+      "type": "scene",
+      "roles": [
+        "hook"
+      ],
+      "tags": [
+        "استوديو المصباح",
+        "مشاهد بصرية"
+      ],
+      "code": "const {A,el,s,d,on,product,text,fit}=api;\nfunction box(x,y,w,h,css=''){\n const n=el('div','a');n.style.cssText='left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px;'+css;return n;\n}\nfunction move(n,f){on((t,u)=>{const q=Math.min(1,Math.max(0,u/d));n.style.transform=f(q,1-(1-Math.min(1,q*3))**3)})}\nfunction photo(x,y,w,i=0){const n=box(x,y,w,w);product(n,{at:s+.08,img:i,blur:32,lift:22,shadowA:.22});return n}\nfunction title(y,v=A.title,size=90,w=920,x=(1080-w)/2){\n const n=box(x,y,w,240,'font:900 '+size+'px/1.32 var(--fh);text-align:center;overflow-wrap:anywhere;color:var(--ink)');\n text(n,v,{split:'block',at:s+.14});fit(n,size,43,Math.round(w/size*1.52));return n\n}\nfunction sub(y){const n=title(y,A.subtitle||'',49);n.style.fontFamily='var(--fb)';n.style.fontWeight=700}\nconst glass='border:3px solid color-mix(in srgb,var(--ink) 26%,transparent);background:linear-gradient(135deg,#ffffff35,#ffffff08 48%,#ffffff1a);box-shadow:0 35px 75px #08153629;border-radius:62px;';\nconst accent='background:var(--hi);';\nbox(82,1000,916,505,glass+'border-radius:116px');\nbox(712,924,118,84,'background:#ffffff35;clip-path:polygon(40% 0,100% 100%,0 100%)');\nphoto(270,300,540);title(1110,A.hook,82,795);"
+    },
+    {
+      "id": "sc-visual-hook-2",
+      "name": "صدى العنوان",
+      "type": "scene",
+      "roles": [
+        "hook"
+      ],
+      "tags": [
+        "استوديو المصباح",
+        "مشاهد بصرية"
+      ],
+      "code": "const {A,el,s,d,on,product,text,fit}=api;\nfunction box(x,y,w,h,css=''){\n const n=el('div','a');n.style.cssText='left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px;'+css;return n;\n}\nfunction move(n,f){on((t,u)=>{const q=Math.min(1,Math.max(0,u/d));n.style.transform=f(q,1-(1-Math.min(1,q*3))**3)})}\nfunction photo(x,y,w,i=0){const n=box(x,y,w,w);product(n,{at:s+.08,img:i,blur:32,lift:22,shadowA:.22});return n}\nfunction title(y,v=A.title,size=90,w=920,x=(1080-w)/2){\n const n=box(x,y,w,240,'font:900 '+size+'px/1.32 var(--fh);text-align:center;overflow-wrap:anywhere;color:var(--ink)');\n text(n,v,{split:'block',at:s+.14});fit(n,size,43,Math.round(w/size*1.52));return n\n}\nfunction sub(y){const n=title(y,A.subtitle||'',49);n.style.fontFamily='var(--fb)';n.style.fontWeight=700}\nconst glass='border:3px solid color-mix(in srgb,var(--ink) 26%,transparent);background:linear-gradient(135deg,#ffffff35,#ffffff08 48%,#ffffff1a);box-shadow:0 35px 75px #08153629;border-radius:62px;';\nconst accent='background:var(--hi);';\nfor(let i=0;i<5;i++){\n const bar=box(54,315+i*274,972,210,'border-block:2px solid var(--ink);opacity:.11;font:900 116px/1.6 var(--fh);white-space:nowrap;color:var(--ink)');\n bar.textContent=(A.title+'   ').repeat(4);move(bar,q=>'translateX('+((i%2?-1:1)*q*194)+'px)')\n}\nbox(35,660,1010,590,'background:var(--bg);border-radius:80px;box-shadow:0 28px 60px #0002');title(810,A.hook,101,912);"
+    },
+    {
+      "id": "sc-visual-hook-3",
+      "name": "بطاقتا السؤال",
+      "type": "scene",
+      "roles": [
+        "hook"
+      ],
+      "tags": [
+        "استوديو المصباح",
+        "مشاهد بصرية"
+      ],
+      "code": "const {A,el,s,d,on,product,text,fit}=api;\nfunction box(x,y,w,h,css=''){\n const n=el('div','a');n.style.cssText='left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px;'+css;return n;\n}\nfunction move(n,f){on((t,u)=>{const q=Math.min(1,Math.max(0,u/d));n.style.transform=f(q,1-(1-Math.min(1,q*3))**3)})}\nfunction photo(x,y,w,i=0){const n=box(x,y,w,w);product(n,{at:s+.08,img:i,blur:32,lift:22,shadowA:.22});return n}\nfunction title(y,v=A.title,size=90,w=920,x=(1080-w)/2){\n const n=box(x,y,w,240,'font:900 '+size+'px/1.32 var(--fh);text-align:center;overflow-wrap:anywhere;color:var(--ink)');\n text(n,v,{split:'block',at:s+.14});fit(n,size,43,Math.round(w/size*1.52));return n\n}\nfunction sub(y){const n=title(y,A.subtitle||'',49);n.style.fontFamily='var(--fb)';n.style.fontWeight=700}\nconst glass='border:3px solid color-mix(in srgb,var(--ink) 26%,transparent);background:linear-gradient(135deg,#ffffff35,#ffffff08 48%,#ffffff1a);box-shadow:0 35px 75px #08153629;border-radius:62px;';\nconst accent='background:var(--hi);';\nconst lines=Array.isArray(A.hook)?A.hook:[A.hook];\nfor(let i=0;i<Math.min(lines.length,2);i++){\n const y=350+i*294;\n const b=box(75+i*100,y,822,256,glass);\n move(b,(q,e)=>'translateX('+((i?1:-1)*(1-e)*240)+'px)');\n title(y+52,i?lines.slice(1).join(' '):lines[0],79,774,99+i*100)\n}\nphoto(260,1015,560);"
+    },
+    {
+      "id": "sc-visual-hook-4",
+      "name": "نافذة دائرية",
+      "type": "scene",
+      "roles": [
+        "hook"
+      ],
+      "tags": [
+        "استوديو المصباح",
+        "مشاهد بصرية"
+      ],
+      "code": "const {A,el,s,d,on,product,text,fit}=api;\nfunction box(x,y,w,h,css=''){\n const n=el('div','a');n.style.cssText='left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px;'+css;return n;\n}\nfunction move(n,f){on((t,u)=>{const q=Math.min(1,Math.max(0,u/d));n.style.transform=f(q,1-(1-Math.min(1,q*3))**3)})}\nfunction photo(x,y,w,i=0){const n=box(x,y,w,w);product(n,{at:s+.08,img:i,blur:32,lift:22,shadowA:.22});return n}\nfunction title(y,v=A.title,size=90,w=920,x=(1080-w)/2){\n const n=box(x,y,w,240,'font:900 '+size+'px/1.32 var(--fh);text-align:center;overflow-wrap:anywhere;color:var(--ink)');\n text(n,v,{split:'block',at:s+.14});fit(n,size,43,Math.round(w/size*1.52));return n\n}\nfunction sub(y){const n=title(y,A.subtitle||'',49);n.style.fontFamily='var(--fb)';n.style.fontWeight=700}\nconst glass='border:3px solid color-mix(in srgb,var(--ink) 26%,transparent);background:linear-gradient(135deg,#ffffff35,#ffffff08 48%,#ffffff1a);box-shadow:0 35px 75px #08153629;border-radius:62px;';\nconst accent='background:var(--hi);';\nfor(let i=0;i<7;i++){\n const arc=box(60+i*30,278+i*30,960-i*60,960-i*60,'border-radius:50%;border:9px solid var(--acc2);opacity:'+(i+1)*.09);\n move(arc,(q,e)=>'scale('+(e*.9+q*.08)+')')\n}\nphoto(256,465,568);title(1300,A.hook,88);"
+    },
+    {
+      "id": "sc-visual-hook-5",
+      "name": "الافتتاح التحريري",
+      "type": "scene",
+      "roles": [
+        "hook"
+      ],
+      "tags": [
+        "استوديو المصباح",
+        "مشاهد بصرية"
+      ],
+      "code": "const {A,el,s,d,on,product,text,fit}=api;\nfunction box(x,y,w,h,css=''){\n const n=el('div','a');n.style.cssText='left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px;'+css;return n;\n}\nfunction move(n,f){on((t,u)=>{const q=Math.min(1,Math.max(0,u/d));n.style.transform=f(q,1-(1-Math.min(1,q*3))**3)})}\nfunction photo(x,y,w,i=0){const n=box(x,y,w,w);product(n,{at:s+.08,img:i,blur:32,lift:22,shadowA:.22});return n}\nfunction title(y,v=A.title,size=90,w=920,x=(1080-w)/2){\n const n=box(x,y,w,240,'font:900 '+size+'px/1.32 var(--fh);text-align:center;overflow-wrap:anywhere;color:var(--ink)');\n text(n,v,{split:'block',at:s+.14});fit(n,size,43,Math.round(w/size*1.52));return n\n}\nfunction sub(y){const n=title(y,A.subtitle||'',49);n.style.fontFamily='var(--fb)';n.style.fontWeight=700}\nconst glass='border:3px solid color-mix(in srgb,var(--ink) 26%,transparent);background:linear-gradient(135deg,#ffffff35,#ffffff08 48%,#ffffff1a);box-shadow:0 35px 75px #08153629;border-radius:62px;';\nconst accent='background:var(--hi);';\nbox(112,325,856,6,accent);\nbox(112,325,22,332,accent);title(400,A.hook,87,785,160);\nconst shelf=box(102,1555,876,10,accent+'transform-origin:right');\nmove(shelf,(q,e)=>'scaleX('+e+')');photo(182,779,716);"
+    },
+    {
+      "id": "sc-visual-specs-0",
+      "name": "شبكة البطاقات",
+      "type": "scene",
+      "roles": [
+        "specs"
+      ],
+      "tags": [
+        "استوديو المصباح",
+        "مشاهد بصرية"
+      ],
+      "code": "const {A,el,s,d,on,product,text,fit}=api;\nfunction box(x,y,w,h,css=''){\n const n=el('div','a');n.style.cssText='left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px;'+css;return n;\n}\nfunction move(n,f){on((t,u)=>{const q=Math.min(1,Math.max(0,u/d));n.style.transform=f(q,1-(1-Math.min(1,q*3))**3)})}\nfunction photo(x,y,w,i=0){const n=box(x,y,w,w);product(n,{at:s+.08,img:i,blur:32,lift:22,shadowA:.22});return n}\nfunction title(y,v=A.title,size=90,w=920,x=(1080-w)/2){\n const n=box(x,y,w,240,'font:900 '+size+'px/1.32 var(--fh);text-align:center;overflow-wrap:anywhere;color:var(--ink)');\n text(n,v,{split:'block',at:s+.14});fit(n,size,43,Math.round(w/size*1.52));return n\n}\nfunction sub(y){const n=title(y,A.subtitle||'',49);n.style.fontFamily='var(--fb)';n.style.fontWeight=700}\nconst glass='border:3px solid color-mix(in srgb,var(--ink) 26%,transparent);background:linear-gradient(135deg,#ffffff35,#ffffff08 48%,#ffffff1a);box-shadow:0 35px 75px #08153629;border-radius:62px;';\nconst accent='background:var(--hi);';\nconst layout=0;\nconst info=(A.specs||[]).slice(0,4);\nif(!info.length)info.push({value:A.subtitle||A.title,label:A.title});\ntitle(255,A.labels?.specs_title||A.title,72);\nif(layout===0)photo(325,455,430);\nif(layout===1)box(918,510,6,1020,accent);\nif(layout===2)photo(290,412,500);\nif(layout===3)photo(53,708,427);\ninfo.forEach((v,i)=>{\n const [x,y,w,h]=[\n [75+478*(1-i%2),950+315*Math.floor(i/2),450,283],\n [110,472+278*i,735,230],\n [80,970+164*i,920,143],\n [526,460+i*280,503,252]][layout];\n const n=box(x,y,w,h,'display:flex;align-items:center;justify-content:center;gap:12px;padding:18px;border-radius:38px;background:var(--card,#fff);color:var(--card-ink,#12142a);box-shadow:0 15px 35px #0002;text-align:center;line-height:1.24;flex-direction:'+(layout===2?'row':'column'));\n if(layout===1)box(894,y+87,54,54,accent+'border-radius:50%;border:8px solid var(--bg)');\n for(const [j,val] of [v.label,v.value].entries()){\n   if(!val)continue;\n   const line=el('div','',null,n);line.style.cssText='font-family:var(--fb);font-weight:'+(j?900:700)+';overflow-wrap:anywhere;max-width:100%;opacity:'+(j?1:.77);\n   line.textContent=String(val).replace(/[*]/g,'');fit(line,j?58:39,26,layout===1?17:11);\n }\n move(n,q=>{const t=Math.min(1,Math.max(0,q*4-i*.33));n.style.opacity=t;return 'translate('+((1-t)*(layout===3?100:0))+'px,'+((1-t)*(layout===3?0:68))+'px)'});\n});"
+    },
+    {
+      "id": "sc-visual-specs-1",
+      "name": "مسار المحطات",
+      "type": "scene",
+      "roles": [
+        "specs"
+      ],
+      "tags": [
+        "استوديو المصباح",
+        "مشاهد بصرية"
+      ],
+      "code": "const {A,el,s,d,on,product,text,fit}=api;\nfunction box(x,y,w,h,css=''){\n const n=el('div','a');n.style.cssText='left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px;'+css;return n;\n}\nfunction move(n,f){on((t,u)=>{const q=Math.min(1,Math.max(0,u/d));n.style.transform=f(q,1-(1-Math.min(1,q*3))**3)})}\nfunction photo(x,y,w,i=0){const n=box(x,y,w,w);product(n,{at:s+.08,img:i,blur:32,lift:22,shadowA:.22});return n}\nfunction title(y,v=A.title,size=90,w=920,x=(1080-w)/2){\n const n=box(x,y,w,240,'font:900 '+size+'px/1.32 var(--fh);text-align:center;overflow-wrap:anywhere;color:var(--ink)');\n text(n,v,{split:'block',at:s+.14});fit(n,size,43,Math.round(w/size*1.52));return n\n}\nfunction sub(y){const n=title(y,A.subtitle||'',49);n.style.fontFamily='var(--fb)';n.style.fontWeight=700}\nconst glass='border:3px solid color-mix(in srgb,var(--ink) 26%,transparent);background:linear-gradient(135deg,#ffffff35,#ffffff08 48%,#ffffff1a);box-shadow:0 35px 75px #08153629;border-radius:62px;';\nconst accent='background:var(--hi);';\nconst layout=1;\nconst info=(A.specs||[]).slice(0,4);\nif(!info.length)info.push({value:A.subtitle||A.title,label:A.title});\ntitle(255,A.labels?.specs_title||A.title,72);\nif(layout===0)photo(325,455,430);\nif(layout===1)box(918,510,6,1020,accent);\nif(layout===2)photo(290,412,500);\nif(layout===3)photo(53,708,427);\ninfo.forEach((v,i)=>{\n const [x,y,w,h]=[\n [75+478*(1-i%2),950+315*Math.floor(i/2),450,283],\n [110,472+278*i,735,230],\n [80,970+164*i,920,143],\n [526,460+i*280,503,252]][layout];\n const n=box(x,y,w,h,'display:flex;align-items:center;justify-content:center;gap:12px;padding:18px;border-radius:38px;background:var(--card,#fff);color:var(--card-ink,#12142a);box-shadow:0 15px 35px #0002;text-align:center;line-height:1.24;flex-direction:'+(layout===2?'row':'column'));\n if(layout===1)box(894,y+87,54,54,accent+'border-radius:50%;border:8px solid var(--bg)');\n for(const [j,val] of [v.label,v.value].entries()){\n   if(!val)continue;\n   const line=el('div','',null,n);line.style.cssText='font-family:var(--fb);font-weight:'+(j?900:700)+';overflow-wrap:anywhere;max-width:100%;opacity:'+(j?1:.77);\n   line.textContent=String(val).replace(/[*]/g,'');fit(line,j?58:39,26,layout===1?17:11);\n }\n move(n,q=>{const t=Math.min(1,Math.max(0,q*4-i*.33));n.style.opacity=t;return 'translate('+((1-t)*(layout===3?100:0))+'px,'+((1-t)*(layout===3?0:68))+'px)'});\n});"
+    },
+    {
+      "id": "sc-visual-specs-2",
+      "name": "رف المواصفات",
+      "type": "scene",
+      "roles": [
+        "specs"
+      ],
+      "tags": [
+        "استوديو المصباح",
+        "مشاهد بصرية"
+      ],
+      "code": "const {A,el,s,d,on,product,text,fit}=api;\nfunction box(x,y,w,h,css=''){\n const n=el('div','a');n.style.cssText='left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px;'+css;return n;\n}\nfunction move(n,f){on((t,u)=>{const q=Math.min(1,Math.max(0,u/d));n.style.transform=f(q,1-(1-Math.min(1,q*3))**3)})}\nfunction photo(x,y,w,i=0){const n=box(x,y,w,w);product(n,{at:s+.08,img:i,blur:32,lift:22,shadowA:.22});return n}\nfunction title(y,v=A.title,size=90,w=920,x=(1080-w)/2){\n const n=box(x,y,w,240,'font:900 '+size+'px/1.32 var(--fh);text-align:center;overflow-wrap:anywhere;color:var(--ink)');\n text(n,v,{split:'block',at:s+.14});fit(n,size,43,Math.round(w/size*1.52));return n\n}\nfunction sub(y){const n=title(y,A.subtitle||'',49);n.style.fontFamily='var(--fb)';n.style.fontWeight=700}\nconst glass='border:3px solid color-mix(in srgb,var(--ink) 26%,transparent);background:linear-gradient(135deg,#ffffff35,#ffffff08 48%,#ffffff1a);box-shadow:0 35px 75px #08153629;border-radius:62px;';\nconst accent='background:var(--hi);';\nconst layout=2;\nconst info=(A.specs||[]).slice(0,4);\nif(!info.length)info.push({value:A.subtitle||A.title,label:A.title});\ntitle(255,A.labels?.specs_title||A.title,72);\nif(layout===0)photo(325,455,430);\nif(layout===1)box(918,510,6,1020,accent);\nif(layout===2)photo(290,412,500);\nif(layout===3)photo(53,708,427);\ninfo.forEach((v,i)=>{\n const [x,y,w,h]=[\n [75+478*(1-i%2),950+315*Math.floor(i/2),450,283],\n [110,472+278*i,735,230],\n [80,970+164*i,920,143],\n [526,460+i*280,503,252]][layout];\n const n=box(x,y,w,h,'display:flex;align-items:center;justify-content:center;gap:12px;padding:18px;border-radius:38px;background:var(--card,#fff);color:var(--card-ink,#12142a);box-shadow:0 15px 35px #0002;text-align:center;line-height:1.24;flex-direction:'+(layout===2?'row':'column'));\n if(layout===1)box(894,y+87,54,54,accent+'border-radius:50%;border:8px solid var(--bg)');\n for(const [j,val] of [v.label,v.value].entries()){\n   if(!val)continue;\n   const line=el('div','',null,n);line.style.cssText='font-family:var(--fb);font-weight:'+(j?900:700)+';overflow-wrap:anywhere;max-width:100%;opacity:'+(j?1:.77);\n   line.textContent=String(val).replace(/[*]/g,'');fit(line,j?58:39,26,layout===1?17:11);\n }\n move(n,q=>{const t=Math.min(1,Math.max(0,q*4-i*.33));n.style.opacity=t;return 'translate('+((1-t)*(layout===3?100:0))+'px,'+((1-t)*(layout===3?0:68))+'px)'});\n});"
+    },
+    {
+      "id": "sc-visual-specs-3",
+      "name": "بطاقات جانبية",
+      "type": "scene",
+      "roles": [
+        "specs"
+      ],
+      "tags": [
+        "استوديو المصباح",
+        "مشاهد بصرية"
+      ],
+      "code": "const {A,el,s,d,on,product,text,fit}=api;\nfunction box(x,y,w,h,css=''){\n const n=el('div','a');n.style.cssText='left:'+x+'px;top:'+y+'px;width:'+w+'px;height:'+h+'px;'+css;return n;\n}\nfunction move(n,f){on((t,u)=>{const q=Math.min(1,Math.max(0,u/d));n.style.transform=f(q,1-(1-Math.min(1,q*3))**3)})}\nfunction photo(x,y,w,i=0){const n=box(x,y,w,w);product(n,{at:s+.08,img:i,blur:32,lift:22,shadowA:.22});return n}\nfunction title(y,v=A.title,size=90,w=920,x=(1080-w)/2){\n const n=box(x,y,w,240,'font:900 '+size+'px/1.32 var(--fh);text-align:center;overflow-wrap:anywhere;color:var(--ink)');\n text(n,v,{split:'block',at:s+.14});fit(n,size,43,Math.round(w/size*1.52));return n\n}\nfunction sub(y){const n=title(y,A.subtitle||'',49);n.style.fontFamily='var(--fb)';n.style.fontWeight=700}\nconst glass='border:3px solid color-mix(in srgb,var(--ink) 26%,transparent);background:linear-gradient(135deg,#ffffff35,#ffffff08 48%,#ffffff1a);box-shadow:0 35px 75px #08153629;border-radius:62px;';\nconst accent='background:var(--hi);';\nconst layout=3;\nconst info=(A.specs||[]).slice(0,4);\nif(!info.length)info.push({value:A.subtitle||A.title,label:A.title});\ntitle(255,A.labels?.specs_title||A.title,72);\nif(layout===0)photo(325,455,430);\nif(layout===1)box(918,510,6,1020,accent);\nif(layout===2)photo(290,412,500);\nif(layout===3)photo(53,708,427);\ninfo.forEach((v,i)=>{\n const [x,y,w,h]=[\n [75+478*(1-i%2),950+315*Math.floor(i/2),450,283],\n [110,472+278*i,735,230],\n [80,970+164*i,920,143],\n [526,460+i*280,503,252]][layout];\n const n=box(x,y,w,h,'display:flex;align-items:center;justify-content:center;gap:12px;padding:18px;border-radius:38px;background:var(--card,#fff);color:var(--card-ink,#12142a);box-shadow:0 15px 35px #0002;text-align:center;line-height:1.24;flex-direction:'+(layout===2?'row':'column'));\n if(layout===1)box(894,y+87,54,54,accent+'border-radius:50%;border:8px solid var(--bg)');\n for(const [j,val] of [v.label,v.value].entries()){\n   if(!val)continue;\n   const line=el('div','',null,n);line.style.cssText='font-family:var(--fb);font-weight:'+(j?900:700)+';overflow-wrap:anywhere;max-width:100%;opacity:'+(j?1:.77);\n   line.textContent=String(val).replace(/[*]/g,'');fit(line,j?58:39,26,layout===1?17:11);\n }\n move(n,q=>{const t=Math.min(1,Math.max(0,q*4-i*.33));n.style.opacity=t;return 'translate('+((1-t)*(layout===3?100:0))+'px,'+((1-t)*(layout===3?0:68))+'px)'});\n});"
+    }
+  ]
+}

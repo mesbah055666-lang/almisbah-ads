@@ -290,6 +290,25 @@ def _mix(a, b, k):
     return '#' + ''.join(f'{round(x[i] + (y[i] - x[i]) * k):02x}' for i in range(3))
 
 
+def pin_collection(rec, choice, settings):
+    item = library.get(choice) or {}
+    colors = item.get('colors') or {}
+    if (item.get('type') != 'collection' or not colors.get('bg') or
+            choice in (settings.get('lib_disabled') or []) or choice in (settings.get('collections_off') or [])):
+        raise ValueError('مجموعة الألوان غير متاحة، اختر مجموعة أخرى')
+    bg = colors['bg']
+    mid = _mix(bg, colors.get('bg2') or bg, .5)
+    ink = colors.get('ink')
+    if not ink or _contrast(ink, mid) < 3:
+        ink = max(('#16161d', '#ffffff'), key=lambda c: _contrast(c, mid))
+    rec.update(collection=choice, ink=ink, light=_lum(mid)>.4,
+               palette=dict(colors, fixed=True, ink=ink, bg2=colors.get('bg2') or bg))
+    if not (library.get(rec.get('bg')) or {}).get('palette'):
+        rec['bg'] = 'bg-palette-atlas-3'
+    for scene in rec['scenes'].values():
+        scene.pop('bg', None)
+
+
 def _collection(rec, s, st, rng):
     """Colour collections from the studio: the design stays, its colours (text, headings, backgrounds, cards, transitions…),
     fonts and backgrounds come from one collection. Unreadable combinations are corrected automatically."""

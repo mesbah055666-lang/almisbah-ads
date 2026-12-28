@@ -22,6 +22,12 @@ def board_id(board):
     return f'ad-atlas-{board // 10 + 1:02}-{board % 10 + 1:02}'
 
 
+def visual_ids(board, art, cut, motion):
+    # Extra positions retain the original Atlas and gallery layouts.
+    return ((board + 3*motion + art) % 18, (board//3 + art + 3*cut) % 10,
+            (board//5 + cut + motion) % 8)
+
+
 def choose(industry, st, settings, rng):
     disabled = set(settings.get('lib_disabled', []))
     boards = [b for b in range(240) if board_id(b) not in disabled and library.get(board_id(b))]
@@ -33,8 +39,16 @@ def choose(industry, st, settings, rng):
     def rotate(column, size):
         used = {entry[column] for entry in last[-(size-1):]}
         return rng.choice([x for x in range(size) if x not in used])
-    board = rng.choice(matches or fresh)
-    return 1 + board + 240 * (rotate(1, 10) + 10 * (rotate(3, 25) + 25 * rotate(2, 25)))
+    art, motion, cut = rotate(1,10), rotate(3,25), rotate(2,25)
+    previous = [visual_ids(*x) for x in last[-8:]]
+    def variety(b):
+        now = visual_ids(b, art, cut, motion)
+        return sum(weight * (len(previous)-age) for age, old in enumerate(reversed(previous))
+                   for k, weight in enumerate((5,3,2)) if now[k] == old[k])
+    pool = matches or fresh
+    best = min(map(variety, pool))
+    board = rng.choice([b for b in pool if variety(b) == best])
+    return 1 + board + 240 * (art + 10 * (motion + 25 * cut))
 
 
 def build(number, settings, text_ad=False):
@@ -63,6 +77,11 @@ def build(number, settings, text_ad=False):
     if art < 5:
         hero = rec['scenes']['hero']
         hero['scene'] = 'sc-hero-gallery-' + str(art)
+    if not text_ad:
+        for role, idx in zip(('hero','hook','specs'), visual_ids(board, art, cut, motion)):
+            scene = f'sc-visual-{role}-{idx}'
+            if scene not in disabled and library.get(scene):
+                rec['scenes'][role]['scene'] = scene
     if text_ad:
         rec['scenes']['price']['scene'] = 'sc-price-message'
     return rec, None, f'تصميم رقم {number:,}'

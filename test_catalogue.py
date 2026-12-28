@@ -194,3 +194,41 @@ class CatalogueTests(unittest.TestCase):
         product = catalogue.with_features(self.p)
         self.assertEqual(product['feature_text'],note)
         self.assertEqual(writer.write(product,{'llm_provider':'none'})['specs'],manual)
+
+
+class StudioOptions(unittest.TestCase):
+    def test_count(self):
+        from engine.spec_count import count
+        specs=[dict(label='اللون',value='أسود'),dict(label='الحالة',value='جاهز')]
+        self.assertEqual(count(dict(specs=specs,description='جاهز.')),0)
+        desc='اللون: أسود\nاللون : أسود\nشحن مجاني\nبطارية بسعة 5000 مل\nيدعم البلوتوث\nاطلب الآن'
+        self.assertEqual(count(dict(description=desc,specs=specs)),3)
+        self.assertEqual(count(dict(store_specs=[],specs=specs,feature_text=desc)),0)
+
+    def test_minimum(self):
+        base=dict(categories=['a'],images=['x'],description='جاهز')
+        rich=dict(base,description='اللون: أخضر\nالطول: متر\nالخامة: قماش')
+        catalog=dict(categories=[],products={'1':dict(base,id='1'),'2':dict(rich,id='2'),'3':dict(base,id='3')})
+        with patch.object(store,'load',return_value={'ids':['3']}):
+            picks=catalogue.candidates(dict(min_salla_specs=3,categories=['a']),catalog)
+            self.assertEqual([p['id'] for p in picks],['3','2'])
+
+    def test_palette_pin(self):
+        from engine import library
+        m={'product':{'name':'منتج'}}
+        settings={'compose_mode':'editions'}
+        self.assertEqual(main.parse_pins(m,'template=edition-10 collection=col-atlas-47 نص'), 'نص')
+        rec, _, _, plan=main.compose_ad(settings,m,{}, {})
+        self.assertEqual(rec['collection'],'col-atlas-47')
+        self.assertEqual(plan['palette']['bg'],library.get('col-atlas-47')['colors']['bg'])
+        self.assertEqual(settings,{'compose_mode':'editions'})
+        main.parse_pins(m,'collection=auto')
+        self.assertIsNone(m['collection_pick'])
+
+    def test_visual_directions(self):
+        from engine import editions
+        ids=set()
+        for n in range(1,241):
+            scenes=editions.build(n,{})[0]['scenes']
+            ids.update(x['scene'] for x in scenes.values() if x['scene'].startswith('sc-visual-'))
+        self.assertEqual(len(ids),22)

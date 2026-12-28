@@ -1,7 +1,7 @@
 """Eligibility is local. Only candidates about to enter production get a live lookup."""
 import datetime as dt
 import os
-from engine import store, salla
+from engine import store, salla, spec_count
 
 
 def branches(rows, selected):
@@ -38,7 +38,9 @@ def checked(p, catalog):
         full[k] = live.get(k)
     for field in ('manual_specs', 'store_specs', 'feature_text'):
         full.pop(field, None)
-    full['specs'] = live.get('specs') or p.get('store_specs', p.get('specs', []))
+    if 'description' in live:
+        full['description'] = live.get('description') or ''
+    full['specs'] = live.get('specs', p.get('store_specs', p.get('specs', []))) or []
     full['checked'] = store.now_iso()
     if pid in catalog['products']:
         catalog['products'][pid] = full
@@ -58,9 +60,12 @@ def candidates(s, c):
         if p and pid not in done:
             done.add(pid)
             yield p
+    minimum = int(s.get("min_salla_specs") or 0)
     pool = []
     for pid, p in c['products'].items():
         if pid in done or not cats.intersection(p.get('categories') or []):
+            continue
+        if minimum and spec_count.count(p) < minimum:
             continue
         if not p.get('images') and not artwork(pid).get('frames'):
             continue
@@ -79,6 +84,8 @@ def candidates(s, c):
 
 def pick(s, exclude=()):
     c = store.catalog()
+    minimum = int(s.get('min_salla_specs') or 0)
+    manual = set(store.load(os.path.join(store.DATA, 'selection.json'), {}).get('ids', []))
     attempts = 0
     for p in candidates(s, c):
         if p['id'] in exclude:
@@ -91,7 +98,7 @@ def pick(s, exclude=()):
             break
         attempts += 1
         valid = checked(p, c)
-        if valid:
+        if valid and (not minimum or p['id'] in manual or spec_count.count(valid) >= minimum):
             return valid
     return None
 
