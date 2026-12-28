@@ -1156,24 +1156,24 @@
   {
    "id": "col-atlas-47",
    "type": "collection",
-   "name": "طين وسماء",
+   "name": "ليل المحيط",
    "colors": {
-    "bg": "#361F20",
-    "bg2": "#4d2724",
-    "acc": "#943F32",
-    "acc2": "#9DDDEA",
-    "ink": "#ECFBFC",
-    "head": "#9DDDEA",
-    "card": "#ECFBFC",
-    "card_ink": "#361F20",
+    "bg": "#0B1637",
+    "bg2": "#163563",
+    "acc": "#2855D9",
+    "acc2": "#80EBDD",
+    "ink": "#F3F8FF",
+    "head": "#80EBDD",
+    "card": "#F3F8FF",
+    "card_ink": "#0B1637",
     "tx": [
-     "#943F32",
-     "#9DDDEA"
+     "#2855D9",
+     "#80EBDD"
     ]
    },
    "bg_mode": "palette",
    "tags": [
-    "دافئ",
+    "بارد",
     "داكن",
     "رباعية"
    ]

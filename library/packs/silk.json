@@ -1,7 +1,7 @@
 {
  "format": "misbah-pack",
  "version": 1,
- "name": "حرير",
+ "name": "استوديو المصباح",
  "items": [
   {
    "type": "transition",
@@ -72,7 +72,7 @@
   {
    "type": "transition",
    "id": "tr-silk-06",
-   "name": "شرائح الحرير",
+   "name": "شرائح متتابعة",
    "code": "const {el}=api;\nconst box=el('div','a');\nObject.assign(box.style,{inset:0,overflow:'hidden'});\nconst shape=(css)=>{const n=el('div','a',null,box);n.style.cssText='position:absolute;background:'+col+';'+css;return n;};\nconst N=6;const strips=Array.from({length:N},(_,i)=>shape('height:100%;width:'+(1080/N+2)+'px;left:'+i*1080/N+'px;background:linear-gradient(145deg,'+col+',var(--bg2));'));\nreturn t=>{\n const u=(t-c)/.39;\n box.hidden=Math.abs(u)>=1;\n if(box.hidden)return;\n const k=eio(cl((1-Math.abs(u))*1.08));\n strips.forEach((d,i)=>{const h=eio(cl((1-Math.abs(u)-i*.024)*1.35));d.style.transform='translateY('+(i%2?1:-1)*(1-h)*101+'%)';});\n};",
    "sound": null,
    "tags": [

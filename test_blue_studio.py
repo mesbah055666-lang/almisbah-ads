@@ -80,3 +80,34 @@ class BlueStudio(unittest.TestCase):
                 self.assertEqual(im.size, (330, 230))
                 self.assertEqual(im.getpixel((0, 0))[3], 0)
                 self.assertEqual(im.crop((15, 15, 315, 215)).convert('RGB').tobytes(), pic.tobytes())
+
+
+class ProductPresentation(unittest.TestCase):
+    def test_partial_white_border(self):
+        with tempfile.TemporaryDirectory() as folder:
+            src, out = (Path(folder) / n for n in ('src.png', 'out.png'))
+            im = Image.new('RGB', (400, 400), 'white')
+            draw = ImageDraw.Draw(im)
+            draw.rectangle((50, 50, 120, 220), fill='#222222')
+            draw.line((120, 400, 400, 160), width=46, fill='#222222')
+            im.save(src)
+            with patch.object(render, '_ai_mask') as model:
+                render.cutout(str(src), str(out))
+                model.assert_not_called()
+            with Image.open(out) as cut:
+                self.assertGreater(cut.getchannel('A').getbbox()[2], 320)
+            dark = {'palette': {'bg': '#101020'}}
+            light = {'palette': {'bg': '#ffffff'}}
+            for plan in (dark, light):
+                render._product_contrast(plan, [out])
+            self.assertIn('product_backdrop', dark)
+            self.assertNotIn('product_backdrop', light)
+
+    def test_cable_copy(self):
+        script = dict(hook=['طالع بمدخلك'], end=['وبعدها اطلب'], labels={}, vo={})
+        product = dict(name='كيبل انكر قماش تايب سي تايب سي متر', price=70)
+        writer.tidy_copy(script, product, {'brand':'المصباح الأزرق'})
+        self.assertNotIn('مدخلك', str(script))
+        self.assertIn('متر واحد', script['vo']['specs'])
+        self.assertIn('70', script['vo']['price'])
+        self.assertEqual(script['labels']['cta'], 'أضفه للسلة')

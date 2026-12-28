@@ -88,9 +88,18 @@
     const fx = (o.fx && (A.plan.extra || {})[o.fx]) || set.product_fx;
     const P = P0(fx, o.params);
     node.classList.add('pbox');
+    if (A.plan.product_backdrop) {
+      const mat = el('div', 'a', null, node);
+      Object.assign(mat.style, {inset:'-3%', background:A.plan.product_backdrop,
+        borderRadius:'9%', boxShadow:'0 20px 60px #08132e25'});
+      L.push(t => {mat.style.opacity = eo(p(t, o.at ?? k.s, .4)) * (1-p(t,k.e-.24,.24));});
+      Object.assign(node.style,{borderRadius:'9%'});
+    }
     const w = el('div', 'pw', null, node), im = document.createElement('img');
+    if (A.plan.product_backdrop) w.style.position='relative';
+    if (A.plan.product_backdrop) Object.assign(im.style,{maxWidth:'91%',maxHeight:'91%',borderRadius:'7%'});
     im.src = A.imgs[((o.img || 0) % A.imgs.length)]; w.appendChild(im);
-    if (o.shadow !== false) im.style.filter = `drop-shadow(0 ${o.lift || 50}px ${o.blur || 60}px rgba(0,0,0,${o.shadowA ?? 0.5}))`;
+    if (!A.plan.product_backdrop && o.shadow !== false) im.style.filter = `drop-shadow(0 ${o.lift || 50}px ${o.blur || 60}px rgba(0,0,0,${o.shadowA ?? 0.5}))`;
     const at = o.at ?? (k.s + 0.05), dur = o.dur ?? P.dur ?? 0.8, out = o.out ?? (k.e - 0.25), i = o.i || 0;
     if (P.sound && o.sound !== false) sfx(at + (P.sound_at || 0), P.sound, P.gain || 0.8);
     L.push(t => { const q = p(t, at, dur), x = P.exit === false || o.exit === false ? 0 : p(t, out, 0.25); run(fx, 'product_fx', w, q, Math.max(0, t - at), x, P, t, i); });

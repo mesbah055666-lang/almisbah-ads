@@ -133,10 +133,13 @@ def cutout(src, out):
         bg = np.median(border, axis=0)
         a = None
         # Use only edge-connected background, preserving enclosed white screens.
-        if np.max(np.abs(border - bg)) < 12:
+        # A cropped coil or strap may reach the edge of a white catalogue photo.
+        near_border = np.max(np.abs(border - bg), axis=1) < 12
+        if near_border.all() or (bg.min() > 240 and near_border.mean() > .8):
             near = cv2.inRange(rgb, bg - 19, bg + 19)
             _, labels = cv2.connectedComponents(near, connectivity=4)
-            studio = labels == labels[0, 0]
+            ids = np.unique(np.concatenate((labels[0], labels[-1], labels[:, 0], labels[:, -1])))
+            studio = np.isin(labels, ids[ids != 0])
             if .08 < studio.mean() < .95:
                 a = np.where(studio, 0, 255).astype(np.uint8)
         fast = a is not None
@@ -163,6 +166,25 @@ def cutout(src, out):
             return [_photo_card(rgb, out)]
         rgb, a = _refine(rgb, a)
     return [_save_piece(rgb, a, out)]
+
+
+def _product_contrast(plan, paths):
+    """Light the area behind dark products without changing the chosen palette."""
+    from PIL import Image
+    from engine.compose import _contrast
+    bg = plan.get('palette', {}).get('bg')
+    if not bg:
+        return
+    for path in paths:
+        with Image.open(path) as source:
+            im = source.convert('RGBA')
+            im.thumbnail((72, 72))
+            values = sorted(v for v, a in zip(im.convert('L').getdata(), im.getchannel('A').getdata()) if a >= 150)
+        if values:
+            median = values[len(values)//2]
+            if _contrast(bg, '#%02x%02x%02x' % ((median,)*3)) < 2.2:
+                plan['product_backdrop'] = '#f3f7ff' if median < 135 else '#172443'
+                break
 
 
 def prepared_images(product, work):
@@ -353,6 +375,8 @@ def build(product, script, s, out_mp4, stills=None, work=None, music=None, templ
             print('picture skipped', url, e)
         if len(imgs) >= 4: imgs = imgs[:4]; break
     if not imgs: raise RuntimeError('المنتج ما له صور أقدر أستخدمها')
+    if plan and plan.get('calm'):
+        _product_contrast(plan, imgs)
     progress.phase('voice')
     scenes, clips, total, used = voice_and_timing(script, s, work, seed)
     price = product.get('price')

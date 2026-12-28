@@ -130,7 +130,7 @@ def write(product, settings, note='', recent=None, rng=None, recent_recipes=(), 
             before, now = product['regular_price'], product['price']
             out['vo']['price'] = f'كان بـ {before:g} ريال، والحين بـ {now:g} ريال. الفرق {before-now:g} ريال.'
     out['recipe'] = {k: v for k, v in recipe.items() if not k.startswith('_')}
-    return out
+    return tidy_copy(out, product, settings)
 
 
 def _claude(product, settings, note, recent, rng, recipe):
@@ -153,6 +153,7 @@ def _claude(product, settings, note, recent, rng, recipe):
              f"- الختام: {c['how']}",
              f"- النبرة: {recipe['tone']}، والمتكلم كأنه: {recipe['voice_of']}"]
     extra.append('اعتبر الافتتاحية فكرة للمشهد وصغها حسب المنتج. لا تدّعي تجربة شخصية أو نتيجة اختبار. لا تستخدم قصة عميل حقيقية أو مقارنة بمنافس. إذا نقصت البيانات اختصر الكلام. التزم بتسلسل المشاهد وتجنب تكرار الجملة بين الصوت والشاشة.')
+    extra.append('اكتب تعليقًا من ٢٥ إلى ٣٥ كلمة إجمالاً للمنتج البسيط. اذكر كل معلومة مرة واحدة فقط. استخدم تعبيرًا سعوديًا مفهومًا مثل منفذ الشحن، وتجنب الحشو والهمس والمبالغة. لا تستنتج من طول الكيبل أنه يصل لمكان معين. اختم باسم المتجر أو فائدة مثبتة، ولا تكرر البداية في الختام.')
     if recipe['segment']: extra.append(f"- كلّم بالذات: {recipe['segment']} (لو يناسب المنتج، وإلا اختر الفئة الأنسب)")
     if recipe['twist']: extra.append(f"- لمسة مفاجئة: {recipe['twist']}")
     extra.append('القاعدة الأهم: صدق المعلومات. لا تخترع تقييمات أو أعداد عملاء أو آراء ناس. لا تفترض الضمان أو الأصالة أو الضريبة أو سرعة التوصيل. اذكر مواصفة موثقة بلغة محكية وتجنب المبالغة وتكرار العنوان في الصوت.')
@@ -165,8 +166,6 @@ def _claude(product, settings, note, recent, rng, recipe):
     if _limited(product):
         extra.append('الكمية قليلة فعلاً، تقدر تذكرها.')
     else: extra.append('لا تقول إن الكمية محدودة. خلّ labels.limited فاضي.')
-    if settings.get('eleven_model') == 'eleven_v3' and settings.get('voice_provider') == 'elevenlabs':
-        extra.append('تقدر تضيف في النص الصوتي وسوم أداء بالإنجليزي بين أقواس مربعة مثل [excited] [whispers] [laughs] بشكل خفيف.')
     if recent:
         extra.append('هذي جمل استُخدمت في آخر الإعلانات، لا تكررها ولا تكتب شي يشبهها:\n- ' + '\n- '.join(recent[-24:]))
     user = (f"المتجر: {settings.get('brand')}\nبيانات المنتج:\n{json.dumps(facts, ensure_ascii=False)}\n\n" + '\n'.join(extra) +
@@ -227,7 +226,41 @@ def fix(s, product, settings, rng, recent=()):
         if line_key(s['vo'].get(key)) in seen:
             s['vo'][key] = base['vo'][key]
         seen.add(line_key(s['vo'].get(key)))
-    return s
+    first = line_key(s['hook'][:1])
+    if len(first) >= 5 and first in line_key(s['end']):
+        s['end'] = base['end']
+    return tidy_copy(s, product, settings)
+
+
+def tidy_copy(script, product, settings):
+    """Use a factual short version when a USB-C pitch rambles or repeats."""
+    if product.get('kind') == 'text':
+        return script
+    name = product.get('name', '')
+    if not re.search(r'كيبل|كابل|سلك|cable', name, re.I):
+        return script
+    if len(re.findall(r'(?:تايب\s*سي|(?:usb|type)[ -]?c)', name, re.I)) < 2:
+        return script
+    vo = script['vo']
+    spoken = ' '.join(str(v) for v in vo.values())
+    text = spoken + ' ' + ' '.join(script['hook'] + script['end'])
+    if len(spoken.split()) <= 40 and not re.search(r'مدخلك|طالع في مدخل|جنب الجدار|بس كذا|مدخل جهازك', text):
+        return script
+    anker = bool(re.search('أنكر|انكر|anker', name, re.I))
+    title = 'كيبل أنكر' if anker else 'كيبل USB-C'
+    script.update(hook=['تحتاج كيبل', '*تايب سي من الطرفين؟*'], title=title,
+                  end=['متوفر لدى', '*' + (settings.get('brand') or 'المتجر') + '*'])
+    script['labels'].update(cta='أضفه للسلة', specs_title='تفاصيل الكيبل', price_title='السعر')
+    vo.update(hook='تحتاج كيبل تايب سي من الطرفين؟', hero='هذا ' + title + '.',
+              cta='اطلبه من ' + (settings.get('brand') or 'المتجر') + '.')
+    if 'قماش' in name and re.search(r'(?:^|\s)متر$', name) and not re.search(r'\d|نصف|ربع', name):
+        script['subtitle'] = 'طول متر واحد'
+        vo['specs'] = 'طوله متر واحد، وغلافه من القماش.'
+    if product.get('manual_specs') or product.get('feature_text'):
+        vo['specs'] = simple(product, settings)['vo']['specs']
+    if product.get('price'):
+        vo['price'] = f"سعره {product['price']:g} ريال."
+    return script
 
 
 # ---------------------------------------------------------------- no-AI version: phrase banks, so even this varies

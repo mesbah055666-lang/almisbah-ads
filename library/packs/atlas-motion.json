@@ -39,8 +39,8 @@
   {
    "id": "bg-palette-atlas-3",
    "type": "background",
-   "name": "مربعات صغيرة",
-   "code": "const {root,el}=api;\nroot.style.background='linear-gradient(155deg,var(--bg),var(--bg2))';\nconst layer=el('div','a');\nObject.assign(layer.style,{inset:'-130px',background:'repeating-conic-gradient(var(--ink) 0 25%,transparent 0 50%) 0 0/90px 90px',opacity:0.075});\nreturn t=>layer.style.transform='translate('+Math.sin(t*.31)*54+'px,'+Math.cos(t*.4)*70+'px)';",
+   "name": "ضوء الاستوديو",
+   "code": "const {root,el}=api;\nroot.style.background='linear-gradient(155deg,var(--bg),var(--bg2))';\nconst glow=el('div','a');\nObject.assign(glow.style,{inset:'-150px',background:'radial-gradient(ellipse at 48% 53%,var(--acc2),transparent 61%)',opacity:.22});\nreturn t=>glow.style.transform='translateX('+Math.sin(t*.35)*48+'px)';",
    "tags": [
     "عصري",
     "عام"
