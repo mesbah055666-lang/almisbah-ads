@@ -15,18 +15,18 @@
    "music_calls": 2
   },
   "2026-12-28": {
-   "claude_calls": 1,
-   "inputs": 3128,
-   "outputs": 2338,
+   "claude_calls": 2,
+   "inputs": 6668,
+   "outputs": 5627,
    "cached": 0,
    "cache_writes": 0,
-   "chars": 333,
-   "voice_calls": 5,
-   "credits": 133,
-   "metered_calls": 5,
-   "music_ms": 30064,
-   "music_calls": 1
+   "chars": 516,
+   "voice_calls": 10,
+   "credits": 207,
+   "metered_calls": 10,
+   "music_ms": 49123,
+   "music_calls": 2
   }
  },
- "updated": "2026-12-28T14:14:55Z"
+ "updated": "2026-12-28T14:54:12Z"
 }

@@ -1,0 +1,244 @@
+{
+ "id": "20261228-1e37ff",
+ "created": "2026-12-28T14:52:37Z",
+ "status": "ready",
+ "source": "picked",
+ "collection_pick": "col-atlas-07",
+ "product": {
+  "id": "6563977",
+  "name": "عطر فيكتور نوير 100 مل",
+  "url": "https://bluem.co/ar/pAzBpjN",
+  "price": 23.0,
+  "regular_price": null,
+  "currency": "SAR",
+  "images": [
+   "https://cdn.salla.sa/dPNRyP/fd3513cc-0385-476a-89f8-77fcd07359c3-230.51735428946x500-xEhkIPEVYJCzIbEjXcfGPou3rcHYEic6RnYG6Ewj.png",
+   "https://cdn.salla.sa/dPNRyP/51a17757-efc0-426e-8d92-9071892064af-461.03470857891x1000-xEhkIPEVYJCzIbEjXcfGPou3rcHYEic6RnYG6Ewj.png",
+   "https://cdn.salla.sa/dPNRyP/a5fe1ba2-93c6-44fc-bd4d-0244d01d3ade-461.03470857891x1000-5RSmwpVZqFe13BvTQqK3IxLmvkwM0AGZmiJzR17A.png",
+   "https://cdn.salla.sa/dPNRyP/354a9701-a6b3-465c-bc4d-531feb80f1e9-461.03470857891x1000-ncOEZJR1B2toecCX04IXoTLZPentov7T255ZdBLA.png",
+   "https://cdn.salla.sa/dPNRyP/41da57c8-f60d-4d86-9a92-fdcf41bcde27-985.91549295775x1000-8o7oWCUGoCx2XZrVqEpUi9UI7YUCeTOV1FIsPj5H.png"
+  ],
+  "description": "عطر \"ريفيل فيكتور نوار\" – سحر الغموض والأناقة الهادئة\n اكتشف عمق الأناقة مع عطر \" ريفيل فيكتور نوار \" ، العطر الذي يجمع بين الفخامة الكلاسيكية واللمسة العصرية الجذابة. صُمم هذا العطر ليحاكي أرقى لحظات الاسترخاء والهدوء، مما يجعله الرفيق المثالي لكل من يبحث عن بصمة عطرية مميزة وهادئة في آنٍ واحد.\n مميزات العطر : \n  تركيبة فاخرة : يتميز بمزيج متناغم يمنحك شعوراً بالفخامة والسكينة، مما يجعله مناسباً لكل الأوقات التي تبحث فيها عن التميز بأسلوب ناعم.\n  تصميم فني : تأتي الزجاجة بلمسات ذهبية وتفاصيل دقيقة تزيد من فخامتها، لتكون قطعة فنية تليق باختياراتك الراقية في متجر \"المصباح الأزرق\".\n  تجربة حسية : يجسد العطر في تفاصيله روح الغموض الجذاب، مما يجعله خياراً لا يقاوم لمن يعشقون العطور التي تحكي قصة من الفخامة والنعومة.",
+  "quantity": 1,
+  "unlimited": false,
+  "status": "sale",
+  "categories": [
+   "1900794656"
+  ],
+  "brand": null,
+  "subtitle": "",
+  "promotion": "",
+  "options": [],
+  "weight": 1,
+  "sku": "8100744403715",
+  "specs": [],
+  "last_made": "2026-12-26T22:44:53Z",
+  "checked": "2026-12-28T14:52:36Z",
+  "store_specs": [],
+  "manual_specs": [],
+  "feature_text": ""
+ },
+ "note": "",
+ "updated": "2026-12-28T14:54:13Z",
+ "script": {
+  "hook": [
+   "قائمتك العطرية",
+   "مكانه *وين*؟"
+  ],
+  "words": [
+   "أناقة",
+   "غموض",
+   "فخامة",
+   "هدوء",
+   "نعومة",
+   "تميّز",
+   "سكينة",
+   "ذهب"
+  ],
+  "title": "Revel Victor Noir",
+  "subtitle": "عطر غامض وهادئ",
+  "specs": [
+   {
+    "value": "100مل",
+    "label": "الحجم"
+   },
+   {
+    "value": "ذهبية",
+    "label": "لمسات الزجاجة"
+   },
+   {
+    "value": "فاخرة",
+    "label": "التركيبة"
+   },
+   {
+    "value": "غامض",
+    "label": "الطابع"
+   }
+  ],
+  "labels": {
+   "specs_title": "وش فيه؟",
+   "price_title": "تاخذه بـ",
+   "price_note": "",
+   "installment": "",
+   "limited": "آخر قطعة",
+   "cta": "اطلب العطر"
+  },
+  "end": [
+   "يناسبك؟",
+   "*المصباح الأزرق*"
+  ],
+  "vo": {
+   "hook": "لو رتبت عطورك، وين تحط هذا؟",
+   "hero": "اكتب في البحث: ريفيل فيكتور نوار. زجاجته بلمسات ذهبية.",
+   "specs": "الرقم على الشاشة؟ حجم الزجاجة، مئة مل.",
+   "price": "وسعره ثلاثة وعشرين ريال، وباقي عندنا وحدة.",
+   "cta": "شوف إذا يناسب احتياجك."
+  },
+  "caption": "ريفيل فيكتور نوار ١٠٠ مل بزجاجة بلمسات ذهبية، من المصباح الأزرق #عطور #عطر #المصباح_الأزرق",
+  "template": "studio",
+  "music": "Elegant instrumental lounge with a soft deep bassline, warm muted piano chords, subtle string pads and light finger snaps, mysterious yet calm and luxurious mood, slow-to-mid tempo around 90 BPM, polished and modern, no vocals",
+  "angle": "من القائمة + اختصار البحث",
+  "tone": "حواري",
+  "recipe": {
+   "hook": "idea-010",
+   "body": "path-20",
+   "cta": "close-6",
+   "tone": "حواري",
+   "voice_of": "مقدّم فقرة قصيرة",
+   "twist": "اعرض الرقم على الشاشة واشرح معناه في الصوت",
+   "segment": ""
+  }
+ },
+ "caption": "ريفيل فيكتور نوار ١٠٠ مل بزجاجة بلمسات ذهبية، من المصباح الأزرق #عطور #عطر #المصباح_الأزرق",
+ "total": 18.06,
+ "voice": "eleven",
+ "voice_percent": 200,
+ "music_used": "ai",
+ "music_stem": true,
+ "mix_volume": 0.13,
+ "sfx": 6,
+ "sfx_pack": "punchy",
+ "recipe": {
+  "hook": "idea-010",
+  "body": "path-20",
+  "cta": "close-6",
+  "tone": "حواري",
+  "voice_of": "مقدّم فقرة قصيرة",
+  "twist": "اعرض الرقم على الشاشة واشرح معناه في الصوت",
+  "segment": ""
+ },
+ "scenes": {
+  "hook": [
+   0.0,
+   2.201
+  ],
+  "hero": [
+   2.201,
+   4.941
+  ],
+  "specs": [
+   7.141,
+   4.221
+  ],
+  "price": [
+   11.362,
+   3.736
+  ],
+  "cta": [
+   15.098,
+   2.361
+  ]
+ },
+ "template": "compose",
+ "seed": 2609,
+ "composition": {
+  "edition": 1304545,
+  "base": "ad-atlas-15-05",
+  "base_name": "هدية الموسم · حجر وكتان",
+  "mode": "editions",
+  "industry": null,
+  "scenes": {
+   "hook": {
+    "scene": "sc-hook-pov",
+    "text_fx": "tx-atlas-4",
+    "product_fx": "pr-silk-3"
+   },
+   "hero": {
+    "scene": "sc-visual-hero-5",
+    "text_fx": "tx-atlas-4",
+    "product_fx": "pr-silk-3"
+   },
+   "specs": {
+    "scene": "sc-visual-specs-3",
+    "text_fx": "tx-atlas-4",
+    "product_fx": "pr-silk-3"
+   },
+   "price": {
+    "scene": "sc-price-receipt",
+    "text_fx": "tx-atlas-4",
+    "product_fx": "pr-silk-3"
+   },
+   "cta": {
+    "scene": "sc-cta-mini",
+    "text_fx": "tx-atlas-4",
+    "product_fx": "pr-silk-3"
+   }
+  },
+  "bg": "bg-palette-atlas-5",
+  "frame": "fr-atlas-2",
+  "overlays": [],
+  "transitions": [
+   "tr-silk-08",
+   "tr-silk-10",
+   "tr-silk-07",
+   "tr-silk-05"
+  ],
+  "fonts": {
+   "head": "font-jomhuria",
+   "body": "font-mada"
+  },
+  "palette": {
+   "bg": "#091731",
+   "bg2": "#0b2253",
+   "acc": "#1145C0",
+   "acc2": "#52F4CF",
+   "ink": "#E6FFF7",
+   "head": "#52F4CF",
+   "card": "#E6FFF7",
+   "card_ink": "#091731",
+   "tx": [
+    "#1145C0",
+    "#52F4CF"
+   ],
+   "fixed": true
+  },
+  "sounds": [
+   "snd-pack-punchy",
+   "snd-thud"
+  ],
+  "music": "house",
+  "collection": "col-atlas-07",
+  "collection_name": "موجة كهربائية",
+  "fontset": null,
+  "fontset_name": null
+ },
+ "compose_why": "تصميم رقم 1,304,545",
+ "pace": "fixed",
+ "speech_speed": 1.35,
+ "logo": "logo-classic",
+ "speaker": {
+  "provider": "ElevenLabs",
+  "id": "JIAxGmc1VaVSBIoJ66Ck",
+  "name": "JIAxGmc1VaVSBIoJ66Ck"
+ },
+ "version": 1,
+ "approved": false,
+ "cost": 0.03997,
+ "warnings": [],
+ "log": [
+  {
+   "t": "2026-12-28T14:54:13Z",
+   "msg": "الإعلان جاهز"
+  }
+ ]
+}

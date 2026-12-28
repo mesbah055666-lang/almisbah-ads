@@ -71,7 +71,18 @@
   "قماش بطول متر",
   "وش في السلك؟",
   "سعره؟",
-  "ضيفه للسلة"
+  "ضيفه للسلة",
+  "قائمتك العطرية مكانه وين؟",
+  "يناسبك؟ المصباح الأزرق",
+  "لو رتبت عطورك، وين تحط هذا؟",
+  "اكتب في البحث: ريفيل فيكتور نوار. زجاجته بلمسات ذهبية.",
+  "الرقم على الشاشة؟ حجم الزجاجة، مئة مل.",
+  "وسعره ثلاثة وعشرين ريال، وباقي عندنا وحدة.",
+  "شوف إذا يناسب احتياجك.",
+  "عطر غامض وهادئ",
+  "وش فيه؟",
+  "تاخذه بـ",
+  "اطلب العطر"
  ],
  "recent_recipes": [
   {
@@ -154,30 +165,18 @@
    "voice_of": "راوي مشهد يومي",
    "twist": "أجب عن السؤال الأول في الجملة التالية",
    "segment": ""
+  },
+  {
+   "hook": "idea-010",
+   "body": "path-20",
+   "cta": "close-6",
+   "tone": "حواري",
+   "voice_of": "مقدّم فقرة قصيرة",
+   "twist": "اعرض الرقم على الشاشة واشرح معناه في الصوت",
+   "segment": ""
   }
  ],
  "recent_parts": [
-  "tr-bubbles",
-  "sc-hook-big",
-  "tx-glitch",
-  "pr-wipe",
-  "sc-hero-side",
-  "tx-pop",
-  "pr-push",
-  "sc-specs-bars",
-  "tx-slide-r",
-  "pr-push",
-  "sc-price-card",
-  "tx-zoom-out",
-  "pr-spin3d",
-  "sc-cta-ticket",
-  "tx-rise",
-  "pr-push",
-  "bg-palette",
-  "fr-soft",
-  "ov-gold",
-  "ov-leak",
-  "tr-ink",
   "tr-curtain",
   "tr-burn",
   "tr-flare",
@@ -216,7 +215,28 @@
   "pr-silk-0",
   "sc-cta-ticket",
   "tx-blur",
-  "pr-silk-0"
+  "pr-silk-0",
+  "bg-palette-atlas-5",
+  "fr-atlas-2",
+  "tr-silk-08",
+  "tr-silk-10",
+  "tr-silk-07",
+  "tr-silk-05",
+  "sc-hook-pov",
+  "tx-atlas-4",
+  "pr-silk-3",
+  "sc-visual-hero-5",
+  "tx-atlas-4",
+  "pr-silk-3",
+  "sc-visual-specs-3",
+  "tx-atlas-4",
+  "pr-silk-3",
+  "sc-price-receipt",
+  "tx-atlas-4",
+  "pr-silk-3",
+  "sc-cta-mini",
+  "tx-atlas-4",
+  "pr-silk-3"
  ],
  "recent_ads": [
   "ad-modern-pop",
@@ -225,7 +245,8 @@
   "ad-cine-gold",
   "ad-estate-plan",
   "ad-brand-perfume",
-  "ad-atlas-05-06"
+  "ad-atlas-05-06",
+  "ad-atlas-15-05"
  ],
  "recent_collections": [
   "col-cherry",
@@ -238,7 +259,8 @@
   "col-pastel",
   "col-mono-light",
   "col-misbah-blue",
-  "col-atlas-47"
+  "col-atlas-47",
+  "col-atlas-07"
  ],
  "recent_fontsets": [
   "fs-playful",
@@ -266,6 +288,10 @@
  },
  "bp_checked": "2026-12-27T14:29:40Z",
  "recent_editions": [
-  1248766
+  1248766,
+  1304545
+ ],
+ "recent_eleven": [
+  "JIAxGmc1VaVSBIoJ66Ck"
  ]
 }
