@@ -82,7 +82,18 @@
   "عطر غامض وهادئ",
   "وش فيه؟",
   "تاخذه بـ",
-  "اطلب العطر"
+  "اطلب العطر",
+  "ابدأ من الأمشاط",
+  "راجع التفاصيل المصباح الأزرق",
+  "ماكينة حلاقة؟ ابدأ بالأمشاط.",
+  "فيها أربعة أمشاط تضبط لك الطول والتدرج.",
+  "شفراتها حادة، تمريرة وحدة بدون شد. ومعها زيت وفرشاة.",
+  "ثلاثة وستين ريال، والكمية ثلاث قطع.",
+  "راجع التفاصيل قبل ما تطلب. المصباح الأزرق.",
+  "ماكينة تشذيب احترافية",
+  "التفاصيل المهمة",
+  "قيمتها",
+  "اطلب الماكينة"
  ],
  "recent_recipes": [
   {
@@ -174,30 +185,18 @@
    "voice_of": "مقدّم فقرة قصيرة",
    "twist": "اعرض الرقم على الشاشة واشرح معناه في الصوت",
    "segment": ""
+  },
+  {
+   "hook": "idea-067",
+   "body": "path-17",
+   "cta": "close-4",
+   "tone": "عملي",
+   "voice_of": "بائع يجيب على سؤال",
+   "twist": "اترك للصورة وصف الشكل",
+   "segment": ""
   }
  ],
  "recent_parts": [
-  "tr-curtain",
-  "tr-burn",
-  "tr-flare",
-  "sc-hook-big",
-  "tx-blur",
-  "pr-flip",
-  "sc-hero-podium",
-  "tx-cinema",
-  "pr-jelly",
-  "sc-specs-chips",
-  "tx-fade",
-  "pr-tilt",
-  "sc-price-plaque",
-  "tx-spin",
-  "pr-push",
-  "sc-cta-cine",
-  "tx-cinema",
-  "pr-dolly",
-  "bg-palette-atlas-3",
-  "fr-atlas-3",
-  "tr-silk-07",
   "tr-silk-09",
   "tr-silk-06",
   "tr-silk-04",
@@ -236,7 +235,28 @@
   "pr-silk-3",
   "sc-cta-mini",
   "tx-atlas-4",
-  "pr-silk-3"
+  "pr-silk-3",
+  "bg-palette-atlas-6",
+  "fr-soft",
+  "tr-silk-01",
+  "tr-silk-04",
+  "tr-silk-10",
+  "tr-silk-06",
+  "sc-visual-hook-2",
+  "tx-blur",
+  "pr-silk-4",
+  "sc-visual-hero-4",
+  "tx-blur",
+  "pr-silk-4",
+  "sc-specs-one",
+  "tx-blur",
+  "pr-silk-4",
+  "sc-price-receipt",
+  "tx-blur",
+  "pr-silk-4",
+  "sc-cta-card",
+  "tx-blur",
+  "pr-silk-4"
  ],
  "recent_ads": [
   "ad-modern-pop",
@@ -246,7 +266,8 @@
   "ad-estate-plan",
   "ad-brand-perfume",
   "ad-atlas-05-06",
-  "ad-atlas-15-05"
+  "ad-atlas-15-05",
+  "ad-atlas-08-01"
  ],
  "recent_collections": [
   "col-cherry",
@@ -260,7 +281,8 @@
   "col-mono-light",
   "col-misbah-blue",
   "col-atlas-47",
-  "col-atlas-07"
+  "col-atlas-07",
+  "col-atlas-73"
  ],
  "recent_fontsets": [
   "fs-playful",
@@ -289,9 +311,11 @@
  "bp_checked": "2026-12-27T14:29:40Z",
  "recent_editions": [
   1248766,
-  1304545
+  1304545,
+  119111
  ],
  "recent_eleven": [
-  "JIAxGmc1VaVSBIoJ66Ck"
+  "JIAxGmc1VaVSBIoJ66Ck",
+  "5HAezIQAaoSgJypcI0NP"
  ]
 }

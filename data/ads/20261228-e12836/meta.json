@@ -1,0 +1,254 @@
+{
+ "id": "20261228-e12836",
+ "created": "2026-12-28T14:57:41Z",
+ "status": "ready",
+ "source": "picked",
+ "collection_pick": null,
+ "product": {
+  "id": "10011602",
+  "name": "مكينة حلاقة STARLIFE SL-2062",
+  "url": "https://bluem.co/ar/KRBORaE",
+  "price": 63.0,
+  "regular_price": null,
+  "currency": "SAR",
+  "images": [
+   "https://cdn.salla.sa/dPNRyP/3e83e3e3-e177-4dba-9547-987fdb47f9ab-499.20255183413x500-IM99JIU7jIJo6ca8hhAiPXAUn3NZkdOdj6rmQwPg.png",
+   "https://cdn.salla.sa/dPNRyP/9c9434b4-5e8a-47cf-b27f-5d20da445cd6-998.40510366826x1000-IM99JIU7jIJo6ca8hhAiPXAUn3NZkdOdj6rmQwPg.png",
+   "https://cdn.salla.sa/dPNRyP/86a377df-a09d-440d-9467-d89327307987-1000x975.30864197531-rDyHpNJQvgCivkc5WaxVRr0XpjI4OaAzn0T5AHmS.png",
+   "https://cdn.salla.sa/dPNRyP/2af7784c-bbd1-41ac-a7c4-ba3bfe59446d-1000x990.3536977492-gGk6yCpcdcEGYucqrbDr3R69w7PlQoD7Pm6NM606.png"
+  ],
+  "description": "ماكينة تشذيب الشعر الاحترافية من STARLIFE (موديل SL 2062) تم تصميم ماكينة STARLIFE الاحترافية لتمنحك تجربة حلاقة دقيقة وسهلة بفضل نظام الشفرات المتقدم (Advanced Shaving System)، مما يجعلها الأداة المثالية للعناية بمظهر لحيتك وشعرك يومياً في المنزل بكل ثقة واحترافية.\n 🌟 أبرز المميزات والمواصفات: تصميم مريح وثنائي الألوان: تتميز الماكينة بجسم مقوس هندسياً يجمع بين اللون الفضي الميتاليك الأنيق والأسود المطفي، مما يوفر مظهراً جذاباً وقبضة مريحة تناسب انحناءة اليد تماماً أثناء التشذيب.\n قبضة مطاطية مضادة للانزلاق: يلتف حول منتصف الماكينة جزء مطاطي أسود مضلع (حزوز عرضية) يضمن ثبات الماكينة في اليد وعدم انزلاقها أثناء تحديد الأماكن الدقيقة في الوجه.\n شفرات حادة ومتينة (Sharp Blades): مزودة برأس حلاقة علوي متطور ذو شفرات حادة وقوية تضمن قص شعيرات اللحية بسلاسة ومن تمريرة واحدة دون شد الشعر أو تهيج البشرة.\n قاعدة تثبيت عمودية: تأتي الماكينة مع قاعدة سوداء مدمجة مخصصة لتثبيت الماكينة بشكل عمودي وأنيق على طاولة الحمام أو الحلاقة.\n مجموعة ملحقات كاملة للعناية: \n 4 أمشاط توجيهية: بمقاسات مختلفة لتتيح لك التحكم الكامل في تحديد طول وكثافة اللحية وعمل التدرجات المطلوبة.\n زيت الحماية وفرشاة التنظيف: للحفاظ على كفاءة ونظافة الشفرات بعد كل استخدام.",
+  "quantity": 3,
+  "unlimited": false,
+  "status": "sale",
+  "categories": [
+   "1468521481"
+  ],
+  "brand": null,
+  "subtitle": "",
+  "promotion": "",
+  "options": [],
+  "weight": 1,
+  "sku": "600920520123",
+  "specs": [
+   {
+    "label": "زيت الحماية وفرشاة التنظيف",
+    "value": "للحفاظ على كفاءة ونظافة الشفرات بعد كل استخدام."
+   }
+  ],
+  "checked": "2026-12-28T14:57:40Z",
+  "store_specs": [
+   {
+    "label": "زيت الحماية وفرشاة التنظيف",
+    "value": "للحفاظ على كفاءة ونظافة الشفرات بعد كل استخدام."
+   }
+  ],
+  "manual_specs": [],
+  "feature_text": ""
+ },
+ "note": "",
+ "updated": "2026-12-28T14:59:25Z",
+ "script": {
+  "hook": [
+   "ابدأ من",
+   "*الأمشاط*"
+  ],
+  "words": [
+   "تشذيب",
+   "لحية",
+   "شعر",
+   "تحديد",
+   "تدريج",
+   "حلاقة منزلية",
+   "عناية يومية",
+   "تحديد الأطراف",
+   "تنعيم",
+   "ترتيب"
+  ],
+  "title": "STARLIFE SL-2062",
+  "subtitle": "ماكينة تشذيب احترافية",
+  "specs": [
+   {
+    "value": "4",
+    "label": "أمشاط توجيه"
+   },
+   {
+    "value": "حادة",
+    "label": "شفرات"
+   },
+   {
+    "value": "مطاطية",
+    "label": "قبضة"
+   },
+   {
+    "value": "زيت وفرشاة",
+    "label": "تنظيف"
+   }
+  ],
+  "labels": {
+   "specs_title": "التفاصيل المهمة",
+   "price_title": "قيمتها",
+   "price_note": "",
+   "installment": "",
+   "limited": "الكمية محدودة",
+   "cta": "اطلب الماكينة"
+  },
+  "end": [
+   "راجع *التفاصيل*",
+   "المصباح الأزرق"
+  ],
+  "vo": {
+   "hook": "ماكينة حلاقة؟ ابدأ بالأمشاط.",
+   "hero": "فيها أربعة أمشاط تضبط لك الطول والتدرج.",
+   "specs": "شفراتها حادة، تمريرة وحدة بدون شد. ومعها زيت وفرشاة.",
+   "price": "ثلاثة وستين ريال، والكمية ثلاث قطع.",
+   "cta": "راجع التفاصيل قبل ما تطلب. المصباح الأزرق."
+  },
+  "caption": "ماكينة STARLIFE SL-2062 بأربعة أمشاط وزيت وفرشاة تنظيف، بـ٦٣ ريال. #المصباح_الأزرق #ماكينة_حلاقة #تشذيب",
+  "template": "impact",
+  "music": "Upbeat modern instrumental, clean electronic pop with tight percussion, light synth plucks and a crisp finger-snap groove, around 110 BPM, confident, practical and fresh mood, short rising build at the start and a clean resolved ending",
+  "angle": "بعين المشتري + من شاشة الجوال",
+  "tone": "عملي",
+  "recipe": {
+   "hook": "idea-067",
+   "body": "path-17",
+   "cta": "close-4",
+   "tone": "عملي",
+   "voice_of": "بائع يجيب على سؤال",
+   "twist": "اترك للصورة وصف الشكل",
+   "segment": ""
+  }
+ },
+ "caption": "ماكينة STARLIFE SL-2062 بأربعة أمشاط وزيت وفرشاة تنظيف، بـ٦٣ ريال. #المصباح_الأزرق #ماكينة_حلاقة #تشذيب",
+ "total": 20.32,
+ "voice": "eleven",
+ "voice_percent": 200,
+ "music_used": "ai",
+ "music_stem": true,
+ "mix_volume": 0.13,
+ "sfx": 10,
+ "sfx_pack": "soft",
+ "recipe": {
+  "hook": "idea-067",
+  "body": "path-17",
+  "cta": "close-4",
+  "tone": "عملي",
+  "voice_of": "بائع يجيب على سؤال",
+  "twist": "اترك للصورة وصف الشكل",
+  "segment": ""
+ },
+ "scenes": {
+  "hook": [
+   0.0,
+   2.922
+  ],
+  "hero": [
+   2.922,
+   3.477
+  ],
+  "specs": [
+   6.399,
+   5.486
+  ],
+  "price": [
+   11.885,
+   3.684
+  ],
+  "cta": [
+   15.57,
+   4.149
+  ]
+ },
+ "template": "compose",
+ "seed": 544044,
+ "composition": {
+  "edition": 119111,
+  "base": "ad-atlas-08-01",
+  "base_name": "مشروبات · هالة قمر",
+  "mode": "editions",
+  "industry": null,
+  "scenes": {
+   "hook": {
+    "scene": "sc-visual-hook-2",
+    "text_fx": "tx-blur",
+    "product_fx": "pr-silk-4"
+   },
+   "hero": {
+    "scene": "sc-visual-hero-4",
+    "text_fx": "tx-blur",
+    "product_fx": "pr-silk-4"
+   },
+   "specs": {
+    "scene": "sc-specs-one",
+    "text_fx": "tx-blur",
+    "product_fx": "pr-silk-4"
+   },
+   "price": {
+    "scene": "sc-price-receipt",
+    "text_fx": "tx-blur",
+    "product_fx": "pr-silk-4"
+   },
+   "cta": {
+    "scene": "sc-cta-card",
+    "text_fx": "tx-blur",
+    "product_fx": "pr-silk-4"
+   }
+  },
+  "bg": "bg-palette-atlas-6",
+  "frame": "fr-soft",
+  "overlays": [],
+  "transitions": [
+   "tr-silk-01",
+   "tr-silk-04",
+   "tr-silk-10",
+   "tr-silk-06"
+  ],
+  "fonts": {
+   "head": "font-lateef",
+   "body": "font-tajawal"
+  },
+  "palette": {
+   "bg": "#FFF6FA",
+   "bg2": "#fdecf6",
+   "acc": "#844367",
+   "acc2": "#F6CCEA",
+   "ink": "#392234",
+   "head": "#844367",
+   "card": "#FFF6FA",
+   "card_ink": "#392234",
+   "tx": [
+    "#844367",
+    "#F6CCEA"
+   ],
+   "fixed": true
+  },
+  "sounds": [
+   "snd-bubble",
+   "snd-pack-soft"
+  ],
+  "music": "house",
+  "collection": "col-atlas-73",
+  "collection_name": "ماء الورد",
+  "fontset": null,
+  "fontset_name": null
+ },
+ "compose_why": "تصميم رقم 119,111",
+ "pace": "fixed",
+ "speech_speed": 1.35,
+ "logo": "logo-classic",
+ "speaker": {
+  "provider": "ElevenLabs",
+  "id": "5HAezIQAaoSgJypcI0NP",
+  "name": "5HAezIQAaoSgJypcI0NP"
+ },
+ "version": 1,
+ "approved": false,
+ "cost": 0.03867,
+ "warnings": [],
+ "log": [
+  {
+   "t": "2026-12-28T14:59:25Z",
+   "msg": "الإعلان جاهز"
+  }
+ ]
+}
