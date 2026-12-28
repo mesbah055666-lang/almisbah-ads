@@ -87,7 +87,7 @@
  ],
  "speech_speed": 1.35,
  "pace_vary": false,
- "voice_rotate": false,
+ "voice_rotate": true,
  "tamara_categories": [
   "1146480585",
   "95988253"
@@ -97,6 +97,15 @@
  "bp_channel": "25534",
  "bp_since": "2026-12-27T14:14:03Z",
  "require_video_approval": true,
- "voice_percent": 150,
- "schedule_since": "2026-12-27T17:43:24Z"
+ "voice_percent": 200,
+ "schedule_since": "2026-12-27T17:43:24Z",
+ "eleven_rotation_ids": [
+  "JIAxGmc1VaVSBIoJ66Ck",
+  "qIEmD8sfi4dghtzs0qfd",
+  "DOgkJZvyheHnj1tX3CoK",
+  "LYrMhu3Gk4GkcHRl2Eoa",
+  "5HAezIQAaoSgJypcI0NP"
+ ],
+ "min_salla_specs": 0,
+ "frame_originals": true
 }
