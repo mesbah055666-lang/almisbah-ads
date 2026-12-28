@@ -1,14 +1,14 @@
 {
  "id": "20261228-1e37ff",
  "created": "2026-12-28T14:52:37Z",
- "status": "ready",
+ "status": "approved",
  "source": "picked",
  "collection_pick": "col-atlas-07",
  "product": {
   "id": "6563977",
   "name": "عطر فيكتور نوير 100 مل",
   "url": "https://bluem.co/ar/pAzBpjN",
-  "price": 23.0,
+  "price": 23,
   "regular_price": null,
   "currency": "SAR",
   "images": [
@@ -129,7 +129,7 @@
  },
  "scenes": {
   "hook": [
-   0.0,
+   0,
    2.201
   ],
   "hero": [
@@ -232,7 +232,7 @@
   "name": "JIAxGmc1VaVSBIoJ66Ck"
  },
  "version": 1,
- "approved": false,
+ "approved": true,
  "cost": 0.03997,
  "warnings": [],
  "log": [
@@ -240,5 +240,6 @@
    "t": "2026-12-28T14:54:13Z",
    "msg": "الإعلان جاهز"
   }
- ]
+ ],
+ "approved_version": 1
 }
