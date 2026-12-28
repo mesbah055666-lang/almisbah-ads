@@ -150,6 +150,9 @@ def decide(product, script, s, st, pin=None, force=()):
 
     legacy_ok = [a for a in ads if a.get('legacy') and a['legacy'] in (s.get('templates') or LEGACY)]
     modern = [a for a in ads if not a.get('legacy')]
+    # Explicit pins above always win. Otherwise exhaust fresh choices first.
+    modern = [a for a in modern if a['id'] not in st.get('recent_ads', [])[-6:]] or modern
+    legacy_ok = [a for a in legacy_ok if a['legacy'] not in st.get('recent_templates', [])[-2:]] or legacy_ok
     if not modern: return None, rng.choice(LEGACY), 'المكتبة فاضية'
     # the six originals still come up now and then (settings.legacy_share, default 10%)
     if legacy_ok and not text_ad and rng.random() < float(s.get('legacy_share', .1)) and not force:
@@ -158,7 +161,7 @@ def decide(product, script, s, st, pin=None, force=()):
     ai = ai_pick(product, script, ind, tags, rng, recent, s) if mode != 'whole' else None
     why = (ai or {}).get('why') or ''
     base = library.get((ai or {}).get('base') or '') if ai else None
-    if not base or base.get('type') != 'ad' or base.get('legacy'):
+    if base not in modern:
         base = _weighted(rng, modern, [_score(x, ind, tags, recent) for x in modern])
     rec = _from_ad(base) if mode != 'free' else {'base': None, 'scenes': {r: {} for r in ROLES}}
     if mode == 'whole' and not force:
@@ -408,6 +411,8 @@ def resolve(rec, s, root_prefix='../../'):
     if rec.get('collection'): pass
     elif mode == 'store' or (mode == 'mix' and rng.random() < .35):
         pal.update(acc=s.get('accent') or '#3120ff', acc2=s.get('accent2') or '#4fe3ff')
+    if (plan['bg'] or {}).get('palette') and pal.get('bg') and not rec.get('collection'):
+        rec = dict(rec, ink=pal.get('ink'), light=_lum(pal['bg']) > .4)
     pal['ink'] = (plan['bg'] or {}).get('ink') or rec.get('ink') or '#ffffff'      # text colour follows the background
     plan['light_bg'] = bool((plan['bg'] or {}).get('ink')) or bool(rec.get('light'))
     plan['palette'] = pal

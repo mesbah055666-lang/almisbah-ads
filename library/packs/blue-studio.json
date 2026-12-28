@@ -1,0 +1,1131 @@
+{
+  "format": "misbah-pack",
+  "version": 1,
+  "name": "استوديو المصباح الأزرق",
+  "items": [
+    {
+      "id": "ad-blue-pulse",
+      "type": "ad",
+      "name": "نبض المصباح",
+      "industry": [
+        "electronics"
+      ],
+      "tags": [
+        "تقني",
+        "حماسي"
+      ],
+      "desc": "علامة استفهام • منصة عرض • شبكة بينتو • بطاقة السعر • أسهم للأعلى",
+      "palette": {
+        "bg": "#101448",
+        "bg2": "#253293",
+        "acc": "#4035ed",
+        "acc2": "#71edff",
+        "ink": "#ffffff",
+        "head": "#71edff",
+        "card": "#ffffff",
+        "card_ink": "#151932",
+        "tx": [
+          "#4035ed",
+          "#71edff"
+        ]
+      },
+      "fonts": {
+        "head": "font-noto-kufi-arabic",
+        "body": "font-tajawal"
+      },
+      "bg": "bg-palette-grid",
+      "frame": "fr-glow",
+      "overlays": [],
+      "transitions": [
+        "tr-glitch",
+        "tr-tiles",
+        "tr-flare",
+        "tr-iris"
+      ],
+      "sounds": [
+        "snd-pack-punchy",
+        "snd-zap",
+        "snd-blip"
+      ],
+      "music": "trap",
+      "scenes": {
+        "hook": {
+          "scene": "sc-hook-question",
+          "text_fx": "tx-blur",
+          "product_fx": "pr-spin3d"
+        },
+        "hero": {
+          "scene": "sc-hero-podium",
+          "text_fx": "tx-rise",
+          "product_fx": "pr-spin3d"
+        },
+        "specs": {
+          "scene": "sc-specs-bento",
+          "text_fx": "tx-type",
+          "product_fx": "pr-tilt"
+        },
+        "price": {
+          "scene": "sc-price-card",
+          "text_fx": "tx-pop",
+          "product_fx": "pr-float"
+        },
+        "cta": {
+          "scene": "sc-cta-swipe",
+          "text_fx": "tx-rise",
+          "product_fx": "pr-float"
+        }
+      },
+      "author": "المصباح"
+    },
+    {
+      "id": "col-blue-pulse",
+      "type": "collection",
+      "name": "نبض المصباح",
+      "colors": {
+        "bg": "#101448",
+        "bg2": "#253293",
+        "acc": "#4035ed",
+        "acc2": "#71edff",
+        "ink": "#ffffff",
+        "head": "#71edff",
+        "card": "#ffffff",
+        "card_ink": "#151932",
+        "tx": [
+          "#4035ed",
+          "#71edff"
+        ]
+      },
+      "bg_mode": "palette"
+    },
+    {
+      "id": "ad-blue-polar",
+      "type": "ad",
+      "name": "ضوء قطبي",
+      "industry": [
+        "electronics",
+        "brand"
+      ],
+      "tags": [
+        "نظيف",
+        "فخم"
+      ],
+      "desc": "كشف من الظلام • لقطة مقرّبة • خطوط تشير للمنتج • بطاقة معلّقة • منتج صغير ونقطة",
+      "palette": {
+        "bg": "#edf8ff",
+        "bg2": "#d7eaff",
+        "acc": "#204aba",
+        "acc2": "#066773",
+        "ink": "#151932",
+        "head": "#066773",
+        "card": "#ffffff",
+        "card_ink": "#151932",
+        "tx": [
+          "#204aba",
+          "#066773"
+        ]
+      },
+      "fonts": {
+        "head": "font-readex-pro",
+        "body": "font-almarai"
+      },
+      "bg": "bg-palette-waves",
+      "frame": "fr-corners",
+      "overlays": [],
+      "transitions": [
+        "tr-split",
+        "tr-iris",
+        "tr-curtain",
+        "tr-flash"
+      ],
+      "sounds": [
+        "snd-pack-soft",
+        "snd-glass"
+      ],
+      "music": "lofi",
+      "scenes": {
+        "hook": {
+          "scene": "sc-hook-reveal",
+          "text_fx": "tx-mask-up",
+          "product_fx": "pr-rise"
+        },
+        "hero": {
+          "scene": "sc-hero-closeup",
+          "text_fx": "tx-mask-up",
+          "product_fx": "pr-lift"
+        },
+        "specs": {
+          "scene": "sc-specs-callouts",
+          "text_fx": "tx-fade",
+          "product_fx": "pr-lift"
+        },
+        "price": {
+          "scene": "sc-price-tag",
+          "text_fx": "tx-mask-up",
+          "product_fx": "pr-lift"
+        },
+        "cta": {
+          "scene": "sc-cta-mini",
+          "text_fx": "tx-fade",
+          "product_fx": "pr-lift"
+        }
+      },
+      "author": "المصباح"
+    },
+    {
+      "id": "col-blue-polar",
+      "type": "collection",
+      "name": "ضوء قطبي",
+      "colors": {
+        "bg": "#edf8ff",
+        "bg2": "#d7eaff",
+        "acc": "#204aba",
+        "acc2": "#066773",
+        "ink": "#151932",
+        "head": "#066773",
+        "card": "#ffffff",
+        "card_ink": "#151932",
+        "tx": [
+          "#204aba",
+          "#066773"
+        ]
+      },
+      "bg_mode": "palette"
+    },
+    {
+      "id": "ad-blue-graphite",
+      "type": "ad",
+      "name": "جرافيت ونحاس",
+      "industry": [
+        "electronics",
+        "cinematic"
+      ],
+      "tags": [
+        "فخم",
+        "سينمائي"
+      ],
+      "desc": "نصفين • صورة بمقاسات • قائمة بأيقونات • لوحة أنيقة • بطاقة المتجر",
+      "palette": {
+        "bg": "#191e27",
+        "bg2": "#323843",
+        "acc": "#a44120",
+        "acc2": "#ffbd8b",
+        "ink": "#ffffff",
+        "head": "#ffbd8b",
+        "card": "#ffffff",
+        "card_ink": "#151932",
+        "tx": [
+          "#a44120",
+          "#ffbd8b"
+        ]
+      },
+      "fonts": {
+        "head": "font-mada",
+        "body": "font-tajawal"
+      },
+      "bg": "bg-palette-split",
+      "frame": "fr-soft",
+      "overlays": [],
+      "transitions": [
+        "tr-flare",
+        "tr-split",
+        "tr-burn",
+        "tr-iris"
+      ],
+      "sounds": [
+        "snd-pack-cinematic",
+        "snd-boom"
+      ],
+      "music": "trap",
+      "scenes": {
+        "hook": {
+          "scene": "sc-hook-split",
+          "text_fx": "tx-cinema",
+          "product_fx": "pr-rise"
+        },
+        "hero": {
+          "scene": "sc-hero-blueprint",
+          "text_fx": "tx-blur",
+          "product_fx": "pr-dolly"
+        },
+        "specs": {
+          "scene": "sc-specs-list",
+          "text_fx": "tx-blur",
+          "product_fx": "pr-push"
+        },
+        "price": {
+          "scene": "sc-price-plaque",
+          "text_fx": "tx-blur",
+          "product_fx": "pr-push"
+        },
+        "cta": {
+          "scene": "sc-cta-card",
+          "text_fx": "tx-cinema",
+          "product_fx": "pr-dolly"
+        }
+      },
+      "author": "المصباح"
+    },
+    {
+      "id": "col-blue-graphite",
+      "type": "collection",
+      "name": "جرافيت ونحاس",
+      "colors": {
+        "bg": "#191e27",
+        "bg2": "#323843",
+        "acc": "#a44120",
+        "acc2": "#ffbd8b",
+        "ink": "#ffffff",
+        "head": "#ffbd8b",
+        "card": "#ffffff",
+        "card_ink": "#151932",
+        "tx": [
+          "#a44120",
+          "#ffbd8b"
+        ]
+      },
+      "bg_mode": "palette"
+    },
+    {
+      "id": "ad-blue-arcade",
+      "type": "ad",
+      "name": "صالة الألعاب",
+      "industry": [
+        "electronics",
+        "modern"
+      ],
+      "tags": [
+        "ألعاب",
+        "نيون"
+      ],
+      "desc": "نفق زوم • بطاقات مروحة • أشرطة تمتلئ • سعر نيون • زر نابض",
+      "palette": {
+        "bg": "#21113d",
+        "bg2": "#49196a",
+        "acc": "#8324ca",
+        "acc2": "#b7ff74",
+        "ink": "#ffffff",
+        "head": "#b7ff74",
+        "card": "#ffffff",
+        "card_ink": "#151932",
+        "tx": [
+          "#8324ca",
+          "#b7ff74"
+        ]
+      },
+      "fonts": {
+        "head": "font-changa",
+        "body": "font-tajawal"
+      },
+      "bg": "bg-palette-dots",
+      "frame": "fr-rec",
+      "overlays": [],
+      "transitions": [
+        "tr-glitch",
+        "tr-zoomblur",
+        "tr-pixels",
+        "tr-whip"
+      ],
+      "sounds": [
+        "snd-pack-retro",
+        "snd-zap",
+        "snd-coin"
+      ],
+      "music": "trap",
+      "scenes": {
+        "hook": {
+          "scene": "sc-hook-tunnel",
+          "text_fx": "tx-neon",
+          "product_fx": "pr-zoomblur"
+        },
+        "hero": {
+          "scene": "sc-hero-fan",
+          "text_fx": "tx-glitch",
+          "product_fx": "pr-spin3d"
+        },
+        "specs": {
+          "scene": "sc-specs-bars",
+          "text_fx": "tx-neon",
+          "product_fx": "pr-tilt"
+        },
+        "price": {
+          "scene": "sc-price-neon",
+          "text_fx": "tx-neon",
+          "product_fx": "pr-pulse"
+        },
+        "cta": {
+          "scene": "sc-cta-button",
+          "text_fx": "tx-glitch",
+          "product_fx": "pr-pulse"
+        }
+      },
+      "author": "المصباح"
+    },
+    {
+      "id": "col-blue-arcade",
+      "type": "collection",
+      "name": "صالة الألعاب",
+      "colors": {
+        "bg": "#21113d",
+        "bg2": "#49196a",
+        "acc": "#8324ca",
+        "acc2": "#b7ff74",
+        "ink": "#ffffff",
+        "head": "#b7ff74",
+        "card": "#ffffff",
+        "card_ink": "#151932",
+        "tx": [
+          "#8324ca",
+          "#b7ff74"
+        ]
+      },
+      "bg_mode": "palette"
+    },
+    {
+      "id": "ad-blue-lagoon",
+      "type": "ad",
+      "name": "فيروز الساحل",
+      "industry": [
+        "food"
+      ],
+      "tags": [
+        "صحي",
+        "منعش"
+      ],
+      "desc": "لوح طباشير • طبق مع بخار • بطاقات مواصفات • شريط مائل • أسهم للأعلى",
+      "palette": {
+        "bg": "#e8fffa",
+        "bg2": "#c8eee9",
+        "acc": "#036968",
+        "acc2": "#164660",
+        "ink": "#151932",
+        "head": "#164660",
+        "card": "#ffffff",
+        "card_ink": "#151932",
+        "tx": [
+          "#036968",
+          "#164660"
+        ]
+      },
+      "fonts": {
+        "head": "font-lemonada",
+        "body": "font-almarai"
+      },
+      "bg": "bg-palette-waves",
+      "frame": "fr-soft",
+      "overlays": [],
+      "transitions": [
+        "tr-ink",
+        "tr-bubbles",
+        "tr-iris",
+        "tr-curtain"
+      ],
+      "sounds": [
+        "snd-pack-soft",
+        "snd-bubble"
+      ],
+      "music": "lofi",
+      "scenes": {
+        "hook": {
+          "scene": "sc-hook-menu",
+          "text_fx": "tx-wave",
+          "product_fx": "pr-jelly"
+        },
+        "hero": {
+          "scene": "sc-hero-plate",
+          "text_fx": "tx-bounce-in",
+          "product_fx": "pr-float"
+        },
+        "specs": {
+          "scene": "sc-specs-chips",
+          "text_fx": "tx-pop",
+          "product_fx": "pr-orbit"
+        },
+        "price": {
+          "scene": "sc-price-ribbon",
+          "text_fx": "tx-wave",
+          "product_fx": "pr-float"
+        },
+        "cta": {
+          "scene": "sc-cta-swipe",
+          "text_fx": "tx-bounce-in",
+          "product_fx": "pr-jelly"
+        }
+      },
+      "author": "المصباح"
+    },
+    {
+      "id": "col-blue-lagoon",
+      "type": "collection",
+      "name": "فيروز الساحل",
+      "colors": {
+        "bg": "#e8fffa",
+        "bg2": "#c8eee9",
+        "acc": "#036968",
+        "acc2": "#164660",
+        "ink": "#151932",
+        "head": "#164660",
+        "card": "#ffffff",
+        "card_ink": "#151932",
+        "tx": [
+          "#036968",
+          "#164660"
+        ]
+      },
+      "bg_mode": "palette"
+    },
+    {
+      "id": "ad-blue-date",
+      "type": "ad",
+      "name": "تمر وعنبر",
+      "industry": [
+        "food",
+        "brand"
+      ],
+      "tags": [
+        "فخم",
+        "تراثي"
+      ],
+      "desc": "كلمات ضخمة • دائرة وحلقة • ميزة ميزة كبيرة • لوحة أنيقة • منتج صغير ونقطة",
+      "palette": {
+        "bg": "#311b12",
+        "bg2": "#5e3520",
+        "acc": "#963910",
+        "acc2": "#ffdf94",
+        "ink": "#ffffff",
+        "head": "#ffdf94",
+        "card": "#ffffff",
+        "card_ink": "#151932",
+        "tx": [
+          "#963910",
+          "#ffdf94"
+        ]
+      },
+      "fonts": {
+        "head": "font-reem-kufi",
+        "body": "font-almarai"
+      },
+      "bg": "bg-palette-dots",
+      "frame": "fr-gold",
+      "overlays": [],
+      "transitions": [
+        "tr-doors",
+        "tr-flare",
+        "tr-split",
+        "tr-curtain"
+      ],
+      "sounds": [
+        "snd-pack-soft",
+        "snd-glass",
+        "snd-pluck"
+      ],
+      "music": "khaleeji",
+      "scenes": {
+        "hook": {
+          "scene": "sc-hook-big",
+          "text_fx": "tx-cinema",
+          "product_fx": "pr-rise"
+        },
+        "hero": {
+          "scene": "sc-hero-circle",
+          "text_fx": "tx-fade",
+          "product_fx": "pr-lift"
+        },
+        "specs": {
+          "scene": "sc-specs-one",
+          "text_fx": "tx-fade",
+          "product_fx": "pr-lift"
+        },
+        "price": {
+          "scene": "sc-price-plaque",
+          "text_fx": "tx-fade",
+          "product_fx": "pr-push"
+        },
+        "cta": {
+          "scene": "sc-cta-mini",
+          "text_fx": "tx-cinema",
+          "product_fx": "pr-dolly"
+        }
+      },
+      "author": "المصباح"
+    },
+    {
+      "id": "col-blue-date",
+      "type": "collection",
+      "name": "تمر وعنبر",
+      "colors": {
+        "bg": "#311b12",
+        "bg2": "#5e3520",
+        "acc": "#963910",
+        "acc2": "#ffdf94",
+        "ink": "#ffffff",
+        "head": "#ffdf94",
+        "card": "#ffffff",
+        "card_ink": "#151932",
+        "tx": [
+          "#963910",
+          "#ffdf94"
+        ]
+      },
+      "bg_mode": "palette"
+    },
+    {
+      "id": "ad-blue-linen",
+      "type": "ad",
+      "name": "كتان وزيتون",
+      "industry": [
+        "brand",
+        "modern"
+      ],
+      "tags": [
+        "نظيف",
+        "عصري"
+      ],
+      "desc": "كشف من الظلام • منتج جانبي • بطاقات تتراكم • بطاقة معلّقة • بطاقة المتجر",
+      "palette": {
+        "bg": "#fffbea",
+        "bg2": "#e9ebd4",
+        "acc": "#385539",
+        "acc2": "#7e4417",
+        "ink": "#151932",
+        "head": "#7e4417",
+        "card": "#ffffff",
+        "card_ink": "#151932",
+        "tx": [
+          "#385539",
+          "#7e4417"
+        ]
+      },
+      "fonts": {
+        "head": "font-readex-pro",
+        "body": "font-readex-pro"
+      },
+      "bg": "bg-palette-split",
+      "frame": "fr-corners",
+      "overlays": [],
+      "transitions": [
+        "tr-split",
+        "tr-iris",
+        "tr-flash",
+        "tr-curtain"
+      ],
+      "sounds": [
+        "snd-pack-soft"
+      ],
+      "music": "lofi",
+      "scenes": {
+        "hook": {
+          "scene": "sc-hook-reveal",
+          "text_fx": "tx-mask-up",
+          "product_fx": "pr-lift"
+        },
+        "hero": {
+          "scene": "sc-hero-side",
+          "text_fx": "tx-mask-up",
+          "product_fx": "pr-lift"
+        },
+        "specs": {
+          "scene": "sc-specs-stack",
+          "text_fx": "tx-mask-up",
+          "product_fx": "pr-lift"
+        },
+        "price": {
+          "scene": "sc-price-tag",
+          "text_fx": "tx-mask-up",
+          "product_fx": "pr-lift"
+        },
+        "cta": {
+          "scene": "sc-cta-card",
+          "text_fx": "tx-mask-up",
+          "product_fx": "pr-lift"
+        }
+      },
+      "author": "المصباح"
+    },
+    {
+      "id": "col-blue-linen",
+      "type": "collection",
+      "name": "كتان وزيتون",
+      "colors": {
+        "bg": "#fffbea",
+        "bg2": "#e9ebd4",
+        "acc": "#385539",
+        "acc2": "#7e4417",
+        "ink": "#151932",
+        "head": "#7e4417",
+        "card": "#ffffff",
+        "card_ink": "#151932",
+        "tx": [
+          "#385539",
+          "#7e4417"
+        ]
+      },
+      "bg_mode": "palette"
+    },
+    {
+      "id": "ad-blue-iris",
+      "type": "ad",
+      "name": "سوسن المساء",
+      "industry": [
+        "brand",
+        "cinematic"
+      ],
+      "tags": [
+        "عطور",
+        "فخم"
+      ],
+      "desc": "عنوان سينمائي • منصة عرض • ميزة ميزة كبيرة • لوحة أنيقة • ختام سينمائي",
+      "palette": {
+        "bg": "#271734",
+        "bg2": "#522454",
+        "acc": "#762964",
+        "acc2": "#ffc5ec",
+        "ink": "#ffffff",
+        "head": "#ffc5ec",
+        "card": "#ffffff",
+        "card_ink": "#151932",
+        "tx": [
+          "#762964",
+          "#ffc5ec"
+        ]
+      },
+      "fonts": {
+        "head": "font-el-messiri",
+        "body": "font-almarai"
+      },
+      "bg": "bg-palette-waves",
+      "frame": "fr-letterbox",
+      "overlays": [],
+      "transitions": [
+        "tr-flare",
+        "tr-ink",
+        "tr-curtain",
+        "tr-burn"
+      ],
+      "sounds": [
+        "snd-pack-soft",
+        "snd-glass"
+      ],
+      "music": "lofi",
+      "scenes": {
+        "hook": {
+          "scene": "sc-hook-cine",
+          "text_fx": "tx-blur",
+          "product_fx": "pr-rise"
+        },
+        "hero": {
+          "scene": "sc-hero-podium",
+          "text_fx": "tx-cinema",
+          "product_fx": "pr-lift"
+        },
+        "specs": {
+          "scene": "sc-specs-one",
+          "text_fx": "tx-fade",
+          "product_fx": "pr-tilt"
+        },
+        "price": {
+          "scene": "sc-price-plaque",
+          "text_fx": "tx-blur",
+          "product_fx": "pr-push"
+        },
+        "cta": {
+          "scene": "sc-cta-cine",
+          "text_fx": "tx-cinema",
+          "product_fx": "pr-dolly"
+        }
+      },
+      "author": "المصباح"
+    },
+    {
+      "id": "col-blue-iris",
+      "type": "collection",
+      "name": "سوسن المساء",
+      "colors": {
+        "bg": "#271734",
+        "bg2": "#522454",
+        "acc": "#762964",
+        "acc2": "#ffc5ec",
+        "ink": "#ffffff",
+        "head": "#ffc5ec",
+        "card": "#ffffff",
+        "card_ink": "#151932",
+        "tx": [
+          "#762964",
+          "#ffc5ec"
+        ]
+      },
+      "bg_mode": "palette"
+    },
+    {
+      "id": "ad-blue-clay",
+      "type": "ad",
+      "name": "فخار وردي",
+      "industry": [
+        "restaurant",
+        "food"
+      ],
+      "tags": [
+        "ناعم",
+        "تحريري"
+      ],
+      "desc": "علامة استفهام • طبق مع بخار • قائمة بأيقونات • فاتورة • تذكرة عرض",
+      "palette": {
+        "bg": "#fff1ec",
+        "bg2": "#ffded6",
+        "acc": "#932a42",
+        "acc2": "#65211b",
+        "ink": "#151932",
+        "head": "#65211b",
+        "card": "#ffffff",
+        "card_ink": "#151932",
+        "tx": [
+          "#932a42",
+          "#65211b"
+        ]
+      },
+      "fonts": {
+        "head": "font-amiri",
+        "body": "font-almarai"
+      },
+      "bg": "bg-palette-dots",
+      "frame": "fr-tape",
+      "overlays": [],
+      "transitions": [
+        "tr-ink",
+        "tr-curtain",
+        "tr-split",
+        "tr-iris"
+      ],
+      "sounds": [
+        "snd-pack-soft",
+        "snd-pluck"
+      ],
+      "music": "lofi",
+      "scenes": {
+        "hook": {
+          "scene": "sc-hook-question",
+          "text_fx": "tx-fade",
+          "product_fx": "pr-steam"
+        },
+        "hero": {
+          "scene": "sc-hero-plate",
+          "text_fx": "tx-mask-up",
+          "product_fx": "pr-steam"
+        },
+        "specs": {
+          "scene": "sc-specs-list",
+          "text_fx": "tx-fade",
+          "product_fx": "pr-lift"
+        },
+        "price": {
+          "scene": "sc-price-receipt",
+          "text_fx": "tx-fade",
+          "product_fx": "pr-swing"
+        },
+        "cta": {
+          "scene": "sc-cta-ticket",
+          "text_fx": "tx-fade",
+          "product_fx": "pr-lift"
+        }
+      },
+      "author": "المصباح"
+    },
+    {
+      "id": "col-blue-clay",
+      "type": "collection",
+      "name": "فخار وردي",
+      "colors": {
+        "bg": "#fff1ec",
+        "bg2": "#ffded6",
+        "acc": "#932a42",
+        "acc2": "#65211b",
+        "ink": "#151932",
+        "head": "#65211b",
+        "card": "#ffffff",
+        "card_ink": "#151932",
+        "tx": [
+          "#932a42",
+          "#65211b"
+        ]
+      },
+      "bg_mode": "palette"
+    },
+    {
+      "id": "ad-blue-harbor",
+      "type": "ad",
+      "name": "واجهة بحرية",
+      "industry": [
+        "realestate"
+      ],
+      "tags": [
+        "منعش",
+        "عائلي"
+      ],
+      "desc": "كأنك تشوفه • بطاقة مائلة • شبكة بينتو • شريط مائل • منتج صغير ونقطة",
+      "palette": {
+        "bg": "#112746",
+        "bg2": "#154866",
+        "acc": "#005a91",
+        "acc2": "#92f6e3",
+        "ink": "#ffffff",
+        "head": "#92f6e3",
+        "card": "#ffffff",
+        "card_ink": "#151932",
+        "tx": [
+          "#005a91",
+          "#92f6e3"
+        ]
+      },
+      "fonts": {
+        "head": "font-almarai",
+        "body": "font-almarai"
+      },
+      "bg": "bg-palette-grid",
+      "frame": "fr-corners",
+      "overlays": [],
+      "transitions": [
+        "tr-split",
+        "tr-iris",
+        "tr-curtain",
+        "tr-blinds"
+      ],
+      "sounds": [
+        "snd-pack-soft",
+        "snd-door"
+      ],
+      "music": "lofi",
+      "scenes": {
+        "hook": {
+          "scene": "sc-hook-pov",
+          "text_fx": "tx-mask-up",
+          "product_fx": "pr-push"
+        },
+        "hero": {
+          "scene": "sc-hero-card",
+          "text_fx": "tx-rise",
+          "product_fx": "pr-push"
+        },
+        "specs": {
+          "scene": "sc-specs-bento",
+          "text_fx": "tx-fade",
+          "product_fx": "pr-lift"
+        },
+        "price": {
+          "scene": "sc-price-ribbon",
+          "text_fx": "tx-rise",
+          "product_fx": "pr-push"
+        },
+        "cta": {
+          "scene": "sc-cta-mini",
+          "text_fx": "tx-rise",
+          "product_fx": "pr-lift"
+        }
+      },
+      "author": "المصباح"
+    },
+    {
+      "id": "col-blue-harbor",
+      "type": "collection",
+      "name": "واجهة بحرية",
+      "colors": {
+        "bg": "#112746",
+        "bg2": "#154866",
+        "acc": "#005a91",
+        "acc2": "#92f6e3",
+        "ink": "#ffffff",
+        "head": "#92f6e3",
+        "card": "#ffffff",
+        "card_ink": "#151932",
+        "tx": [
+          "#005a91",
+          "#92f6e3"
+        ]
+      },
+      "bg_mode": "palette"
+    },
+    {
+      "id": "ad-blue-saffron",
+      "type": "ad",
+      "name": "شريط الزعفران",
+      "industry": [
+        "sale"
+      ],
+      "tags": [
+        "جريء",
+        "عصري"
+      ],
+      "desc": "عد تنازلي • عنوان خلف المنتج • بطاقات مواصفات • شطب السعر • تذكرة عرض",
+      "palette": {
+        "bg": "#fff7cc",
+        "bg2": "#ffe19b",
+        "acc": "#9b301b",
+        "acc2": "#6b2114",
+        "ink": "#151932",
+        "head": "#6b2114",
+        "card": "#ffffff",
+        "card_ink": "#151932",
+        "tx": [
+          "#9b301b",
+          "#6b2114"
+        ]
+      },
+      "fonts": {
+        "head": "font-changa",
+        "body": "font-tajawal"
+      },
+      "bg": "bg-palette-split",
+      "frame": "fr-ticker",
+      "overlays": [],
+      "transitions": [
+        "tr-whip",
+        "tr-diag",
+        "tr-flash",
+        "tr-chevron"
+      ],
+      "sounds": [
+        "snd-pack-punchy",
+        "snd-thud"
+      ],
+      "music": "house",
+      "scenes": {
+        "hook": {
+          "scene": "sc-hook-count",
+          "text_fx": "tx-kinetic",
+          "product_fx": "pr-zoomblur"
+        },
+        "hero": {
+          "scene": "sc-hero-type",
+          "text_fx": "tx-skew",
+          "product_fx": "pr-slide"
+        },
+        "specs": {
+          "scene": "sc-specs-chips",
+          "text_fx": "tx-stamp",
+          "product_fx": "pr-push"
+        },
+        "price": {
+          "scene": "sc-price-slash",
+          "text_fx": "tx-kinetic",
+          "product_fx": "pr-float"
+        },
+        "cta": {
+          "scene": "sc-cta-ticket",
+          "text_fx": "tx-skew",
+          "product_fx": "pr-pulse"
+        }
+      },
+      "author": "المصباح"
+    },
+    {
+      "id": "col-blue-saffron",
+      "type": "collection",
+      "name": "شريط الزعفران",
+      "colors": {
+        "bg": "#fff7cc",
+        "bg2": "#ffe19b",
+        "acc": "#9b301b",
+        "acc2": "#6b2114",
+        "ink": "#151932",
+        "head": "#6b2114",
+        "card": "#ffffff",
+        "card_ink": "#151932",
+        "tx": [
+          "#9b301b",
+          "#6b2114"
+        ]
+      },
+      "bg_mode": "palette"
+    },
+    {
+      "id": "ad-blue-denim",
+      "type": "ad",
+      "name": "أزرق الدنيم",
+      "industry": [
+        "modern"
+      ],
+      "tags": [
+        "تحريري",
+        "أزياء"
+      ],
+      "desc": "جدار كلمات • بطاقات مروحة • فقاعات طائرة • نجمة سعر • أسهم للأعلى",
+      "palette": {
+        "bg": "#eef0ff",
+        "bg2": "#d9dafa",
+        "acc": "#373498",
+        "acc2": "#4e2d79",
+        "ink": "#151932",
+        "head": "#4e2d79",
+        "card": "#ffffff",
+        "card_ink": "#151932",
+        "tx": [
+          "#373498",
+          "#4e2d79"
+        ]
+      },
+      "fonts": {
+        "head": "font-amiri",
+        "body": "font-tajawal"
+      },
+      "bg": "bg-palette-grid",
+      "frame": "fr-stories",
+      "overlays": [],
+      "transitions": [
+        "tr-blinds",
+        "tr-split",
+        "tr-iris",
+        "tr-curtain"
+      ],
+      "sounds": [
+        "snd-pack-soft"
+      ],
+      "music": "lofi",
+      "scenes": {
+        "hook": {
+          "scene": "sc-hook-wall",
+          "text_fx": "tx-highlight",
+          "product_fx": "pr-lift"
+        },
+        "hero": {
+          "scene": "sc-hero-fan",
+          "text_fx": "tx-mask-up",
+          "product_fx": "pr-lift"
+        },
+        "specs": {
+          "scene": "sc-specs-bubbles",
+          "text_fx": "tx-highlight",
+          "product_fx": "pr-lift"
+        },
+        "price": {
+          "scene": "sc-price-burst",
+          "text_fx": "tx-mask-up",
+          "product_fx": "pr-swing"
+        },
+        "cta": {
+          "scene": "sc-cta-swipe",
+          "text_fx": "tx-mask-up",
+          "product_fx": "pr-lift"
+        }
+      },
+      "author": "المصباح"
+    },
+    {
+      "id": "col-blue-denim",
+      "type": "collection",
+      "name": "أزرق الدنيم",
+      "colors": {
+        "bg": "#eef0ff",
+        "bg2": "#d9dafa",
+        "acc": "#373498",
+        "acc2": "#4e2d79",
+        "ink": "#151932",
+        "head": "#4e2d79",
+        "card": "#ffffff",
+        "card_ink": "#151932",
+        "tx": [
+          "#373498",
+          "#4e2d79"
+        ]
+      },
+      "bg_mode": "palette"
+    }
+  ]
+}

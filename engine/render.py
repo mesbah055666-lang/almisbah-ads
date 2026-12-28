@@ -102,6 +102,23 @@ def _save_piece(rgb, a, out):
     cv2.imwrite(out, np.dstack([rgb, a])); return out
 
 
+def _photo_card(rgb, out):
+    """Keep the original uncropped when there is no credible foreground."""
+    from PIL import Image, ImageDraw
+    photo = Image.fromarray(rgb[:, :, ::-1])
+    photo.thumbnail((1400, 1400))
+    pad = max(10, round(max(photo.size) * .05))
+    w, h = photo.width + 2 * pad, photo.height + 2 * pad
+    card = Image.new('RGBA', (w, h))
+    draw = ImageDraw.Draw(card)
+    draw.rounded_rectangle((0, 0, w-1, h-1), pad, fill='#3120ff')
+    inset = round(pad * .24)
+    draw.rounded_rectangle((inset, inset, w-1-inset, h-1-inset), pad-inset, fill='#f8faff')
+    card.paste(photo, (pad, pad))
+    card.save(out)
+    return out
+
+
 def cutout(src, out):
     """Keep all views together. Never segment a rectangular product a second time."""
     import cv2, numpy as np
@@ -112,17 +129,27 @@ def cutout(src, out):
     if im.shape[2] == 4 and (im[..., 3] < 250).mean() > 0.05:
         a = im[..., 3]
     else:
-        a = None
-        try:
-            a = _ai_mask(rgb)
-        except Exception as e: print('AI cutout unavailable, using the classic one:', e); a = None
-        if a is not None and not (0.02 < (a > 128).mean() < 0.97): a = None     # model found nothing sensible
-        if a is None: a = _classic_mask(rgb)
-        if a is None: a = np.full(rgb.shape[:2], 255, np.uint8)                   # busy photo: keep it as a card
-        # Reject masks that discard substantial contrasting foreground on studio backgrounds.
         border = np.concatenate((rgb[0], rgb[-1], rgb[:, 0], rgb[:, -1]))
         bg = np.median(border, axis=0)
-        if np.percentile(np.abs(border - bg), 90) < 14:
+        a = None
+        # Use only edge-connected background, preserving enclosed white screens.
+        if np.max(np.abs(border - bg)) < 12:
+            near = cv2.inRange(rgb, bg - 19, bg + 19)
+            _, labels = cv2.connectedComponents(near, connectivity=4)
+            studio = labels == labels[0, 0]
+            if .08 < studio.mean() < .95:
+                a = np.where(studio, 0, 255).astype(np.uint8)
+        fast = a is not None
+        if not fast:
+            try:
+                a = _ai_mask(rgb)
+            except Exception as e:
+                print('AI cutout unavailable, using the classic one:', e)
+            if a is None or not .02 < (a > 128).mean() < .97:
+                a = _classic_mask(rgb)
+            if a is None or not .02 < (a > 128).mean() < .97:
+                return [_photo_card(rgb, out)]
+        if not fast and np.percentile(np.abs(border - bg), 90) < 14:
             contrast = np.max(np.abs(rgb - bg), axis=2) > 45
             if (contrast & (a < 64)).sum() > contrast.sum() * .08:
                 # Keep both views when IS-Net only retained one. Use the border
@@ -132,6 +159,8 @@ def cutout(src, out):
                 touched = np.unique(np.concatenate((labels[0], labels[-1], labels[:,0], labels[:,-1])))
                 studio = np.isin(labels, touched[touched != 0])
                 a = np.where(studio, 0, 255).astype(np.uint8) if .04 < studio.mean() < .97 else np.full_like(a, 255)
+        if (a > 128).mean() >= .97:
+            return [_photo_card(rgb, out)]
         rgb, a = _refine(rgb, a)
     return [_save_piece(rgb, a, out)]
 
@@ -332,7 +361,7 @@ def build(product, script, s, out_mp4, stills=None, work=None, music=None, templ
         'scenes': scenes, 'hook': script['hook'], 'words': script.get('words') or [], 'title': script['title'], 'subtitle': script.get('subtitle', ''),
         'specs': script['specs'], 'end': script['end'], 'imgs': [data_url(x) for x in imgs], 'seed': seed,
         'highlight': script.get('highlight') or '', 'price_value': price or 0, 'price_text': f'{price:g}' if price else '', 'old_price': f"{product['regular_price']:g}" if product.get('regular_price') else '',
-        'tamara': __import__('engine.writer', fromlist=['x']).tamara_ok(product, s), 'limited': (qty is not None and not product.get('unlimited') and qty <= 3),
+        'tamara': __import__('engine.writer', fromlist=['x']).tamara_ok(product, s), 'limited': (qty is not None and not product.get('unlimited') and 0 < qty <= 3),
         'labels': script.get('labels') or {}, 'cta': (script.get('labels') or {}).get('cta') or s.get('cta') or 'اطلبه الآن', 'brand': s.get('brand', ''), 'url': s.get('store_url', ''),
         'logo': s.get('show_logo', True), 'transitions': s.get('transitions', True), 'accent': s.get('accent') or '#3120ff', 'accent2': s.get('accent2') or '#4fe3ff',
     }

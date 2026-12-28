@@ -154,7 +154,7 @@ def make(aid, note='', verified=None):
     m.pop('approved_version', None)
     store.save_meta(aid, m); store.log(aid, 'الإعلان جاهز')
     st = store.state()                                   # remember what was said, so the next ads say something else
-    st['recent_lines'] = (st.get('recent_lines', []) + writer.lines_of(script))[-40:]
+    st['recent_lines'] = (st.get('recent_lines', []) + writer.lines_of(script))[-96:]
     st['recent_recipes'] = (st.get('recent_recipes', []) + [script.get('recipe') or {}])[-8:]
     if rec:
         st['recent_parts'] = (st.get('recent_parts', []) + compose.parts_of(rec))[-60:]

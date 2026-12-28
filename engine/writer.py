@@ -53,7 +53,7 @@ SHAPE = """أعد JSON بهذا الشكل بالضبط:
  "title": "اسم المنتج المختصر كما يُكتب (بالإنجليزي إذا اسمه إنجليزي، حد أقصى 22 حرف)",
  "subtitle": "وصف قصير جداً (2-4 كلمات)",
  "specs": [{"value": "128GB", "label": "تخزين"}],
- "labels": {"specs_title": "عنوان قسم المواصفات (2-4 كلمات)", "price_title": "سطر يمهّد للسعر (1-3 كلمات)", "price_note": "مثل: شامل الضريبة", "installment": "جملة قصيرة عن التقسيط أو فاضي", "limited": "جملة قصيرة جداً عن قلة الكمية أو فاضي", "cta": "زر الطلب (1-3 كلمات)"},
+ "labels": {"specs_title": "عنوان قسم المواصفات (2-4 كلمات)", "price_title": "سطر يمهّد للسعر (1-3 كلمات)", "price_note": "فارغ إلا إذا وردت ملاحظة صريحة عن السعر", "installment": "جملة قصيرة عن التقسيط أو فاضي", "limited": "جملة قصيرة جداً عن قلة الكمية أو فاضي", "cta": "زر الطلب (1-3 كلمات)"},
  "end": ["سطر 1", "سطر 2"],
  "vo": {"hook": "...", "hero": "...", "specs": "...", "price": "...", "cta": "..."},
  "caption": "نص منشور سناب بحد أقصى 140 حرف مع 2-3 هاشتاقات",
@@ -114,14 +114,14 @@ def _claude(product, settings, note, recent, rng, recipe):
              f"- النبرة: {recipe['tone']}، والمتكلم كأنه: {recipe['voice_of']}"]
     if recipe['segment']: extra.append(f"- كلّم بالذات: {recipe['segment']} (لو يناسب المنتج، وإلا اختر الفئة الأنسب)")
     if recipe['twist']: extra.append(f"- لمسة مفاجئة: {recipe['twist']}")
-    extra.append('القاعدة الأهم: صدق المعلومات. لا تخترع تقييمات أو أعداد عملاء أو آراء ناس.')
+    extra.append('القاعدة الأهم: صدق المعلومات. لا تخترع تقييمات أو أعداد عملاء أو آراء ناس. لا تفترض الضمان أو الأصالة أو الضريبة أو سرعة التوصيل. اذكر مواصفة موثقة بلغة محكية وتجنب المبالغة وتكرار العنوان في الصوت.')
     angle, tone = h['name'] + ' + ' + b['name'], recipe['tone']
     in_cat = {str(c) for c in (settings.get('tamara_categories') or [])} & {str(c) for c in (product.get('categories') or [])}
     if in_cat: extra.append('هذا المنتج متاح بالتقسيط مع تمارا: اذكر ذلك بوضوح في labels.installment وفي التعليق الصوتي.')
     elif tamara_ok(product, settings): extra.append('المتجر يدعم التقسيط مع تمارا، تقدر تذكره أو لا حسب ما يناسب.')
     else: extra.append('لا تذكر التقسيط. خلّ labels.installment فاضي.')
     if settings.get('delivery_note'): extra.append('ملاحظة التوصيل: ' + settings['delivery_note'])
-    if product.get('quantity') is not None and not product.get('unlimited') and (product.get('quantity') or 0) <= 3:
+    if _limited(product):
         extra.append('الكمية قليلة فعلاً، تقدر تذكرها.')
     else: extra.append('لا تقول إن الكمية محدودة. خلّ labels.limited فاضي.')
     if settings.get('eleven_model') == 'eleven_v3' and settings.get('voice_provider') == 'elevenlabs':
@@ -146,11 +146,17 @@ def _claude(product, settings, note, recent, rng, recipe):
     USAGE['cost'] += u.get('input_tokens', 0) / 1e6 * p[0] + u.get('output_tokens', 0) / 1e6 * p[1]
     out = _parse(''.join(b.get('text', '') for b in j['content'] if b.get('type') == 'text'))
     out['angle'] = angle; out['tone'] = tone; out['recipe'] = {k: v for k, v in recipe.items() if not k.startswith('_')}
-    return fix(out, product, settings, rng)
+    return fix(out, product, settings, rng, recent)
 
 
-def fix(s, product, settings, rng):
-    base = simple(product, settings, rng)
+def line_key(value):
+    text = ' '.join(value) if isinstance(value, list) else value
+    text = re.sub(r'\[[^]]+\]', '', text or '').casefold()
+    return re.sub(r'[\W_ـً-ٰٟ]', '', text.translate(str.maketrans('إأآى٠١٢٣٤٥٦٧٨٩','اااي0123456789')))
+
+
+def fix(s, product, settings, rng, recent=()):
+    base = simple(product, settings, rng, recent)
     for k, v in base.items():
         if not s.get(k): s[k] = v
     s['specs'] = [x for x in s['specs'] if isinstance(x, dict) and x.get('value')][:4] or base['specs']
@@ -164,14 +170,28 @@ def fix(s, product, settings, rng):
     if not lab.get('cta'): lab['cta'] = base['labels']['cta']
     if not tamara_ok(product, settings): lab['installment'] = ''
     if not _limited(product): lab['limited'] = ''
+    if not any('ضريب' in str(product.get(k)) for k in ('description', 'feature_text', 'subtitle', 'promotion', 'manual_specs')):
+        if 'ضريب' in str(lab.get('price_note')): lab['price_note'] = ''
+        if 'ضريب' in s['vo']['price']:
+            s['vo']['price'] = base['vo']['price']
+    if product.get('kind') != 'text' and not product.get('price'):
+        s['vo']['price'] = lab['price_title'] = lab['price_note'] = ''
     s['labels'] = lab
-    s['hook'] = (s['hook'] + base['hook'])[:2]; s['end'] = (s['end'] + base['end'])[:2]
+    seen = {line_key(x) for x in recent}
+    for key in ('hook', 'end'):
+        value = s[key][:2]
+        s[key] = base[key] if line_key(value) in seen else value
+        seen.add(line_key(s[key]))
+    for key in ('hook', 'cta'):
+        if line_key(s['vo'].get(key)) in seen:
+            s['vo'][key] = base['vo'][key]
+        seen.add(line_key(s['vo'].get(key)))
     return s
 
 
 # ---------------------------------------------------------------- no-AI version: phrase banks, so even this varies
 def _limited(product):
-    return product.get('quantity') is not None and not product.get('unlimited') and (product.get('quantity') or 0) <= 3
+    return product.get('quantity') is not None and not product.get('unlimited') and 0 < (product.get('quantity') or 0) <= 3
 
 
 def _specs_from_name(name):
@@ -195,21 +215,19 @@ def _title(name):
 
 
 BANK = {
-    'hook': [['عرض *مميز*', 'بسعر *يستاهل*'], ['تبي *شي*', '*يستاهل؟*'], ['*جديد*', 'وصلنا الحين'], ['شوفوا', 'وش *لقينا*'], ['*الحل*', 'اللي تدوره'],
-             ['*قوي*', 'وسعره حلو'], ['لا *تحتار*', 'خذ هذا'], ['*أخيراً*', 'نزل عندنا'], ['يومك *أسهل*', 'مع هذا'], ['*فخامة*', 'بسعر معقول']],
-    'subtitle': ['متوفر الحين في المتجر', 'وصل حديثاً', 'جاهز للتوصيل', 'الحين عندنا', 'اختيار موفّق', 'لك أو هدية'],
-    'specs_title': ['كل اللي تحتاجه', 'وش فيه؟', 'المواصفات', 'خلنا نشوف', 'أرقامه تتكلم', 'من الداخل'],
-    'price_title': ['والسعر؟', 'بكم؟', 'السعر', 'وأحلى شي', 'خذه بـ', 'كله بـ'],
-    'price_note': ['السعر شامل الضريبة', 'شامل الضريبة', 'السعر النهائي', 'بدون رسوم مخفية'],
+    'hook': [['وش يهمّك', '*قبل الطلب؟*'], ['خلّنا نشوف', '*التفاصيل*'], ['قبل ما تختار', '*خذ نظرة*'], ['وش أول شي', '*تدقّق فيه؟*'],
+             ['نظرة', '*عن قرب*'], ['تقارن بين', '*خيارين؟*'], ['هذا الخيار', '*يناسبك؟*'], ['من وين', '*تبدأ؟*']],
+    'subtitle': ['نظرة سريعة', 'تفاصيل المنتج', 'خلّنا نقرّب الصورة', 'قبل ما تطلب', 'شوفه عن قرب', 'من متجرنا'],
+    'specs_title': ['تفاصيل تهمّك', 'وش فيه؟', 'المواصفات', 'خلّنا نشوف', 'عن قرب', 'نظرة سريعة'],
+    'price_title': ['والسعر؟', 'بكم؟', 'السعر', 'سعر المنتج', 'سعره اليوم', 'كم سعره؟'],
     'installment': ['أو قسّطها مع تمارا', 'قسّطها مع تمارا', 'تقسيط مريح مع تمارا', 'وتقدر تقسّط مع تمارا'],
     'limited': ['الكمية محدودة جداً', 'باقي قطع قليلة', 'آخر الكمية', 'الكمية على وشك تخلص'],
     'cta': ['اطلبه الآن', 'اطلب الحين', 'اطلبه من المتجر', 'احجز قطعتك', 'خذه الحين', 'تسوّق الآن'],
-    'end': [['اطلبه *الحين*', 'قبل لا يخلص'], ['*جاهز*', 'لك ولبيتك'], ['المتجر', '*بانتظارك*'], ['خطوة *وحدة*', 'ويوصلك'], ['*لا تأجل*', 'اطلبه اليوم'], ['*يستاهل*', 'جرّبه بنفسك']],
-    'vo_hook': ['تدوّر على شي يستاهل؟', 'خلّني أوريكم شي.', 'هذا اللي كنت تدوّره.', 'وش رايكم بهذا؟', 'لحظة، شوفوا هذا.', 'وصلنا شي حلو.'],
-    'vo_hero': ['شوف هذا.', 'تعرّف على {t}.', 'هذا {t}.', '{t}، وصل الحين.', 'من أول نظرة يعجبك.'],
-    'vo_specs': ['مواصفات تكفيك وتزيد.', 'كل اللي تحتاجه موجود.', 'أداء يريّحك.', 'عملي ويخدمك كل يوم.', ''],
-    'vo_price': ['وسعره {p} ريال بس.', 'كله بـ {p} ريال.', 'بـ {p} ريال، شامل الضريبة.', 'سعره {p} ريال، ويستاهل.'],
-    'vo_cta': ['اطلبه الحين من {b}.', 'تلقاه في {b}.', 'اطلب الحين، والرابط في الحساب.', 'لا تفوّته، موجود في {b}.'],
+    'end': [['شوفه', '*في المتجر*'], ['خذ وقتك', '*وقارن*'], ['ناسبك؟', '*اطلبه*'], ['التفاصيل', '*في المتجر*'], ['القرار', '*لك*'], ['اختَر', '*اللي يناسبك*']],
+    'vo_hook': ['وش يفرق معك وقت الاختيار؟', 'تبي تقارن قبل ما تطلب؟', 'خلّنا نشوفه من قريب.', 'وش رأيك بهالخيار؟', 'عندك دقيقة؟', 'خلّنا نبدأ بالتفاصيل.'],
+    'vo_hero': ['هذا {t}.', 'نتكلم اليوم عن {t}.', 'قدّامك {t}.', 'خلّنا نتعرّف على {t}.', 'شوف {t} عن قرب.'],
+    'vo_price': ['سعره {p} ريال.', 'وتلقاه بـ {p} ريال.', 'أما السعر، {p} ريال.', 'بكم؟ بـ {p} ريال.', 'وقيمته {p} ريال.'],
+    'vo_cta': ['اطلبه من {b}.', 'شوف التفاصيل في {b}.', 'تقدر تطلبه من {b}.', 'خذ نظرة عليه في {b}.', 'إذا ناسبك، تلقاه في {b}.'],
 }
 
 
@@ -227,31 +245,45 @@ def pasted_specs(text):
 
 def simple(product, settings, rng=None, recent=()):
     rng = rng or random.Random()
-    used = set(recent or ())
-    def c(opts):                                   # random, but not something the last ads already said
-        flat = lambda o: ' '.join(o).replace('*', '') if isinstance(o, list) else o
-        fresh = [o for o in opts if flat(o) not in used]
-        return rng.choice(fresh or opts)
+    used = {line_key(x): i for i, x in enumerate(recent or ())}
+    def c(opts, **values):
+        choices = [o.format(**values) if isinstance(o, str) else o for o in opts]
+        oldest = min(used.get(line_key(o), -1) for o in choices)
+        fresh = [o for o in choices if used.get(line_key(o), -1) == oldest]
+        return rng.choice(fresh)
     price = product.get('price'); p = f"{price:g}" if price else ''
     t = _title(product.get('name', ''))
     found = [x for x in (product.get('specs') or []) if x.get('value') and len(x['value']) <= 22]
     text = product.get('feature_text') or ''
     provided = product.get('manual_specs') or pasted_specs(text)
-    narration = '، '.join((x['label']+' '+x['value']).strip() for x in provided)
+    narration = '، '.join((x.get('label', '')+' '+x['value']).strip() for x in provided)
     if text and not narration:
         narration = next((x.strip() for x in re.split(r'[.،؛!?؟\n]',text) if 0 < len(x.strip()) <= 170), '')
-    specs = provided or (found[:4] if len(found) >= 2 else None) or _specs_from_name(product.get('name', '')) or [{'value': 'جديد', 'label': 'أصلي'}, {'value': '✓', 'label': 'متوفر الآن'}]
-    words = ['جديد', 'أصلي', 'متوفر', 'توصيل', 'عروض', 'جودة', 'ضمان المتجر', 'هدية', 'يومي', 'عملي']
+    specs = provided or found[:4] or _specs_from_name(product.get('name', ''))
+    if specs and not narration:
+        narration = '، '.join((x.get('label', '')+' '+x['value']).strip() for x in specs[:2])
+    hooks, openers = BANK['hook'], BANK['vo_hook']
+    if specs:
+        detail = specs[0]
+        label = detail.get('label', '').strip()
+        if label and len(label) <= 14:
+            hooks = [[label, '*'+detail['value']+'*'], ['خلّنا نشوف', '*'+label+'*']] + hooks
+            openers = [f'خلّنا نبدأ بأول نقطة، {label}.', f'وش تقول لو نبدأ من هنا؟ {label}.'] + openers
+    if not specs:
+        specs = [{'value': t, 'label': 'المنتج'}]
+    words = list(dict.fromkeys([x.get('label') for x in specs if x.get('label')] +
+                               ['تفاصيل', 'اختيارك', 'عن قرب', 'المتجر', 'قارن', 'نظرة', 'تسوّق', 'المنتج']))
     rng.shuffle(words)
+    price_text = f' بـ {p} ريال' if p else ''
     cta = settings.get('cta') if settings.get('cta') and settings.get('cta') not in ('اطلبه الآن',) else c(BANK['cta'])
     return {
-        'hook': c(BANK['hook']), 'words': words[:8], 'title': t, 'subtitle': c(BANK['subtitle']), 'specs': specs,
-        'labels': {'specs_title': c(BANK['specs_title']), 'price_title': c(BANK['price_title']), 'price_note': c(BANK['price_note']),
+        'hook': c(hooks), 'words': words[:8], 'title': t, 'subtitle': c(BANK['subtitle']), 'specs': specs,
+        'labels': {'specs_title': c(BANK['specs_title']), 'price_title': c(BANK['price_title']) if p else '', 'price_note': '',
                    'installment': c(BANK['installment']) if tamara_ok(product, settings) else '', 'limited': c(BANK['limited']) if _limited(product) else '', 'cta': cta},
         'end': c(BANK['end']),
-        'vo': {'hook': c(BANK['vo_hook']), 'hero': c(BANK['vo_hero']).format(t=t), 'specs': narration or c(BANK['vo_specs']),
-               'price': c(BANK['vo_price']).format(p=p) if p else 'وسعره يرضيك.', 'cta': c(BANK['vo_cta']).format(b=settings.get('brand', 'متجرنا'))},
-        'caption': f"{product.get('name', '')[:70]} بـ {p} ريال {' '.join(settings.get('hashtags') or [])}".strip(),
+        'vo': {'hook': c(openers), 'hero': c(BANK['vo_hero'], t=t), 'specs': narration,
+               'price': c(BANK['vo_price'], p=p) if p else '', 'cta': c(BANK['vo_cta'], b=settings.get('brand', 'متجرنا'))},
+        'caption': f"{product.get('name', '')[:70]}{price_text} {' '.join(settings.get('hashtags') or [])}".strip(),
         'music': '', 'template': None, 'angle': 'بنك العبارات', 'tone': '',
     } if product.get('kind') != 'text' else _simple_text(product, settings, c, cta)
 
@@ -268,7 +300,7 @@ def _simple_text(product, settings, c, cta):
         'title': first[:40], 'subtitle': (rest[0] if rest else '')[:40], 'specs': [{'value': x[:30], 'label': ''} for x in rest[:4]] or [{'value': first[:30], 'label': ''}],
         'labels': {'specs_title': c(BANK['specs_title']), 'price_title': '', 'price_note': '', 'installment': '', 'limited': '', 'cta': cta},
         'highlight': key, 'end': c(BANK['end']),
-        'vo': {'hook': first, 'hero': rest[0] if rest else '', 'specs': '، '.join(rest[1:3]), 'price': key, 'cta': c(BANK['vo_cta']).format(b=settings.get('brand', 'متجرنا'))},
+        'vo': {'hook': first, 'hero': rest[0] if rest else '', 'specs': '، '.join(rest[1:3]), 'price': key, 'cta': c(BANK['vo_cta'], b=settings.get('brand', 'متجرنا'))},
         'caption': f"{first[:100]} {' '.join(settings.get('hashtags') or [])}".strip(), 'music': '', 'template': None, 'angle': 'نص التاجر', 'tone': '',
     }
 
@@ -278,5 +310,5 @@ def lines_of(script):
     out = [' '.join(script.get('hook') or []).replace('*', ''), ' '.join(script.get('end') or []).replace('*', '')]
     out += [v for v in (script.get('vo') or {}).values() if v]
     lab = script.get('labels') or {}
-    out += [lab.get('specs_title', ''), lab.get('price_title', ''), lab.get('cta', '')]
+    out += [script.get('subtitle'), lab.get('specs_title', ''), lab.get('price_title', ''), lab.get('cta', '')]
     return [x for x in out if x and len(x) > 2]
