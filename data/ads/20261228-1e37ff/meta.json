@@ -1,7 +1,7 @@
 {
  "id": "20261228-1e37ff",
  "created": "2026-12-28T14:52:37Z",
- "status": "approved",
+ "status": "failed",
  "source": "picked",
  "collection_pick": "col-atlas-07",
  "product": {
@@ -39,7 +39,7 @@
   "feature_text": ""
  },
  "note": "",
- "updated": "2026-12-29T15:14:29Z",
+ "updated": "2026-12-29T18:00:57Z",
  "script": {
   "hook": [
    "قائمتك العطرية",
@@ -242,5 +242,20 @@
   }
  ],
  "approved_version": 1,
- "slot": "2026-12-29 21:00"
+ "slot": "2026-12-29 21:00",
+ "bp_job": {
+  "channel": "25534",
+  "target": "both",
+  "posts": {
+   "story": {
+    "id": 229564,
+    "status": "draft"
+   }
+  },
+  "media": 263034
+ },
+ "publish_blocked": true,
+ "error": "BulkPublish (403) · وصلت حد الباقة",
+ "failed_action": "publish",
+ "retries": 1
 }
