@@ -39,7 +39,7 @@
   "feature_text": ""
  },
  "note": "",
- "updated": "2026-12-28T14:54:13Z",
+ "updated": "2026-12-29T15:14:29Z",
  "script": {
   "hook": [
    "قائمتك العطرية",
@@ -241,5 +241,6 @@
    "msg": "الإعلان جاهز"
   }
  ],
- "approved_version": 1
+ "approved_version": 1,
+ "slot": "2026-12-29 21:00"
 }
